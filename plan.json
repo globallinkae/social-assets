@@ -515,33 +515,36 @@
   {
    "date": "2026-12-02",
    "channel": "instagram",
-   "status": "todo",
+   "status": "scheduled",
    "asset": "eid55/p5-greeting.jpg",
    "kind": "image",
    "text": "Happy 55th Eid Al Etihad to the people of the UAE and to everyone who calls this country home.\n\nكل عام والإمارات بخير\n\nFrom all of us at Global Link International, Abu Dhabi.\n\n#EidAlEtihad #عيد_الاتحاد #UAE",
    "campaign": "eid55",
-   "time": "08:00"
+   "time": "08:00",
+   "buffer_id": "6b0bbb186deb6443510ac5fb"
   },
   {
    "date": "2026-12-02",
    "channel": "linkedin",
-   "status": "todo",
+   "status": "scheduled",
    "asset": "eid55/p5-greeting.jpg",
    "kind": "image",
    "text": "Happy 55th Eid Al Etihad to the people of the UAE and to everyone who calls this country home.\n\nكل عام والإمارات بخير\n\nFrom all of us at Global Link International, Abu Dhabi.\n\n#EidAlEtihad #عيد_الاتحاد #UAE",
    "campaign": "eid55",
-   "time": "08:00"
+   "time": "08:00",
+   "buffer_id": "6b0bbb20c2c05b6cf4cf0b14"
   },
   {
    "date": "2026-12-02",
    "channel": "tiktok",
-   "status": "todo",
+   "status": "scheduled",
    "asset": "eid55/p5-greeting-tiktok.mp4",
    "kind": "video",
    "title": "Happy 55th Eid Al Etihad",
    "text": "Happy 55th Eid Al Etihad to the people of the UAE and to everyone who calls this country home.\n\nكل عام والإمارات بخير\n\nFrom all of us at Global Link International, Abu Dhabi.\n\n#EidAlEtihad #عيد_الاتحاد #UAE",
    "campaign": "eid55",
-   "time": "08:00"
+   "time": "08:00",
+   "buffer_id": "6b0bbb275e276ead9f028eb0"
   },
   {
    "date": "2026-12-04",
