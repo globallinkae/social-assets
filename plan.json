@@ -549,30 +549,33 @@
   {
    "date": "2026-12-04",
    "channel": "instagram",
-   "status": "todo",
+   "status": "scheduled",
    "asset": "eid55/p6-december.jpg",
    "kind": "image",
    "text": "Start in December, go live in January.\n\nMost of our portals are ready in 2 to 3 weeks, in Arabic and English, on your own hosting.\n\nEid Al Etihad offer: 20% off, booked by 10 December.\ndemo.global-link.ae\n\n#EidAlEtihad #UAE #AbuDhabi #GlobalLink #smallbusiness",
-   "campaign": "eid55"
+   "campaign": "eid55",
+   "buffer_id": "6b0e5e14cf30ce2bf043dbce"
   },
   {
    "date": "2026-12-04",
    "channel": "linkedin",
-   "status": "todo",
+   "status": "scheduled",
    "asset": "eid55/p6-december.jpg",
    "kind": "image",
    "text": "Planning to fix HR, payroll or operations in the new year? Start in December and go live in January.\n\nMost portals are ready in 2 to 3 weeks: staff, payroll and the WPS file, jobs and invoices, ISO 9001 records, nursery and parent apps. Arabic and English, on your own hosting.\n\nEid Al Etihad offer: 20% off projects booked by 10 December. demo.global-link.ae\n\n#EidAlEtihad #UAE",
-   "campaign": "eid55"
+   "campaign": "eid55",
+   "buffer_id": "6b0e5e1a0da1630b29c8b44a"
   },
   {
    "date": "2026-12-04",
    "channel": "tiktok",
-   "status": "todo",
+   "status": "scheduled",
    "asset": "eid55/p6-december-tiktok.mp4",
    "kind": "video",
    "title": "Start in December, go live in January",
    "text": "Start in December, go live in January. 20% off until 10 Dec. demo.global-link.ae #EidAlEtihad #UAE",
-   "campaign": "eid55"
+   "campaign": "eid55",
+   "buffer_id": "6b0e5e1f0da1630b29c8b50b"
   },
   {
    "date": "2026-12-07",
