@@ -702,7 +702,8 @@
     {
       "date": "2026-12-06",
       "channel": "instagram",
-      "status": "todo",
+      "status": "scheduled",
+      "buffer_id": "6b11012f5b599d9ceab04689",
       "asset": "batch2/ad17-learning.jpg",
       "kind": "image",
       "title": "Practice questions in every student’s pocket.",
@@ -712,7 +713,8 @@
     {
       "date": "2026-12-06",
       "channel": "linkedin",
-      "status": "todo",
+      "status": "scheduled",
+      "buffer_id": "6b110134f2ff418fa8b26cd6",
       "asset": "batch2/ad18-project-pl.jpg",
       "kind": "image",
       "title": "Profit by project, not just profit by year.",
@@ -722,7 +724,8 @@
     {
       "date": "2026-12-06",
       "channel": "tiktok",
-      "status": "todo",
+      "status": "scheduled",
+      "buffer_id": "6b1101395b599d9ceab04b5e",
       "asset": "batch2/w4-site-vo.mp4",
       "kind": "video",
       "title": "Who was really on site today?",
