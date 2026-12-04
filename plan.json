@@ -580,30 +580,33 @@
     {
       "date": "2026-12-07",
       "channel": "instagram",
-      "status": "todo",
+      "status": "scheduled",
       "asset": "eid55/p7-4days.jpg",
       "kind": "image",
       "text": "4 days left. Our Eid Al Etihad offer, 20% off websites and business portals, ends Thursday 10 December.\n\nMessage us for a live demo.\ndemo.global-link.ae\n\n#EidAlEtihad #UAE #AbuDhabi #GlobalLink",
-      "campaign": "eid55"
+      "campaign": "eid55",
+      "buffer_id": "6b1252937081b199b5089824"
     },
     {
       "date": "2026-12-07",
       "channel": "linkedin",
-      "status": "todo",
+      "status": "scheduled",
       "asset": "eid55/p7-4days.jpg",
       "kind": "image",
       "text": "Our Eid Al Etihad offer ends Thursday 10 December: 20% off websites and business portals for UAE companies. If you've been meaning to replace Excel and WhatsApp with one system, this is a good week to book a demo. demo.global-link.ae\n\n#EidAlEtihad #UAE",
-      "campaign": "eid55"
+      "campaign": "eid55",
+      "buffer_id": "6b12529950a418a64637e517"
     },
     {
       "date": "2026-12-07",
       "channel": "tiktok",
-      "status": "todo",
+      "status": "scheduled",
       "asset": "eid55/p7-4days-tiktok.mp4",
       "kind": "video",
       "title": "4 days left",
       "text": "4 days left: 20% off, ends 10 Dec. #EidAlEtihad #UAE",
-      "campaign": "eid55"
+      "campaign": "eid55",
+      "buffer_id": "6b12529e2fdb99400be4566b"
     },
     {
       "date": "2026-12-10",
