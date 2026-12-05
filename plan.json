@@ -738,32 +738,35 @@
     {
       "date": "2026-12-08",
       "channel": "instagram",
-      "status": "todo",
+      "status": "scheduled",
       "asset": "batch2/ad19-parents-ar.jpg",
       "kind": "image",
       "title": "أولياء الأمور يوقّعون السياسات من الجوال",
       "text": "تصل سياسات الحضانة ونماذجها لكل وليّ أمر بالعربية أو الإنجليزية، ويوقّعها من جواله — بدون ورق، ومع سجلّ كامل لكل توقيع.\n\ndemo.global-link.ae\n\n#حضانة #أبوظبي #الإمارات #EYFS #GlobalLink",
-      "batch": "batch2"
+      "batch": "batch2",
+      "buffer_id": "6b13a41d7dfe7571aa30aaf4"
     },
     {
       "date": "2026-12-08",
       "channel": "linkedin",
-      "status": "todo",
+      "status": "scheduled",
       "asset": "batch2/ad20-md-week.jpg",
       "kind": "image",
       "title": "The MD’s Monday question: what needs me this week?",
       "text": "Pipeline, cash, late reports and open risks on one page — updated by the team during the week, read by the managing director in two minutes on Monday morning.\n\nSample-data demo: demo.global-link.ae/qms\n\n#leadership #management #projects #UAE #AbuDhabi",
-      "batch": "batch2"
+      "batch": "batch2",
+      "buffer_id": "6b13a422791eaf0af255b57a"
     },
     {
       "date": "2026-12-08",
       "channel": "tiktok",
-      "status": "todo",
+      "status": "scheduled",
       "asset": "batch2/w5-learning-vo.mp4",
       "kind": "video",
       "title": "Exams coming. Notes everywhere.",
       "text": "Your school’s own learning app — chapters, notes and self-marking quizzes. global-link.ae #edtech #school #students #learning #GlobalLink",
-      "batch": "batch2"
+      "batch": "batch2",
+      "buffer_id": "6b13a427553e4aa09cf028ba"
     },
     {
       "date": "2026-12-09",
