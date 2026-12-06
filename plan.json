@@ -771,32 +771,35 @@
     {
       "date": "2026-12-09",
       "channel": "instagram",
-      "status": "todo",
+      "status": "scheduled",
       "asset": "batch2/ad21-cheques.jpg",
       "kind": "image",
       "title": "Post-dated cheques, no more surprises.",
       "text": "Every cheque in and out — by company, property and bank — with a reminder before it is due. Leases, renewals and VAT in the same place, private, on your own server.\n\nAsk for a private demo: global-link.ae\n\n#familyoffice #realestate #UAE #AbuDhabi #GlobalLink",
-      "batch": "batch2"
+      "batch": "batch2",
+      "buffer_id": "6b14f57f6f7991d6c51735d1"
     },
     {
       "date": "2026-12-09",
       "channel": "linkedin",
-      "status": "todo",
+      "status": "scheduled",
       "asset": "batch2/ad22-billed-hours.jpg",
       "kind": "image",
       "title": "Every hour your team worked — billed?",
       "text": "For manpower and MEP companies, unbilled hours are the quietest leak. When timesheets turn into client invoices in a click, nothing slips between site and accounts.\n\nSample-data demo: demo.global-link.ae\n\n#manpower #MEP #invoicing #UAE #AbuDhabi",
-      "batch": "batch2"
+      "batch": "batch2",
+      "buffer_id": "6b14f5846f7991d6c51737c3"
     },
     {
       "date": "2026-12-09",
       "channel": "tiktok",
-      "status": "todo",
+      "status": "scheduled",
       "asset": "batch2/w6-md-vo.mp4",
       "kind": "video",
       "title": "Twenty projects. One surprise loss.",
       "text": "Pipeline, profit by project and today’s risks — on one dashboard. demo.global-link.ae/qms #projects #management #UAE #business #GlobalLink",
-      "batch": "batch2"
+      "batch": "batch2",
+      "buffer_id": "6b14f58a6f7991d6c5173a2b"
     },
     {
       "date": "2026-12-11",
