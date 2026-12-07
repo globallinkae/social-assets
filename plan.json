@@ -611,30 +611,33 @@
     {
       "date": "2026-12-10",
       "channel": "instagram",
-      "status": "todo",
+      "status": "scheduled",
       "asset": "eid55/p8-lastday.jpg",
       "kind": "image",
       "text": "Last day of our Eid Al Etihad offer: 20% off websites and business portals, booked today.\n\nThank you to everyone who reached out this month.\ndemo.global-link.ae\n\n#EidAlEtihad #UAE #AbuDhabi #GlobalLink",
-      "campaign": "eid55"
+      "campaign": "eid55",
+      "buffer_id": "6b164729a5bed0ae3e3e59b2"
     },
     {
       "date": "2026-12-10",
       "channel": "linkedin",
-      "status": "todo",
+      "status": "scheduled",
       "asset": "eid55/p8-lastday.jpg",
       "kind": "image",
       "text": "Today is the last day of our Eid Al Etihad offer: 20% off websites and business portals for projects booked by tonight. Thank you to everyone who reached out over the past two weeks. demo.global-link.ae\n\n#EidAlEtihad #UAE",
-      "campaign": "eid55"
+      "campaign": "eid55",
+      "buffer_id": "6b16472e85735df21397e04c"
     },
     {
       "date": "2026-12-10",
       "channel": "tiktok",
-      "status": "todo",
+      "status": "scheduled",
       "asset": "eid55/p8-lastday-tiktok.mp4",
       "kind": "video",
       "title": "Last day of the offer",
       "text": "Last day: 20% off websites and portals. #EidAlEtihad #UAE",
-      "campaign": "eid55"
+      "campaign": "eid55",
+      "buffer_id": "6b164733171fd13e2f6aa99a"
     },
     {
       "date": "2026-11-27",
