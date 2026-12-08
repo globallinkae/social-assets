@@ -13,5 +13,17 @@ Prepared only — NOT posted, NOT in Buffer, plan.json NOT changed. Abrar decide
 |---|---|---|---|
 | r01 NCR | 11 Dec | already scheduled in Buffer with the old reel — not rebuilt | — |
 | r02 nursery staff | 12 Dec | done | done |
+| r03 install | 13 Dec | not yet — recovered screens weak (overlays) | — |
+| r04 cleaning | 14 Dec | skipped — recovered screens show Rs currency; need AED screens | — |
 | r05 audit documents | 15 Dec | done | done |
 | r06 payslips | 16 Dec | done | done |
+| r07 learning app / quiz | 17 Dec | done | done |
+| r08 Arabic day | 18 Dec | needs Arabic voice (Flow TTS / Chrome relay) — for Abrar | — |
+| r09 marine website | 19 Dec | done | done |
+| r10 daily report PDF | 20 Dec | done | done |
+| r11 private office | 21 Dec | not yet — keep the office name out; screens need care | — |
+| r12 LED website | 22 Dec | done | done |
+| r13 year end | 23 Dec | done | done |
+| r14 tablet sign-in | 24 Dec | done | done |
+
+Instagram caption drafts: captions-ig.md. Names blurred also on the Eastwinds invoice (bill-to), DSR sign-offs and the quiz app header.
