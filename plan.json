@@ -807,32 +807,35 @@
     {
       "date": "2026-12-11",
       "channel": "instagram",
-      "status": "todo",
+      "status": "scheduled",
       "asset": "batch3/i01-ncr-phone.jpg",
       "kind": "image",
       "title": "Spot it, snap it, fix it.",
       "text": "Spot it, snap it, fix it. Non-conformities raised from the phone with a photo, assigned to the right person and tracked until they are closed with sign-off.\n\ndemo.global-link.ae/qms\n\n#ISO9001 #QHSE #quality #UAE #GlobalLink",
-      "batch": "batch3"
+      "batch": "batch3",
+      "buffer_id": "6b17989feec48920d0eb4db2"
     },
     {
       "date": "2026-12-11",
       "channel": "linkedin",
-      "status": "todo",
+      "status": "scheduled",
       "asset": "batch3/l01-ncr-cost.jpg",
       "kind": "image",
       "title": "Every NCR left open is a finding waiting for your auditor.",
       "text": "Every non-conformity left open is a finding waiting for your auditor. When the NCR, root cause, corrective action and sign-off live in one place, nothing slips between site and office.\n\nSample-data QMS demo: demo.global-link.ae/qms\n\n#ISO9001 #quality #QHSE #UAE #AbuDhabi",
-      "batch": "batch3"
+      "batch": "batch3",
+      "buffer_id": "6b1798a5a28b87b0a41a0618"
     },
     {
       "date": "2026-12-11",
       "channel": "tiktok",
-      "status": "todo",
+      "status": "scheduled",
       "asset": "batch3/r01-ncr.mp4",
       "kind": "video",
       "title": "A problem on site at 4 pm.",
       "text": "NCR raised from the phone, corrective action tracked, closed with sign-off. demo.global-link.ae/qms #ISO9001 #quality #QHSE #UAE #GlobalLink",
-      "batch": "batch3"
+      "batch": "batch3",
+      "buffer_id": "6b1798aa94f7f1d40f72a7dc"
     },
     {
       "date": "2026-12-12",
