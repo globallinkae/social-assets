@@ -1,0 +1,57 @@
+WA = 'WhatsApp +971 50 524 2292'
+BG_NAVY = 'radial-gradient(1200px 1400px at 50% 40%,#1B1F4A 0%,#0A0D1C 70%)'
+END_TT = lambda line: dict(type='end', name='Global Link', line=line, cta=[WA, 'global-link.ae', '@globallink.ae'], wa=True,
+                           vo='Global Link. Message us on WhatsApp.', cap='Message us on WhatsApp')
+END_IG = lambda line, vo='Book a free demo. Link in bio.': dict(type='end', name='Global Link', line=line, cta=['Link in bio', 'global-link.ae'], wa=False, vo=vo, cap='Link in bio')
+VIDEOS = {
+ 's1-payroll-tt': dict(music='pop', seed=11, voice='am_michael', ac='#F5B82E', bg=BG_NAVY,
+   blobs=[(600, 100, 700, '#5B2EE0'), (-200, 1200, 600, '#F5B82E')], scenes=[
+   dict(type='hook', tag='HR &amp; payroll · UAE', text='Payroll still takes a whole week?', hl=['whole', 'week?'], vo='Does payroll still take your team a whole week?'),
+   dict(type='screen', dev='phone', img='uec-phone.jpg', focus=[.04, .31, .92, .26], pill='Check in at the site', vo='Staff check in on their phones, right at the site.', capHl=['phones,']),
+   dict(type='screen', img='uec-pay.jpg', focus=[.755, .42, .14, .055], pill='WPS file in 1 click', vo='Hours go straight into payroll, and the WPS file is one click.', capHl=['WPS', 'one', 'click.']),
+   dict(type='stat', num='&lt; 2 hrs', label='to run payroll for 650 staff', was='was <s>about a week</s>', vo='Today, payroll for six hundred and fifty staff runs in under two hours.', cap='Payroll for 650 staff: under 2 hours', capHl=['2', 'hours,']),
+   END_TT('Business systems trusted across the UAE and Saudi Arabia')]),
+ 's1-payroll-ig': dict(music='piano', seed=21, voice='af_heart', ac='#5EEAD4', bg='radial-gradient(1200px 1400px at 50% 40%,#0F3B44 0%,#071318 72%)',
+   blobs=[(500, 0, 700, '#14B8A6'), (-250, 1100, 650, '#5B2EE0')], scenes=[
+   dict(type='hook', tag='Inside a real payroll system', text='From site check-in to payslip. One system.', hl=['One', 'system.'], vo='From site check-in to payslip, in one system.'),
+   dict(type='screen', img='uec-pay.jpg', focus=[.39, .14, .2, .075], pill='Net pay, live', vo='Every hour is counted, and net pay updates as you go.', capHl=['net', 'pay']),
+   dict(type='screen', dev='phone', img='uec-phone.jpg', focus=[.04, .31, .92, .26], noring=True, pill='The staff app', vo='Your team checks in from their phones.'),
+   dict(type='list', title='Built for UAE payroll', items=['WPS bank file', 'Payslips in English &amp; Arabic', 'PIN approval before release'], vo='WPS file, bilingual payslips, and pin approval before salaries go out.', cap='WPS file · bilingual payslips · PIN approval'),
+   END_IG('HR and payroll systems for companies across the UAE')]),
+ 's2-nursery-tt': dict(music='marimba', seed=31, voice='af_bella', ac='#FFB547', ink='#2A1600', bg='radial-gradient(1200px 1400px at 50% 40%,#3B1D5C 0%,#140A22 72%)',
+   blobs=[(550, 80, 700, '#9C4DCC'), (-200, 1150, 600, '#FFB547')], scenes=[
+   dict(type='hook', tag='Nurseries · UAE', text='Still chasing parents on WhatsApp?', hl=['WhatsApp?'], vo='Still chasing parents on WhatsApp every morning?'),
+   dict(type='screen', dev='tablet', img='cka-tab.jpg', focus=[.29, .84, .33, .08], pill='Check in on the class tablet', vo='Children check in on the class tablet, in one tap.', capHl=['one', 'tap.']),
+   dict(type='screen', img='cka-dash.jpg', focus=[.195, .21, .14, .1], pill='46 of 55 in today', vo='The office sees who is in, live.', capHl=['live.']),
+   dict(type='stat', num='1 platform', label='office · class tablets · teachers · parents', vo='One platform for the office, teachers and parents.', cap='One platform for office, teachers and parents', capHl=['One', 'platform']),
+   END_TT('Nursery systems with a parent app')]),
+ 's2-nursery-ig': dict(music='lofi', seed=41, voice='am_adam', ac='#F9A8D4', ink='#2A0A1A', bg='radial-gradient(1200px 1400px at 50% 40%,#2B2350 0%,#0D0B1C 72%)',
+   blobs=[(450, 0, 650, '#EC4899'), (-250, 1150, 650, '#6366F1')], scenes=[
+   dict(type='hook', tag='CKA Connect', text='A nursery day, on one tablet.', hl=['one', 'tablet.'], vo="Here's a nursery day, on one tablet."),
+   dict(type='screen', img='cka-dash.jpg', focus=[.195, .37, .77, .32], pill="Today's tasks &amp; approvals", vo='Approvals, tasks and notices, all in one place.'),
+   dict(type='screen', dev='tablet', img='cka-tab.jpg', focus=[.15, .41, .1, .05], pill='Allergy alerts', vo='Teachers see allergies and pick-ups at a glance.', capHl=['allergies']),
+   dict(type='list', title='Parents love it', items=['Daily updates &amp; photos', 'Policies signed in the app', 'Arabic &amp; English'], vo='Parents get daily updates, and sign policies in the app, in Arabic or English.', cap='Daily updates · policies signed in the app · Arabic & English'),
+   END_IG('Nursery systems with a parent app', 'See it live. Link in bio.')]),
+ 's3-website-tt': dict(music='electro', seed=51, voice='bm_george', ac='#22D3EE', ink='#03222A', bg='radial-gradient(1200px 1400px at 50% 40%,#0B2A4A 0%,#050B16 72%)',
+   blobs=[(500, 50, 700, '#2563EB'), (-200, 1150, 600, '#22D3EE')], scenes=[
+   dict(type='hook', tag='Global Link · Websites', text='Does your website look old on a phone?', hl=['old', 'phone?'], vo='Does your website look old on a phone?'),
+   dict(type='screen', img='aacc-web.jpg', focus=[.04, .07, .42, .52], noring=True, pill='Al Ain Civic Center', vo='From shopping centres in Al Ain,'),
+   dict(type='screen', dev='phone', img='ew-phone.jpg', focus=[0, .08, 1, .4], noring=True, pill='English + Arabic', vo='to marine consultancies in Abu Dhabi, in English and Arabic.', capHl=['English', 'Arabic.']),
+   dict(type='list', title='Trusted by clients in', items=['United Arab Emirates', 'Saudi Arabia', 'United Kingdom &amp; USA'], vo='Websites and business systems for clients across the UAE, Saudi Arabia, the UK and the USA.', cap='Clients across the UAE, Saudi Arabia, the UK and the USA', capHl=['UAE,', 'Saudi', 'Arabia,', 'UK', 'USA']),
+   END_TT('Websites and business systems across the UAE')]),
+ 's3-website-ig': dict(music='oud', seed=61, voice='af_sarah', ac='#FBBF24', ink='#2A1A00', bg='radial-gradient(1200px 1400px at 50% 40%,#3A2A12 0%,#120C05 72%)',
+   blobs=[(500, 50, 650, '#B45309'), (-250, 1150, 650, '#7C3AED')], scenes=[
+   dict(type='hook', tag='Global Link · Websites', text='Websites that make your business look established.', hl=['established.'], vo='Websites that make your business look established.'),
+   dict(type='screen', dev='phone', img='aacc-phone.jpg', focus=[0, .05, 1, .5], noring=True, pill='Al Ain Civic Center', vo='Shopping centres,'),
+   dict(type='screen', img='ew-web.jpg', focus=[.05, .15, .5, .45], noring=True, pill='Eastwinds Marine', vo='marine consultancies,'),
+   dict(type='screen', dev='phone', img='lt-phone.jpg', focus=[0, .05, 1, .55], noring=True, pill='LumiTech LED', vo='and technology brands across the UAE.'),
+   dict(type='list', title='Every site includes', items=['English &amp; Arabic', 'Fast on any phone', 'Enquiries to your inbox'], vo='Both languages, fast on any phone, and enquiries straight to your inbox.', cap='Both languages · fast on phones · enquiries to your inbox'),
+   END_IG('Websites and business systems across the UAE and the Gulf', 'Want yours next? Link in bio.')]),
+}
+VIDEOS['ad-ai-timesheets'] = dict(music='electro', seed=71, voice='am_michael', ac='#22D3EE', ink='#03222A',
+   bg='radial-gradient(1200px 1400px at 50% 40%,#0B2A4A 0%,#050B16 72%)', blobs=[(550, 60, 700, '#2563EB'), (-200, 1150, 600, '#22D3EE')], scenes=[
+   dict(type='hook', tag='Contracting · Manpower · UAE', text='Still typing handwritten timesheets?', hl=['handwritten', 'timesheets?'], vo='Still typing handwritten timesheets?'),
+   dict(type='screen', dev='phone', img='ts-camera.jpg', focus=[.08, .14, .84, .62], noring=True, pill='Snap the sheet', vo='Snap the sheet on your phone.', capHl=['Snap']),
+   dict(type='screen', img='ts-filled.jpg', focus=[.17, .25, .82, .46], pill='AI fills the timesheet', vo='AI reads the handwriting and fills the timesheet.', capHl=['AI', 'reads']),
+   dict(type='screen', img='ts-filled.jpg', focus=[.17, .5, .82, .29], pill='Unclear entries flagged', vo='Anything unclear is flagged. Hours go straight to payroll.', capHl=['flagged.', 'payroll.']),
+   END_TT('AI document reading for HR and payroll')])
