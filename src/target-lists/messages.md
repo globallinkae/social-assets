@@ -1,0 +1,190 @@
+# Global Link · first-message drafts by segment (v1.0, 9 Dec 2026)
+
+Drafts only. **Nothing has been sent.** Abrar sends every message himself after checking the company.
+
+How to use
+- `{company}` = company name from the list; `{hook}` = one short line you write from the `notes` column (optional, delete the brackets if not used).
+- WhatsApp: send only to the number the company publishes for enquiries (landline-only rows → email or call instead). One message, no follow-up spam; if they say no or ask to stop, mark the row "Do not contact".
+- Sign-off everywhere: Muhammad Abrar · Global Link International, Abu Dhabi · +971 50 524 2292 · global-link.ae
+- Proof lines use only approved wording (no client names in cold messages; no Al Falaj).
+
+---
+
+## 1. Nurseries
+
+### WhatsApp (EN)
+Good morning {company} team,
+
+This is Muhammad Abrar from Global Link International in Abu Dhabi. We build a nursery management system in English and Arabic: daily attendance and pick-up, a parent app with photos and updates, fees and invoices with reminders, and staff HR and payroll with the WPS file. It is in daily use at a nursery in Abu Dhabi.
+
+Could I show you a 20-minute demo at a time that suits you? If this is not relevant, just let me know and I won't message again.
+
+Muhammad Abrar · Global Link · global-link.ae
+
+### WhatsApp (AR)
+صباح الخير فريق {company}،
+
+معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم نظاماً لإدارة الحضانات باللغتين العربية والإنجليزية: تسجيل الحضور والاستلام يومياً، وتطبيق لأولياء الأمور بالصور والتحديثات، والرسوم والفواتير مع التذكيرات، وشؤون الموظفين والرواتب مع ملف حماية الأجور. النظام قيد الاستخدام اليومي في حضانة بأبوظبي.
+
+هل يناسبكم عرض توضيحي لمدة 20 دقيقة في الوقت الذي تختارونه؟ وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+
+محمد أبرار · جلوبال لينك · global-link.ae
+
+### Email (EN)
+Subject: Attendance, parent app, fees and payroll in one system — for {company}
+
+Dear {company} team,
+
+I'm Muhammad Abrar from Global Link International in Abu Dhabi. {hook}
+
+We build a bilingual (English and Arabic) nursery system that brings the daily work into one place:
+- attendance, pick-up and daily reports for each child
+- a parent app with photos, messages and fee statements
+- fees, invoices, receipts and automatic reminders
+- staff records, document expiries, payroll and the WPS file
+
+It runs every day at a nursery in Abu Dhabi, and it can be set up for one branch or several.
+
+Could I show you a 20-minute demo next week, online or at your nursery?
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+
+---
+
+## 2. Contracting companies
+
+### WhatsApp (EN)
+Good morning {company} team,
+
+This is Muhammad Abrar from Global Link International in Abu Dhabi. We build HR and payroll systems for UAE contractors: site attendance by phone, AI that reads handwritten timesheets, payroll with the WPS file, document expiries and bilingual payslips. At a UAE manpower company it runs payroll for 650 staff in under 2 hours.
+
+Could I show you a 20-minute demo? You can also send us one of your timesheets (names hidden) and we'll show you what the AI reads. If this is not relevant, just tell me and I won't message again.
+
+Muhammad Abrar · Global Link · global-link.ae
+
+### WhatsApp (AR)
+صباح الخير فريق {company}،
+
+معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نبني أنظمة موارد بشرية ورواتب لشركات المقاولات في الإمارات: تسجيل حضور المواقع بالهاتف، وقراءة جداول الدوام المكتوبة بخط اليد بالذكاء الاصطناعي، ورواتب مع ملف حماية الأجور، وتنبيهات انتهاء الوثائق، وقسائم رواتب باللغتين. لدى شركة توريد عمالة في الإمارات يُنجز النظام رواتب 650 موظفاً في أقل من ساعتين.
+
+هل يناسبكم عرض توضيحي لمدة 20 دقيقة؟ ويمكنكم أيضاً إرسال أحد جداول الدوام (مع إخفاء الأسماء) لنريكم ما يقرؤه الذكاء الاصطناعي. وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+
+محمد أبرار · جلوبال لينك · global-link.ae
+
+### Email (EN)
+Subject: Site timesheets to WPS payroll in hours, not days — {company}
+
+Dear {company} team,
+
+I'm Muhammad Abrar from Global Link International in Abu Dhabi. {hook}
+
+Most contractors we speak to still type handwritten site timesheets into Excel every month. Our portal removes that step:
+- site staff check in by phone, or supervisors photograph the paper sheet
+- AI reads the handwriting and fills hours, overtime and absences; unclear entries are flagged for your team
+- payroll, the WPS SIF file and bilingual payslips with PIN approval
+- employee files with visa, Emirates ID and passport expiry alerts
+
+At a UAE manpower company the same system runs payroll for 650 staff in under 2 hours. It runs on your own hosting, in English and Arabic.
+
+Could we book a 20-minute demo? If you prefer, send one timesheet (names hidden) and we will return what the AI reads.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+
+---
+
+## 3. Manpower supply companies
+
+### WhatsApp (EN)
+Good morning {company} team,
+
+This is Muhammad Abrar from Global Link International in Abu Dhabi. We build systems for UAE manpower suppliers: AI reads the handwritten timesheets from client sites and fills the client sheet, the invoice and the payroll hours in one step, with the WPS file at the end. At a UAE manpower company it runs payroll for 650 staff in under 2 hours.
+
+Would a 20-minute demo be useful? Or send us one client timesheet (names hidden) and we'll show you the result. If this is not relevant, just tell me and I won't message again.
+
+Muhammad Abrar · Global Link · global-link.ae
+
+### WhatsApp (AR)
+صباح الخير فريق {company}،
+
+معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نبني أنظمة لشركات توريد العمالة في الإمارات: يقرأ الذكاء الاصطناعي جداول الدوام المكتوبة بخط اليد من مواقع العملاء، ويعبّئ كشف العميل والفاتورة وساعات الرواتب في خطوة واحدة، مع ملف حماية الأجور في النهاية. لدى شركة توريد عمالة في الإمارات يُنجز النظام رواتب 650 موظفاً في أقل من ساعتين.
+
+هل يفيدكم عرض توضيحي لمدة 20 دقيقة؟ أو أرسلوا لنا جدول دوام واحداً من أحد العملاء (مع إخفاء الأسماء) لنريكم النتيجة. وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+
+محمد أبرار · جلوبال لينك · global-link.ae
+
+### Email (EN)
+Subject: From client timesheets to invoices and WPS payroll in one step — {company}
+
+Dear {company} team,
+
+I'm Muhammad Abrar from Global Link International in Abu Dhabi. {hook}
+
+For manpower suppliers the monthly cycle is the same every time: collect sheets from every client site, type the hours, build each client's sheet and invoice, then run payroll. Our portal does it in one flow:
+- AI reads handwritten timesheets (photo or scan); unclear entries are flagged
+- client sheets and invoices by client rate, with VAT
+- payroll, WPS SIF file and bilingual payslips
+- worker files with visa and document expiry alerts, bench and utilisation
+
+At a UAE manpower company it runs payroll for 650 staff in under 2 hours. English and Arabic, on your own hosting.
+
+Could we book a 20-minute demo next week?
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+
+---
+
+## 4. IT companies (customers and partners)
+
+### WhatsApp (EN)
+Good morning {company} team,
+
+This is Muhammad Abrar from Global Link International in Abu Dhabi. We build bilingual business portals for UAE companies: AMC contracts and service tickets with a client portal, invoicing and VAT reports, and HR and payroll with the WPS file. We'd like to explore two things with you: a system for your own AMC and service work, and a partnership where you introduce our systems to your clients.
+
+Could we have a 20-minute call? If this is not relevant, just tell me and I won't message again.
+
+Muhammad Abrar · Global Link · global-link.ae
+
+### WhatsApp (AR)
+صباح الخير فريق {company}،
+
+معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نبني بوابات أعمال باللغتين للشركات في الإمارات: عقود الصيانة السنوية وتذاكر الخدمة مع بوابة للعملاء، والفواتير وتقارير ضريبة القيمة المضافة، وشؤون الموظفين والرواتب مع ملف حماية الأجور. نودّ أن نبحث معكم أمرين: نظاماً لأعمال الصيانة والخدمة لديكم، وشراكة تعرّفون من خلالها عملاءكم بأنظمتنا.
+
+هل يناسبكم اتصال لمدة 20 دقيقة؟ وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+
+محمد أبرار · جلوبال لينك · global-link.ae
+
+### Email (EN)
+Subject: AMC tickets, invoicing and a partnership — {company}
+
+Dear {company} team,
+
+I'm Muhammad Abrar from Global Link International in Abu Dhabi. {hook}
+
+We build English and Arabic business portals that run on the client's own hosting. For IT and security integrators we see two fits:
+
+1. For your own team: AMC contracts with visit schedules, service tickets with photos and client sign-off, a client portal, invoicing and VAT reports, and HR and payroll with the WPS file.
+2. For your clients: many of the companies you support still run payroll and invoices on spreadsheets. We'd welcome a referral partnership, with a fee for every client you introduce.
+
+Could we have a 20-minute call next week? I can show a live demo.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+
+---
+
+## Checks before Abrar sends
+- Open the company's website and confirm phone/email (most nursery and IT rows came from directories — see `source_url`).
+- Arabic text above was written and checked by Claude (simple formal MSA). 
+- The "650 staff in under 2 hours" line is the same proof used in the month-1 ads; keep it only if Abrar is still happy with it.
+- Referral fee amount is not stated on purpose (10% was only a suggestion in claude/referral-partners.md).
