@@ -1,0 +1,34 @@
+﻿code,group,portal_section,name,unit,list_price_aed,floor_price_aed,price_status,suggested,note,template
+WEB-1P,Websites & online selling,package,One-page website (EN+AR),one-time,3000,2500,agreed,,"On the client's own hosting. Range 2,500-3,000.",WEB-1P
+WEB-STARTER,Websites & online selling,package,Business website - Starter (EN+AR),one-time,6500,5000,agreed,,"List 6,500, lowest 5,000.",WEB-BUSINESS
+WEB-BUSINESS,Websites & online selling,package,Business website - Business (EN+AR),one-time,9500,7500,agreed,,"List 9,500, lowest 7,500.",WEB-BUSINESS
+WEB-PREMIUM,Websites & online selling,package,Business website - Premium (EN+AR),one-time,15000,12000,agreed,,"List 15,000, lowest 12,000.",WEB-BUSINESS
+WEB-SHOP,Websites & online selling,package,"Online shop (e-commerce, EN+AR)",one-time,,,suggested,"list 18,000 / lowest 15,000",New activity. Payment-gateway fees are the client's.,WEB-SHOP
+WEB-REDESIGN,Websites & online selling,package,"Website redesign (mobile-first, EN+AR)",one-time,,,suggested,"use website tiers 6,500 / 9,500 / 15,000",Priced on the same tiers as a new website.,WEB-REDESIGN
+WEB-ARABIC,Websites & online selling,package,Arabic version of an existing website,one-time,6000,3000,sales-plan,,"Sales Plan range 3,000-6,000 by number of pages.",WEB-ARABIC
+WEB-LP,Websites & online selling,package,Landing page for ad campaigns (EN+AR),per page,,,suggested,"2,500 per page / lowest 2,000",Same build as the month-1 landing pages.,WEB-LP
+HOST-YEAR,Websites & online selling,monthly plan,Hosting on Global Link servers (client's domain),per year,1000,500,agreed,,"+AED 500-1,000 per year.",WEB-BUSINESS
+UPD-Y1,Websites & online selling,rate,"Updates and changes, first year (launch offer)",first year,0,0,agreed,,Free for the first year on our first proposals.,WEB-BUSINESS
+SUP-JOB,Websites & online selling,rate,Support after year 1 - pay per service,per job,,,suggested,"AED 250 per hour, minimum 1 hour; fixed quote for bigger jobs",Agreed: pay per service after year 1. Rate not set.,CARE
+SUP-PLAN,Websites & online selling,monthly plan,Website care plan (optional),per month,500,500,agreed,,"Optional, for clients who prefer a fixed cost.",WEB-BUSINESS
+AI-DOC,AI & automation,module,AI document reading (Claude API),one-time,,,suggested,"setup 12,000 / lowest 8,000 + usage plan from 500/month","Module range 8,000-15,000 discussed 5 Nov. API usage depends on volume.",AI-DOC
+AI-CHAT,AI & automation,module,AI chat assistant (website / WhatsApp),one-time,,,suggested,"setup 5,000 + 300/month",WhatsApp needs an approved WhatsApp Business API provider (client's account).,AI-CHAT
+API-LINK,AI & automation,module,API connection between systems,per connection,,,suggested,"3,000-8,000 per connection","WPS files, e-invoicing provider, Zoho, payment links, WhatsApp.",API-LINK
+AUTO-ALERTS,AI & automation,module,Automated reports and alerts,one-time,,,suggested,"4,000 / lowest 3,000","Expiring visas, licences, contracts, overdue invoices.",AUTO-ALERTS
+DASH,AI & automation,module,Excel to live management dashboard,one-time,,,suggested,"6,000 / lowest 4,000 per dashboard",,DASH
+SYS-HR,Business systems,package,"HR, payroll & attendance with WPS",one-time,25000,25000,sales-plan,,"From 25,000 (first stage). Full builds 40,000-80,000 (guidance 5 Nov).",SYS-HR
+SYS-OPS,Business systems,package,"Operations portal (jobs, field teams, quotes, invoices)",one-time,,25000,guidance,"from 25,000","Business-system floor ~25,000 (5 Nov).",SYS-OPS
+SYS-NURSERY,Business systems,package,Nursery & school platform with parent app,one-time,30000,30000,sales-plan,,"From 30,000.",SYS-NURSERY
+SYS-QMS,Business systems,package,ISO 9001 / 14001 quality portal (QMS),one-time,,25000,guidance,"from 25,000",,SYS-QMS
+SYS-ACC,Business systems,package,Accounting & invoicing portal with VAT reports,one-time,,,suggested,"from 20,000",,SYS-ACC
+EINV-CHECK,Business systems,package,E-invoicing readiness check,one-time,3000,1500,sales-plan,,"Sales Plan range 1,500-3,000.",SYS-ACC
+SYS-BOOK,Business systems,package,"Booking system (clinic, salon, gym, training)",one-time,,,suggested,"from 15,000",,SYS-BOOK
+SYS-CPORTAL,Business systems,module,"Customer portal (invoices, orders, progress)",one-time,,8000,guidance,"8,000-15,000 as an add-on module","Extra modules 8,000-15,000 (5 Nov).",SYS-CPORTAL
+SYS-STOCK,Business systems,package,Inventory & stock system,one-time,,,suggested,"from 20,000",,SYS-STOCK
+SYS-PROPERTY,Business systems,package,"Property management (leases, cheques, tenants)",one-time,,40000,guidance,"from 40,000","Private-office floor ~40,000 (5 Nov).",SYS-PROPERTY
+SYS-TRAINING,Business systems,package,Training centre system,one-time,,,suggested,"from 20,000",,SYS-TRAINING
+SYS-APP,Business systems,module,Staff / customer phone app (installs from the browser),one-time,,8000,guidance,"8,000-15,000 per app",App Store publishing is a separate later step.,SYS-HR
+SYS-CARE,Business systems,monthly plan,"System care plan (hosting, backups, support, updates)",per month,,1500,guidance,"from 1,500/month","5 Nov guidance: systems >= 1,500/month. Past deals were lower - Abrar to set.",AI-DOC
+SOC-MANAGED,Marketing & documents,monthly plan,Managed social media EN+AR (AI-assisted),per month,4000,2500,sales-plan,,"Sales Plan 2,500-4,000/month. Pilot price not agreed.",SOC-MANAGED
+DOC-PROFILE,Marketing & documents,package,Company profile / proposal design,one-time,5000,2000,sales-plan,,"Sales Plan 2,000-5,000.",DOC-PROFILE
+GBP-SETUP,Marketing & documents,package,Google Business Profile + local SEO setup,one-time,1500,1500,sales-plan,,Easy add-on to any website.,GBP-SETUP
