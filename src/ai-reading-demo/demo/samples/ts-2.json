@@ -1,0 +1,81 @@
+{
+ "sha1": "fb62d850ef491f319e8f6626b206d0e7e4950d6a",
+ "result": {
+  "header": {
+   "document_type": "Weekly timesheet",
+   "company_or_client": "",
+   "site_or_project": "Marina Office Tower",
+   "period": "Week 50",
+   "break_hours": 0.0
+  },
+  "rows": [
+   {
+    "date": "6/12",
+    "name": "Maria Santos",
+    "employee_id": "3315",
+    "location": "Tower B – L3",
+    "time_in": "08:00",
+    "time_out": "16:00",
+    "hours_written": 8.0,
+    "confidence": "high",
+    "note": ""
+   },
+   {
+    "date": "7/12",
+    "name": "Maria Santos",
+    "employee_id": "3315",
+    "location": "Tower B – L3",
+    "time_in": "08:00",
+    "time_out": "16:00",
+    "hours_written": 8.0,
+    "confidence": "high",
+    "note": ""
+   },
+   {
+    "date": "8/12",
+    "name": "Maria Santos",
+    "employee_id": "3315",
+    "location": "Tower B – L5",
+    "time_in": "08:00",
+    "time_out": "17:00",
+    "hours_written": 9.0,
+    "confidence": "high",
+    "note": ""
+   },
+   {
+    "date": "9/12",
+    "name": "Maria Santos",
+    "employee_id": "3315",
+    "location": "Tower A – Lobby",
+    "time_in": "07:30",
+    "time_out": "16:00",
+    "hours_written": 8.5,
+    "confidence": "high",
+    "note": ""
+   },
+   {
+    "date": "10/12",
+    "name": "Maria Santos",
+    "employee_id": "3315",
+    "location": "Tower A – Lobby",
+    "time_in": "08:00",
+    "time_out": "16:00",
+    "hours_written": 8.0,
+    "confidence": "high",
+    "note": ""
+   },
+   {
+    "date": "11/12",
+    "name": "Maria Santos",
+    "employee_id": "3315",
+    "location": "Tower B – L3",
+    "time_in": "08:00",
+    "time_out": "13:00",
+    "hours_written": 5.0,
+    "confidence": "high",
+    "note": ""
+   }
+  ],
+  "unreadable_notes": ""
+ }
+}

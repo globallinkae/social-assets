@@ -1,0 +1,81 @@
+{
+ "sha1": "66c8f3f35e18195b5e9c2bf626184599888ee528",
+ "result": {
+  "header": {
+   "document_type": "Manpower timesheet",
+   "company_or_client": "Harbour Logistics",
+   "site_or_project": "Warehouse 4",
+   "period": "9 Dec",
+   "break_hours": 0.0
+  },
+  "rows": [
+   {
+    "date": "9/12",
+    "name": "P. Nair",
+    "employee_id": "5012",
+    "location": "",
+    "time_in": "06:00",
+    "time_out": "15:00",
+    "hours_written": 9.0,
+    "confidence": "high",
+    "note": ""
+   },
+   {
+    "date": "9/12",
+    "name": "H. Ali",
+    "employee_id": "5019",
+    "location": "",
+    "time_in": "06:00",
+    "time_out": "15:00",
+    "hours_written": 9.0,
+    "confidence": "high",
+    "note": ""
+   },
+   {
+    "date": "9/12",
+    "name": "D. Shrestha",
+    "employee_id": "5027",
+    "location": "",
+    "time_in": "06:00",
+    "time_out": "18:00",
+    "hours_written": 12.0,
+    "confidence": "high",
+    "note": ""
+   },
+   {
+    "date": "9/12",
+    "name": "F. Mensah",
+    "employee_id": "5031",
+    "location": "",
+    "time_in": "07:00",
+    "time_out": "15:00",
+    "hours_written": 8.0,
+    "confidence": "medium",
+    "note": "In time corrected by hand (06:00 crossed out, 07:00 written)."
+   },
+   {
+    "date": "9/12",
+    "name": "V. Kumar",
+    "employee_id": "5044",
+    "location": "",
+    "time_in": "06:00",
+    "time_out": "15:00",
+    "hours_written": 9.0,
+    "confidence": "high",
+    "note": ""
+   },
+   {
+    "date": "9/12",
+    "name": "E. Mwangi",
+    "employee_id": "5050",
+    "location": "",
+    "time_in": "06:00",
+    "time_out": "14:30",
+    "hours_written": 8.5,
+    "confidence": "high",
+    "note": ""
+   }
+  ],
+  "unreadable_notes": ""
+ }
+}

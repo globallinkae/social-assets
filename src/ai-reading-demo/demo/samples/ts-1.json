@@ -1,0 +1,103 @@
+{
+ "sha1": "b9387d55e00d32ed6fb963a9243167de9e47abd7",
+ "result": {
+  "header": {
+   "document_type": "Daily timesheet",
+   "company_or_client": "",
+   "site_or_project": "Site 22 – Al Reem Island",
+   "period": "8 Dec",
+   "break_hours": 1.0
+  },
+  "rows": [
+   {
+    "date": "8/12",
+    "name": "R. Menon",
+    "employee_id": "2041",
+    "location": "",
+    "time_in": "07:00",
+    "time_out": "17:30",
+    "hours_written": 9.5,
+    "confidence": "high",
+    "note": ""
+   },
+   {
+    "date": "8/12",
+    "name": "A. Haddad",
+    "employee_id": "2056",
+    "location": "",
+    "time_in": "07:00",
+    "time_out": "17:00",
+    "hours_written": 9.0,
+    "confidence": "high",
+    "note": ""
+   },
+   {
+    "date": "8/12",
+    "name": "T. Okafor",
+    "employee_id": "2073",
+    "location": "",
+    "time_in": "06:30",
+    "time_out": "17:30",
+    "hours_written": 10.0,
+    "confidence": "high",
+    "note": ""
+   },
+   {
+    "date": "8/12",
+    "name": "L. Perera",
+    "employee_id": "2088",
+    "location": "",
+    "time_in": "07:00",
+    "time_out": "19:30",
+    "hours_written": 11.5,
+    "confidence": "high",
+    "note": ""
+   },
+   {
+    "date": "8/12",
+    "name": "S. Gurung",
+    "employee_id": "2091",
+    "location": "",
+    "time_in": "07:15",
+    "time_out": "17:00",
+    "hours_written": 9.0,
+    "confidence": "high",
+    "note": ""
+   },
+   {
+    "date": "8/12",
+    "name": "M. Rahman",
+    "employee_id": "2102",
+    "location": "",
+    "time_in": "07:00",
+    "time_out": "17:00",
+    "hours_written": 9.0,
+    "confidence": "high",
+    "note": ""
+   },
+   {
+    "date": "8/12",
+    "name": "J. Dela Cruz",
+    "employee_id": "2117",
+    "location": "",
+    "time_in": "07:30",
+    "time_out": "17:30",
+    "hours_written": 9.0,
+    "confidence": "high",
+    "note": ""
+   },
+   {
+    "date": "8/12",
+    "name": "K. Boateng",
+    "employee_id": "2120",
+    "location": "",
+    "time_in": "07:00",
+    "time_out": "16:30",
+    "hours_written": 8.5,
+    "confidence": "high",
+    "note": ""
+   }
+  ],
+  "unreadable_notes": ""
+ }
+}
