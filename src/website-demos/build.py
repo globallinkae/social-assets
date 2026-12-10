@@ -1,17 +1,20 @@
 #!/usr/bin/env python3
-"""Global Link · Website demo set v1.0 — 6 sample websites (EN + AR) for fictional companies.
-python3 build.py            -> out/ (gallery + 6 sites) and dist/global-link-website-demos-v1.0.zip
+"""Global Link · Website demo set v2.0 — 12 sample websites (EN + AR) for fictional companies.
+python3 build.py --zip      -> out/ (gallery + 12 sites) and dist/global-link-website-demos-v2.0.zip
+v1.0 (9 Dec): sites 1-6 (sites_a, sites_b). v2.0 (10 Dec, phase 2 item 14): + salon, gym, logistics (sites_c), trading, IT, marine (sites_d).
 Fonts: self-hosted woff2 (SIL OFL, from @fontsource) in fonts/. Photos: AI-generated, Global Link Image Library, in img/.
 Nothing here is uploaded anywhere."""
 import os, re, json, shutil, zipfile, urllib.parse, html as H
 from PIL import Image
 from sites_a import NURSERY, CONTRACTING, CLINIC
 from sites_b import REALESTATE, RESTAURANT, CLEANING
+from sites_c import SALON, GYM, LOGISTICS
+from sites_d import TRADING, ITCO, MARINE
 
 D = os.path.dirname(os.path.abspath(__file__)); OUT = D + '/out'; DIST = D + '/dist'
-SITES = [NURSERY, CONTRACTING, CLINIC, REALESTATE, RESTAURANT, CLEANING]
+SITES = [NURSERY, CONTRACTING, CLINIC, REALESTATE, RESTAURANT, CLEANING, SALON, GYM, LOGISTICS, TRADING, ITCO, MARINE]
 WA = '971505242292'          # Global Link sales WhatsApp (same as the landing pages)
-VERSION = '1.0'
+VERSION = '2.0'
 PAGES = ['index', 'services', 'about', 'contact']
 
 UI = {
@@ -50,6 +53,12 @@ ICONS = {  # 24px stroke icons (own drawings)
  'wa': '<path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-3.9-1z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 01-1.8-1.8l.8-1-1-2z"/>',
  'arrow': '<path d="M5 12h14M13 6l6 6-6 6"/>',
  'menu': '<path d="M4 7h16M4 12h16M4 17h16"/>',
+ 'scissors': '<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.2 8.2L20 20M8.2 15.8L20 4"/>',
+ 'dumbbell': '<path d="M3 10v4M6 7v10M18 7v10M21 10v4M6 12h12"/>',
+ 'truck': '<path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',
+ 'box': '<path d="M3 7.5L12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5l9 4.5 9-4.5M12 12v9"/>',
+ 'chip': '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
+ 'anchor': '<circle cx="12" cy="5" r="2.5"/><path d="M12 7.5V21M8 11h8M4 14a8 8 0 0016 0"/>',
 }
 def ico(n, cls='i'): return f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[n]}</svg>'
 e = H.escape
@@ -131,6 +140,9 @@ header.top .w{display:flex;align-items:center;gap:24px;height:76px}
 .h-full-left .shade{background:linear-gradient(90deg,rgba(35,20,10,.82),rgba(35,20,10,.35) 60%,rgba(35,20,10,.05))}
 [dir=rtl] .h-full-left .shade{background:linear-gradient(270deg,rgba(35,20,10,.82),rgba(35,20,10,.35) 60%,rgba(35,20,10,.05))}
 .h-full-center .shade{background:linear-gradient(180deg,rgba(10,10,10,.25),rgba(10,10,10,.55))}
+.h-full-navy .shade{background:linear-gradient(90deg,rgba(5,22,38,.9),rgba(5,22,38,.6) 55%,rgba(5,22,38,.15))}
+[dir=rtl] .h-full-navy .shade{background:linear-gradient(270deg,rgba(5,22,38,.9),rgba(5,22,38,.6) 55%,rgba(5,22,38,.15))}
+.h-full-navy .kicker{color:var(--accent)}.h-full-navy h1{font-size:clamp(40px,5.8vw,74px)}
 .h-full .w{position:relative}.h-full-left .kicker,.h-full-center .kicker{color:#F3C77A}.h-full .txt{max-width:700px}.h-full .lead{color:rgba(255,255,255,.88)}
 .h-full-center .txt{margin-inline:auto;text-align:center;max-width:860px}.h-full-center .lead{margin-inline:auto}
 .h-full-center h1{font-size:clamp(42px,6.4vw,82px);font-weight:500}
@@ -153,6 +165,7 @@ header.top .w{display:flex;align-items:center;gap:24px;height:76px}
 .facts-wrap{margin-top:-48px;position:relative;z-index:2}.nofloat .facts-wrap{margin-top:0;padding-top:40px}
 .h-full-dark + .facts-sec .facts{background:var(--dark);color:#fff;border-color:#333}.h-full-dark + .facts-sec .facts div{border-color:#333}
 .h-full-dark + .facts-sec .facts span{color:#B9BEC7}
+.h-full-dark + .facts-sec .facts b{color:var(--accent)}
 /* cards */
 .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
@@ -307,6 +320,11 @@ def hero(s, lang):
         card = (f'<form class="qcard"><h3>{e(q[0])}</h3><label>{e(q[1])}<select>{opts}</select></label><label>{e(q[2])}<input placeholder="{"e.g. 2-bedroom apartment" if lang == "en" else "مثال: شقة بغرفتي نوم"}"></label>'
                 f'<label>{e(q[3])}<input type="tel" placeholder="05X XXX XXXX" dir="ltr"></label><button class="btn pr">{e(q[4])}</button><div class="qok">{u["quote_ok"]}</div></form>')
         return f'<section class="hero h-split-quote"><div class="w grid"><div>{k}<h1>{e(h["h1"])}</h1><p class="lead">{e(h["lead"])}</p>{ctas}</div><div class="ph" style="background-image:url({a}assets/img/{s["img"]["hero"]})">{card}</div></div></section>'
+    if kind == 'split-track':
+        q = h['track']; a = '' if lang == 'en' else '../'
+        card = (f'<form class="qcard"><h3>{e(q[0])}</h3><label>{e(q[1])}<input placeholder="{e(q[2])}" dir="ltr"></label>'
+                f'<button class="btn pr">{e(q[3])}</button><div class="qok">{e(q[4])}</div></form>')
+        return f'<section class="hero h-split-quote h-split-track"><div class="w grid"><div>{k}<h1>{e(h["h1"])}</h1><p class="lead">{e(h["lead"])}</p>{ctas}</div><div class="ph" style="background-image:url({a}assets/img/{s["img"]["hero"]})">{card}</div></div></section>'
     fc = ''
     if kind == 'split-card':
         fc = f'<div class="floatcard">{ico("clock")}<div><b>{e(h["facts"][0][0])}</b>{e(h["facts"][0][1])}</div></div>'
@@ -334,7 +352,7 @@ def services(s, lang):
     c = s[lang]; sp = c['special']; u = UI[lang]
     if sp.get('kind') == 'menu':
         secs = ''.join(f'<div class="reveal"><h3>{e(n)}</h3>' + ''.join(f'<div class="dish"><div><b>{e(d)}</b><small>{e(x)}</small></div><span class="pr">{e(p)}</span></div>' for d, x, p in items) + '</div>' for n, items in sp['sections'])
-        main = f'<div class="menu">{secs}</div><div class="g3" style="margin-top:56px">' + ''.join(im(s, k, lang) .replace('<img', '<img style="border-radius:var(--r);aspect-ratio:4/3;object-fit:cover;width:100%"') for k in ('fish', 'plate', 'coffee')) + '</div>'
+        main = f'<div class="menu">{secs}</div><div class="g3" style="margin-top:56px">' + ''.join(im(s, k, lang) .replace('<img', '<img style="border-radius:var(--r);aspect-ratio:4/3;object-fit:cover;width:100%"') for k in sp.get('menu_imgs', ('fish', 'plate', 'coffee'))) + '</div>'
     elif sp.get('priced'):
         main = '<div class="lst">' + ''.join(f'<div class="card reveal">{im(s, it["img"], lang, it["t"])}<div class="b"><div class="meta">{e(it["meta"])}</div><h3>{e(it["t"])}</h3><div class="price">{e(it["price"])}</div><p>{e(it["d"])}</p><div class="tags">' + ''.join(f'<span>{e(g)}</span>' for g in it['tags']) + '</div></div></div>' for it in sp['items']) + '</div>'
     else:
@@ -375,8 +393,8 @@ def contact(s, lang):
 def gallery(lang):
     ar = lang == 'ar'
     T = {'title': 'نماذج مواقع من جلوبال لينك' if ar else 'Sample websites by Global Link',
-         'lead': 'ستة مواقع تجريبية كاملة لشركات افتراضية، كل موقع بالعربية والإنجليزية، ويعمل على الهاتف والكمبيوتر. اختر النموذج الأقرب لنشاطك وسنصمم موقعك بأسلوبك وألوانك ومحتواك.' if ar else
-                 'Six complete demo websites for fictional companies — each in English and Arabic, built for phones and desktops. Pick the style closest to your business and we will build yours with your own brand, photos and content.',
+         'lead': 'اثنا عشر موقعاً تجريبياً كاملاً لشركات افتراضية، كل موقع بالعربية والإنجليزية، ويعمل على الهاتف والكمبيوتر. اختر النموذج الأقرب لنشاطك وسنصمم موقعك بأسلوبك وألوانك ومحتواك.' if ar else
+                 'Twelve complete demo websites for fictional companies — each in English and Arabic, built for phones and desktops. Pick the style closest to your business and we will build yours with your own brand, photos and content.',
          'note': 'الشركات والعناوين والأسعار في هذه النماذج افتراضية، والصور مُولَّدة بالذكاء الاصطناعي.' if ar else 'Companies, addresses and prices in these demos are fictional; photos are AI-generated.',
          'open': 'افتح النموذج' if ar else 'Open demo', 'other': 'English' if ar else 'العربية', 'otherlink': 'index.html' if ar else 'index-ar.html',
          'cta': 'اطلب موقعاً لشركتك' if ar else 'Get a website for your business',
@@ -388,7 +406,7 @@ def gallery(lang):
     for s in SITES:
         c = s[lang]; ind = s['industry'][1 if ar else 0]
         href = f"{s['slug']}/{'ar/' if ar else ''}index.html"
-        cards += (f'<a class="gc" href="{href}" style="--c:{s["theme"]["primary"]}"><img src="shots/{s["slug"]}{"-ar" if ar else ""}.jpg" alt="{e(c["name"])}" loading="lazy">'
+        cards += (f'<a class="gc" href="{href}" style="--c:{s["theme"].get("gallery", s["theme"]["primary"])}"><img src="shots/{s["slug"]}{"-ar" if ar else ""}.jpg" alt="{e(c["name"])}" loading="lazy">'
                   f'<div class="gb"><small>{e(ind)}</small><b>{e(c["name"])}</b><span>{e(c["home"]["h1"])}</span><em>{T["open"]} {"←" if ar else "→"}</em></div></a>')
     inc = ''.join(f'<li>{x}</li>' for x in T['incl'])
     font = "'Tajawal',system-ui,sans-serif" if ar else "'Poppins',system-ui,sans-serif"
@@ -427,7 +445,7 @@ def build(shots_only=False):
         open(root + '/assets/site.js', 'w', encoding='utf-8').write(JS)
         open(root + '/assets/img/favicon.svg', 'w', encoding='utf-8').write(favicon(s))
         for f in sorted(set(s['img'].values())):
-            img = Image.open(f'{D}/img/{f}').convert('RGB'); img.thumbnail((1600, 1600))
+            img = Image.open(f'{D}/img/{f}').convert('RGB'); img.thumbnail((1600, 1600) if f == s['img']['hero'] else (1200, 1200))
             img.save(f'{root}/assets/img/{f}', quality=78, optimize=True, progressive=True)
         for lang in ('en', 'ar'):
             pre = root + ('' if lang == 'en' else '/ar')
@@ -442,7 +460,10 @@ def build(shots_only=False):
     open(OUT + '/index.html', 'w', encoding='utf-8').write(gallery('en'))
     open(OUT + '/index-ar.html', 'w', encoding='utf-8').write(gallery('ar'))
     if os.path.isdir(D + '/shots'):
-        for f in os.listdir(D + '/shots'): shutil.copy(f'{D}/shots/{f}', f'{OUT}/shots/{f}')
+        for f in os.listdir(D + '/shots'):
+            if f.endswith('.jpg'):   # gallery thumbnails: shown ~380 px wide, so 800 px is plenty
+                im = Image.open(f'{D}/shots/{f}').convert('RGB'); im.thumbnail((800, 800)); im.save(f'{OUT}/shots/{f}', quality=80, optimize=True, progressive=True)
+            else: shutil.copy(f'{D}/shots/{f}', f'{OUT}/shots/{f}')
 
 def pack():
     os.makedirs(DIST, exist_ok=True)

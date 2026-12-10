@@ -1,7 +1,7 @@
-GLOBAL LINK · WEBSITE DEMO SET v1.0 (built 9 Dec 2026) — NOT UPLOADED
+GLOBAL LINK · WEBSITE DEMO SET v2.0 (v1.0 built 9 Dec 2026, v2.0 10 Dec 2026) — NOT UPLOADED
 
 What it is
-  Six complete sample websites for FICTIONAL companies, each in English and Arabic (4 pages each:
+  Twelve complete sample websites for FICTIONAL companies, each in English and Arabic (4 pages each:
   Home, Services/Programmes/Projects/Properties/Menu, About, Contact), plus a gallery page that links them.
     little-lanterns-nursery/      Nursery            (warm, rounded, Baloo Bhaijaan 2 + Nunito)
     sandline-contracting/         Contracting        (dark, bold, Barlow Condensed + Cairo)
@@ -9,6 +9,13 @@ What it is
     keystone-bay-properties/      Real estate        (luxury serif, Cormorant + Jost / Amiri + Tajawal)
     saffron-and-salt/             Restaurant & cafe  (warm editorial, Fraunces + DM Sans / El Messiri + Readex Pro)
     brightway-facility-services/  Cleaning           (fresh blue, Poppins + Tajawal, quote form in hero)
+  New in v2.0:
+    amberleaf-salon-spa/          Salon & spa        (blush, Playfair Display + Mulish / Almarai, service menu with sample prices)
+    ironpeak-fitness/             Gym & fitness      (dark + lime, Oswald + Inter / Changa, memberships with sample prices)
+    northgate-logistics/          Logistics          (navy + orange, Archivo / Noto Kufi Arabic, shipment-tracking box in hero)
+    crestmark-trading/            Trading            (warm editorial, Lora + Source Sans 3 / Noto Naskh Arabic)
+    bluecircuit-it/               IT company         (blue tech, Space Grotesk + Inter / Rubik)
+    harbourline-marine/           Marine services    (deep navy, Montserrat + Open Sans / Noto Sans Arabic)
   Gallery: index.html (English) and index-ar.html (Arabic).
 
 Upload (ONLY after Abrar's Go Ahead)
@@ -23,4 +30,5 @@ Notes
     (they show a "this is a demo form" message).
   - Fonts are self-hosted (SIL Open Font License, fonts/OFL.txt), no Google Fonts calls. Photos come from the
     Global Link Image Library (AI-generated).
-  - No Global Link prices anywhere. Real-estate and menu prices are invented sample figures.
+  - No Global Link prices anywhere. Real-estate, menu, salon and gym prices are invented sample figures.
+  - v2.0 replaces v1.0: upload this one zip only (it contains all 12 sites and the updated gallery).
