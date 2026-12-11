@@ -1,0 +1,48 @@
+{
+ "_note": "SAMPLE client file - fictional company. Copy this file for a real client and change every field.",
+ "preset": "events",
+ "slug": "silverhall",
+ "sample": true,
+ "company": {
+  "en": "Silverhall Events",
+  "ar": "سيلفرهول للفعاليات"
+ },
+ "area": {
+  "en": "Al Zahiyah",
+  "ar": "الزاهية"
+ },
+ "city": {
+  "en": "Abu Dhabi",
+  "ar": "أبوظبي"
+ },
+ "phone": "+971 2 000 0000",
+ "whatsapp": "971500000000",
+ "email": "hello@yourcompany.ae",
+ "address": {
+  "en": "Office 101, Example Building, Al Zahiyah, Abu Dhabi",
+  "ar": "مكتب 101، مبنى نموذجي، الزاهية، أبوظبي"
+ },
+ "hours": {
+  "en": "Sunday – Thursday, 9:00 am – 6:00 pm · event days as planned",
+  "ar": "الأحد – الخميس، 9:00 صباحاً – 6:00 مساءً · أيام الفعاليات حسب الخطة"
+ },
+ "map_query": "",
+ "domain": "",
+ "logo": "",
+ "theme": "",
+ "colors": {},
+ "photos": {},
+ "form": "whatsapp",
+ "ga4": "",
+ "social": {
+  "instagram": "",
+  "facebook": "",
+  "tiktok": "",
+  "linkedin": ""
+ },
+ "credit": true,
+ "overrides": {
+  "en": {},
+  "ar": {}
+ }
+}

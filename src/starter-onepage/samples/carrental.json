@@ -1,0 +1,48 @@
+{
+ "_note": "SAMPLE client file - fictional company. Copy this file for a real client and change every field.",
+ "preset": "carrental",
+ "slug": "sandway",
+ "sample": true,
+ "company": {
+  "en": "Sandway Car Rental",
+  "ar": "ساندواي لتأجير السيارات"
+ },
+ "area": {
+  "en": "Al Nahyan",
+  "ar": "النهيان"
+ },
+ "city": {
+  "en": "Abu Dhabi",
+  "ar": "أبوظبي"
+ },
+ "phone": "+971 2 000 0000",
+ "whatsapp": "971500000000",
+ "email": "hello@yourcompany.ae",
+ "address": {
+  "en": "Office 101, Example Building, Al Nahyan, Abu Dhabi",
+  "ar": "مكتب 101، مبنى نموذجي، النهيان، أبوظبي"
+ },
+ "hours": {
+  "en": "Every day, 8:00 am – 10:00 pm · delivery by arrangement",
+  "ar": "يومياً، 8:00 صباحاً – 10:00 مساءً · التوصيل حسب الاتفاق"
+ },
+ "map_query": "",
+ "domain": "",
+ "logo": "",
+ "theme": "",
+ "colors": {},
+ "photos": {},
+ "form": "whatsapp",
+ "ga4": "",
+ "social": {
+  "instagram": "",
+  "facebook": "",
+  "tiktok": "",
+  "linkedin": ""
+ },
+ "credit": true,
+ "overrides": {
+  "en": {},
+  "ar": {}
+ }
+}

@@ -46,4 +46,14 @@ THEMES = {
    radius='8px',
    en=dict(head=('Montserrat', 'montserrat-latin', [600, 800]), body=('DM Sans', 'dm-sans-latin', [400, 700])),
    ar=dict(head=('Tajawal', 'tajawal', [800]), body=('Tajawal', 'tajawal', [400, 700]))),
+ 'studio': dict(
+   colors=dict(pri='#2b2d31', acc='#b08a4f', bg='#ffffff', alt='#f5f2ed', ink='#1d1e21', muted='#66625c', line='#e6e0d6', dark='#1a1b1e'),
+   radius='3px',
+   en=dict(head=('Archivo', 'archivo-latin', [600, 800]), body=('Jost', 'jost-latin', [400, 500])),
+   ar=dict(head=('Almarai', 'almarai', [800]), body=('Almarai', 'almarai', [400, 700]))),
+ 'drive': dict(
+   colors=dict(pri='#0c1f3f', acc='#e63946', bg='#ffffff', alt='#f2f4f8', ink='#111827', muted='#5a6475', line='#dde2ea', dark='#08152b'),
+   radius='10px',
+   en=dict(head=('Montserrat', 'montserrat-latin', [600, 800]), body=('Inter', 'inter-latin', [400, 600])),
+   ar=dict(head=('Cairo', 'cairo', [800]), body=('Cairo', 'cairo', [400, 700]))),
 }

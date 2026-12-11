@@ -1,0 +1,48 @@
+{
+ "_note": "SAMPLE client file - fictional company. Copy this file for a real client and change every field.",
+ "preset": "fitout",
+ "slug": "oakframe",
+ "sample": true,
+ "company": {
+  "en": "Oakframe Interiors",
+  "ar": "أوكفريم للتصميمات الداخلية"
+ },
+ "area": {
+  "en": "Al Reem Island",
+  "ar": "جزيرة الريم"
+ },
+ "city": {
+  "en": "Abu Dhabi",
+  "ar": "أبوظبي"
+ },
+ "phone": "+971 2 000 0000",
+ "whatsapp": "971500000000",
+ "email": "hello@yourcompany.ae",
+ "address": {
+  "en": "Office 101, Example Building, Al Reem Island, Abu Dhabi",
+  "ar": "مكتب 101، مبنى نموذجي، جزيرة الريم، أبوظبي"
+ },
+ "hours": {
+  "en": "Sunday – Thursday, 8:30 am – 6:00 pm · site visits by appointment",
+  "ar": "الأحد – الخميس، 8:30 صباحاً – 6:00 مساءً · زيارات المواقع بموعد مسبق"
+ },
+ "map_query": "",
+ "domain": "",
+ "logo": "",
+ "theme": "",
+ "colors": {},
+ "photos": {},
+ "form": "whatsapp",
+ "ga4": "",
+ "social": {
+  "instagram": "",
+  "facebook": "",
+  "tiktok": "",
+  "linkedin": ""
+ },
+ "credit": true,
+ "overrides": {
+  "en": {},
+  "ar": {}
+ }
+}

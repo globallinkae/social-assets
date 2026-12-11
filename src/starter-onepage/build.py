@@ -6,8 +6,8 @@ self-hosted fonts, resized photos, favicon, SEO + LocalBusiness schema, WhatsApp
 contact form (WhatsApp or PHP mail), robots.txt / sitemap.xml, and an upload zip.
 
   python3 build.py clients/acme.json          -> out/<slug>/ + dist/<slug>-website.zip
-  python3 build.py --samples                  -> the 8 sample sites + gallery out/index.html
-  python3 build.py --kit                      -> dist/global-link-starter-onepage-kit-v1.0.zip
+  python3 build.py --samples                  -> the sample sites + gallery out/index.html
+  python3 build.py --kit                      -> dist/global-link-starter-onepage-kit-v<VERSION>.zip
 
 Nothing here uploads anything. Upload the client zip to the client's hosting only after the client approves.
 """
@@ -22,7 +22,7 @@ def _first(*ps): return next((p for p in ps if os.path.isdir(p)), ps[-1])
 # kit zip ships img/ and fonts/ next to build.py; in the GitHub repo they are shared with src/website-demos/
 IMG_SRC = os.environ.get('IMG_SRC') or _first(D + '/img', os.path.join(D, '..', 'website-demos', 'img'))
 FONT_SRC = os.environ.get('FONT_SRC') or _first(D + '/fonts', os.path.join(D, '..', 'website-demos', 'fonts'))
-VERSION = '1.1'
+VERSION = '1.2'
 e = H.escape
 
 UI = {
@@ -41,7 +41,8 @@ UI = {
 }
 SCHEMA_TYPE = dict(nursery='ChildCare', clinic='MedicalClinic', cleaning='HomeAndConstructionBusiness', contracting='GeneralContractor',
                    restaurant='Restaurant', salon='BeautySalon', realestate='RealEstateAgent', trading='HardwareStore',
-                   gym='ExerciseGym', it='ProfessionalService', logistics='LocalBusiness', marine='LocalBusiness')
+                   gym='ExerciseGym', it='ProfessionalService', logistics='LocalBusiness', marine='LocalBusiness',
+                   garage='AutoRepair', fitout='HomeAndConstructionBusiness', events='ProfessionalService', laundry='DryCleaningOrLaundry', carrental='AutoRental')
 
 # ------------------------------------------------------------------ icons (own 24px stroke drawings)
 ICONS = {
@@ -92,6 +93,14 @@ ICONS = {
  'globe': '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/>',
  'anchor': '<circle cx="12" cy="5" r="2"/><path d="M12 7v14M8 11h8M4 14a8 8 0 0016 0M4 14l-1.5 1.5M20 14l1.5 1.5"/>',
  'gear': '<circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/>',
+ 'car': '<path d="M3 16v-3l2.2-5h13.6l2.2 5v3z"/><path d="M3 13h18"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="16.5" cy="17.5" r="2"/>',
+ 'tyre': '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3v5.5M12 15.5V21M3 12h5.5M15.5 12H21"/>',
+ 'fan': '<circle cx="12" cy="12" r="1.5"/><path d="M12 10.5C11 7 12 3 15 4s1 5.5-1.5 7M13.5 12c3.5-1 7.5 0 6.5 3s-5.5 1-7-1.5M12 13.5c1 3.5 0 7.5-3 6.5s-1-5.5 1.5-7M10.5 12C7 13 3 12 4 9s5.5-1 7 1.5"/>',
+ 'shirt': '<path d="M8 3L3 6l2 4 2-1v12h10V9l2 1 2-4-5-3a4 4 0 01-8 0z"/>',
+ 'hanger': '<path d="M10 5a2 2 0 112 2v2l-8.6 6.6A1.5 1.5 0 004.3 18h15.4a1.5 1.5 0 00.9-2.4L12 9"/>',
+ 'iron': '<path d="M3 18h18v-4a6 6 0 00-6-6H9a6 6 0 00-6 6z"/><path d="M9 8V5h7M8 14h.01M12 14h.01"/>',
+ 'calendar': '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h2M14 14h2M8 17h2"/>',
+ 'mic': '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3M8 21h8"/>',
  'phone': '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/>',
  'mail': '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
  'pin': '<path d="M12 21s-7-6.5-7-12a7 7 0 0114 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>',
@@ -457,7 +466,9 @@ def kit_zip():
         for p in PRESETS.values(): need |= {p['photos']['hero'], p['photos']['about'], *p['photos']['gallery']}
         for f in sorted(need): z.write(os.path.join(IMG_SRC, f), 'starter-onepage/img/' + f)
         fd = os.path.normpath(FONT_SRC)
-        for f in sorted(os.listdir(fd)): z.write(os.path.join(fd, f), 'starter-onepage/fonts/' + f)
+        pres = {THEMES[t][l][r][1] for t in THEMES for l in ('en', 'ar') for r in ('head', 'body')}
+        for f in sorted(os.listdir(fd)):
+            if f == 'OFL.txt' or any(f.startswith(p + '-') for p in pres): z.write(os.path.join(fd, f), 'starter-onepage/fonts/' + f)
     return zp
 
 if __name__ == '__main__':
