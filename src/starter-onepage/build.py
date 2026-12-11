@@ -22,7 +22,7 @@ def _first(*ps): return next((p for p in ps if os.path.isdir(p)), ps[-1])
 # kit zip ships img/ and fonts/ next to build.py; in the GitHub repo they are shared with src/website-demos/
 IMG_SRC = os.environ.get('IMG_SRC') or _first(D + '/img', os.path.join(D, '..', 'website-demos', 'img'))
 FONT_SRC = os.environ.get('FONT_SRC') or _first(D + '/fonts', os.path.join(D, '..', 'website-demos', 'fonts'))
-VERSION = '1.0'
+VERSION = '1.1'
 e = H.escape
 
 UI = {
@@ -40,7 +40,8 @@ UI = {
    menu='القائمة', chat='تحدّث معنا عبر واتساب', follow='تابعنا', top='إلى الأعلى'),
 }
 SCHEMA_TYPE = dict(nursery='ChildCare', clinic='MedicalClinic', cleaning='HomeAndConstructionBusiness', contracting='GeneralContractor',
-                   restaurant='Restaurant', salon='BeautySalon', realestate='RealEstateAgent', trading='HardwareStore')
+                   restaurant='Restaurant', salon='BeautySalon', realestate='RealEstateAgent', trading='HardwareStore',
+                   gym='ExerciseGym', it='ProfessionalService', logistics='LocalBusiness', marine='LocalBusiness')
 
 # ------------------------------------------------------------------ icons (own 24px stroke drawings)
 ICONS = {
@@ -81,6 +82,16 @@ ICONS = {
  'chart': '<path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/>',
  'drop': '<path d="M12 3s6 6.5 6 11a6 6 0 01-12 0c0-4.5 6-11 6-11z"/>',
  'truck': '<path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',
+ 'dumbbell': '<path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11"/>',
+ 'monitor': '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
+ 'headset': '<path d="M4 14v-2a8 8 0 0116 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/><path d="M19 20a3 3 0 01-3 2h-3"/>',
+ 'wifi': '<path d="M2.5 9a14 14 0 0119 0M5.5 12.5a9.5 9.5 0 0113 0M8.5 16a5 5 0 017 0"/><circle cx="12" cy="19.5" r=".8"/>',
+ 'cloud': '<path d="M7 18a4.5 4.5 0 01-.6-9A6 6 0 0118 9.5a4.3 4.3 0 01-.5 8.5z"/>',
+ 'lock': '<rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7a4 4 0 018 0v3.5M12 14.5v2.5"/>',
+ 'server': '<rect x="4" y="3.5" width="16" height="7" rx="1.5"/><rect x="4" y="13.5" width="16" height="7" rx="1.5"/><path d="M8 7h.01M8 17h.01M12 7h4M12 17h4"/>',
+ 'globe': '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/>',
+ 'anchor': '<circle cx="12" cy="5" r="2"/><path d="M12 7v14M8 11h8M4 14a8 8 0 0016 0M4 14l-1.5 1.5M20 14l1.5 1.5"/>',
+ 'gear': '<circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/>',
  'phone': '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/>',
  'mail': '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
  'pin': '<path d="M12 21s-7-6.5-7-12a7 7 0 0114 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>',
@@ -433,7 +444,7 @@ h1{{margin:0 0 6px}}p{{color:#5b6b7c;margin:0 0 28px}}.grid{{display:grid;grid-t
 .g{{background:#fff;border-radius:12px;overflow:hidden;text-decoration:none;color:inherit;border:1px solid #dfe6ee;display:grid}}
 .g img{{aspect-ratio:16/10;object-fit:cover;object-position:top;width:100%}}.g b,.g span,.g em{{padding:0 14px}}.g b{{padding-top:12px}}
 .g>span{{color:#5b6b7c;font-size:14px}}.g em{{font-style:normal;padding-bottom:14px;color:#0f6e6a;font-weight:600}}</style></head><body><div class="w">
-<h1>Starter one-page websites · 8 samples</h1><p>Global Link starter kit v{VERSION} · fictional companies · AI-generated photos · each site EN + AR on one page.</p>
+<h1>Starter one-page websites · {len(built)} samples</h1><p>Global Link starter kit v{VERSION} · fictional companies · AI-generated photos · each site EN + AR on one page.</p>
 <div class="grid">{cards}</div></div></body></html>"""
 
 def kit_zip():

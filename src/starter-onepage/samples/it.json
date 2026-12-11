@@ -1,0 +1,48 @@
+{
+ "_note": "SAMPLE client file - fictional company. Copy this file for a real client and change every field.",
+ "preset": "it",
+ "slug": "brightnode",
+ "sample": true,
+ "company": {
+  "en": "Brightnode IT Services",
+  "ar": "برايت نود لخدمات تقنية المعلومات"
+ },
+ "area": {
+  "en": "Al Danah",
+  "ar": "الدانة"
+ },
+ "city": {
+  "en": "Abu Dhabi",
+  "ar": "أبوظبي"
+ },
+ "phone": "+971 2 000 0000",
+ "whatsapp": "971500000000",
+ "email": "hello@yourcompany.ae",
+ "address": {
+  "en": "Office 101, Example Building, Al Danah, Abu Dhabi",
+  "ar": "مكتب 101، مبنى نموذجي، الدانة، أبوظبي"
+ },
+ "hours": {
+  "en": "Monday – Friday, 8:30 am – 6:00 pm",
+  "ar": "الاثنين – الجمعة، 8:30 صباحاً – 6:00 مساءً"
+ },
+ "map_query": "",
+ "domain": "",
+ "logo": "",
+ "theme": "",
+ "colors": {},
+ "photos": {},
+ "form": "whatsapp",
+ "ga4": "",
+ "social": {
+  "instagram": "",
+  "facebook": "",
+  "tiktok": "",
+  "linkedin": ""
+ },
+ "credit": true,
+ "overrides": {
+  "en": {},
+  "ar": {}
+ }
+}

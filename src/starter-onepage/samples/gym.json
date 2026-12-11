@@ -1,0 +1,48 @@
+{
+ "_note": "SAMPLE client file - fictional company. Copy this file for a real client and change every field.",
+ "preset": "gym",
+ "slug": "corestone",
+ "sample": true,
+ "company": {
+  "en": "Corestone Fitness Club",
+  "ar": "نادي كورستون للياقة البدنية"
+ },
+ "area": {
+  "en": "Khalifa City",
+  "ar": "مدينة خليفة"
+ },
+ "city": {
+  "en": "Abu Dhabi",
+  "ar": "أبوظبي"
+ },
+ "phone": "+971 2 000 0000",
+ "whatsapp": "971500000000",
+ "email": "hello@yourcompany.ae",
+ "address": {
+  "en": "Office 101, Example Building, Khalifa City, Abu Dhabi",
+  "ar": "مكتب 101، مبنى نموذجي، مدينة خليفة، أبوظبي"
+ },
+ "hours": {
+  "en": "Saturday – Thursday, 6:00 am – 11:00 pm · Friday, 2:00 pm – 10:00 pm",
+  "ar": "السبت – الخميس، 6:00 صباحاً – 11:00 مساءً · الجمعة، 2:00 ظهراً – 10:00 مساءً"
+ },
+ "map_query": "",
+ "domain": "",
+ "logo": "",
+ "theme": "",
+ "colors": {},
+ "photos": {},
+ "form": "whatsapp",
+ "ga4": "",
+ "social": {
+  "instagram": "",
+  "facebook": "",
+  "tiktok": "",
+  "linkedin": ""
+ },
+ "credit": true,
+ "overrides": {
+  "en": {},
+  "ar": {}
+ }
+}

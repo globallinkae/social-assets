@@ -31,4 +31,19 @@ THEMES = {
    radius='4px',
    en=dict(head=('Cormorant Garamond', 'cormorant-garamond-latin', [500, 600]), body=('Jost', 'jost-latin', [300, 400, 500])),
    ar=dict(head=('Amiri', 'amiri', [700]), body=('Tajawal', 'tajawal', [300, 400, 500]))),
+ 'energy': dict(
+   colors=dict(pri='#17181c', acc='#ff5a36', bg='#ffffff', alt='#f5f4f2', ink='#141518', muted='#5e6066', line='#e5e3df', dark='#0e0f12'),
+   radius='8px',
+   en=dict(head=('Oswald', 'oswald-latin', [500, 700]), body=('Barlow', 'barlow-latin', [400, 600])),
+   ar=dict(head=('Changa', 'changa', [700]), body=('Changa', 'changa', [400, 600]))),
+ 'tech': dict(
+   colors=dict(pri='#1e3a8a', acc='#06b6d4', bg='#ffffff', alt='#f1f5fb', ink='#0f172a', muted='#55627a', line='#dde4ef', dark='#0f1f4d'),
+   radius='10px',
+   en=dict(head=('Space Grotesk', 'space-grotesk-latin', [500, 700]), body=('Inter', 'inter-latin', [400, 600])),
+   ar=dict(head=('Readex Pro', 'readex-pro', [500]), body=('Readex Pro', 'readex-pro', [400, 500]))),
+ 'ocean': dict(
+   colors=dict(pri='#0b2e4f', acc='#1c9ad6', bg='#ffffff', alt='#eef4f9', ink='#0e2033', muted='#56697d', line='#d9e3ec', dark='#071f36'),
+   radius='8px',
+   en=dict(head=('Montserrat', 'montserrat-latin', [600, 800]), body=('DM Sans', 'dm-sans-latin', [400, 700])),
+   ar=dict(head=('Tajawal', 'tajawal', [800]), body=('Tajawal', 'tajawal', [400, 700]))),
 }
