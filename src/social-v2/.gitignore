@@ -1,3 +1,4 @@
 tts/
 tmp/
 out/
+__pycache__/
