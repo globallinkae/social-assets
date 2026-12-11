@@ -1,0 +1,1418 @@
+# Global Link · sales follow-up kit (v1.0 · 11 Dec 2026)
+
+Drafts only. **Nothing has been sent.** Abrar sends every message himself. Sources: GitHub `src/sales-kit/` (content.py).
+
+Placeholders: `{company}` `{name}` `{service}` `{date}` `{valid_until}` `{goal}` `{what}` `{concern}` `{answer}` `{links}` `{point1-3}`.
+
+## Ground rules
+
+- Send every message yourself, from your own WhatsApp or email. Nothing in this kit is automated.
+- Only message numbers and emails the company publishes for enquiries. Landline-only rows: call or email instead.
+- The moment someone says no, "not interested" or "stop", reply once with thanks and mark the row Do not contact. Never send the next step of the sequence.
+- Maximum four touches per company per sequence (day 0, 2, 5, 10). After day 10 with no reply, mark Not interested and wait at least 3 months.
+- Best sending times (UAE): Monday to Friday 9:30–12:00 and 16:00–18:00. Avoid Friday 12:00–14:30, weekends, and Ramadan evenings.
+- Write in the language they used. If they reply in Arabic, continue in Arabic.
+- No client names in cold messages. Named proof (UEC, CKA Connect, Eastwinds, LumiTech, Al Ain Civic Center) only in demos and proposals.
+- No prices in messages except "One-page website from AED 2,500". Systems always get a fixed quote after the demo.
+- Log every touch in the target-list xlsx: status, date and the reply / next step.
+
+## Status flow (target-list xlsx drop-down)
+
+| Status | Meaning |
+|---|---|
+| Not contacted | Row researched, nothing sent yet. |
+| Contacted | Day-0 message sent. Start sequence A. |
+| Replied | Any reply that is not a no. Answer within 1 working hour; aim for a demo date. |
+| Demo booked | Date and time agreed. Send the calendar invite and the confirmation message. |
+| Proposal | Proposal sent after the demo. Start sequence B. |
+| Won | Signed and first payment received. Kick-off within 2 working days. |
+| Not interested | No reply after day 10, or "not now". Check again after 3 months. |
+| Do not contact | They said no or asked to stop. Never message again. |
+
+---
+
+## Sequence A · first message had no reply
+
+Start when the day-0 message (first-message drafts in the target-list kits) gets no reply. Stop at the first reply of any kind.
+
+Day 0 — the first message from the segment's messages.md (target-lists or target-lists-2). Status → Contacted.
+
+### A · Nurseries · الحضانات
+
+*What to show in the demo:* Parent app (photos, daily report, fee statement) → morning attendance and pick-up → fees and reminders → staff payroll with the WPS file. Use the CKA Connect screens (names hidden).  
+*Proposal template:* SYS-NURSERY (+ SYS-APP, SYS-CARE)
+
+**Day 2 · WhatsApp · EN**
+
+```
+Good morning {company} team,
+
+Just following up on my message about the nursery system (attendance, parent app, fees and payroll). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 2 · WhatsApp · AR**
+
+```
+صباح الخير فريق {company}،
+
+أتابع معكم رسالتي السابقة بخصوص نظام إدارة الحضانة (الحضور وتطبيق أولياء الأمور والرسوم والرواتب). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+I made a short screen video that shows a nursery morning in our system: children checked in, the parent app updated with a photo, and the fee reminder going out on its own. Shall I send it here? It takes under a minute to watch.
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 5 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+أعددتُ فيديو قصيراً يعرض صباحاً في الحضانة على نظامنا: تسجيل حضور الأطفال، وتحديث تطبيق أولياء الأمور بصورة، وإرسال تذكير الرسوم تلقائياً. هل أرسله لكم هنا؟ مدته أقل من دقيقة.
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · Email · EN** — Subject: A one-minute look at a nursery morning in our system
+
+```
+Dear {company} team,
+
+I made a short screen video that shows a nursery morning in our system: children checked in, the parent app updated with a photo, and the fee reminder going out on its own. Shall I send it here? It takes under a minute to watch.
+
+If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+I don't want to fill your inbox, so this is my last message about the nursery system (attendance, parent app, fees and payroll). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
+
+Thank you for your time.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام إدارة الحضانة (الحضور وتطبيق أولياء الأمور والرسوم والرواتب). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
+
+شكراً لوقتكم.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 10 · Email · EN** — Subject: Closing the loop — {company}
+
+```
+Dear {company} team,
+
+I've written a couple of times about the nursery system (attendance, parent app, fees and payroll) and don't want to fill your inbox, so this is my last note. If the timing is better later in the year, just reply "later" and I'll get back in touch in a few months. If it's not a fit, no reply is needed.
+
+Thank you for your time.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+### A · Contracting companies · شركات المقاولات
+
+*What to show in the demo:* Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Use the UEC payroll and phone screens (names hidden).  
+*Proposal template:* SYS-HR + AI-DOC (+ SYS-APP)
+
+**Day 2 · WhatsApp · EN**
+
+```
+Good morning {company} team,
+
+Just following up on my message about site attendance, AI timesheet reading and WPS payroll. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 2 · WhatsApp · AR**
+
+```
+صباح الخير فريق {company}،
+
+أتابع معكم رسالتي السابقة بخصوص حضور المواقع وقراءة جداول الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, exactly what our AI reads from it — hours, overtime and anything it flags. No cost and no commitment.
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 5 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+عرض سريع: أرسلوا لي صورة لجدول دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه بالضبط: الساعات والعمل الإضافي وأي ملاحظات. دون أي تكلفة أو التزام.
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · Email · EN** — Subject: Send us one site timesheet — we'll show you what the AI reads
+
+```
+Dear {company} team,
+
+A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, exactly what our AI reads from it — hours, overtime and anything it flags. No cost and no commitment.
+
+If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+I don't want to fill your inbox, so this is my last message about site attendance, AI timesheet reading and WPS payroll. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
+
+Thank you for your time.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص حضور المواقع وقراءة جداول الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
+
+شكراً لوقتكم.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 10 · Email · EN** — Subject: Closing the loop — {company}
+
+```
+Dear {company} team,
+
+I've written a couple of times about site attendance, AI timesheet reading and WPS payroll and don't want to fill your inbox, so this is my last note. If the timing is better later in the year, just reply "later" and I'll get back in touch in a few months. If it's not a fit, no reply is needed.
+
+Thank you for your time.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+### A · Manpower supply companies · شركات توريد العمالة
+
+*What to show in the demo:* Client-site timesheet photo → AI reading → client sheet and invoice hours → payroll and WPS file. This is the UEC case: 650 staff processed in under 2 hours.  
+*Proposal template:* SYS-HR + AI-DOC (+ SYS-CPORTAL)
+
+**Day 2 · WhatsApp · EN**
+
+```
+Good morning {company} team,
+
+Just following up on my message about AI timesheet reading, client sheets, invoices and WPS payroll. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 2 · WhatsApp · AR**
+
+```
+صباح الخير فريق {company}،
+
+أتابع معكم رسالتي السابقة بخصوص قراءة جداول الدوام بالذكاء الاصطناعي وكشوف العملاء والفواتير ورواتب نظام حماية الأجور. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+A quick offer: send me a photo of one client-site timesheet (names hidden is fine) and I'll send back, the same day, what our AI reads from it and how it fills the client sheet, the invoice hours and the payroll hours in one step. No cost and no commitment.
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 5 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+عرض سريع: أرسلوا لي صورة لجدول دوام واحد من موقع أحد العملاء (لا مانع من إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه وكيف يملأ كشف العميل وساعات الفاتورة وساعات الرواتب في خطوة واحدة. دون أي تكلفة أو التزام.
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · Email · EN** — Subject: One timesheet in, client sheet + invoice + payroll hours out
+
+```
+Dear {company} team,
+
+A quick offer: send me a photo of one client-site timesheet (names hidden is fine) and I'll send back, the same day, what our AI reads from it and how it fills the client sheet, the invoice hours and the payroll hours in one step. No cost and no commitment.
+
+If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+I don't want to fill your inbox, so this is my last message about AI timesheet reading, client sheets, invoices and WPS payroll. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
+
+Thank you for your time.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص قراءة جداول الدوام بالذكاء الاصطناعي وكشوف العملاء والفواتير ورواتب نظام حماية الأجور. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
+
+شكراً لوقتكم.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 10 · Email · EN** — Subject: Closing the loop — {company}
+
+```
+Dear {company} team,
+
+I've written a couple of times about AI timesheet reading, client sheets, invoices and WPS payroll and don't want to fill your inbox, so this is my last note. If the timing is better later in the year, just reply "later" and I'll get back in touch in a few months. If it's not a fit, no reply is needed.
+
+Thank you for your time.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+### A · IT companies (customers and partners) · شركات تقنية المعلومات (عملاء وشركاء)
+
+*What to show in the demo:* AMC contracts → service tickets with client portal → invoicing and VAT reports. Then the partner model (who sells, who builds, who supports, referral fee). Use the IT desk sample screens.  
+*Proposal template:* SYS-OPS (+ SYS-CPORTAL) · partner terms per claude/referral-partners.md
+
+**Day 2 · WhatsApp · EN**
+
+```
+Good morning {company} team,
+
+Just following up on my message about an AMC and service portal for your team, and a referral partnership. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 2 · WhatsApp · AR**
+
+```
+صباح الخير فريق {company}،
+
+أتابع معكم رسالتي السابقة بخصوص بوابة لعقود الصيانة وطلبات الخدمة لفريقكم، وشراكة إحالة. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+One practical idea: many of your clients ask for HR, payroll or a bilingual portal, which is outside what most IT companies build. We can be your software partner for those requests — you keep the client relationship, we build and support the system, and we pay a referral fee for every signed project. Would a 20-minute call to compare notes be useful?
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 5 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+فكرة عملية: كثير من عملائكم يطلبون أنظمة للموارد البشرية والرواتب أو بوابات ثنائية اللغة، وهي خارج ما تبنيه معظم شركات تقنية المعلومات. يمكننا أن نكون شريككم البرمجي لهذه الطلبات: تبقى العلاقة مع العميل لديكم، ونحن نبني النظام وندعمه، وندفع عمولة إحالة عن كل مشروع يتم توقيعه. هل تفيدكم مكالمة لمدة 20 دقيقة لتبادل الأفكار؟
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · Email · EN** — Subject: A software partner for the requests your clients bring you
+
+```
+Dear {company} team,
+
+One practical idea: many of your clients ask for HR, payroll or a bilingual portal, which is outside what most IT companies build. We can be your software partner for those requests — you keep the client relationship, we build and support the system, and we pay a referral fee for every signed project. Would a 20-minute call to compare notes be useful?
+
+If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+I don't want to fill your inbox, so this is my last message about an AMC and service portal for your team, and a referral partnership. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
+
+Thank you for your time.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص بوابة لعقود الصيانة وطلبات الخدمة لفريقكم، وشراكة إحالة. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
+
+شكراً لوقتكم.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 10 · Email · EN** — Subject: Closing the loop — {company}
+
+```
+Dear {company} team,
+
+I've written a couple of times about an AMC and service portal for your team, and a referral partnership and don't want to fill your inbox, so this is my last note. If the timing is better later in the year, just reply "later" and I'll get back in touch in a few months. If it's not a fit, no reply is needed.
+
+Thank you for your time.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+### A · Clinics & medical centres · العيادات والمراكز الطبية
+
+*What to show in the demo:* Staff rota and attendance → licence / visa / Emirates ID expiry reminders → payroll with WPS → sample clinic website (Meadowcare demo) with appointment requests.  
+*Proposal template:* SYS-HR + SYS-BOOK + WEB-BUSINESS
+
+**Day 2 · WhatsApp · EN**
+
+```
+Good morning {company} team,
+
+Just following up on my message about staff rotas, licence reminders, WPS payroll and the clinic website. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 2 · WhatsApp · AR**
+
+```
+صباح الخير فريق {company}،
+
+أتابع معكم رسالتي السابقة بخصوص جداول المناوبات وتنبيهات التراخيص ورواتب نظام حماية الأجور وموقع العيادة. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+Something you might find useful: I can send you two screens — a sample clinic website with online appointment requests in English and Arabic, and the staff screen that warns 60 days before a licence, visa or Emirates ID expires. Shall I share them here?
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 5 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين، الأولى موقع نموذجي لعيادة مع طلب المواعيد عبر الإنترنت بالعربية والإنجليزية، والثانية شاشة الموظفين التي تنبّه قبل 60 يوماً من انتهاء الترخيص أو الإقامة أو الهوية الإماراتية. هل أشاركها معكم هنا؟
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · Email · EN** — Subject: Two screens for {company}: appointment website and licence reminders
+
+```
+Dear {company} team,
+
+Something you might find useful: I can send you two screens — a sample clinic website with online appointment requests in English and Arabic, and the staff screen that warns 60 days before a licence, visa or Emirates ID expires. Shall I share them here?
+
+If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+I don't want to fill your inbox, so this is my last message about staff rotas, licence reminders, WPS payroll and the clinic website. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
+
+Thank you for your time.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص جداول المناوبات وتنبيهات التراخيص ورواتب نظام حماية الأجور وموقع العيادة. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
+
+شكراً لوقتكم.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 10 · Email · EN** — Subject: Closing the loop — {company}
+
+```
+Dear {company} team,
+
+I've written a couple of times about staff rotas, licence reminders, WPS payroll and the clinic website and don't want to fill your inbox, so this is my last note. If the timing is better later in the year, just reply "later" and I'll get back in touch in a few months. If it's not a fit, no reply is needed.
+
+Thank you for your time.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+### A · Cleaning & facility management · التنظيف وإدارة المرافق
+
+*What to show in the demo:* Weekly site timesheet photo → AI reading with flags → payroll and WPS file → site/team schedule and job sheets (cleaning ops sample).  
+*Proposal template:* SYS-HR + AI-DOC (+ SYS-OPS)
+
+**Day 2 · WhatsApp · EN**
+
+```
+Good morning {company} team,
+
+Just following up on my message about AI timesheet reading and WPS payroll for site staff. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 2 · WhatsApp · AR**
+
+```
+صباح الخير فريق {company}،
+
+أتابع معكم رسالتي السابقة بخصوص قراءة كشوف الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور لموظفي المواقع. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per person, overtime and the lines it flags for checking. No cost and no commitment.
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 5 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+عرض سريع: أرسلوا لي صورة لكشف دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه: ساعات كل موظف والعمل الإضافي والأسطر التي تحتاج إلى مراجعة. دون أي تكلفة أو التزام.
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · Email · EN** — Subject: Send us one site timesheet — we'll show you what the AI reads
+
+```
+Dear {company} team,
+
+A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per person, overtime and the lines it flags for checking. No cost and no commitment.
+
+If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+I don't want to fill your inbox, so this is my last message about AI timesheet reading and WPS payroll for site staff. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
+
+Thank you for your time.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص قراءة كشوف الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور لموظفي المواقع. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
+
+شكراً لوقتكم.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 10 · Email · EN** — Subject: Closing the loop — {company}
+
+```
+Dear {company} team,
+
+I've written a couple of times about AI timesheet reading and WPS payroll for site staff and don't want to fill your inbox, so this is my last note. If the timing is better later in the year, just reply "later" and I'll get back in touch in a few months. If it's not a fit, no reply is needed.
+
+Thank you for your time.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+### A · Real-estate brokers & property managers · الوساطة العقارية وإدارة العقارات
+
+*What to show in the demo:* Sample property website (Keystone Bay demo) → enquiry lands in the portal as a lead → tenancy, cheques and rent due dates → automatic reminders.  
+*Proposal template:* SYS-PROPERTY + WEB-BUSINESS
+
+**Day 2 · WhatsApp · EN**
+
+```
+Good morning {company} team,
+
+Just following up on my message about a listings website and a portal for leads, tenancies and rent reminders. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 2 · WhatsApp · AR**
+
+```
+صباح الخير فريق {company}،
+
+أتابع معكم رسالتي السابقة بخصوص موقع لعرض العقارات وبوابة للعملاء المحتملين وعقود الإيجار وتذكيرات الإيجار. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+Something you might find useful: I can send you a few screens of a sample property website (listings, filters and enquiry form in English and Arabic) and the portal screen that lists every cheque and rent due date with automatic reminders. Shall I share them here?
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 5 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+قد يفيدكم هذا: يمكنني أن أرسل لكم بعض الشاشات من موقع عقاري نموذجي (قائمة العقارات والتصفية ونموذج الاستفسار بالعربية والإنجليزية)، وشاشة البوابة التي تعرض كل شيك وموعد استحقاق الإيجار مع تذكيرات تلقائية. هل أشاركها معكم هنا؟
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · Email · EN** — Subject: A sample property website and rent-reminder screen for {company}
+
+```
+Dear {company} team,
+
+Something you might find useful: I can send you a few screens of a sample property website (listings, filters and enquiry form in English and Arabic) and the portal screen that lists every cheque and rent due date with automatic reminders. Shall I share them here?
+
+If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+I don't want to fill your inbox, so this is my last message about a listings website and a portal for leads, tenancies and rent reminders. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
+
+Thank you for your time.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص موقع لعرض العقارات وبوابة للعملاء المحتملين وعقود الإيجار وتذكيرات الإيجار. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
+
+شكراً لوقتكم.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 10 · Email · EN** — Subject: Closing the loop — {company}
+
+```
+Dear {company} team,
+
+I've written a couple of times about a listings website and a portal for leads, tenancies and rent reminders and don't want to fill your inbox, so this is my last note. If the timing is better later in the year, just reply "later" and I'll get back in touch in a few months. If it's not a fit, no reply is needed.
+
+Thank you for your time.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+### A · Schools & training centres · المدارس ومراكز التدريب
+
+*What to show in the demo:* Registration form → class attendance → fees, invoices and reminders → certificate → student/parent app; then staff HR and payroll.  
+*Proposal template:* SYS-TRAINING (+ SYS-APP, WEB-BUSINESS)
+
+**Day 2 · WhatsApp · EN**
+
+```
+Good morning {company} team,
+
+Just following up on my message about registrations, attendance, fees, certificates and the student app. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 2 · WhatsApp · AR**
+
+```
+صباح الخير فريق {company}،
+
+أتابع معكم رسالتي السابقة بخصوص التسجيل والحضور والرسوم والشهادات وتطبيق الطلاب. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+Something you might find useful: I can send you a short walk-through in screens — a student registers, attends the course, pays the fee with a reminder, and receives the certificate — all in one bilingual system. Shall I share it here?
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 5 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+قد يفيدكم هذا: يمكنني أن أرسل لكم جولة قصيرة بالشاشات: يسجّل الطالب، ويحضر الدورة، ويدفع الرسوم مع تذكير، ثم يستلم الشهادة، وكل ذلك في نظام واحد ثنائي اللغة. هل أشاركها معكم هنا؟
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · Email · EN** — Subject: Registration to certificate in one system — a short walk-through
+
+```
+Dear {company} team,
+
+Something you might find useful: I can send you a short walk-through in screens — a student registers, attends the course, pays the fee with a reminder, and receives the certificate — all in one bilingual system. Shall I share it here?
+
+If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+I don't want to fill your inbox, so this is my last message about registrations, attendance, fees, certificates and the student app. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
+
+Thank you for your time.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص التسجيل والحضور والرسوم والشهادات وتطبيق الطلاب. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
+
+شكراً لوقتكم.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 10 · Email · EN** — Subject: Closing the loop — {company}
+
+```
+Dear {company} team,
+
+I've written a couple of times about registrations, attendance, fees, certificates and the student app and don't want to fill your inbox, so this is my last note. If the timing is better later in the year, just reply "later" and I'll get back in touch in a few months. If it's not a fit, no reply is needed.
+
+Thank you for your time.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+### A · Restaurants & cafés · المطاعم والمقاهي
+
+*What to show in the demo:* Staff rota per outlet → attendance → health card / visa expiry reminders → payroll with WPS → AI reading of a supplier invoice. Optional: sample restaurant website (Saffron & Salt demo).  
+*Proposal template:* SYS-HR + AI-DOC (+ WEB-BUSINESS)
+
+**Day 2 · WhatsApp · EN**
+
+```
+Good morning {company} team,
+
+Just following up on my message about staff rotas across outlets, WPS payroll and AI reading of supplier invoices. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 2 · WhatsApp · AR**
+
+```
+صباح الخير فريق {company}،
+
+أتابع معكم رسالتي السابقة بخصوص جداول الموظفين في الفروع ورواتب نظام حماية الأجور وقراءة فواتير الموردين بالذكاء الاصطناعي. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+A quick offer: send me a photo of one supplier invoice (you can cover the prices) and I'll send back, the same day, what our AI reads from it — supplier, items, quantities and totals — ready for your accounts without typing. No cost and no commitment.
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 5 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+عرض سريع: أرسلوا لي صورة لفاتورة واحدة من أحد الموردين (يمكنكم إخفاء الأسعار)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منها: اسم المورد والأصناف والكميات والإجماليات، جاهزة لحساباتكم دون إدخال يدوي. دون أي تكلفة أو التزام.
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · Email · EN** — Subject: Send us one supplier invoice — we'll show you what the AI reads
+
+```
+Dear {company} team,
+
+A quick offer: send me a photo of one supplier invoice (you can cover the prices) and I'll send back, the same day, what our AI reads from it — supplier, items, quantities and totals — ready for your accounts without typing. No cost and no commitment.
+
+If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+I don't want to fill your inbox, so this is my last message about staff rotas across outlets, WPS payroll and AI reading of supplier invoices. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
+
+Thank you for your time.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص جداول الموظفين في الفروع ورواتب نظام حماية الأجور وقراءة فواتير الموردين بالذكاء الاصطناعي. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
+
+شكراً لوقتكم.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 10 · Email · EN** — Subject: Closing the loop — {company}
+
+```
+Dear {company} team,
+
+I've written a couple of times about staff rotas across outlets, WPS payroll and AI reading of supplier invoices and don't want to fill your inbox, so this is my last note. If the timing is better later in the year, just reply "later" and I'll get back in touch in a few months. If it's not a fit, no reply is needed.
+
+Thank you for your time.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+### A · Trading companies · الشركات التجارية
+
+*What to show in the demo:* Quotation → delivery note → invoice with VAT → stock movement; AI reading of a supplier invoice / PO into a purchase entry. Then the e-invoicing readiness check.  
+*Proposal template:* SYS-OPS or SYS-STOCK + AI-DOC + EINV-CHECK
+
+**Day 2 · WhatsApp · EN**
+
+```
+Good morning {company} team,
+
+Just following up on my message about quotations, delivery notes, invoices and stock in one system, with AI reading of supplier documents. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 2 · WhatsApp · AR**
+
+```
+صباح الخير فريق {company}،
+
+أتابع معكم رسالتي السابقة بخصوص عروض الأسعار وإشعارات التسليم والفواتير والمخزون في نظام واحد، مع قراءة مستندات الموردين بالذكاء الاصطناعي. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+Two things that may help: first, send me a photo of one supplier invoice or purchase order and I'll show you, the same day, what our AI reads from it. Second, with UAE e-invoicing being phased in, we offer a short e-invoicing readiness check of your current invoicing. Would either be useful?
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 5 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+أمران قد يفيدانكم: أولاً، أرسلوا لي صورة لفاتورة مورد أو أمر شراء، وسأريكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منها. ثانياً، مع التطبيق التدريجي للفوترة الإلكترونية في الإمارات، نقدّم فحصاً قصيراً لجاهزية نظام الفوترة الحالي لديكم. هل يفيدكم أيّ منهما؟
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 5 · Email · EN** — Subject: Supplier invoice reading and an e-invoicing readiness check
+
+```
+Dear {company} team,
+
+Two things that may help: first, send me a photo of one supplier invoice or purchase order and I'll show you, the same day, what our AI reads from it. Second, with UAE e-invoicing being phased in, we offer a short e-invoicing readiness check of your current invoicing. Would either be useful?
+
+If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · EN**
+
+```
+Hello {company} team,
+
+I don't want to fill your inbox, so this is my last message about quotations, delivery notes, invoices and stock in one system, with AI reading of supplier documents. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
+
+Thank you for your time.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**Day 10 · WhatsApp · AR**
+
+```
+مرحباً فريق {company}،
+
+لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص عروض الأسعار وإشعارات التسليم والفواتير والمخزون في نظام واحد، مع قراءة مستندات الموردين بالذكاء الاصطناعي. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
+
+شكراً لوقتكم.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Day 10 · Email · EN** — Subject: Closing the loop — {company}
+
+```
+Dear {company} team,
+
+I've written a couple of times about quotations, delivery notes, invoices and stock in one system, with AI reading of supplier documents and don't want to fill your inbox, so this is my last note. If the timing is better later in the year, just reply "later" and I'll get back in touch in a few months. If it's not a fit, no reply is needed.
+
+Thank you for your time.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+---
+
+## Sequence B · after the demo / proposal (all segments)
+
+### B · Day 0 (same day as the demo)
+
+*Goal:* Thank, recap what they said, send the proposal or the date it will come.
+
+**WhatsApp EN**
+
+```
+Hello {name},
+
+Thank you for your time today. To recap what we agreed:
+• Your main goal: {goal}
+• What we showed: {what}
+• Next step: I'll send the proposal for {service} by {date}.
+
+If I missed anything, just reply here.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**WhatsApp AR**
+
+```
+مرحباً {name}،
+
+شكراً لوقتكم اليوم. وللتلخيص على ما اتفقنا عليه:
+• هدفكم الرئيسي: {goal}
+• ما عرضناه: {what}
+• الخطوة التالية: سأرسل لكم العرض الخاص بـ{service} بتاريخ {date}.
+
+إن فاتني أي شيء، يكفي الرد هنا.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Email EN**
+
+```
+Subject: Your Global Link proposal — {service}
+
+Dear {name},
+
+Thank you for your time today. As promised, the proposal for {service} is attached. It covers the scope we discussed, the timeline, the payment stages and what is included after go-live.
+
+Three points from our conversation:
+1. {point1}
+2. {point2}
+3. {point3}
+
+The proposal is valid until {valid_until}. I'm happy to walk your team through it on a short call.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+### B · Day 2
+
+*Goal:* Make it easy to ask questions; offer a short call with whoever decides.
+
+**WhatsApp EN**
+
+```
+Hello {name},
+
+Did you get a chance to look at the proposal? If it helps, I can go through it in 15 minutes with you and whoever else will decide — online or at your office.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**WhatsApp AR**
+
+```
+مرحباً {name}،
+
+هل سنحت لكم الفرصة للاطلاع على العرض؟ إن كان ذلك مفيداً، يمكنني شرحه في 15 دقيقة لكم ولمن سيشارك في القرار، عبر الإنترنت أو في مكتبكم.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+### B · Day 5
+
+*Goal:* Answer the likely concern before they raise it; offer proof (a screen, a reference call where the client agreed).
+
+**WhatsApp EN**
+
+```
+Hello {name},
+
+One thing companies usually ask at this stage is {concern}. Short answer: {answer}
+
+If it would help, I can also arrange a short call with one of our clients who uses the system every day.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**WhatsApp AR**
+
+```
+مرحباً {name}،
+
+من الأسئلة التي تطرحها الشركات عادةً في هذه المرحلة: {concern}. والإجابة باختصار: {answer}
+
+وإن كان ذلك مفيداً، يمكنني أيضاً ترتيب مكالمة قصيرة مع أحد عملائنا الذين يستخدمون النظام يومياً.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+### B · Day 10
+
+*Goal:* Ask for a decision, politely; give a real reason to decide (start slot, valid-until date).
+
+**WhatsApp EN**
+
+```
+Hello {name},
+
+I'm planning our project start dates for the coming weeks. Would you like me to keep a start slot for {company}? The proposal is valid until {valid_until}. If the timing isn't right, just tell me and I'll check back later — no pressure.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+**WhatsApp AR**
+
+```
+مرحباً {name}،
+
+أقوم حالياً بتنظيم مواعيد بدء المشاريع للأسابيع القادمة. هل ترغبون في أن أحجز موعد بدء لـ{company}؟ العرض ساري حتى {valid_until}. وإن لم يكن التوقيت مناسباً، يكفي أن تخبروني وسأتواصل معكم لاحقاً، دون أي ضغط.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Email EN**
+
+```
+Subject: Start date for {company} — {service}
+
+Dear {name},
+
+I'm planning project start dates for the coming weeks and wanted to check whether you'd like me to keep a slot for {company}. The proposal is valid until {valid_until}.
+
+If you'd like to go ahead, reply to confirm the option you prefer and I'll send the service agreement and the first invoice. If the timing isn't right, just let me know and I'll check back later.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae
+```
+
+---
+
+## Sequence C · inbound website enquiries (forms, ads, WhatsApp)
+
+### C · Within 1 working hour
+
+*Goal:* Reply fast; one question; offer a call.
+
+```
+Hello {name}, thank you for contacting Global Link about a website. I'm Muhammad Abrar. To suggest the right option, could you tell me: what does your business do, and do you have a website today (link)? Our one-page websites start from AED 2,500, in English and Arabic. Happy to call you if that's easier.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+```
+مرحباً {name}، شكراً لتواصلكم مع جلوبال لينك بخصوص الموقع الإلكتروني. معكم محمد أبرار. حتى أقترح عليكم الخيار المناسب، هل يمكنكم إخباري بنشاط شركتكم، وهل لديكم موقع حالياً (الرابط)؟ تبدأ مواقع الصفحة الواحدة لدينا من 2,500 درهم، بالعربية والإنجليزية. ويسعدني الاتصال بكم إن كان ذلك أسهل.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+### C · Day 2
+
+*Goal:* Show examples in their industry.
+
+```
+Hello {name}, here are a few sample websites we built for businesses like yours (in English and Arabic): {links}. Which style do you like most? From that I can send you a clear quote today.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+```
+مرحباً {name}، إليكم بعض المواقع النموذجية التي صممناها لشركات مشابهة لنشاطكم (بالعربية والإنجليزية): {links}. أيّ أسلوب يعجبكم أكثر؟ وبناءً عليه أرسل لكم عرض سعر واضحاً اليوم.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+### C · Day 5
+
+*Goal:* Remove effort: list what we need from them.
+
+```
+Hello {name}, to make it easy: all we need to start is your logo, a few photos (or we use professional images), your services list and contact details. We write the English and Arabic text with you. Most one-page websites are ready within a week. Shall I send the quote?
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+```
+مرحباً {name}، لتسهيل الأمر: كل ما نحتاجه للبدء هو شعاركم، وبعض الصور (أو نستخدم صوراً احترافية)، وقائمة خدماتكم، وبيانات التواصل. ونكتب النصوص بالعربية والإنجليزية معكم. معظم مواقع الصفحة الواحدة تكون جاهزة خلال أسبوع. هل أرسل لكم عرض السعر؟
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+### C · Day 10
+
+*Goal:* Close the loop politely.
+
+```
+Hello {name}, I'll stop following up so I don't fill your chat. Whenever you're ready for the website, just message here and we'll start within days. Thank you!
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+```
+
+```
+مرحباً {name}، سأتوقف عن المتابعة حتى لا أثقل عليكم بالرسائل. متى ما كنتم جاهزين للموقع، يكفي أن تراسلونا هنا وسنبدأ خلال أيام. شكراً لكم!
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+Links for `{links}`: the website demo set (item 8/14) once it is online; until then send 2–3 screenshots from the demo gallery for their industry.
+
+---
+
+## Objection answers
+
+### "It's too expensive." · «السعر مرتفع.»
+
+That's fair to check. Two things help most companies here: first, you don't need everything on day one — we start with the stage that saves the most time (for example payroll and the WPS file) and add the rest later. Second, the price is fixed in writing before we start and paid in stages, so there are no surprises. If you tell me how many hours your team spends each month on this today, I can show you how quickly it pays for itself.
+
+من حقكم التأكد من ذلك. أمران يساعدان معظم الشركات: أولاً، لا تحتاجون إلى كل شيء من اليوم الأول، فنبدأ بالمرحلة التي توفّر أكبر قدر من الوقت (مثل الرواتب وملف نظام حماية الأجور) ونضيف الباقي لاحقاً. ثانياً، السعر ثابت ومكتوب قبل البدء ويُدفع على مراحل، فلا مفاجآت. وإذا أخبرتموني بعدد الساعات التي يقضيها فريقكم شهرياً في هذا العمل اليوم، أستطيع أن أريكم كم بسرعة يغطي النظام تكلفته.
+
+→ Ask: "Which part costs you the most time today?" → propose that as stage 1.
+
+### "We use Excel and it works." · «نستخدم Excel وهو يكفينا.»
+
+Excel is a good start, and we keep it where it helps — you can still export everything to Excel. The difference is that the system does the checking for you: it flags missing hours, expiring documents and unpaid invoices, keeps one version for everyone, and records who changed what. Most of our clients came from Excel when the team or the number of sites grew.
+
+برنامج Excel بداية جيدة، ونحافظ عليه حيث يفيد، إذ يمكنكم دائماً تصدير كل البيانات إلى Excel. الفرق أن النظام يقوم بالتدقيق عنكم: ينبّه إلى الساعات الناقصة والوثائق التي تقترب من الانتهاء والفواتير غير المدفوعة، ويحفظ نسخة واحدة للجميع، ويسجّل من غيّر ماذا. معظم عملائنا انتقلوا من Excel عندما كبر الفريق أو زاد عدد المواقع.
+
+→ Ask: "What happens when the person who keeps the sheet is on leave?"
+
+### "Is our data safe?" · «هل بياناتنا آمنة؟»
+
+Yes, and you stay in control of it. Each user signs in with their own account and sees only what their role allows. The system runs over a secure (HTTPS) connection with daily backups under the care plan. The data belongs to you: you can export it at any time, and the system can run on your own hosting if you prefer.
+
+نعم، وتبقى السيطرة عليها بأيديكم. يدخل كل مستخدم بحسابه الخاص ولا يرى إلا ما تسمح به صلاحياته. ويعمل النظام عبر اتصال آمن (HTTPS) مع نسخ احتياطية يومية ضمن خطة الرعاية. البيانات ملك لكم: يمكنكم تصديرها في أي وقت، ويمكن تشغيل النظام على استضافتكم الخاصة إن فضّلتم ذلك.
+
+→ Confirm before saying it: backup schedule, where the server is, and whether an audit log exists in the system being sold.
+
+### "Does it work in Arabic?" · «هل يعمل باللغة العربية؟»
+
+Yes. Every system and website we build is fully English and Arabic, with proper right-to-left screens. Each user chooses their language, and documents like payslips, invoices and certificates can be printed in either language or both.
+
+نعم. كل نظام وموقع نبنيه يعمل بالكامل بالعربية والإنجليزية، مع شاشات صحيحة من اليمين إلى اليسار. يختار كل مستخدم لغته، ويمكن طباعة المستندات مثل قسائم الرواتب والفواتير والشهادات بأيّ من اللغتين أو بكلتيهما.
+
+→ Show the Arabic screen in the demo (QMS Arabic dashboard, Arabic payslip).
+
+### "We already have a system." · «لدينا نظام بالفعل.»
+
+That's good — then you know what works and what doesn't. Many clients keep their accounting software and use us for the part it doesn't cover well, such as site timesheets, WPS payroll or a parent or customer app. We can also connect to what you have. Which part of your current system do you work around the most?
+
+هذا جيد، فأنتم تعرفون ما ينجح وما لا ينجح. كثير من عملائنا يحتفظون ببرنامج المحاسبة لديهم ويستخدموننا للجزء الذي لا يغطيه جيداً، مثل كشوف دوام المواقع أو رواتب نظام حماية الأجور أو تطبيق لأولياء الأمور أو العملاء. ويمكننا أيضاً الربط مع ما لديكم. ما الجزء من نظامكم الحالي الذي تضطرون للالتفاف عليه أكثر من غيره؟
+
+→ Position as an add-on module or an API connection (API-LINK), not a replacement.
+
+### "Just send me the details." · «أرسل لي التفاصيل فقط.»
+
+Of course — I'll send a one-page flyer now. Since every company works a little differently, the most useful next step is a 20-minute look at your own process; then the proposal fits you instead of being general. Would Tuesday or Wednesday suit you?
+
+بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. هل يناسبكم يوم الثلاثاء أو الأربعاء؟
+
+→ Send the matching service flyer (item 12) and offer two concrete times.
+
+### "Not now — maybe next quarter." · «ليس الآن، ربما في الربع القادم.»
+
+Understood. Systems like this usually take a few weeks to set up, so if you'd like it running by then, it helps to see the demo now and plan calmly. If not, I'll note it and get back to you in the month you prefer — which month suits you?
+
+مفهوم. إعداد مثل هذه الأنظمة يستغرق عادةً بضعة أسابيع، فإذا رغبتم أن يكون جاهزاً بحلول ذلك الوقت، فمن المفيد مشاهدة العرض الآن والتخطيط بهدوء. وإن لم يكن ذلك مناسباً، سأدوّن ذلك وأتواصل معكم في الشهر الذي تفضّلونه. أيّ شهر يناسبكم؟
+
+→ Log the month in the xlsx (reply / next step) and set a reminder.
+
+### "I need to check with the owner / manager." · «يجب أن أراجع المالك / المدير.»
+
+Of course. To make it easy for you, I can send a one-page summary you can forward, or we can do a short call together with them — whichever is easier. What do you think matters most to them?
+
+بالتأكيد. ولتسهيل الأمر عليكم، يمكنني أن أرسل ملخصاً من صفحة واحدة لتحويله إليه، أو نرتّب مكالمة قصيرة معه، أيّهما أسهل. برأيكم، ما الأهم بالنسبة له؟
+
+→ Get the decision-maker into the day-2 call of sequence B.
+
+### "What about support after the system is live?" · «ماذا عن الدعم بعد تشغيل النظام؟»
+
+Support is part of the plan from day one: bug fixes are free after go-live, and the monthly care plan covers hosting, daily backups, security updates and support. You talk to the same team that built your system, and you can see it working every day at our clients' offices.
+
+الدعم جزء من الخطة منذ اليوم الأول: إصلاح الأخطاء مجاني بعد التشغيل، وتغطي خطة الرعاية الشهرية الاستضافة والنسخ الاحتياطي اليومي والتحديثات الأمنية والدعم. وتتعاملون مع الفريق نفسه الذي بنى نظامكم، ويمكنكم رؤيته يعمل يومياً لدى عملائنا.
+
+→ Use the free-fix period and care plan exactly as written in the proposal template.
+
+### "Can we see it working at a real company?" · «هل يمكننا رؤيته يعمل لدى شركة حقيقية؟»
+
+Yes. In the demo I show the live systems we run for our clients (with names hidden), and where a client has agreed, I can arrange a short reference call with them.
+
+نعم. في العرض التوضيحي أُريكم الأنظمة التي نشغّلها لعملائنا فعلياً (مع إخفاء الأسماء)، وحيث يوافق العميل، يمكنني ترتيب مكالمة قصيرة معه للاستفسار.
+
+→ Only offer reference calls from clients who have agreed (Abrar to confirm which).
+
+---
+
+## Discovery questions
+
+### About the business
+
+- How many staff do you have, and across how many sites or branches?  
+  كم عدد موظفيكم، وفي كم موقعاً أو فرعاً؟
+- Which part of the work takes your team the most time each month?  
+  ما الجزء من العمل الذي يأخذ أكبر وقت من فريقكم كل شهر؟
+- Who does this work today, and how many hours does it take?  
+  من يقوم بهذا العمل اليوم، وكم ساعة يستغرق؟
+
+### How it works today
+
+- What do you use today — Excel, paper, another system?  
+  ماذا تستخدمون اليوم: Excel أم الورق أم نظاماً آخر؟
+- What went wrong last month that you'd like never to happen again?  
+  ما المشكلة التي حدثت الشهر الماضي ولا ترغبون في تكرارها أبداً؟
+- Which documents do you receive on paper or as photos (timesheets, invoices, forms)?  
+  ما المستندات التي تصلكم ورقياً أو كصور (كشوف دوام، فواتير، نماذج)؟
+- Do your staff or customers need to use it on their phones? In Arabic, English or both?  
+  هل يحتاج موظفوكم أو عملاؤكم إلى استخدامه على الهاتف؟ بالعربية أم الإنجليزية أم كلتيهما؟
+
+### Decision and timing
+
+- Besides you, who will be part of the decision?  
+  إلى جانبكم، من سيشارك في اتخاذ القرار؟
+- By when would you like this running, and why then?  
+  متى ترغبون أن يكون النظام جاهزاً، ولماذا في هذا الموعد؟
+- Have you looked at other options? What did you like or not like?  
+  هل اطلعتم على خيارات أخرى؟ ما الذي أعجبكم أو لم يعجبكم؟
+- Is there a budget set for this, or should I propose stages?  
+  هل هناك ميزانية محددة لهذا، أم أقترح عليكم مراحل؟
+- If the demo shows what you need, what would the next step be on your side?  
+  إذا أظهر العرض ما تحتاجونه، فما الخطوة التالية من جهتكم؟
+
+---
+
+## Demo-call script (20 minutes)
+
+Before the call:
+
+- Read the company's website and the notes column in the target list (5 minutes).
+- Pick the segment's demo path below and open the screens before the call (names hidden on client screens).
+- Have the matching flyer (item 12) and the proposal template code ready.
+- Phone on silent, camera on for online calls, a clean browser with no other client tabs.
+
+| Time | Step | What to do |
+|---|---|---|
+| 0–2 min | Open | Thank them, confirm 20 minutes, and set the agenda: "I'll ask a few questions about how you work, show you the parts that matter to you, and then we decide together if a proposal makes sense."<br>AR: شكراً لوقتكم. خلال 20 دقيقة سأطرح بعض الأسئلة عن طريقة عملكم، ثم أعرض الأجزاء التي تهمّكم، وبعدها نقرر معاً إن كان العرض المالي مناسباً. |
+| 2–7 min | Discover | Ask 4–5 discovery questions (below). Write down their words for the pain and the goal — you'll repeat them in the recap and the proposal. |
+| 7–15 min | Show | Show only 3 screens that match their pain (see "What to show" per segment). Start with the result (payslip, parent app, invoice), then show how it gets there. Use their example: "So your Musaffah site sends this on Sunday…" |
+| 15–18 min | Questions | "What would stop this from working for you?" Answer objections with the answers below. Never argue; ask a question back. |
+| 18–20 min | Next step | Agree the next step and a date: "I'll send the proposal by {date}. Can we book 15 minutes on {date+2} with you and {decision-maker} to go through it?" Status → Proposal, start sequence B.<br>AR: سأرسل لكم العرض بتاريخ {date}. هل نحجز 15 دقيقة يوم {date+2} معكم ومع صاحب القرار لمراجعته معاً؟ |
+
+### What to show, per segment
+
+| Segment | Demo path | Proposal template |
+|---|---|---|
+| Nurseries | Parent app (photos, daily report, fee statement) → morning attendance and pick-up → fees and reminders → staff payroll with the WPS file. Use the CKA Connect screens (names hidden). | SYS-NURSERY (+ SYS-APP, SYS-CARE) |
+| Contracting companies | Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Use the UEC payroll and phone screens (names hidden). | SYS-HR + AI-DOC (+ SYS-APP) |
+| Manpower supply companies | Client-site timesheet photo → AI reading → client sheet and invoice hours → payroll and WPS file. This is the UEC case: 650 staff processed in under 2 hours. | SYS-HR + AI-DOC (+ SYS-CPORTAL) |
+| IT companies (customers and partners) | AMC contracts → service tickets with client portal → invoicing and VAT reports. Then the partner model (who sells, who builds, who supports, referral fee). Use the IT desk sample screens. | SYS-OPS (+ SYS-CPORTAL) · partner terms per claude/referral-partners.md |
+| Clinics & medical centres | Staff rota and attendance → licence / visa / Emirates ID expiry reminders → payroll with WPS → sample clinic website (Meadowcare demo) with appointment requests. | SYS-HR + SYS-BOOK + WEB-BUSINESS |
+| Cleaning & facility management | Weekly site timesheet photo → AI reading with flags → payroll and WPS file → site/team schedule and job sheets (cleaning ops sample). | SYS-HR + AI-DOC (+ SYS-OPS) |
+| Real-estate brokers & property managers | Sample property website (Keystone Bay demo) → enquiry lands in the portal as a lead → tenancy, cheques and rent due dates → automatic reminders. | SYS-PROPERTY + WEB-BUSINESS |
+| Schools & training centres | Registration form → class attendance → fees, invoices and reminders → certificate → student/parent app; then staff HR and payroll. | SYS-TRAINING (+ SYS-APP, WEB-BUSINESS) |
+| Restaurants & cafés | Staff rota per outlet → attendance → health card / visa expiry reminders → payroll with WPS → AI reading of a supplier invoice. Optional: sample restaurant website (Saffron & Salt demo). | SYS-HR + AI-DOC (+ WEB-BUSINESS) |
+| Trading companies | Quotation → delivery note → invoice with VAT → stock movement; AI reading of a supplier invoice / PO into a purchase entry. Then the e-invoicing readiness check. | SYS-OPS or SYS-STOCK + AI-DOC + EINV-CHECK |
+
+---
+
+## Quote-to-close checklist
+
+### Before the proposal
+
+- [ ] Pain, goal and decision-maker written down in their own words.
+- [ ] Scope agreed as stage 1 + later stages (no "everything at once").
+- [ ] Price taken from the price list (list price first; never below the floor; discounts only for a clear reason such as paying in full or a reference).
+- [ ] Template chosen (item 5 codes) and placeholders filled: proposal no., date, valid until (14 days), client company and contact, VAT line.
+
+### Sending the proposal
+
+- [ ] Send within 2 working days of the demo, as PDF, by email + a short WhatsApp that it has arrived.
+- [ ] In the email: 3 points from their own words, the start option, and the valid-until date.
+- [ ] Status → Proposal; day-0 of sequence B sent; next touch dated in the xlsx.
+
+### Following up
+
+- [ ] Day 2: offer a 15-minute walk-through with the decision-maker.
+- [ ] Day 5: answer the main concern; offer a reference call only from a client who has agreed.
+- [ ] Day 10: ask for a decision with a real start slot. After that, one check-in per month at most.
+
+### Closing
+
+- [ ] Written yes (email or WhatsApp) to the chosen option.
+- [ ] Service agreement and first invoice sent the same day (payment stages as in the template).
+- [ ] First payment received → status Won → kick-off within 2 working days.
+- [ ] Collect content and access (logo, staff list template, sample documents) before the kick-off.
+
+### After the win
+
+- [ ] Kick-off call: agree the test-version date and the one person who signs off each stage.
+- [ ] Hand over the test version, then run the agreed check (for payroll: one parallel month) before go-live.
+- [ ] At go-live: care plan start date, support contact, and ask for a short quote or reference once they're happy.
+
+---
+
+## For Abrar to check before use
+
+- Arabic text written and checked by Claude (formal MSA). Abrar to read the Arabic before first use.
+- Data-safety answer: confirm the backup schedule, server location and whether the sold system has an audit log before stating them.
+- "Most one-page websites are ready within a week" (sequence C) — confirm this is realistic for current workload.
+- Referral fee for IT partners is not stated on purpose (10 % was only a suggestion).
+- Reference calls: confirm which clients agree to take one (UEC, CKA Connect, Eastwinds…).
+- E-invoicing: the trading day-5 message mentions it without dates; check the current UAE timeline before giving dates to a prospect.
+- Payment stages, free-fix period and care plan follow the proposal templates (item 5), which are still waiting for Abrar's prices.
