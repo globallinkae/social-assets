@@ -13,17 +13,22 @@ Prepared only — NOT posted, NOT in Buffer, plan.json NOT changed. Abrar decide
 |---|---|---|---|
 | r01 NCR | 11 Dec | already scheduled in Buffer with the old reel — not rebuilt | — |
 | r02 nursery staff | 12 Dec | done | done |
-| r03 install | 13 Dec | not yet — recovered screens weak (overlays) | — |
-| r04 cleaning | 14 Dec | skipped — recovered screens show Rs currency; need AED screens | — |
+| r03 install | 13 Dec | done (sample screens, 11 Dec) | done |
+| r04 cleaning | 14 Dec | done (sample AED screens, 11 Dec) | done |
 | r05 audit documents | 15 Dec | done | done |
 | r06 payslips | 16 Dec | done | done |
 | r07 learning app / quiz | 17 Dec | done | done |
 | r08 Arabic day | 18 Dec | needs Arabic voice (Flow TTS / Chrome relay) — for Abrar | — |
 | r09 marine website | 19 Dec | done | done |
 | r10 daily report PDF | 20 Dec | done | done |
-| r11 private office | 21 Dec | not yet — keep the office name out; screens need care | — |
+| r11 private office | 21 Dec | done (sample screens, no office name, 11 Dec) | done |
 | r12 LED website | 22 Dec | done | done |
 | r13 year end | 23 Dec | done | done |
 | r14 tablet sign-in | 24 Dec | done | done |
 
 Instagram caption drafts: captions-ig.md. Names blurred also on the Eastwinds invoice (bill-to), DSR sign-offs and the quiz app header.
+
+## r03 / r04 / r11 rebuilt (11 Dec, phase 2 item 18)
+- `shots_b4.py` renders 9 fresh SAMPLE screens into `img/` (inst-orders, inst-service, inst-tech-ph, clean-profit, clean-payroll, clean-crew-ph, po-entities, po-payroll, po-approve-ph): invented companies/people, AED, small "Sample screen · invented data" note. No client data, no Rs, no private-office details.
+- `specs_b4.py` = copy/voices/music for r03-install-tt/-ig, r04-cleaning-tt/-ig, r11-office-tt/-ig (make.py loads it after specs_b3).
+- Still open: r01 (already in Buffer with the old reel), r08 Arabic (needs an Arabic voice), AI presenter sample (needs Flow video).

@@ -6,6 +6,7 @@ Env: TTS=<dir with kokoro-v1.0.onnx + voices-v1.0.bin> (github.com/thewh1teagle/
 import sys, os, json, subprocess, html
 import soundfile as sf, numpy as np
 from specs_b3 import VIDEOS
+from specs_b4 import VIDEOS as V4; VIDEOS.update(V4)
 from music import compose
 D = os.path.dirname(os.path.abspath(__file__)); os.makedirs(D + '/out', exist_ok=True); os.makedirs(D + '/tmp', exist_ok=True)
 TTS = os.environ.get('TTS', D + '/tts/')

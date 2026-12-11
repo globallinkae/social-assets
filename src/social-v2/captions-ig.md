@@ -10,3 +10,8 @@ TikTok versions keep the existing plan.json TikTok text for their dates. Tick "A
 - **r12-led-web-ig** — Your best projects, in every client's pocket. Project galleries, enquiry forms, English & Arabic. Link in bio. #LED #signage #website #UAE
 - **r13-year-end-ig** — Book in December, start January on one system: operations, quality, HR and payroll, with your team on their phones. Link in bio. #2027 #business #UAE #digitaltransformation
 - **r14-tablet-signin-ig** — The register is on the tablet. Staff sign in with photo + pin, parents sign policies in the app, pick-ups authorised. Link in bio. #nursery #safeguarding #childcare #AbuDhabi
+- **r03-install-ig** — For installation companies, the sale is only the start. Orders, install dates and hand-overs on one timeline; technicians check in with photos and a test checklist; warranty and service reminders follow on their own. Link in bio. #installation #trading #aftersales #LED #UAE
+- **r04-cleaning-ig** — Payroll that counts the jobs for you. Crew pay from completed jobs, long shifts flagged before payday, and profit shown for every job. Link in bio. #cleaning #facilitymanagement #payroll #UAE #AbuDhabi
+- **r11-office-ig** — One private view of every company you own. Approvals on your phone with a pin; licences, staff and documents for every company in one view; on your own private server. Link in bio. #familyoffice #governance #payroll #UAE #AbuDhabi
+
+r03 / r04 / r11 (added 11 Dec) use rendered SAMPLE screens from shots_b4.py (invented companies, people and AED figures; each screen carries a small "Sample screen · invented data" note). No client data.
