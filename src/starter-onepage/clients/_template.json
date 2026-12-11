@@ -1,0 +1,50 @@
+{
+ "_note": "Copy to clients/<slug>.json for each order. Text fields: give {\"en\":..,\"ar\":..}. Leave optional fields empty. See README.md.",
+ "preset": "clinic",
+ "slug": "client-slug",
+ "sample": false,
+ "company": {
+  "en": "Company name",
+  "ar": "اسم الشركة"
+ },
+ "area": {
+  "en": "Area",
+  "ar": "المنطقة"
+ },
+ "city": {
+  "en": "Abu Dhabi",
+  "ar": "أبوظبي"
+ },
+ "phone": "+971 2 000 0000",
+ "whatsapp": "9715XXXXXXXX",
+ "email": "info@clientdomain.ae",
+ "address": {
+  "en": "Office / building, street, area, city",
+  "ar": "المكتب / المبنى، الشارع، المنطقة، المدينة"
+ },
+ "hours": {
+  "en": "Saturday – Thursday, 8:00 am – 8:00 pm",
+  "ar": "السبت – الخميس، 8:00 صباحاً – 8:00 مساءً"
+ },
+ "map_query": "Company name, Area, Abu Dhabi",
+ "domain": "clientdomain.ae",
+ "logo": "",
+ "theme": "",
+ "colors": {},
+ "photos": {},
+ "form": "whatsapp",
+ "ga4": "",
+ "social": {
+  "instagram": "",
+  "facebook": "",
+  "tiktok": "",
+  "linkedin": ""
+ },
+ "credit": true,
+ "overrides": {
+  "en": {
+   "hero_h": "(optional) replace any preset text here, e.g. hero_h, facts, services"
+  },
+  "ar": {}
+ }
+}
