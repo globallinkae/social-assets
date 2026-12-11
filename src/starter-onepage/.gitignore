@@ -1,2 +1,3 @@
 out/
 dist/*-website.zip
+__pycache__/
