@@ -1,0 +1,48 @@
+{
+ "_note": "SAMPLE client file - fictional company. Copy this file for a real client and change every field.",
+ "preset": "accounting",
+ "slug": "ledgerline",
+ "sample": true,
+ "company": {
+  "en": "Ledgerline Accounting & Tax",
+  "ar": "ليدجرلاين للمحاسبة والضرائب"
+ },
+ "area": {
+  "en": "Al Maryah Island",
+  "ar": "جزيرة الماريه"
+ },
+ "city": {
+  "en": "Abu Dhabi",
+  "ar": "أبوظبي"
+ },
+ "phone": "+971 2 000 0000",
+ "whatsapp": "971500000000",
+ "email": "hello@yourcompany.ae",
+ "address": {
+  "en": "Office 101, Example Building, Al Maryah Island, Abu Dhabi",
+  "ar": "مكتب 101، مبنى نموذجي، جزيرة الماريه، أبوظبي"
+ },
+ "hours": {
+  "en": "Mon–Fri, 9:00 am – 6:00 pm",
+  "ar": "الاثنين – الجمعة، 9:00 صباحاً – 6:00 مساءً"
+ },
+ "map_query": "",
+ "domain": "",
+ "logo": "",
+ "theme": "",
+ "colors": {},
+ "photos": {},
+ "form": "whatsapp",
+ "ga4": "",
+ "social": {
+  "instagram": "",
+  "facebook": "",
+  "tiktok": "",
+  "linkedin": ""
+ },
+ "credit": true,
+ "overrides": {
+  "en": {},
+  "ar": {}
+ }
+}

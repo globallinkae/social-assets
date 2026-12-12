@@ -6,7 +6,7 @@ Ask the client for these on WhatsApp or email. Everything in **bold** is needed 
 | # | English | العربية |
 |---|---|---|
 | 1 | **Company name exactly as on the trade licence (English + Arabic)** | **اسم الشركة كما في الرخصة التجارية (بالإنجليزية والعربية)** |
-| 2 | **Type of business (nursery, clinic, cleaning, contracting, restaurant/café, salon, real estate, trading, gym, IT services, logistics, marine services, auto garage, interior fit-out, events, laundry, car rental, security services, other)** | **نوع النشاط (حضانة، عيادة، تنظيف، مقاولات، مطعم/مقهى، صالون، عقارات، تجارة، نادي رياضي، خدمات تقنية المعلومات، خدمات لوجستية، خدمات بحرية، ورشة سيارات، تجهيزات داخلية، فعاليات، مغسلة، تأجير سيارات، خدمات أمنية، غير ذلك)** |
+| 2 | **Type of business (nursery, clinic, cleaning, contracting, restaurant/café, salon, real estate, trading, gym, IT services, logistics, marine services, auto garage, interior fit-out, events, laundry, car rental, security services, AC & MEP maintenance, accounting & tax, other)** | **نوع النشاط (حضانة، عيادة، تنظيف، مقاولات، مطعم/مقهى، صالون، عقارات، تجارة، نادي رياضي، خدمات تقنية المعلومات، خدمات لوجستية، خدمات بحرية، ورشة سيارات، تجهيزات داخلية، فعاليات، مغسلة، تأجير سيارات، خدمات أمنية، صيانة التكييف والأعمال الكهروميكانيكية، المحاسبة والضرائب، غير ذلك)** |
 | 3 | **Phone, WhatsApp number and email to show on the site** | **رقم الهاتف ورقم واتساب والبريد الإلكتروني الظاهرة في الموقع** |
 | 4 | **Address / area and opening hours** | **العنوان / المنطقة وأوقات العمل** |
 | 5 | **Logo (PNG or SVG; if none, we use the company name as a wordmark)** | **الشعار (PNG أو SVG؛ وإن لم يوجد نكتب اسم الشركة كشعار نصي)** |

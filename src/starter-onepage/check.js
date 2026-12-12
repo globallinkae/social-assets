@@ -15,8 +15,9 @@ const fs = require('fs'), path = require('path');
     p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
     p.on('pageerror', x => errs.push(String(x)));
     await p.goto(`${base}/${s}/${pg}`, { waitUntil: 'networkidle' });
-    await p.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 40)); } window.scrollTo(0, 0); });
+    await p.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 40)); } window.scrollTo(0, document.body.scrollHeight); await new Promise(r => setTimeout(r, 400)); window.scrollTo(0, 0); });
     await p.waitForTimeout(300);
+    await p.waitForFunction(() => [...document.images].every(i => i.complete), null, { timeout: 4000 }).catch(() => {}); // v1.4: lazy images can still be loading
     const r = await p.evaluate(() => ({
       over: document.documentElement.scrollWidth - document.documentElement.clientWidth,
       broken: [...document.images].filter(i => !i.complete || i.naturalWidth === 0).map(i => i.src),

@@ -22,7 +22,7 @@ def _first(*ps): return next((p for p in ps if os.path.isdir(p)), ps[-1])
 # kit zip ships img/ and fonts/ next to build.py; in the GitHub repo they are shared with src/website-demos/
 IMG_SRC = os.environ.get('IMG_SRC') or _first(D + '/img', os.path.join(D, '..', 'website-demos', 'img'))
 FONT_SRC = os.environ.get('FONT_SRC') or _first(D + '/fonts', os.path.join(D, '..', 'website-demos', 'fonts'))
-VERSION = '1.3'
+VERSION = '1.4'
 e = H.escape
 
 UI = {
@@ -42,7 +42,8 @@ UI = {
 SCHEMA_TYPE = dict(nursery='ChildCare', clinic='MedicalClinic', cleaning='HomeAndConstructionBusiness', contracting='GeneralContractor',
                    restaurant='Restaurant', salon='BeautySalon', realestate='RealEstateAgent', trading='HardwareStore',
                    gym='ExerciseGym', it='ProfessionalService', logistics='LocalBusiness', marine='LocalBusiness',
-                   garage='AutoRepair', fitout='HomeAndConstructionBusiness', events='ProfessionalService', laundry='DryCleaningOrLaundry', carrental='AutoRental', security='ProfessionalService')
+                   garage='AutoRepair', fitout='HomeAndConstructionBusiness', events='ProfessionalService', laundry='DryCleaningOrLaundry', carrental='AutoRental', security='ProfessionalService',
+                   mep='HVACBusiness', accounting='AccountingService')
 
 # ------------------------------------------------------------------ icons (own 24px stroke drawings)
 ICONS = {
@@ -462,12 +463,14 @@ def kit_zip():
         for f in ('build.py', 'presets.py', 'themes.py', 'check.js', 'README.md', 'INTAKE.md', 'DELIVERY-CHECKLIST.md', 'clients/_template.json'):
             z.write(os.path.join(D, f), 'starter-onepage/' + f)
         for f in sorted(os.listdir(D + '/samples')): z.write(os.path.join(D, 'samples', f), 'starter-onepage/samples/' + f)
-        need = set()
+        need, heroes = set(), {p['photos']['hero'] for p in PRESETS.values()}
         for p in PRESETS.values(): need |= {p['photos']['hero'], p['photos']['about'], *p['photos']['gallery']}
         for f in sorted(need):  # v1.3: photos over 120 KB are re-saved at quality 76 to keep the kit zip under 20 MB
-            src = os.path.join(IMG_SRC, f)
+            src = os.path.join(IMG_SRC, f)  # v1.4: non-hero photos are also shipped at 1000 px wide (the widest size build.py makes from them)
             if os.path.getsize(src) > 120_000:
-                import io; buf = io.BytesIO(); Image.open(src).convert('RGB').save(buf, 'JPEG', quality=76, optimize=True, progressive=True)
+                import io; buf = io.BytesIO(); im = Image.open(src).convert('RGB')
+                if f not in heroes and im.width > 1000: im = im.resize((1000, round(im.height * 1000 / im.width)), Image.LANCZOS)
+                im.save(buf, 'JPEG', quality=76, optimize=True, progressive=True)
                 if buf.tell() < os.path.getsize(src): z.writestr('starter-onepage/img/' + f, buf.getvalue()); continue
             z.write(src, 'starter-onepage/img/' + f)
         fd = os.path.normpath(FONT_SRC)
