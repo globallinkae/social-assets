@@ -1,0 +1,48 @@
+{
+ "_note": "SAMPLE client file - fictional company. Copy this file for a real client and change every field.",
+ "preset": "printing",
+ "slug": "inkhaven",
+ "sample": true,
+ "company": {
+  "en": "Inkhaven Printing & Signage",
+  "ar": "إنكهيفن للطباعة واللوحات الإعلانية"
+ },
+ "area": {
+  "en": "Mussafah",
+  "ar": "مصفح"
+ },
+ "city": {
+  "en": "Abu Dhabi",
+  "ar": "أبوظبي"
+ },
+ "phone": "+971 2 000 0000",
+ "whatsapp": "971500000000",
+ "email": "hello@yourcompany.ae",
+ "address": {
+  "en": "Office 101, Example Building, Mussafah, Abu Dhabi",
+  "ar": "مكتب 101، مبنى نموذجي، مصفح، أبوظبي"
+ },
+ "hours": {
+  "en": "Sat–Thu, 8:30 am – 7:00 pm",
+  "ar": "السبت – الخميس، 8:30 صباحاً – 7:00 مساءً"
+ },
+ "map_query": "",
+ "domain": "",
+ "logo": "",
+ "theme": "",
+ "colors": {},
+ "photos": {},
+ "form": "whatsapp",
+ "ga4": "",
+ "social": {
+  "instagram": "",
+  "facebook": "",
+  "tiktok": "",
+  "linkedin": ""
+ },
+ "credit": true,
+ "overrides": {
+  "en": {},
+  "ar": {}
+ }
+}
