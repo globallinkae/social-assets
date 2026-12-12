@@ -22,7 +22,7 @@ def _first(*ps): return next((p for p in ps if os.path.isdir(p)), ps[-1])
 # kit zip ships img/ and fonts/ next to build.py; in the GitHub repo they are shared with src/website-demos/
 IMG_SRC = os.environ.get('IMG_SRC') or _first(D + '/img', os.path.join(D, '..', 'website-demos', 'img'))
 FONT_SRC = os.environ.get('FONT_SRC') or _first(D + '/fonts', os.path.join(D, '..', 'website-demos', 'fonts'))
-VERSION = '1.2'
+VERSION = '1.3'
 e = H.escape
 
 UI = {
@@ -42,7 +42,7 @@ UI = {
 SCHEMA_TYPE = dict(nursery='ChildCare', clinic='MedicalClinic', cleaning='HomeAndConstructionBusiness', contracting='GeneralContractor',
                    restaurant='Restaurant', salon='BeautySalon', realestate='RealEstateAgent', trading='HardwareStore',
                    gym='ExerciseGym', it='ProfessionalService', logistics='LocalBusiness', marine='LocalBusiness',
-                   garage='AutoRepair', fitout='HomeAndConstructionBusiness', events='ProfessionalService', laundry='DryCleaningOrLaundry', carrental='AutoRental')
+                   garage='AutoRepair', fitout='HomeAndConstructionBusiness', events='ProfessionalService', laundry='DryCleaningOrLaundry', carrental='AutoRental', security='ProfessionalService')
 
 # ------------------------------------------------------------------ icons (own 24px stroke drawings)
 ICONS = {
@@ -464,7 +464,12 @@ def kit_zip():
         for f in sorted(os.listdir(D + '/samples')): z.write(os.path.join(D, 'samples', f), 'starter-onepage/samples/' + f)
         need = set()
         for p in PRESETS.values(): need |= {p['photos']['hero'], p['photos']['about'], *p['photos']['gallery']}
-        for f in sorted(need): z.write(os.path.join(IMG_SRC, f), 'starter-onepage/img/' + f)
+        for f in sorted(need):  # v1.3: photos over 120 KB are re-saved at quality 76 to keep the kit zip under 20 MB
+            src = os.path.join(IMG_SRC, f)
+            if os.path.getsize(src) > 120_000:
+                import io; buf = io.BytesIO(); Image.open(src).convert('RGB').save(buf, 'JPEG', quality=76, optimize=True, progressive=True)
+                if buf.tell() < os.path.getsize(src): z.writestr('starter-onepage/img/' + f, buf.getvalue()); continue
+            z.write(src, 'starter-onepage/img/' + f)
         fd = os.path.normpath(FONT_SRC)
         pres = {THEMES[t][l][r][1] for t in THEMES for l in ('en', 'ar') for r in ('head', 'body')}
         for f in sorted(os.listdir(fd)):

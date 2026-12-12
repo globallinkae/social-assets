@@ -792,4 +792,50 @@ PRESETS['carrental'] = dict(
   wa_msg='مرحباً {company}، أرغب في استئجار سيارة. التواريخ ونوع السيارة:',
   topics=['تأجير يومي', 'تأجير شهري', 'تأجير للشركات', 'التوصيل', 'سؤال آخر']))
 
-ORDER = ['nursery', 'clinic', 'cleaning', 'contracting', 'restaurant', 'salon', 'realestate', 'trading', 'gym', 'it', 'logistics', 'marine', 'garage', 'fitout', 'events', 'laundry', 'carrental']
+# ------------------------------------------------------------------ security services (v1.3)
+PRESETS['security'] = dict(
+ theme='clean', icon='shield',
+ photos=dict(hero='kit-security-05.jpg', about='kit-security-01.jpg',
+             gallery=['kit-security-03.jpg', 'kit-security-02.jpg', 'kit-security-04.jpg', 'kit-security-06.jpg']),
+ en=dict(
+  tag='Security services · {area}',
+  hero_h='Trained guards. Clear reports. Peace of mind.',
+  hero_p='{company} provides security guards and patrols in {city} for offices, residential communities, retail, sites and events.',
+  cta1='Request a quote', cta2='Our services',
+  facts=['Day & night cover', 'Patrol checks logged', 'One contact for your site'],
+  services_h='Our services', services_p='Security planned around your site, your hours and your risks.',
+  services=[('shield', 'Manned guarding', 'Uniformed officers for offices, towers, compounds and warehouses, day and night.'),
+            ('building', 'Reception & lobby security', 'Visitor sign-in, access control and a professional welcome at the front desk.'),
+            ('pin', 'Mobile & site patrols', 'Regular patrol rounds with checkpoints logged on the phone, so you can see each round.'),
+            ('people', 'Event security', 'Entry control, crowd management and guest guidance for events and exhibitions.'),
+            ('monitor', 'CCTV monitoring', 'Control-room operators watching your cameras and reporting anything unusual.'),
+            ('doc', 'Incident reports', 'Clear written reports with photos, shared with you the same day.')],
+  about_h='Why clients choose {company}',
+  about_p='Every site gets its own post instructions, a supervisor who visits regularly and one contact person for you. Shifts are planned ahead, so every post is covered.',
+  points=['Trained, uniformed officers', 'Supervisor visits and spot checks', 'Reports you can read and keep'],
+  gallery_h='Our teams at work',
+  cta_h='Need security for your site?', cta_p='Tell us the location, the hours and the number of posts. We will visit and send you a proposal.',
+  wa_msg='Hello {company}, I would like a quote for security services. Site location and hours:',
+  topics=['Guards for a building', 'Event security', 'Patrols', 'CCTV monitoring', 'Other question']),
+ ar=dict(
+  tag='خدمات أمنية · {area}',
+  hero_h='حرّاس مدرّبون، تقارير واضحة، وراحة بال',
+  hero_p='تقدّم {company} خدمات الحراسة والدوريات الأمنية في {city} للمكاتب والمجمعات السكنية ومحلات التجزئة ومواقع العمل والفعاليات.',
+  cta1='اطلب عرض سعر', cta2='خدماتنا',
+  facts=['تغطية ليلاً ونهاراً', 'تسجيل نقاط الدوريات', 'شخص واحد للتواصل لموقعك'],
+  services_h='خدماتنا', services_p='خطة أمنية تناسب موقعك وساعات عملك والمخاطر الخاصة بك.',
+  services=[('shield', 'الحراسة الأمنية', 'حرّاس بزيّ رسمي للمكاتب والأبراج والمجمعات والمستودعات، ليلاً ونهاراً.'),
+            ('building', 'أمن الاستقبال والردهات', 'تسجيل الزوار وضبط الدخول واستقبال مهني في مكتب الاستقبال.'),
+            ('pin', 'الدوريات المتنقلة وفي الموقع', 'جولات منتظمة مع تسجيل نقاط التفتيش على الهاتف، لترى كل جولة.'),
+            ('people', 'أمن الفعاليات', 'تنظيم الدخول وإدارة الحشود وإرشاد الضيوف في الفعاليات والمعارض.'),
+            ('monitor', 'مراقبة كاميرات المراقبة', 'مشغّلون في غرفة التحكم يتابعون كاميراتك ويبلّغون عن أي أمر غير معتاد.'),
+            ('doc', 'تقارير الحوادث', 'تقارير مكتوبة وواضحة مع الصور، تصلك في اليوم نفسه.')],
+  about_h='لماذا يختار العملاء {company}',
+  about_p='لكل موقع تعليمات خاصة بمواقع الحراسة، ومشرف يزوره بانتظام، وشخص واحد تتواصل معه. تُخطَّط المناوبات مسبقاً حتى يبقى كل موقع حراسة مغطّى.',
+  points=['حرّاس مدرّبون بزيّ رسمي', 'زيارات المشرف والتفتيش المفاجئ', 'تقارير واضحة يمكنك الرجوع إليها'],
+  gallery_h='فرقنا أثناء العمل',
+  cta_h='تحتاج حراسة لموقعك؟', cta_p='أخبرنا بالموقع وساعات العمل وعدد مواقع الحراسة، وسنزورك ونرسل لك عرضاً.',
+  wa_msg='مرحباً {company}، أرغب في عرض سعر لخدمات الحراسة. موقع المنشأة وساعات العمل:',
+  topics=['حراسة مبنى', 'أمن فعالية', 'دوريات', 'مراقبة الكاميرات', 'سؤال آخر']))
+
+ORDER = ['nursery', 'clinic', 'cleaning', 'contracting', 'restaurant', 'salon', 'realestate', 'trading', 'gym', 'it', 'logistics', 'marine', 'garage', 'fitout', 'events', 'laundry', 'carrental', 'security']

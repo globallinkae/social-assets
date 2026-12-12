@@ -1,0 +1,48 @@
+{
+ "_note": "SAMPLE client file - fictional company. Copy this file for a real client and change every field.",
+ "preset": "security",
+ "slug": "shieldcrest",
+ "sample": true,
+ "company": {
+  "en": "Shieldcrest Security Services",
+  "ar": "شيلدكرست للخدمات الأمنية"
+ },
+ "area": {
+  "en": "Al Khalidiyah",
+  "ar": "الخالدية"
+ },
+ "city": {
+  "en": "Abu Dhabi",
+  "ar": "أبوظبي"
+ },
+ "phone": "+971 2 000 0000",
+ "whatsapp": "971500000000",
+ "email": "hello@yourcompany.ae",
+ "address": {
+  "en": "Office 101, Example Building, Al Khalidiyah, Abu Dhabi",
+  "ar": "مكتب 101، مبنى نموذجي، الخالدية، أبوظبي"
+ },
+ "hours": {
+  "en": "Office: Sun–Thu, 8:00 am – 6:00 pm · Operations room: 24/7",
+  "ar": "المكتب: الأحد – الخميس، 8:00 صباحاً – 6:00 مساءً · غرفة العمليات: على مدار الساعة"
+ },
+ "map_query": "",
+ "domain": "",
+ "logo": "",
+ "theme": "",
+ "colors": {},
+ "photos": {},
+ "form": "whatsapp",
+ "ga4": "",
+ "social": {
+  "instagram": "",
+  "facebook": "",
+  "tiktok": "",
+  "linkedin": ""
+ },
+ "credit": true,
+ "overrides": {
+  "en": {},
+  "ar": {}
+ }
+}
