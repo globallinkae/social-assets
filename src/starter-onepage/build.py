@@ -22,7 +22,7 @@ def _first(*ps): return next((p for p in ps if os.path.isdir(p)), ps[-1])
 # kit zip ships img/ and fonts/ next to build.py; in the GitHub repo they are shared with src/website-demos/
 IMG_SRC = os.environ.get('IMG_SRC') or _first(D + '/img', os.path.join(D, '..', 'website-demos', 'img'))
 FONT_SRC = os.environ.get('FONT_SRC') or _first(D + '/fonts', os.path.join(D, '..', 'website-demos', 'fonts'))
-VERSION = '1.5'
+VERSION = '1.6'
 e = H.escape
 
 UI = {
@@ -43,7 +43,8 @@ SCHEMA_TYPE = dict(nursery='ChildCare', clinic='MedicalClinic', cleaning='HomeAn
                    restaurant='Restaurant', salon='BeautySalon', realestate='RealEstateAgent', trading='HardwareStore',
                    gym='ExerciseGym', it='ProfessionalService', logistics='LocalBusiness', marine='LocalBusiness',
                    garage='AutoRepair', fitout='HomeAndConstructionBusiness', events='ProfessionalService', laundry='DryCleaningOrLaundry', carrental='AutoRental', security='ProfessionalService',
-                   mep='HVACBusiness', accounting='AccountingService', pest='LocalBusiness', printing='LocalBusiness')
+                   mep='HVACBusiness', accounting='AccountingService', pest='LocalBusiness', printing='LocalBusiness',
+                   travel='TravelAgency', pharmacy='Pharmacy')
 
 # ------------------------------------------------------------------ icons (own 24px stroke drawings)
 ICONS = {
@@ -97,6 +98,8 @@ ICONS = {
  'car': '<path d="M3 16v-3l2.2-5h13.6l2.2 5v3z"/><path d="M3 13h18"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="16.5" cy="17.5" r="2"/>',
  'tyre': '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3v5.5M12 15.5V21M3 12h5.5M15.5 12H21"/>',
  'bug': '<ellipse cx="12" cy="14" rx="5" ry="6"/><path d="M12 8v12M9 6.5L7.5 4M15 6.5L16.5 4M7 12H3M7 16l-3.5 2M17 12h4M17 16l3.5 2M9.5 8.5a2.5 2.5 0 015 0"/>',
+ 'plane': '<path d="M10.5 21l1.5-1 1.5 1v-3.5L20 13v-2l-6.5 2V5.5a1.5 1.5 0 00-3 0V13L4 11v2l6.5 4.5z"/>',
+ 'pill': '<rect x="3.5" y="8.5" width="17" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M9.5 9.5l5 5"/>',
  'printer': '<path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/><path d="M17 12h.01"/>',
  'fan': '<circle cx="12" cy="12" r="1.5"/><path d="M12 10.5C11 7 12 3 15 4s1 5.5-1.5 7M13.5 12c3.5-1 7.5 0 6.5 3s-5.5 1-7-1.5M12 13.5c1 3.5 0 7.5-3 6.5s-1-5.5 1.5-7M10.5 12C7 13 3 12 4 9s5.5-1 7 1.5"/>',
  'shirt': '<path d="M8 3L3 6l2 4 2-1v12h10V9l2 1 2-4-5-3a4 4 0 01-8 0z"/>',

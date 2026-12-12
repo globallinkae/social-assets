@@ -1,0 +1,48 @@
+{
+ "_note": "SAMPLE client file - fictional company. Copy this file for a real client and change every field.",
+ "preset": "pharmacy",
+ "slug": "greenleaf",
+ "sample": true,
+ "company": {
+  "en": "Greenleaf Pharmacy",
+  "ar": "صيدلية جرين ليف"
+ },
+ "area": {
+  "en": "Al Bateen",
+  "ar": "البطين"
+ },
+ "city": {
+  "en": "Abu Dhabi",
+  "ar": "أبوظبي"
+ },
+ "phone": "+971 2 000 0000",
+ "whatsapp": "971500000000",
+ "email": "hello@yourcompany.ae",
+ "address": {
+  "en": "Office 101, Example Building, Al Bateen, Abu Dhabi",
+  "ar": "مكتب 101، مبنى نموذجي، البطين، أبوظبي"
+ },
+ "hours": {
+  "en": "Daily, 8:00 am – 11:00 pm",
+  "ar": "يومياً، 8:00 صباحاً – 11:00 مساءً"
+ },
+ "map_query": "",
+ "domain": "",
+ "logo": "",
+ "theme": "",
+ "colors": {},
+ "photos": {},
+ "form": "whatsapp",
+ "ga4": "",
+ "social": {
+  "instagram": "",
+  "facebook": "",
+  "tiktok": "",
+  "linkedin": ""
+ },
+ "credit": true,
+ "overrides": {
+  "en": {},
+  "ar": {}
+ }
+}
