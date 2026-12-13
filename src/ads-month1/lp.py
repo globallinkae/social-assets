@@ -2,10 +2,13 @@
 """Build the month-1 ad landing pages (EN + AR) into ads/lp/. Upload the lp/ folder to public_html/lp/ on global-link.ae."""
 import os, shutil, json
 from PIL import Image
-D = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.abspath(D + '/../lp'); IMG = os.path.abspath(D + '/../../prof/img')
+D = os.path.dirname(os.path.abspath(__file__))
+# 13 Dec: OUT defaults to src/ads-month1/lp (the committed pages); IMG = original screens (not in the repo) or, if missing,
+# the already-resized lp/img (then images are kept as they are and only the HTML is rebuilt).
+OUT = os.path.abspath(os.environ.get('OUT', D + '/lp')); IMG = os.path.abspath(os.environ.get('IMG', D + '/../../prof/img'))
 os.makedirs(OUT + '/img', exist_ok=True)
-for f, w in [('logo.png', 0), ('aacc-web.jpg', 1400), ('ew-phone.jpg', 600), ('lt-phone.jpg', 600), ('lt-web.jpg', 1400), ('ew-web.jpg', 1400),
-             ('uec-pay.jpg', 1400), ('uec-phone.jpg', 600), ('ts-camera.jpg', 600), ('ts-filled.jpg', 1400)]:
+for f, w in ([] if not os.path.isdir(IMG) else [('logo.png', 0), ('aacc-web.jpg', 1400), ('ew-phone.jpg', 600), ('lt-phone.jpg', 600), ('lt-web.jpg', 1400), ('ew-web.jpg', 1400),
+             ('uec-pay.jpg', 1400), ('uec-phone.jpg', 600), ('ts-camera.jpg', 600), ('ts-filled.jpg', 1400)]):
     if w == 0: shutil.copy(f"{IMG}/{f}", f"{OUT}/img/{f}"); continue
     im = Image.open(f"{IMG}/{f}").convert('RGB'); im.thumbnail((w, w * 3)); im.save(f"{OUT}/img/{f}", quality=80, optimize=True, progressive=True)
 
@@ -59,6 +62,7 @@ ul.ck li:before{content:"✓";position:absolute;left:0;top:6px;color:#0E9F6E;fon
 form{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:26px;display:grid;gap:14px;box-shadow:0 20px 50px rgba(20,26,51,.08)}
 label{font-size:14px;font-weight:600;display:grid;gap:6px}input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px solid #CBD2E0;border-radius:10px;background:#fff;width:100%}
 textarea{min-height:90px}.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.err{display:none;color:#B42318;font-size:14px;font-weight:600;margin:0 0 10px}#lead .bad{border-color:#D92D20!important;box-shadow:0 0 0 3px rgba(217,45,32,.15)}
 .ok{display:none;background:#E7F8EF;border:1px solid #9FDDB9;color:#0B5A33;border-radius:12px;padding:14px}
 .faq details{border-bottom:1px solid var(--ln);padding:16px 0}.faq summary{font-weight:700;cursor:pointer}.faq p{color:var(--mu);margin-top:8px}
 footer{background:var(--navy);color:#AEB6CF;padding:34px 0;font-size:14px}footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
@@ -84,7 +88,15 @@ def js(page, wa_text):
  });
  var f=document.getElementById('lead');if(!f)return;
  f.addEventListener('submit',function(ev){
-   ev.preventDefault();var fd=new FormData(f);
+   ev.preventDefault();
+   var ar=document.documentElement.lang==='ar',bad=[],nm=f.elements['name'],ph=f.elements['phone'],em=f.elements['email'];
+   [nm,ph,em].forEach(function(x){x&&x.classList.remove('bad')});
+   if(!nm.value.trim())bad.push(nm);
+   if((ph.value.match(/\\d/g)||[]).length<7)bad.push(ph);
+   if(em&&em.value.trim()&&!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(em.value.trim()))bad.push(em);
+   var er=f.querySelector('.err');if(!er){er=document.createElement('p');er.className='err';er.setAttribute('role','alert');f.querySelector('button').insertAdjacentElement('beforebegin',er);}
+   if(bad.length){bad.forEach(function(x){x.classList.add('bad')});er.textContent=ar?'\u064a\u0631\u062c\u0649 \u0643\u062a\u0627\u0628\u0629 \u0627\u0644\u0627\u0633\u0645 \u0648\u0631\u0642\u0645 \u0647\u0627\u062a\u0641 \u0635\u062d\u064a\u062d (\u0648\u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a \u0625\u0646 \u0648\u064f\u062c\u062f).':'Please add your name and a valid phone number (and email, if given).';er.style.display='block';bad[0].focus();return;}
+   er.style.display='none';var fd=new FormData(f);
    fd.set('source',gv('utm_source')||'landing');fd.set('channel',gv('utm_medium')||(gv('gclid')?'google-ads':(gv('fbclid')?'meta-ads':'direct')));
    fd.set('campaign',gv('utm_campaign')||P);fd.set('page','lp/'+P);fd.set('gclid',gv('gclid'));
    g('event','generate_lead',{method:'form',page:P});
@@ -100,7 +112,7 @@ def head(title, desc, lang, alt_href, page):
     return f"""<!doctype html><html lang="{lang}"{d}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}"><meta name="robots" content="index,follow">
 <link rel="canonical" href="https://global-link.ae/lp/{page}{'-ar' if lang=='ar' else ''}.html">
-<link rel="alternate" hreflang="{'en' if lang=='ar' else 'ar'}" href="https://global-link.ae/lp/{alt_href}">
+<link rel="alternate" hreflang="{lang}" href="https://global-link.ae/lp/{page}{'-ar' if lang=='ar' else ''}.html"><link rel="alternate" hreflang="{'en' if lang=='ar' else 'ar'}" href="https://global-link.ae/lp/{alt_href}">
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="https://global-link.ae/lp/img/{'aacc-web' if page=='websites' else 'ts-filled'}.jpg">
 <link rel="icon" href="img/logo.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">

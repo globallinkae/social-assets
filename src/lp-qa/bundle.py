@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""Merge ALL Global Link landing pages (month-1 + industry sets 1-4) into ONE upload bundle:
+out/lp/ (60 pages + img/), dist/global-link-landing-pages-all-v1.1.zip with README-UPLOAD.txt + pages.csv + QA-REPORT.md.
+Run the set builders first (src/ads-month1/lp.py, src/industry-lp*/build.py), then: python3 bundle.py && python3 lint.py out/lp out && node check.js out/lp"""
+import os, re, shutil, zipfile, hashlib, csv, html
+D = os.path.dirname(os.path.abspath(__file__)); S = os.path.abspath(D + '/..'); OUT = D + '/out/lp'; DIST = D + '/dist'
+SETS = [('Month-1 ad pages', S + '/ads-month1/lp'), ('Industry set 1', S + '/industry-lp/out/lp'), ('Industry set 2', S + '/industry-lp-2/out/lp'),
+        ('Industry set 3', S + '/industry-lp-3/out/lp'), ('Industry set 4', S + '/industry-lp-4/out/lp')]
+SKIP = {'README-UPLOAD.txt', 'lt-phone.jpg'}   # lt-phone.jpg is not used by any page
+if os.path.exists(D + '/out'): shutil.rmtree(D + '/out')
+os.makedirs(OUT + '/img'); os.makedirs(DIST, exist_ok=True)
+rows = []; seen = {}
+for name, root in SETS:
+    assert os.path.isdir(root), f'build {root} first'
+    for dp, _, fs in os.walk(root):
+        for f in sorted(fs):
+            if f in SKIP: continue
+            p = os.path.join(dp, f); rel = os.path.relpath(p, root)
+            if rel in seen: continue          # same screen re-encoded by a later set (same size/content) - keep the first
+            seen[rel] = name; shutil.copy2(p, os.path.join(OUT, rel))
+            if f.endswith('.html'):
+                t = open(p, encoding='utf-8').read(); ar = f.endswith('-ar.html'); base = f[:-8] if ar else f[:-5]
+                ty = re.search(r'name="type" value="([^"]*)"', t)
+                rows.append({'set': name, 'page': f, 'lang': 'Arabic' if ar else 'English', 'form_type': ty.group(1) if ty else '',
+                             'title': html.unescape(re.search(r'<title>(.*?)</title>', t, re.S).group(1).strip()),
+                             'url': f'https://global-link.ae/lp/{f}'})
+with open(D + '/out/pages.csv', 'w', newline='', encoding='utf-8-sig') as fh:
+    w = csv.DictWriter(fh, rows[0].keys()); w.writeheader(); w.writerows(rows)
+types = []
+for r in rows:
+    if r['form_type'] not in types: types.append(r['form_type'])
+by = {}
+for r in rows:
+    if r['lang'] == 'English': by.setdefault(r['set'], []).append(r['page'][:-5])
+lines = ['Global Link - ALL landing pages in one bundle v1.1 (built 13 Dec 2026, NOT uploaded)', '',
+ f'This one zip replaces the five separate zips (month-1 pages v1.0 + industry sets 1-4 v1.0). {len(rows)} pages',
+ f'({len(rows)//2} English + {len(rows)//2} Arabic) + one shared img/ folder ({len(os.listdir(OUT + "/img"))} images).', '',
+ 'WHAT CHANGED IN v1.1 (13 Dec)',
+ '- Form check on every page: an empty form (or one without a name / a phone number with at least 7 digits, or with a',
+ '  badly typed email) is no longer sent. The page marks the field in red and shows "Please add your name and a valid',
+ '  phone number" (Arabic on the Arabic pages). Before this fix an empty click sent a blank enquiry to contact.php AND',
+ '  counted a generate_lead conversion in GA4 / Google Ads.',
+ '- Month-1 pages (websites, ai-payroll) now list themselves in hreflang too, like the industry pages (SEO only).',
+ '- Text, pictures and layout are unchanged.', '',
+ 'UPLOAD (only after Abrar\'s Go Ahead)',
+ '1. cPanel > File Manager > public_html/ > create the folder lp (if it is not there yet).',
+ '2. Upload the CONTENTS of the lp/ folder in this zip into public_html/lp/ (60 .html files + img/). Overwrite is fine.',
+ '3. Test: open https://global-link.ae/lp/websites.html and one industry page on a phone; press the form button once',
+ '   with the form empty (it must show the red message and send nothing), then send one real test enquiry.', '',
+ 'FORM + TRACKING',
+ '- Every form posts to /contact.php with: name, company, phone, email, need, message, type, source, channel, campaign,',
+ '  page, gclid. If contact.php answers with an error, WhatsApp +971 50 524 2292 opens with the details filled in.',
+ '- If contact.php only accepts a fixed list of "type" values, it must accept ALL of these:',
+ '  ' + ', '.join(types),
+ '  (the websites pages send "website"; every other page sends its page name).',
+ '- GA4 G-LHDRMET5RN: generate_lead on form submit and on every WhatsApp click (+ whatsapp_click). UTM tags + gclid kept.', '',
+ 'PAGES BY SET (each also has an Arabic page: <name>-ar.html)']
+for k, v in by.items(): lines.append(f'  {k}: ' + ', '.join(v))
+lines += ['', 'Full list with titles and URLs: pages.csv (opens in Excel). Test results: QA-REPORT.md.', '',
+ 'CONTENT NOTES (unchanged from the set READMEs)',
+ '- No prices except "from AED 2,500" for one-page websites on websites.html.',
+ '- Client names only where approved: UEC (ai-payroll, contracting, manpower), CKA Connect (nurseries), Al Ain Civic',
+ '  Center (retail), LumiTech (it-companies), Eastwinds (marine; contracting screen with names blurred). All other',
+ '  screens are SAMPLE screens with invented companies and people, labelled under the screen.',
+ '- Legal name is not shown anywhere (footer "Global Link"), so the coming rebrand needs no change here.',
+ '- Claims to confirm before upload: see the "Waiting for Abrar" notes for items 7, 13, 20b and 20e.']
+open(D + '/out/README-UPLOAD.txt', 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
+print('\n'.join(lines[:6])); print('pages', len(rows), 'types', len(types))

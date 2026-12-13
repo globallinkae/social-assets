@@ -1,0 +1,43 @@
+Global Link - ALL landing pages in one bundle v1.1 (built 13 Dec 2026, NOT uploaded)
+
+This one zip replaces the five separate zips (month-1 pages v1.0 + industry sets 1-4 v1.0). 60 pages
+(30 English + 30 Arabic) + one shared img/ folder (71 images).
+
+WHAT CHANGED IN v1.1 (13 Dec)
+- Form check on every page: an empty form (or one without a name / a phone number with at least 7 digits, or with a
+  badly typed email) is no longer sent. The page marks the field in red and shows "Please add your name and a valid
+  phone number" (Arabic on the Arabic pages). Before this fix an empty click sent a blank enquiry to contact.php AND
+  counted a generate_lead conversion in GA4 / Google Ads.
+- Month-1 pages (websites, ai-payroll) now list themselves in hreflang too, like the industry pages (SEO only).
+- Text, pictures and layout are unchanged.
+
+UPLOAD (only after Abrar's Go Ahead)
+1. cPanel > File Manager > public_html/ > create the folder lp (if it is not there yet).
+2. Upload the CONTENTS of the lp/ folder in this zip into public_html/lp/ (60 .html files + img/). Overwrite is fine.
+3. Test: open https://global-link.ae/lp/websites.html and one industry page on a phone; press the form button once
+   with the form empty (it must show the red message and send nothing), then send one real test enquiry.
+
+FORM + TRACKING
+- Every form posts to /contact.php with: name, company, phone, email, need, message, type, source, channel, campaign,
+  page, gclid. If contact.php answers with an error, WhatsApp +971 50 524 2292 opens with the details filled in.
+- If contact.php only accepts a fixed list of "type" values, it must accept ALL of these:
+  ai-payroll, website, cleaning, clinics, contracting, it-companies, manpower, nurseries, private-offices, retail, gyms, logistics, marine, real-estate, restaurants, salons-spas, schools-training, trading, auto-garages, car-rental, events, interior-fitout, laundry, security-services, ac-mep-maintenance, accounting-firms, pest-control, pharmacies, printing-signage, travel-agencies
+  (the websites pages send "website"; every other page sends its page name).
+- GA4 G-LHDRMET5RN: generate_lead on form submit and on every WhatsApp click (+ whatsapp_click). UTM tags + gclid kept.
+
+PAGES BY SET (each also has an Arabic page: <name>-ar.html)
+  Month-1 ad pages: ai-payroll, websites
+  Industry set 1: cleaning, clinics, contracting, it-companies, manpower, nurseries, private-offices, retail
+  Industry set 2: gyms, logistics, marine, real-estate, restaurants, salons-spas, schools-training, trading
+  Industry set 3: auto-garages, car-rental, events, interior-fitout, laundry, security-services
+  Industry set 4: ac-mep-maintenance, accounting-firms, pest-control, pharmacies, printing-signage, travel-agencies
+
+Full list with titles and URLs: pages.csv (opens in Excel). Test results: QA-REPORT.md.
+
+CONTENT NOTES (unchanged from the set READMEs)
+- No prices except "from AED 2,500" for one-page websites on websites.html.
+- Client names only where approved: UEC (ai-payroll, contracting, manpower), CKA Connect (nurseries), Al Ain Civic
+  Center (retail), LumiTech (it-companies), Eastwinds (marine; contracting screen with names blurred). All other
+  screens are SAMPLE screens with invented companies and people, labelled under the screen.
+- Legal name is not shown anywhere (footer "Global Link"), so the coming rebrand needs no change here.
+- Claims to confirm before upload: see the "Waiting for Abrar" notes for items 7, 13, 20b and 20e.

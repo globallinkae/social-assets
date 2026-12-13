@@ -1,0 +1,33 @@
+#!/usr/bin/env python3
+"""Write out/QA-REPORT.md from lint + check results and zip the bundle into dist/."""
+import json, os, zipfile, subprocess, collections
+D = os.path.dirname(os.path.abspath(__file__)); O = D + '/out'
+res = json.load(open(O + '/check-results.json')); lint = subprocess.run(['python3', D + '/lint.py', O + '/lp', O], capture_output=True, text=True).stdout.strip().splitlines()
+bad = [r for r in res if r['problems']]
+L = ['# Global Link landing pages — QA report (13 Dec 2026, bundle v1.1)', '',
+ f'Pages tested: **{len(res)}** (30 English + 30 Arabic), served over http as /lp/, Chromium (Playwright).', '',
+ '## Result', '', f'- Layout + form test: **{len(bad)} pages with problems**.', f'- Static checks: **{lint[-1]}**.', '',
+ '## What was tested on every page', '',
+ '- Width 1440 px and 390 px (phone): no sideways scrolling, every image loads (after scrolling down for lazy images), every image has alt text, no script errors.',
+ '- WhatsApp buttons all go to wa.me/971505242292 with a pre-filled message.',
+ '- Form, empty: pressing the button sends **nothing** and shows a red message (fixed in v1.1 — before, a blank enquiry was sent and counted as a lead in GA4).',
+ '- Form, filled, contact.php OK: POST to /contact.php with type, page, source, channel, campaign (UTM test values passed through), thank-you message shown.',
+ '- Form, filled, contact.php failing (HTTP 500): WhatsApp opens with the name and details filled in.',
+ '- Static: lang/dir (Arabic = rtl), title, meta description 50–200 characters, canonical, hreflang EN↔AR pair (self + other), the other-language page exists, all local links and images exist, form type value, GA4 id + generate_lead, one WhatsApp number only, no banned words (Al Falaj, Rs/INR, Urdu, Darsgah, Mr Cleaner, national-dress words, legal name, lorem/TODO/{placeholders}, $/USD), no AED amount except 2,500, no long English text on Arabic pages (brand names allowed), no duplicate titles/descriptions, no unused images.', '',
+ '## Found and fixed this run', '',
+ '1. **Empty form was sent (all 60 pages).** The forms use `novalidate` and the script did not check the fields, so one click on "Book my demo" with nothing typed posted a blank enquiry to contact.php and fired `generate_lead` (would inflate Google Ads conversions). Fix in the shared script (src/ads-month1/lp.py): name required, phone needs at least 7 digits, email checked only if typed; red field + message in the page language; nothing sent, no GA4 event.',
+ '2. **Month-1 pages hreflang** listed only the other language; now self + other, same as the industry pages.',
+ '3. **Five zips → one.** Seven screen files (uec-pay, uec-phone, aacc-web, ts-camera, ts-filled, lt-web, ew-web) were in several zips as slightly different re-encodes of the same picture (same size, a few bytes different) — harmless, the bundle keeps one copy. img/lt-phone.jpg is used by no page and is left out.', '',
+ '## Not changed (on purpose)', '',
+ '- websites / websites-ar send form type `website` (not `websites`) — kept, contact.php may already know it.',
+ '- Eastwinds Marine Consultancy appears in English on marine-ar (company name).', '',
+ '## Per page', '', '| Page | WhatsApp links | form type | problems |', '|---|---|---|---|']
+for r in res: L.append(f"| {r['page']} | {r.get('wa','')} | {r.get('type','')} | {'; '.join(r['problems']) or 'none'} |")
+open(O + '/QA-REPORT.md', 'w').write('\n'.join(L) + '\n')
+os.makedirs(D + '/dist', exist_ok=True); z = D + '/dist/global-link-landing-pages-all-v1.1.zip'
+with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as zf:
+    for f in ['README-UPLOAD.txt', 'pages.csv', 'QA-REPORT.md']: zf.write(O + '/' + f, f)
+    for dp, _, fs in os.walk(O + '/lp'):
+        for f in sorted(fs): p = os.path.join(dp, f); zf.write(p, os.path.relpath(p, O))
+for f in ['README-UPLOAD.txt', 'pages.csv', 'QA-REPORT.md']: open(D + '/dist/' + f, 'wb').write(open(O + '/' + f, 'rb').read())
+print(z, os.path.getsize(z))

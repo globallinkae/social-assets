@@ -1,0 +1,17 @@
+# lp-qa — all Global Link landing pages: one bundle + one test suite (13 Dec 2026)
+
+Merges the month-1 ad pages (src/ads-month1/lp) and industry landing pages sets 1–4 (src/industry-lp, -2, -3, -4)
+into one upload folder (60 pages, shared img/) and tests every page.
+
+```
+python3 ../ads-month1/lp.py            # month-1 pages (HTML only if the original screens are not present)
+for s in industry-lp industry-lp-2 industry-lp-3 industry-lp-4; do (cd ../$s && python3 build.py); done
+python3 bundle.py                      # -> out/lp + out/README-UPLOAD.txt + out/pages.csv
+python3 lint.py out/lp out             # static checks
+OUT=out/check-results.json node check.js out/lp   # Playwright: layout 1440/390, WhatsApp, form empty/OK/fail
+python3 report.py                      # -> out/QA-REPORT.md + dist/global-link-landing-pages-all-v1.1.zip
+```
+
+v1.1 fix (shared script in src/ads-month1/lp.py, so every set gets it on rebuild): the form no longer sends an empty
+enquiry (name + phone with ≥ 7 digits required, email checked if typed; red field + message in the page language;
+no GA4 generate_lead for a blocked submit). Not uploaded anywhere.
