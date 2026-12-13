@@ -8,6 +8,7 @@ contact form (WhatsApp or PHP mail), robots.txt / sitemap.xml, and an upload zip
   python3 build.py clients/acme.json          -> out/<slug>/ + dist/<slug>-website.zip
   python3 build.py --samples                  -> the sample sites + gallery out/index.html
   python3 build.py --kit                      -> dist/global-link-starter-onepage-kit-v<VERSION>.zip
+  python3 build.py --samples-zip              -> dist/global-link-starter-onepage-samples-v<VERSION>.zip (needs out/shots from check.js)
 
 Nothing here uploads anything. Upload the client zip to the client's hosting only after the client approves.
 """
@@ -22,20 +23,20 @@ def _first(*ps): return next((p for p in ps if os.path.isdir(p)), ps[-1])
 # kit zip ships img/ and fonts/ next to build.py; in the GitHub repo they are shared with src/website-demos/
 IMG_SRC = os.environ.get('IMG_SRC') or _first(D + '/img', os.path.join(D, '..', 'website-demos', 'img'))
 FONT_SRC = os.environ.get('FONT_SRC') or _first(D + '/fonts', os.path.join(D, '..', 'website-demos', 'fonts'))
-VERSION = '1.6'
+VERSION = '1.7'
 e = H.escape
 
 UI = {
  'en': dict(dir='ltr', lang='en', other='العربية', nav=[('services', 'Services'), ('about', 'About'), ('gallery', 'Gallery'), ('contact', 'Contact')],
    call='Call', wa='WhatsApp', email='Email', addr='Address', hours='Opening hours', form_h='Send us a message',
    f_name='Your name', f_phone='Mobile number', f_topic='Subject', f_msg='Message', f_send_wa='Send on WhatsApp', f_send='Send message',
-   f_note_wa='Your message opens in WhatsApp, ready to send.', f_ok='Thank you — we will get back to you shortly.', f_err='Sorry, the message could not be sent. Please WhatsApp or call us.',
+   f_note_wa='Your message opens in WhatsApp, ready to send.', f_ok='Thank you — we will get back to you shortly.', f_err='Sorry, the message could not be sent. Please WhatsApp or call us.', f_bad='Please add your name and a valid mobile number.', brand='Global Link',
    map_ph='Map', rights='All rights reserved.', credit='Website by', sample='Sample website · fictional company · AI-generated photos',
    menu='Menu', chat='Chat on WhatsApp', follow='Follow us', top='Back to top'),
  'ar': dict(dir='rtl', lang='ar', other='English', nav=[('services', 'الخدمات'), ('about', 'من نحن'), ('gallery', 'الصور'), ('contact', 'تواصل معنا')],
    call='اتصل', wa='واتساب', email='البريد الإلكتروني', addr='العنوان', hours='أوقات العمل', form_h='أرسل لنا رسالة',
    f_name='الاسم', f_phone='رقم الهاتف المتحرك', f_topic='الموضوع', f_msg='الرسالة', f_send_wa='أرسل عبر واتساب', f_send='أرسل الرسالة',
-   f_note_wa='تُفتح رسالتك في واتساب جاهزة للإرسال.', f_ok='شكراً لك، سنتواصل معك قريباً.', f_err='عذراً، تعذّر إرسال الرسالة. تواصل معنا عبر واتساب أو الهاتف.',
+   f_note_wa='تُفتح رسالتك في واتساب جاهزة للإرسال.', f_ok='شكراً لك، سنتواصل معك قريباً.', f_err='عذراً، تعذّر إرسال الرسالة. تواصل معنا عبر واتساب أو الهاتف.', f_bad='يرجى كتابة الاسم ورقم هاتف متحرك صحيح.', brand='جلوبال لينك',
    map_ph='الخريطة', rights='جميع الحقوق محفوظة.', credit='تصميم الموقع:', sample='موقع نموذجي · شركة افتراضية · صور مُولَّدة بالذكاء الاصطناعي',
    menu='القائمة', chat='تحدّث معنا عبر واتساب', follow='تابعنا', top='إلى الأعلى'),
 }
@@ -231,7 +232,7 @@ section.alt form.cf,section.alt .ci{background:#fff}
 form.cf h3{font-size:1.4rem;margin:0}form.cf label{display:grid;gap:6px;font-weight:600;font-size:.92rem}
 form.cf input,form.cf select,form.cf textarea{font:inherit;padding:.75em .9em;border:1px solid var(--line);border-radius:calc(var(--r) * .7);background:#fff;color:var(--ink);width:100%%}
 form.cf textarea{min-height:110px;resize:vertical}form.cf .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-form.cf small{color:var(--muted)}form.cf{position:relative}form.cf .hp{position:absolute;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none;padding:0;border:0}.fmsg{font-weight:600}
+form.cf small{color:var(--muted)}form.cf{position:relative}form.cf .hp{position:absolute;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none;padding:0;border:0}.fmsg{font-weight:600}form.cf [aria-invalid=true]{border-color:#c62828;box-shadow:0 0 0 2px rgba(198,40,40,.18)}
 footer{background:var(--dark);color:rgba(255,255,255,.82);padding:44px 0 28px;font-size:.93rem}
 footer .wrap{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:center}
 footer a{color:#fff;text-decoration:none}footer .soc{display:flex;gap:12px}footer .soc a{display:grid;place-items:center;width:38px;height:38px;border-radius:50%%;background:rgba(255,255,255,.1)}
@@ -248,13 +249,13 @@ footer .fine{flex-basis:100%%;border-top:1px solid rgba(255,255,255,.12);padding
 """
 
 JS_WA = """<script>
-(function(){var f=document.getElementById('cf');if(!f)return;f.addEventListener('submit',function(ev){ev.preventDefault();
-if(f.website&&f.website.value)return;var t=[%(intro)s,'',%(ln)s+': '+f.name.value,%(lp)s+': '+f.phone.value,%(lt)s+': '+f.topic.value,'',f.message.value].join('\\n');
+(function(){var f=document.getElementById('cf');if(!f)return;function ok(){var n=f.name.value.trim(),d=f.phone.value.replace(/\\D/g,'');f.name.setAttribute('aria-invalid',!n);f.phone.setAttribute('aria-invalid',d.length<7);if(!n||d.length<7){var m=f.querySelector('.fmsg');if(m)m.textContent=%(bad)s;(n?f.phone:f.name).focus();return false}var m2=f.querySelector('.fmsg');if(m2)m2.textContent='';return true}f.addEventListener('submit',function(ev){ev.preventDefault();
+if(f.website&&f.website.value)return;if(!ok())return;var t=[%(intro)s,'',%(ln)s+': '+f.name.value,%(lp)s+': '+f.phone.value,%(lt)s+': '+f.topic.value,'',f.message.value].join('\\n');
 window.open('https://wa.me/%(wa)s?text='+encodeURIComponent(t),'_blank','noopener');});})();
 </script>"""
 JS_PHP = """<script>
-(function(){var f=document.getElementById('cf');if(!f)return;var m=f.querySelector('.fmsg');f.addEventListener('submit',function(ev){ev.preventDefault();
-var b=f.querySelector('button');b.disabled=true;fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json()}).then(function(j){
+(function(){var f=document.getElementById('cf');if(!f)return;var m=f.querySelector('.fmsg');function ok(){var n=f.name.value.trim(),d=f.phone.value.replace(/\\D/g,'');f.name.setAttribute('aria-invalid',!n);f.phone.setAttribute('aria-invalid',d.length<7);if(!n||d.length<7){var m=f.querySelector('.fmsg');if(m)m.textContent=%(bad)s;(n?f.phone:f.name).focus();return false}var m2=f.querySelector('.fmsg');if(m2)m2.textContent='';return true}f.addEventListener('submit',function(ev){ev.preventDefault();
+if(!ok())return;var b=f.querySelector('button');b.disabled=true;fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json()}).then(function(j){
 m.textContent=j.ok?%(ok)s:%(err)s;if(j.ok)f.reset();}).catch(function(){m.textContent=%(err)s;}).finally(function(){b.disabled=false;});});})();
 </script>"""
 JS_NAV = """<script>(function(){var b=document.querySelector('.mbtn'),n=document.querySelector('nav.main');if(!b)return;
@@ -309,16 +310,17 @@ def page(cfg, lang, P, ctx, files):
     mode = cfg.get('form', 'whatsapp')
     if mode == 'php':
         form_attr, send, note = 'action="send.php" method="post"', u['f_send'], ''
-        js = JS_PHP % dict(ok=json.dumps(u['f_ok'], ensure_ascii=False), err=json.dumps(u['f_err'], ensure_ascii=False))
+        js = JS_PHP % dict(ok=json.dumps(u['f_ok'], ensure_ascii=False), err=json.dumps(u['f_err'], ensure_ascii=False), bad=json.dumps(u['f_bad'], ensure_ascii=False))
     else:
         form_attr, send, note = 'action="#"', u['f_send_wa'], f'<small>{u["f_note_wa"]}</small>'
         js = JS_WA % dict(intro=json.dumps(c['wa_msg'], ensure_ascii=False), ln=json.dumps(u['f_name'], ensure_ascii=False),
-                          lp=json.dumps(u['f_phone'], ensure_ascii=False), lt=json.dumps(u['f_topic'], ensure_ascii=False), wa=wa)
+                          lp=json.dumps(u['f_phone'], ensure_ascii=False), lt=json.dumps(u['f_topic'], ensure_ascii=False), wa=wa,
+                          bad=json.dumps(u['f_bad'], ensure_ascii=False))
     soc = cfg.get('social', {}) or {}
     soc_html = ''.join(f'<a href="{e(soc[k])}" target="_blank" rel="noopener" aria-label="{k}">{ico(ic)}</a>'
                        for k, ic in (('instagram', 'ig'), ('facebook', 'fb'), ('tiktok', 'tt'), ('linkedin', 'in')) if soc.get(k))
     year = datetime.date.today().year
-    credit = (f'<span>{u["credit"]} <a href="https://global-link.ae" target="_blank" rel="noopener">Global Link</a></span>' if cfg.get('credit', True) else '')
+    credit = (f'<span>{u["credit"]} <a href="https://global-link.ae" target="_blank" rel="noopener">{u["brand"]}</a></span>' if cfg.get('credit', True) else '')
     schema = {'@context': 'https://schema.org', '@type': SCHEMA_TYPE.get(cfg['preset'], 'LocalBusiness'), 'name': company,
               'description': desc, 'telephone': phone or None, 'email': email or None, 'image': (f'https://{domain}/' + hero_img) if domain else None,
               'url': f'https://{domain}/' if domain else None,
@@ -453,7 +455,7 @@ def gallery(built):
                     f'<span>{e(c["preset"])} · theme {e(c["_theme"])} · <span lang="ar" dir="rtl">{e(L(c["company"], "ar"))}</span></span>'
                     f'<em><span>EN</span> · <span onclick="event.preventDefault();location.href=\'{s}/ar.html\'">AR</span></em></a>' for s, c in built)
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex"><title>Starter one-page websites · samples</title><style>
+<meta name="robots" content="noindex"><meta name="description" content="Global Link starter one-page websites: sample sites for fictional companies, each in English and Arabic on one page."><title>Starter one-page websites · samples</title><style>
 body{{margin:0;font:16px/1.5 system-ui,sans-serif;background:#f4f6f8;color:#14202e}}.w{{width:min(1160px,100% - 32px);margin:auto;padding:40px 0}}
 h1{{margin:0 0 6px}}p{{color:#5b6b7c;margin:0 0 28px}}.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}}
 .g{{background:#fff;border-radius:12px;overflow:hidden;text-decoration:none;color:inherit;border:1px solid #dfe6ee;display:grid}}
@@ -484,6 +486,22 @@ def kit_zip():
             if f == 'OFL.txt' or any(f.startswith(p + '-') for p in pres): z.write(os.path.join(fd, f), 'starter-onepage/fonts/' + f)
     return zp
 
+def samples_zip():
+    """v1.7: zip out/ (sample sites + gallery) WITH the gallery thumbnails out/shots/<slug>.jpg.
+    Make the thumbnails first: (cd out && python3 -m http.server 8741 &) ; node check.js http://localhost:8741 out/shots"""
+    shots = os.path.join(OUT, 'shots'); built = [s for s in sorted(os.listdir(OUT)) if os.path.exists(os.path.join(OUT, s, 'index.html'))]
+    missing = [s for s in built if not os.path.exists(os.path.join(shots, s + '.jpg'))]
+    if missing: sys.exit('gallery thumbnails missing (run check.js with out/shots first): ' + ', '.join(missing))
+    os.makedirs(DIST, exist_ok=True); zp = os.path.join(DIST, f'global-link-starter-onepage-samples-v{VERSION}.zip')
+    with zipfile.ZipFile(zp, 'w', zipfile.ZIP_DEFLATED) as z:
+        z.write(os.path.join(OUT, 'index.html'), 'index.html')
+        for s in built:
+            im = Image.open(os.path.join(shots, s + '.jpg')).convert('RGB'); im = im.resize((640, round(im.height * 640 / im.width)), Image.LANCZOS)
+            tmp = os.path.join(shots, f'.{s}-640.jpg'); im.save(tmp, quality=68, optimize=True); z.write(tmp, f'shots/{s}.jpg'); os.remove(tmp)
+            for r, _, fs in os.walk(os.path.join(OUT, s)):
+                for f in sorted(fs): z.write(os.path.join(r, f), os.path.relpath(os.path.join(r, f), OUT))
+    return zp
+
 if __name__ == '__main__':
     a = sys.argv[1:]
     if not a: print(__doc__); sys.exit(0)
@@ -491,5 +509,6 @@ if __name__ == '__main__':
         built = [build(os.path.join(D, 'samples', p + '.json')) for p in ORDER]
         open(OUT + '/index.html', 'w', encoding='utf-8').write(gallery(built)); print('samples:', ', '.join(s for s, _ in built))
     if '--kit' in a: print('kit:', kit_zip())
+    if '--samples-zip' in a: print('samples zip:', samples_zip())
     for p in a:
         if p.endswith('.json'): print('built:', build(p)[0])

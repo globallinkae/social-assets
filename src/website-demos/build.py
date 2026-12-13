@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Global Link · Website demo set v2.0 — 12 sample websites (EN + AR) for fictional companies.
-python3 build.py --zip      -> out/ (gallery + 12 sites) and dist/global-link-website-demos-v2.0.zip
+"""Global Link · Website demo set v2.1 — 12 sample websites (EN + AR) for fictional companies.
+python3 build.py --zip      -> out/ (gallery + 12 sites) and dist/global-link-website-demos-v2.1.zip
 v1.0 (9 Dec): sites 1-6 (sites_a, sites_b). v2.0 (10 Dec, phase 2 item 14): + salon, gym, logistics (sites_c), trading, IT, marine (sites_d).
+v2.1 (13 Dec, phase 2 item 20l): hreflang links on the Arabic pages fixed (they pointed to ar/ar/<page>.html and to themselves).
 Fonts: self-hosted woff2 (SIL OFL, from @fontsource) in fonts/. Photos: AI-generated, Global Link Image Library, in img/.
 Nothing here is uploaded anywhere."""
 import os, re, json, shutil, zipfile, urllib.parse, html as H
@@ -14,7 +15,7 @@ from sites_d import TRADING, ITCO, MARINE
 D = os.path.dirname(os.path.abspath(__file__)); OUT = D + '/out'; DIST = D + '/dist'
 SITES = [NURSERY, CONTRACTING, CLINIC, REALESTATE, RESTAURANT, CLEANING, SALON, GYM, LOGISTICS, TRADING, ITCO, MARINE]
 WA = '971505242292'          # Global Link sales WhatsApp (same as the landing pages)
-VERSION = '2.0'
+VERSION = '2.1'
 PAGES = ['index', 'services', 'about', 'contact']
 
 UI = {
@@ -287,7 +288,7 @@ def footer(s, lang):
 def doc(s, lang, page, title, desc, body):
     t = s['theme']; u = UI[lang]; a = '' if lang == 'en' else '../'
     cls = (' up' if t['upper'] else '') + (' ' + s['slug'].split('-')[0]) + (' realestate' if s is REALESTATE else '')
-    me = (f'{page}.html' if lang == 'en' else f'ar/{page}.html'); oth = (f'ar/{page}.html' if lang == 'en' else f'{page}.html')
+    me = f'{page}.html'; oth = (f'ar/{page}.html' if lang == 'en' else f'../{page}.html')  # v2.1: AR pages sit in ar/, so their links are relative to it
     return f"""<!doctype html><html lang="{lang}" dir="{u['dir']}" class="{cls.strip()}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="noindex,nofollow">
 <link rel="alternate" hreflang="{lang}" href="{me}"><link rel="alternate" hreflang="{'ar' if lang == 'en' else 'en'}" href="{oth}">

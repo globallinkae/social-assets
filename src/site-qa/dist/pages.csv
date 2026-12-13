@@ -1,0 +1,148 @@
+set,page,site,lang,title,kb,images,forms,lint,browser_1440_390,lazy_recheck
+website demos v2.1,index-ar.html,gallery,ar,نماذج مواقع من جلوبال لينك,10,13,0,OK,OK,
+website demos v2.1,index.html,gallery,en,Sample websites by Global Link,8,13,0,description length 219,OK,
+website demos v2.1,amberleaf-salon-spa/about.html,amberleaf-salon-spa,en,About Amberleaf · Amberleaf Salon &amp; Spa,6,1,0,OK,OK,
+website demos v2.1,amberleaf-salon-spa/contact.html,amberleaf-salon-spa,en,Book now · Amberleaf Salon &amp; Spa,7,0,1,OK,OK,
+website demos v2.1,amberleaf-salon-spa/index.html,amberleaf-salon-spa,en,"Amberleaf Salon &amp; Spa · Hair, nails and spa in Abu Dhabi",8,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,amberleaf-salon-spa/services.html,amberleaf-salon-spa,en,Services &amp; prices · Amberleaf Salon &amp; Spa,8,3,0,OK,OK,
+website demos v2.1,amberleaf-salon-spa/ar/about.html,amberleaf-salon-spa,ar,عن أمبرليف · صالون وسبا أمبرليف,8,1,0,OK,OK,
+website demos v2.1,amberleaf-salon-spa/ar/contact.html,amberleaf-salon-spa,ar,احجزي الآن · صالون وسبا أمبرليف,9,0,1,OK,OK,
+website demos v2.1,amberleaf-salon-spa/ar/index.html,amberleaf-salon-spa,ar,صالون وسبا أمبرليف · الشعر والأظافر والسبا في أبوظبي,10,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,amberleaf-salon-spa/ar/services.html,amberleaf-salon-spa,ar,الخدمات والأسعار · صالون وسبا أمبرليف,10,3,0,OK,OK,
+website demos v2.1,bluecircuit-it/about.html,bluecircuit-it,en,About Bluecircuit · Bluecircuit IT Solutions,6,1,0,OK,OK,
+website demos v2.1,bluecircuit-it/contact.html,bluecircuit-it,en,Contact · Bluecircuit IT Solutions,7,0,1,OK,OK,
+website demos v2.1,bluecircuit-it/index.html,bluecircuit-it,en,"Bluecircuit IT Solutions · Managed IT, networks and cyber security for UAE businesses",9,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,bluecircuit-it/services.html,bluecircuit-it,en,Our services · Bluecircuit IT Solutions,8,4,0,OK,OK,
+website demos v2.1,bluecircuit-it/ar/about.html,bluecircuit-it,ar,عن بلوسيركت · بلوسيركت لحلول تقنية المعلومات,8,1,0,OK,OK,
+website demos v2.1,bluecircuit-it/ar/contact.html,bluecircuit-it,ar,تواصل معنا · بلوسيركت لحلول تقنية المعلومات,9,0,1,OK,OK,
+website demos v2.1,bluecircuit-it/ar/index.html,bluecircuit-it,ar,بلوسيركت لحلول تقنية المعلومات · إدارة تقنية المعلومات والشبكات والأمن السيبراني للشركات في الإمارات,11,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,bluecircuit-it/ar/services.html,bluecircuit-it,ar,خدماتنا · بلوسيركت لحلول تقنية المعلومات,10,4,0,OK,OK,
+website demos v2.1,brightway-facility-services/about.html,brightway-facility-services,en,About Brightway · Brightway Facility Services,6,1,0,OK,OK,
+website demos v2.1,brightway-facility-services/contact.html,brightway-facility-services,en,Get a quote · Brightway Facility Services,7,0,1,OK,OK,
+website demos v2.1,brightway-facility-services/index.html,brightway-facility-services,en,Brightway Facility Services · Cleaning for homes and businesses,9,8,1,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,brightway-facility-services/services.html,brightway-facility-services,en,Our services · Brightway Facility Services,9,6,0,OK,OK,
+website demos v2.1,brightway-facility-services/ar/about.html,brightway-facility-services,ar,عن برايتواي · برايتواي لخدمات المرافق,8,1,0,OK,OK,
+website demos v2.1,brightway-facility-services/ar/contact.html,brightway-facility-services,ar,اطلب عرض سعر · برايتواي لخدمات المرافق,9,0,1,OK,OK,
+website demos v2.1,brightway-facility-services/ar/index.html,brightway-facility-services,ar,برايتواي لخدمات المرافق · تنظيف للمنازل والشركات,11,8,1,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,brightway-facility-services/ar/services.html,brightway-facility-services,ar,خدماتنا · برايتواي لخدمات المرافق,11,6,0,OK,OK,
+website demos v2.1,crestmark-trading/about.html,crestmark-trading,en,About Crestmark · Crestmark General Trading,6,1,0,OK,OK,
+website demos v2.1,crestmark-trading/contact.html,crestmark-trading,en,Request a quote · Crestmark General Trading,7,0,1,OK,OK,
+website demos v2.1,crestmark-trading/index.html,crestmark-trading,en,"Crestmark General Trading · Tools, safety, electrical and building supplies in Abu Dhabi",9,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,crestmark-trading/services.html,crestmark-trading,en,Products · Crestmark General Trading,8,4,0,OK,OK,
+website demos v2.1,crestmark-trading/ar/about.html,crestmark-trading,ar,عن كريستمارك · كريستمارك للتجارة العامة,8,1,0,OK,OK,
+website demos v2.1,crestmark-trading/ar/contact.html,crestmark-trading,ar,اطلب عرض سعر · كريستمارك للتجارة العامة,9,0,1,OK,OK,
+website demos v2.1,crestmark-trading/ar/index.html,crestmark-trading,ar,كريستمارك للتجارة العامة · العُدد ومعدات السلامة والمواد الكهربائية ومواد البناء في أبوظبي,11,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,crestmark-trading/ar/services.html,crestmark-trading,ar,المنتجات · كريستمارك للتجارة العامة,10,4,0,OK,OK,
+website demos v2.1,harbourline-marine/about.html,harbourline-marine,en,About Harbourline · Harbourline Marine Services,6,1,0,OK,OK,
+website demos v2.1,harbourline-marine/contact.html,harbourline-marine,en,Contact · Harbourline Marine Services,7,0,1,OK,OK,
+website demos v2.1,harbourline-marine/index.html,harbourline-marine,en,"Harbourline Marine Services · Vessel repair, maintenance and ship supply in Abu Dhabi",9,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,harbourline-marine/services.html,harbourline-marine,en,Our services · Harbourline Marine Services,8,4,0,OK,OK,
+website demos v2.1,harbourline-marine/ar/about.html,harbourline-marine,ar,عن هاربرلاين · هاربرلاين للخدمات البحرية,8,1,0,OK,OK,
+website demos v2.1,harbourline-marine/ar/contact.html,harbourline-marine,ar,تواصل معنا · هاربرلاين للخدمات البحرية,9,0,1,OK,OK,
+website demos v2.1,harbourline-marine/ar/index.html,harbourline-marine,ar,هاربرلاين للخدمات البحرية · إصلاح وصيانة السفن وتموينها في أبوظبي,11,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,harbourline-marine/ar/services.html,harbourline-marine,ar,خدماتنا · هاربرلاين للخدمات البحرية,10,4,0,OK,OK,
+website demos v2.1,ironpeak-fitness/about.html,ironpeak-fitness,en,About Ironpeak · Ironpeak Fitness Club,6,1,0,OK,OK,
+website demos v2.1,ironpeak-fitness/contact.html,ironpeak-fitness,en,Free trial · Ironpeak Fitness Club,7,0,1,OK,OK,
+website demos v2.1,ironpeak-fitness/index.html,ironpeak-fitness,en,"Ironpeak Fitness Club · Gym, classes and personal training on Al Reem Island",8,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,ironpeak-fitness/services.html,ironpeak-fitness,en,Memberships · Ironpeak Fitness Club,8,6,0,OK,OK,
+website demos v2.1,ironpeak-fitness/ar/about.html,ironpeak-fitness,ar,عن آيرون بيك · نادي آيرون بيك للياقة,8,1,0,OK,OK,
+website demos v2.1,ironpeak-fitness/ar/contact.html,ironpeak-fitness,ar,تجربة مجانية · نادي آيرون بيك للياقة,9,0,1,OK,OK,
+website demos v2.1,ironpeak-fitness/ar/index.html,ironpeak-fitness,ar,نادي آيرون بيك للياقة · نادٍ رياضي وحصص جماعية وتدريب شخصي في جزيرة الريم,10,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,ironpeak-fitness/ar/services.html,ironpeak-fitness,ar,الاشتراكات · نادي آيرون بيك للياقة,10,6,0,OK,OK,
+website demos v2.1,keystone-bay-properties/about.html,keystone-bay-properties,en,About Keystone Bay · Keystone Bay Properties,6,1,0,OK,OK,
+website demos v2.1,keystone-bay-properties/contact.html,keystone-bay-properties,en,Contact · Keystone Bay Properties,7,0,1,OK,OK,
+website demos v2.1,keystone-bay-properties/index.html,keystone-bay-properties,en,Keystone Bay Properties · Homes to buy and rent in Abu Dhabi,8,9,1,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,keystone-bay-properties/services.html,keystone-bay-properties,en,Properties · Keystone Bay Properties,8,6,0,OK,OK,
+website demos v2.1,keystone-bay-properties/ar/about.html,keystone-bay-properties,ar,عن كيستون باي · كيستون باي العقارية,8,1,0,OK,OK,
+website demos v2.1,keystone-bay-properties/ar/contact.html,keystone-bay-properties,ar,تواصل معنا · كيستون باي العقارية,9,0,1,OK,OK,
+website demos v2.1,keystone-bay-properties/ar/index.html,keystone-bay-properties,ar,كيستون باي العقارية · منازل للبيع والإيجار في أبوظبي,10,9,1,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,keystone-bay-properties/ar/services.html,keystone-bay-properties,ar,العقارات · كيستون باي العقارية,10,6,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,little-lanterns-nursery/about.html,little-lanterns-nursery,en,About Little Lanterns · Little Lanterns Nursery,6,1,0,OK,OK,
+website demos v2.1,little-lanterns-nursery/contact.html,little-lanterns-nursery,en,Contact · Little Lanterns Nursery,7,0,1,OK,OK,
+website demos v2.1,little-lanterns-nursery/index.html,little-lanterns-nursery,en,Little Lanterns Nursery · Early learning in Abu Dhabi,8,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,little-lanterns-nursery/services.html,little-lanterns-nursery,en,Our programmes · Little Lanterns Nursery,8,4,0,OK,OK,
+website demos v2.1,little-lanterns-nursery/ar/about.html,little-lanterns-nursery,ar,عن الفوانيس الصغيرة · حضانة الفوانيس الصغيرة,8,1,0,OK,OK,
+website demos v2.1,little-lanterns-nursery/ar/contact.html,little-lanterns-nursery,ar,تواصل معنا · حضانة الفوانيس الصغيرة,9,0,1,OK,OK,
+website demos v2.1,little-lanterns-nursery/ar/index.html,little-lanterns-nursery,ar,حضانة الفوانيس الصغيرة · تعليم مبكر في أبوظبي,10,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,little-lanterns-nursery/ar/services.html,little-lanterns-nursery,ar,برامجنا · حضانة الفوانيس الصغيرة,10,4,0,OK,OK,
+website demos v2.1,meadowcare-medical/about.html,meadowcare-medical,en,About Meadowcare · Meadowcare Medical Centre,6,1,0,OK,OK,
+website demos v2.1,meadowcare-medical/contact.html,meadowcare-medical,en,Contact · Meadowcare Medical Centre,7,0,1,OK,OK,
+website demos v2.1,meadowcare-medical/index.html,meadowcare-medical,en,Meadowcare Medical Centre · Family clinic in Al Ain,8,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,meadowcare-medical/services.html,meadowcare-medical,en,Our departments · Meadowcare Medical Centre,8,4,0,OK,OK,
+website demos v2.1,meadowcare-medical/ar/about.html,meadowcare-medical,ar,عن ميدوكير · مركز ميدوكير الطبي,8,1,0,OK,OK,
+website demos v2.1,meadowcare-medical/ar/contact.html,meadowcare-medical,ar,تواصل معنا · مركز ميدوكير الطبي,9,0,1,OK,OK,
+website demos v2.1,meadowcare-medical/ar/index.html,meadowcare-medical,ar,مركز ميدوكير الطبي · عيادة عائلية في العين,10,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,meadowcare-medical/ar/services.html,meadowcare-medical,ar,أقسامنا · مركز ميدوكير الطبي,9,4,0,OK,OK,
+website demos v2.1,northgate-logistics/about.html,northgate-logistics,en,About Northgate · Northgate Logistics,6,1,0,OK,OK,
+website demos v2.1,northgate-logistics/contact.html,northgate-logistics,en,Get a quote · Northgate Logistics,7,0,1,OK,OK,
+website demos v2.1,northgate-logistics/index.html,northgate-logistics,en,"Northgate Logistics · Freight, warehousing and last-mile delivery in the UAE",9,8,1,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,northgate-logistics/services.html,northgate-logistics,en,Our services · Northgate Logistics,8,4,0,OK,OK,
+website demos v2.1,northgate-logistics/ar/about.html,northgate-logistics,ar,عن نورثجيت · نورثجيت للخدمات اللوجستية,8,1,0,OK,OK,
+website demos v2.1,northgate-logistics/ar/contact.html,northgate-logistics,ar,اطلب عرض سعر · نورثجيت للخدمات اللوجستية,9,0,1,OK,OK,
+website demos v2.1,northgate-logistics/ar/index.html,northgate-logistics,ar,نورثجيت للخدمات اللوجستية · الشحن والتخزين والتوصيل في الإمارات,11,8,1,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,northgate-logistics/ar/services.html,northgate-logistics,ar,خدماتنا · نورثجيت للخدمات اللوجستية,10,4,0,OK,OK,
+website demos v2.1,saffron-and-salt/about.html,saffron-and-salt,en,Our story · Saffron &amp; Salt,6,1,0,OK,OK,
+website demos v2.1,saffron-and-salt/contact.html,saffron-and-salt,en,Book a table · Saffron &amp; Salt,7,0,1,OK,OK,
+website demos v2.1,saffron-and-salt/index.html,saffron-and-salt,en,"Saffron &amp; Salt · Kitchen and café on the Corniche, Abu Dhabi",8,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,saffron-and-salt/services.html,saffron-and-salt,en,Menu · Saffron &amp; Salt,8,3,0,OK,OK,
+website demos v2.1,saffron-and-salt/ar/about.html,saffron-and-salt,ar,قصتنا · زعفران وملح,7,1,0,OK,OK,
+website demos v2.1,saffron-and-salt/ar/contact.html,saffron-and-salt,ar,احجز طاولة · زعفران وملح,9,0,1,OK,OK,
+website demos v2.1,saffron-and-salt/ar/index.html,saffron-and-salt,ar,زعفران وملح · مطبخ ومقهى على كورنيش أبوظبي,10,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,saffron-and-salt/ar/services.html,saffron-and-salt,ar,القائمة · زعفران وملح,9,3,0,OK,OK,
+website demos v2.1,sandline-contracting/about.html,sandline-contracting,en,About Sandline · Sandline Contracting,6,1,0,OK,OK,
+website demos v2.1,sandline-contracting/contact.html,sandline-contracting,en,Contact · Sandline Contracting,7,0,1,OK,OK,
+website demos v2.1,sandline-contracting/index.html,sandline-contracting,en,Sandline Contracting · Building contractor in Abu Dhabi,8,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,sandline-contracting/services.html,sandline-contracting,en,Selected projects · Sandline Contracting,8,4,0,OK,OK,
+website demos v2.1,sandline-contracting/ar/about.html,sandline-contracting,ar,عن ساندلاين · ساندلاين للمقاولات,8,1,0,OK,OK,
+website demos v2.1,sandline-contracting/ar/contact.html,sandline-contracting,ar,تواصل معنا · ساندلاين للمقاولات,9,0,1,OK,OK,
+website demos v2.1,sandline-contracting/ar/index.html,sandline-contracting,ar,ساندلاين للمقاولات · مقاول مباني في أبوظبي,10,9,0,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+website demos v2.1,sandline-contracting/ar/services.html,sandline-contracting,ar,مشاريع مختارة · ساندلاين للمقاولات,9,4,0,OK,OK,
+starter samples v1.7,index.html,gallery,en,Starter one-page websites · samples,9,24,0,OK,OK,
+starter samples v1.7,brightnode/ar.html,brightnode,ar,برايت نود لخدمات تقنية المعلومات · خدمات تقنية المعلومات · أبوظبي,28,6,1,OK,OK,
+starter samples v1.7,brightnode/index.html,brightnode,en,Brightnode IT Services · IT services · Abu Dhabi,24,6,1,OK,OK,
+starter samples v1.7,cedar-ember/ar.html,cedar-ember,ar,سيدار آند إمبر جريل · مطعم ومقهى · أبوظبي,28,6,1,OK,OK,
+starter samples v1.7,cedar-ember/index.html,cedar-ember,en,Cedar &amp; Ember Grill · Restaurant &amp; café · Abu Dhabi,24,6,1,OK,OK,
+starter samples v1.7,clearnest/ar.html,clearnest,ar,كليرنست لمكافحة الحشرات · مكافحة الحشرات والآفات · أبوظبي,28,6,1,OK,OK,
+starter samples v1.7,clearnest/index.html,clearnest,en,Clearnest Pest Control · Pest control · Abu Dhabi,24,6,1,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+starter samples v1.7,coolpoint/ar.html,coolpoint,ar,كولبوينت للخدمات الفنية · صيانة التكييف والأعمال الكهروميكانيكية · أبوظبي,28,6,1,OK,OK,
+starter samples v1.7,coolpoint/index.html,coolpoint,en,Coolpoint Technical Services · AC &amp; MEP maintenance · Abu Dhabi,25,6,1,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+starter samples v1.7,corestone/ar.html,corestone,ar,نادي كورستون للياقة البدنية · نادي رياضي · أبوظبي,28,6,1,OK,OK,
+starter samples v1.7,corestone/index.html,corestone,en,Corestone Fitness Club · Gym &amp; fitness · Abu Dhabi,24,6,1,OK,OK,
+starter samples v1.7,freshfold/ar.html,freshfold,ar,فريش فولد للغسيل · مغسلة وتنظيف جاف · أبوظبي,26,6,1,OK,OK,
+starter samples v1.7,freshfold/index.html,freshfold,en,Fresh Fold Laundry · Laundry &amp; dry cleaning · Abu Dhabi,24,6,1,OK,OK,
+starter samples v1.7,gearwell/ar.html,gearwell,ar,جيرويل لخدمة السيارات · صيانة وإصلاح السيارات · أبوظبي,28,6,1,OK,OK,
+starter samples v1.7,gearwell/index.html,gearwell,en,Gearwell Auto Service · Car service &amp; repair · Abu Dhabi,24,6,1,OK,OK,
+starter samples v1.7,greenleaf/ar.html,greenleaf,ar,صيدلية جرين ليف · صيدلية · أبوظبي,26,6,1,OK,OK,
+starter samples v1.7,greenleaf/index.html,greenleaf,en,Greenleaf Pharmacy · Pharmacy · Abu Dhabi,24,6,1,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+starter samples v1.7,harbour-gate/ar.html,harbour-gate,ar,هاربور جيت للعقارات · عقارات · أبوظبي,27,6,1,OK,OK,
+starter samples v1.7,harbour-gate/index.html,harbour-gate,en,Harbour Gate Real Estate · Real estate · Abu Dhabi,24,6,1,OK,OK,
+starter samples v1.7,inkhaven/ar.html,inkhaven,ar,إنكهيفن للطباعة واللوحات الإعلانية · الطباعة واللوحات الإعلانية · أبوظبي,28,6,1,OK,OK,
+starter samples v1.7,inkhaven/index.html,inkhaven,en,Inkhaven Printing &amp; Signage · Printing &amp; signage · Abu Dhabi,25,6,1,OK,OK,
+starter samples v1.7,ironline/ar.html,ironline,ar,آيرونلاين لتجارة مواد البناء · تجارة عامة · أبوظبي,27,6,1,OK,OK,
+starter samples v1.7,ironline/index.html,ironline,en,Ironline Building Materials Trading · General trading · Abu Dhabi,24,6,1,OK,OK,
+starter samples v1.7,ledgerline/ar.html,ledgerline,ar,ليدجرلاين للمحاسبة والضرائب · المحاسبة والضرائب · أبوظبي,28,6,1,OK,OK,
+starter samples v1.7,ledgerline/index.html,ledgerline,en,Ledgerline Accounting &amp; Tax · Accounting &amp; tax · Abu Dhabi,24,6,1,OK,OK,
+starter samples v1.7,little-acorns/ar.html,little-acorns,ar,حضانة ليتل أكورنز · حضانة · أبوظبي,27,6,1,OK,OK,
+starter samples v1.7,little-acorns/index.html,little-acorns,en,Little Acorns Nursery · Nursery · Abu Dhabi,25,6,1,OK,OK,
+starter samples v1.7,oakframe/ar.html,oakframe,ar,أوكفريم للتصميمات الداخلية · تجهيزات داخلية · أبوظبي,27,6,1,OK,OK,
+starter samples v1.7,oakframe/index.html,oakframe,en,Oakframe Interiors · Interior fit-out · Abu Dhabi,24,6,1,OK,OK,
+starter samples v1.7,palmview-clinic/ar.html,palmview-clinic,ar,عيادة بالم فيو الطبية · عيادة طبية · أبوظبي,26,6,1,OK,OK,
+starter samples v1.7,palmview-clinic/index.html,palmview-clinic,en,Palmview Medical Clinic · Medical clinic · Abu Dhabi,24,6,1,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+starter samples v1.7,rosewater/ar.html,rosewater,ar,صالون روز ووتر للسيدات · صالون وسبا للسيدات · أبوظبي,27,6,1,OK,OK,
+starter samples v1.7,rosewater/index.html,rosewater,en,Rosewater Ladies Salon · Ladies salon &amp; spa · Abu Dhabi,24,6,1,OK,OK,
+starter samples v1.7,sandway/ar.html,sandway,ar,ساندواي لتأجير السيارات · تأجير سيارات · أبوظبي,28,6,1,OK,OK,
+starter samples v1.7,sandway/index.html,sandway,en,Sandway Car Rental · Car rental · Abu Dhabi,24,6,1,OK,OK,
+starter samples v1.7,shieldcrest/ar.html,shieldcrest,ar,شيلدكرست للخدمات الأمنية · خدمات أمنية · أبوظبي,29,6,1,OK,OK,
+starter samples v1.7,shieldcrest/index.html,shieldcrest,en,Shieldcrest Security Services · Security services · Abu Dhabi,24,6,1,OK,OK,"images load when scrolled into view (lazy loading, not broken)"
+starter samples v1.7,silverhall/ar.html,silverhall,ar,سيلفرهول للفعاليات · فعاليات ومعارض · أبوظبي,28,6,1,OK,OK,
+starter samples v1.7,silverhall/index.html,silverhall,en,Silverhall Events · Events &amp; exhibitions · Abu Dhabi,24,6,1,OK,OK,
+starter samples v1.7,skyroute/ar.html,skyroute,ar,سكاي روت للسفر والسياحة · وكالة سفر وسياحة · أبوظبي,28,6,1,OK,OK,
+starter samples v1.7,skyroute/index.html,skyroute,en,Skyroute Travel &amp; Tours · Travel agency · Abu Dhabi,25,6,1,OK,OK,
+starter samples v1.7,spotless-line/ar.html,spotless-line,ar,سبوتلس لاين لخدمات التنظيف · خدمات التنظيف · أبوظبي,27,6,1,OK,OK,
+starter samples v1.7,spotless-line/index.html,spotless-line,en,Spotless Line Cleaning Services · Cleaning services · Abu Dhabi,24,6,1,OK,OK,
+starter samples v1.7,stonebridge/ar.html,stonebridge,ar,ستونبريدج لمقاولات البناء · مقاولات البناء · أبوظبي,27,6,1,OK,OK,
+starter samples v1.7,stonebridge/index.html,stonebridge,en,Stonebridge Building Contracting · Building contracting · Abu Dhabi,24,6,1,OK,OK,
+starter samples v1.7,swiftbay/ar.html,swiftbay,ar,سويفت باي للخدمات اللوجستية · خدمات لوجستية · أبوظبي,28,6,1,OK,OK,
+starter samples v1.7,swiftbay/index.html,swiftbay,en,Swiftbay Logistics · Logistics · Abu Dhabi,24,6,1,OK,OK,
+starter samples v1.7,tidemark/ar.html,tidemark,ar,تايدمارك للخدمات البحرية · خدمات بحرية · أبوظبي,28,6,1,OK,OK,
+starter samples v1.7,tidemark/index.html,tidemark,en,Tidemark Marine Services · Marine services · Abu Dhabi,24,6,1,OK,OK,

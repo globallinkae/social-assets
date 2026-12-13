@@ -11,3 +11,5 @@ Industries: nursery · contracting · clinic · real estate · restaurant & caf�
 - Rules kept: fictional companies only, clearly labelled ribbon, placeholder phone/email, forms don't send, noindex, no Global Link prices, no client names, AI photos labelled, Arabic brand spelling جلوبال لينك.
 
 - Checked 10 Dec (v2.0): 96 pages × 2 widths, 0 problems; gallery, salon EN, gym AR phone, logistics AR, marine EN reviewed visually.
+
+- v2.1 (13 Dec, phase 2 item 20l): hreflang links in the <head> of the 48 Arabic pages fixed (pointed to ar/ar/<page>.html and to themselves). Deliverable now `dist/global-link-website-demos-v2.1.zip` (v2.0 zip removed). Full QA of all 98 pages in src/site-qa/: 0 problems.

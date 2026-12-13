@@ -27,6 +27,7 @@ const fs = require('fs'), path = require('path');
     const bad = r.over > 0 || r.broken.length || errs.length || r.wide.length;
     if (bad) { problems++; console.log('PROBLEM', s, pg, w, JSON.stringify({ ...r, errs })); }
     if (shots) {
+      await p.evaluate(() => { document.documentElement.style.scrollBehavior = 'auto'; window.scrollTo(0, 0); }); await p.waitForTimeout(400); // v1.7: html has smooth scrolling, so thumbnails were taken mid-scroll
       const tag = `${s}-${pg.replace('.html', '')}-${w}`;
       if (w === 1440 && pg === 'index.html') await p.screenshot({ path: `${shots}/${s}.jpg`, type: 'jpeg', quality: 70 });
       await p.screenshot({ path: `${shots}/full-${tag}.jpg`, type: 'jpeg', quality: 60, fullPage: true });
