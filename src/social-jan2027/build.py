@@ -9,7 +9,7 @@ from content import POSTS
 
 D = os.path.dirname(os.path.abspath(__file__))
 OUT = D + '/out'; DIST = D + '/dist'
-SRC_IMG = [D + '/../sales-flyers/img', D + '/../industry-lp/img', D + '/../industry-lp-2/img', D + '/../website-demos/img']
+SRC_IMG = [D + '/img', D + '/../sales-flyers/img', D + '/../industry-lp/img', D + '/../industry-lp-2/img', D + '/../website-demos/img']
 if os.path.exists(OUT): shutil.rmtree(OUT)
 os.makedirs(OUT + '/html/img'); os.makedirs(OUT + '/html/fonts')
 os.makedirs(DIST + '/images', exist_ok=True)
@@ -265,7 +265,7 @@ from openpyxl.drawing.image import Image as XImg
 wb = Workbook(); ws = wb.active; ws.title = 'About'
 NAVY = PatternFill('solid', fgColor='0B1330'); LIGHT = PatternFill('solid', fgColor='EEF1F8'); AMB = PatternFill('solid', fgColor='FFF4D6')
 about = [('Global Link · social post drafts · January 2027', True),
-         ('Phase 2 item 15 · built 11 Dec 2026 · v1.0', False), ('', False),
+         ('Phase 2 item 15 · built 11 Dec 2026 · v1.1 13 Dec 2026 (QA item 20n: Instagram 5 hashtags, Arabic fixes p04 / p09 / p19)', False), ('', False),
          ('DRAFTS ONLY — nothing is in Buffer, nothing is scheduled or posted.', True),
          ('20 posts × 2 channels = 40 entries, Mon–Fri 4–29 Jan 2027 at 09:00 Dubai (LinkedIn + Instagram).', False),
          ('Weekly rhythm: Mon tip · Tue client story · Wed product screen · Thu Arabic · Fri behind the build / websites / industries / call to action.', False),

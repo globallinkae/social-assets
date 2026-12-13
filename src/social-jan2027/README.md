@@ -19,4 +19,4 @@
 Pictures are taken from earlier builds in this repo: library photos (Global Link Image Library) and screens from src/sales-flyers, src/industry-lp, src/industry-lp-2 and src/website-demos. Fonts come from src/website-demos/fonts (OFL).
 
 ## Rules applied
-No prices. Client names only UEC, CKA Connect / Creative Kids Academy, Eastwinds, LumiTech and Al Ain Civic Center. No Al Falaj. Invented people only, no national dress. Sample screens and demo websites are labelled on the image. Big-company tone. Emoji and hashtag counts follow the social rulebook (LinkedIn ≤ 1 emoji and 5 hashtags, Instagram ≤ 3 emoji and 8–10 hashtags).
+No prices. Client names only UEC, CKA Connect / Creative Kids Academy, Eastwinds, LumiTech and Al Ain Civic Center. No Al Falaj. Invented people only, no national dress. Sample screens and demo websites are labelled on the image. Big-company tone. Emoji and hashtag counts follow the social rulebook (LinkedIn ≤ 1 emoji and 5 hashtags, Instagram ≤ 3 emoji and **5 hashtags** — Instagram's limit since Dec 2025; v1.1 13 Dec 2026, see src/social-qa).

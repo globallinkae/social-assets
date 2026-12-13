@@ -91,7 +91,7 @@ dict(id='p04', pillar='Arabic', theme='Systems', lang='ar', layout='showcase',
   foot='واتساب ' + WA + ' · global-link.ae',
   alt='Arabic dashboard of a business system on a laptop, Arabic headline "Business systems in Arabic and English on every screen" and four feature chips.',
   ig=("نظامك بالعربية والإنجليزية في كل شاشة\n\n"
-      "لوحة الإدارة، والتقارير، وتطبيق الموظفين على الهاتف — كلها باللغتين، وتنتقل بينهما بضغطة واحدة.\n\n"
+      "في كل نظام من جلوبال لينك: لوحة الإدارة والتقارير وتطبيق الموظفين على الهاتف — كلها باللغتين، وتنتقل بينهما بضغطة واحدة.\n\n"
       "• ملفات PDF موثّقة برمز QR\n• اعتمادات برمز PIN\n• سجل تدقيق لكل تعديل\n• النظام وبياناته ملك لشركتك\n\n"
       "احجز عرضًا مجانيًا لمدة 20 دقيقة — الرابط في البايو."),
   ig_tags='#أبوظبي #الإمارات #أنظمة_الأعمال #الموارد_البشرية #الرواتب #تحول_رقمي #AbuDhabi #GlobalLinkAE',
@@ -193,7 +193,7 @@ dict(id='p08', pillar='Product screen', theme='Attendance', lang='en', layout='s
 
 dict(id='p09', pillar='Arabic', theme='Nursery', lang='ar', layout='showcase',
   photo='nursery-0005.jpg', tag='منصّة الحضانات', h='الإدارة والمعلمات وأولياء الأمور <em>في نظام واحد</em>',
-  sub='منصّة CKA Connect التي طوّرتها جلوبال لينك لأكاديمية الأطفال المبدعين في أبوظبي.',
+  sub='منصّة CKA Connect التي طوّرتها جلوبال لينك لحضانة Creative Kids Academy في أبوظبي.',
   dev=[('laptop', 'cka-dashboard.jpg'), ('phone', 'cka-policy-phone.jpg')],
   chips=['ملاحظات EYFS جاهزة لدائرة التعليم والمعرفة', 'رمز PIN لكل معلمة على أجهزة الصف', 'توقيع السياسات من التطبيق'],
   note='', foot='عرض الحضانات · ' + DEMO,
@@ -317,7 +317,7 @@ dict(id='p15', pillar='Industries', theme='Brand', lang='en', layout='mosaic',
   sub='Business systems trusted across the UAE and Saudi Arabia.',
   foot='Find yours · ' + SITE,
   alt='Grid of twelve industry photos (contracting, nurseries, clinics, cleaning, logistics, trading, real estate, restaurants, salons, gyms, marine, IT) under the headline "One team. Systems for 12 industries."',
-  ig=("Contracting, nurseries, clinics, cleaning, logistics, trading, real estate, restaurants, salons, gyms, marine and IT services. 🏗️🧸⚓\n\n"
+  ig=("Contracting, nurseries, clinics, cleaning, logistics, trading, real estate, restaurants, salons, gyms, marine and IT. 🏗️🧸⚓\n\n"
       "Different industries, the same promise: a system built around how your business really works — in English and Arabic, with a phone app, and owned by you.\n\n"
       "Which one is yours? Tell us in the comments, or find your industry page — link in bio."),
   ig_tags=CORE_IG + ' #ERP #HRSystem #DigitalTransformation #UAESME',
@@ -393,7 +393,7 @@ dict(id='p19', pillar='Arabic', theme='AI', lang='ar', layout='showcase',
   sub='يقرأ الذكاء الاصطناعي أوراق الدوام المكتوبة باليد خلال ثوانٍ، ويتحقق منها قبل صرف الرواتب.',
   dev=[('laptop', 'ts-filled.jpg'), ('phone', 'ts-camera.jpg')],
   chips=['مطابقة الساعات مع أوقات الدخول والخروج', 'تنبيه للخانات الناقصة أو غير الواضحة', 'تصدير إلى Excel'],
-  note='شاشات تجريبية · شركة وموظفون من الخيال', foot='واتساب ' + WA + ' · global-link.ae',
+  note='شاشات نموذجية · شركة وموظفون افتراضيون', foot='واتساب ' + WA + ' · global-link.ae',
   alt='Arabic post: a phone photographing a paper timesheet and a laptop with the resulting table, headline "Photograph the timesheet… get a ready table".',
   ig=("صوّر ورقة الدوام… واحصل على جدول جاهز 📸\n\n"
       "تقنية قراءة المستندات بالذكاء الاصطناعي من جلوبال لينك تحوّل أوراق الدوام المكتوبة باليد إلى جدول منظم خلال ثوانٍ:\n\n"
@@ -427,3 +427,29 @@ dict(id='p20', pillar='Call to action', theme='Brand', lang='en', layout='steps'
       "No slides, no obligation, in English or Arabic.\n\nWhatsApp +971 50 524 2292 · https://global-link.ae"),
   li_tags='#UAE #SMEs #DigitalTransformation #ERP #AbuDhabi'),
 ]
+
+# v1.1 (13 Dec 2026, item 20n): Instagram now allows only 5 hashtags per post/reel (announced 18 Dec 2025),
+# so every Instagram caption uses these 5 instead of the 8-10 in the rulebook. LinkedIn hashtags unchanged.
+IG5 = {
+    'p01': '#PayrollUAE #WPS #HRUAE #AbuDhabi #GlobalLinkAE',
+    'p02': '#Payroll #WPS #Contracting #Manpower #GlobalLinkAE',
+    'p03': '#AI #Timesheets #Payroll #AbuDhabi #GlobalLinkAE',
+    'p04': '#أبوظبي #أنظمة_الأعمال #تحول_رقمي #AbuDhabi #GlobalLinkAE',
+    'p05': '#BusinessSoftware #ERP #UAEBusiness #AbuDhabi #GlobalLinkAE',
+    'p06': '#PayrollUAE #WPS #HRUAE #AbuDhabi #GlobalLinkAE',
+    'p07': '#NurseryUAE #EarlyYears #EYFS #AbuDhabi #GlobalLinkAE',
+    'p08': '#Attendance #Contracting #ConstructionUAE #AbuDhabi #GlobalLinkAE',
+    'p09': '#أبوظبي #حضانة #تعليم_مبكر #NurseryUAE #GlobalLinkAE',
+    'p10': '#WebsiteDesignUAE #WebDesign #ArabicWebsite #AbuDhabi #GlobalLinkAE',
+    'p11': '#WebsiteDesignUAE #WebDesign #SEO #AbuDhabi #GlobalLinkAE',
+    'p12': '#Marine #ISO9001 #QualityManagement #AbuDhabi #GlobalLinkAE',
+    'p13': '#ISO9001 #QualityManagement #Compliance #AbuDhabi #GlobalLinkAE',
+    'p14': '#أبوظبي #تصميم_مواقع #موقع_إلكتروني #WebsiteDesignUAE #GlobalLinkAE',
+    'p15': '#UAEBusiness #BusinessSoftware #ERP #AbuDhabi #GlobalLinkAE',
+    'p16': '#PayrollUAE #InternalControls #HRUAE #AbuDhabi #GlobalLinkAE',
+    'p17': '#WebsiteDesignUAE #WebDesign #Portfolio #AbuDhabi #GlobalLinkAE',
+    'p18': '#CleaningBusiness #FacilityManagement #FieldService #AbuDhabi #GlobalLinkAE',
+    'p19': '#أبوظبي #ذكاء_اصطناعي #الرواتب #AI #GlobalLinkAE',
+    'p20': '#BusinessSoftware #ERP #UAEBusiness #AbuDhabi #GlobalLinkAE',
+}
+for _p in POSTS: _p['ig_tags'] = IG5[_p['id']]

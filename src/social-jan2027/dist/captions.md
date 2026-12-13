@@ -24,7 +24,7 @@ If you ticked two or more, a payroll system will give your HR team their time ba
 
 Try the live demo — link in bio.
 
-#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE #PayrollUAE #WPS #HRSystem #HRUAE #Payroll
+#PayrollUAE #WPS #HRUAE #AbuDhabi #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -64,7 +64,7 @@ Salaries are released only after pin approval.
 
 Want the same for your team? Link in bio.
 
-#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE #PayrollUAE #WPS #HRSystem #HRUAE #Contracting
+#Payroll #WPS #Contracting #Manpower #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -102,7 +102,7 @@ Export to Excel or CSV, or send it straight into payroll.
 
 See it on a sample sheet — link in bio.
 
-#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE #AI #Timesheets #Payroll #Automation
+#AI #Timesheets #Payroll #AbuDhabi #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -136,7 +136,7 @@ Alt text: Arabic dashboard of a business system on a laptop, Arabic headline "Bu
 ```
 نظامك بالعربية والإنجليزية في كل شاشة
 
-لوحة الإدارة، والتقارير، وتطبيق الموظفين على الهاتف — كلها باللغتين، وتنتقل بينهما بضغطة واحدة.
+في كل نظام من جلوبال لينك: لوحة الإدارة والتقارير وتطبيق الموظفين على الهاتف — كلها باللغتين، وتنتقل بينهما بضغطة واحدة.
 
 • ملفات PDF موثّقة برمز QR
 • اعتمادات برمز PIN
@@ -145,7 +145,7 @@ Alt text: Arabic dashboard of a business system on a laptop, Arabic headline "Bu
 
 احجز عرضًا مجانيًا لمدة 20 دقيقة — الرابط في البايو.
 
-#أبوظبي #الإمارات #أنظمة_الأعمال #الموارد_البشرية #الرواتب #تحول_رقمي #AbuDhabi #GlobalLinkAE
+#أبوظبي #أنظمة_الأعمال #تحول_رقمي #AbuDhabi #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -184,7 +184,7 @@ Business systems typically go live in 6–12 weeks, in stages. And the system an
 
 Book your demo — link in bio.
 
-#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE #ERP #HRSystem #DigitalTransformation #UAESME
+#BusinessSoftware #ERP #UAEBusiness #AbuDhabi #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -224,7 +224,7 @@ A good payroll system checks the first four for you and makes the fifth impossib
 
 Message us on WhatsApp for the full checklist — link in bio.
 
-#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE #PayrollUAE #WPS #HRSystem #HRUAE #Gratuity
+#PayrollUAE #WPS #HRUAE #AbuDhabi #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -264,7 +264,7 @@ EYFS observations are ready for ADEK, parents sign policies in the app with QR-c
 
 See the nursery demo — link in bio.
 
-#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE #NurseryUAE #EarlyYears #EYFS #ADEK
+#NurseryUAE #EarlyYears #EYFS #AbuDhabi #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -302,7 +302,7 @@ Built for contracting, manpower, cleaning and field teams.
 
 Try the workforce demo — link in bio.
 
-#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE #Attendance #Contracting #Manpower #ConstructionUAE
+#Attendance #Contracting #ConstructionUAE #AbuDhabi #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -341,7 +341,7 @@ Alt text: Arabic post: nursery platform on a laptop and a phone, headline "Manag
 
 شاهد العرض التجريبي — الرابط في البايو.
 
-#أبوظبي #الإمارات #حضانة #تعليم_مبكر #EYFS #NurseryUAE #AbuDhabi #GlobalLinkAE
+#أبوظبي #حضانة #تعليم_مبكر #NurseryUAE #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -376,7 +376,7 @@ Every Global Link website is built in English and Arabic, fast on any phone, wit
 
 Start yours — link in bio.
 
-#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE #WebsiteDesignUAE #WebDesign #ArabicWebsite
+#WebsiteDesignUAE #WebDesign #ArabicWebsite #AbuDhabi #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -419,7 +419,7 @@ Missing two or more? That's leads walking past your door. 🚪
 
 Link in bio.
 
-#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE #WebsiteDesignUAE #WebDesign #SEO
+#WebsiteDesignUAE #WebDesign #SEO #AbuDhabi #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -457,7 +457,7 @@ Surveyors file reports from the phone; managers see compliance on one dashboard.
 
 Link in bio.
 
-#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE #Marine #ISO9001 #QualityManagement
+#Marine #ISO9001 #QualityManagement #AbuDhabi #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -494,7 +494,7 @@ English and Arabic, on desktop and phone.
 
 Book a demo — link in bio.
 
-#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE #ISO9001 #QualityManagement #Compliance
+#ISO9001 #QualityManagement #Compliance #AbuDhabi #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -532,7 +532,7 @@ Alt text: Arabic post: two sample websites (Arabic restaurant site and a nursery
 
 ابدأ موقعك اليوم — الرابط في البايو.
 
-#أبوظبي #الإمارات #تصميم_مواقع #موقع_إلكتروني #تسويق_رقمي #WebsiteDesignUAE #AbuDhabi #GlobalLinkAE
+#أبوظبي #تصميم_مواقع #موقع_إلكتروني #WebsiteDesignUAE #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -561,13 +561,13 @@ Alt text: Grid of twelve industry photos (contracting, nurseries, clinics, clean
 **Instagram**
 
 ```
-Contracting, nurseries, clinics, cleaning, logistics, trading, real estate, restaurants, salons, gyms, marine and IT services. 🏗️🧸⚓
+Contracting, nurseries, clinics, cleaning, logistics, trading, real estate, restaurants, salons, gyms, marine and IT. 🏗️🧸⚓
 
 Different industries, the same promise: a system built around how your business really works — in English and Arabic, with a phone app, and owned by you.
 
 Which one is yours? Tell us in the comments, or find your industry page — link in bio.
 
-#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE #ERP #HRSystem #DigitalTransformation #UAESME
+#UAEBusiness #BusinessSoftware #ERP #AbuDhabi #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -604,7 +604,7 @@ Simple controls, big peace of mind.
 
 See it in the demo — link in bio.
 
-#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE #PayrollUAE #WPS #HRSystem #HRUAE #InternalControls
+#PayrollUAE #InternalControls #HRUAE #AbuDhabi #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -643,7 +643,7 @@ Eastwinds Marine Consultancy: English and Arabic, with vessel specification shee
 
 Yours next? Link in bio.
 
-#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE #WebsiteDesignUAE #WebDesign #Portfolio
+#WebsiteDesignUAE #WebDesign #Portfolio #AbuDhabi #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -678,7 +678,7 @@ Works across cities, in English and Arabic.
 
 Book a demo — link in bio.
 
-#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE #CleaningBusiness #FacilityManagement #FieldService
+#CleaningBusiness #FacilityManagement #FieldService #AbuDhabi #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -718,7 +718,7 @@ Alt text: Arabic post: a phone photographing a paper timesheet and a laptop with
 
 جرّبها على ورقة نموذجية — الرابط في البايو.
 
-#أبوظبي #الإمارات #ذكاء_اصطناعي #الرواتب #الموارد_البشرية #أتمتة #AI #GlobalLinkAE
+#أبوظبي #ذكاء_اصطناعي #الرواتب #AI #GlobalLinkAE
 ```
 
 **LinkedIn**
@@ -753,7 +753,7 @@ In English or Arabic, no obligation.
 
 Book your free demo on WhatsApp — link in bio.
 
-#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE #ERP #HRSystem #DigitalTransformation #UAESME
+#BusinessSoftware #ERP #UAEBusiness #AbuDhabi #GlobalLinkAE
 ```
 
 **LinkedIn**
