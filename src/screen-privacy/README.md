@@ -1,6 +1,6 @@
 # Real-screen privacy pass (phase 2 item 20o)
 
-`python3 privacy.py` writes `safe/<screen>.jpg`: the real client screens (UEC, CKA Connect) with every readable personal name and every real pay figure blurred. Every deliverable that shows these screens should copy its image from `safe/`.
+`python3 privacy.py` reads the original screens from git commit b79a768 (so running it again never blurs a blurred copy) and writes `safe/<screen>.jpg`: the real client screens (UEC, CKA Connect) with every readable personal name and every real pay figure blurred. Every deliverable that shows these screens should copy its image from `safe/`.
 
 | Screen | Blurred |
 |---|---|
@@ -10,8 +10,8 @@
 | uec-phone (UEC staff app) | header name + greeting (item 20n, unchanged) |
 | uec-payslip | employee name (already blurred at source, unchanged) |
 
-## Where the safe screens are used (13 Dec 2026)
-- **Done:** src/gig-refresh (Fiverr / Upwork images g1-hr-1/-2/-thumb, g6-nur-1/-2/-thumb, g8-soc-1/-2/-thumb; the g8 social-post cards now use the v1.1 post images p07 / p19).
-- **Still using the old copies** (same file names in their own img/ folders, to be swapped in a later run): src/sales-flyers (flyers 04 HR + 05 nursery, overview), src/industry-lp + src/ads-month1/lp (landing pages), src/social-v2 (videos), src/social-jan2027 (dashboard bottom-left name, staff-phone task line).
-
-Not blurred on purpose: screen labels, menu items, counts of released payslips, sample dates. The CKA class-tablet "Who are you?" grid (teachers' first names) is not used in the gig images; it is in the social post p07 and the flyers — check in the follow-up run.
+## Where the safe screens are used (14 Dec 2026)
+- **Done (part 1, 13 Dec):** src/gig-refresh (Fiverr / Upwork images).
+- **Done (part 2, 14 Dec):** the safe files were copied over the old ones in src/sales-flyers/img, src/industry-lp/img, src/ads-month1/lp/img, src/social-jan2027/img and src/social-v2/img, then rebuilt: flyers 04 + 05 + services overview EN/AR (print-qa 0 problems), all 60 landing pages → src/lp-qa bundle **v1.2** (lint + Playwright 0 problems), January 2027 social drafts **v1.2** (p02, p06, p07, p08, p09, p16 changed; social-qa 0 problems).
+- **Not rebuilt yet:** the social-v2 draft videos that show these screens — r02-nursery-staff (tt/ig), r06-payslips (tt/ig), r13-year-end (tt/ig), r14-tablet-signin (tt/ig). Their img/ inputs are now safe, so a plain rebuild (`TTS=<dir> python3 make.py <name>`) fixes them.
+- **Older reels in media/batch3/** (used by the live social plan) were made from the unblurred screens; they are not changed by this work.

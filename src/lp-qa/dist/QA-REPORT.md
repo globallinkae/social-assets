@@ -1,4 +1,4 @@
-# Global Link landing pages — QA report (13 Dec 2026, bundle v1.1)
+# Global Link landing pages — QA report (14 Dec 2026, bundle v1.2)
 
 Pages tested: **60** (30 English + 30 Arabic), served over http as /lp/, Chromium (Playwright).
 
@@ -16,7 +16,11 @@ Pages tested: **60** (30 English + 30 Arabic), served over http as /lp/, Chromiu
 - Form, filled, contact.php failing (HTTP 500): WhatsApp opens with the name and details filled in.
 - Static: lang/dir (Arabic = rtl), title, meta description 50–200 characters, canonical, hreflang EN↔AR pair (self + other), the other-language page exists, all local links and images exist, form type value, GA4 id + generate_lead, one WhatsApp number only, no banned words (Al Falaj, Rs/INR, Urdu, Darsgah, Mr Cleaner, national-dress words, legal name, lorem/TODO/{placeholders}, $/USD), no AED amount except 2,500, no long English text on Arabic pages (brand names allowed), no duplicate titles/descriptions, no unused images.
 
-## Found and fixed this run
+## v1.2 (14 Dec)
+
+- Real client screens swapped for the blurred masters from src/screen-privacy (uec-pay, uec-phone, uec-payslip, cka-dashboard, cka-staff-phone, cka-checkin-tablet): every readable personal name and real pay figure is blurred. Used on ai-payroll, contracting, manpower and nurseries (EN + AR). No other change.
+
+## Found and fixed in v1.1 (13 Dec)
 
 1. **Empty form was sent (all 60 pages).** The forms use `novalidate` and the script did not check the fields, so one click on "Book my demo" with nothing typed posted a blank enquiry to contact.php and fired `generate_lead` (would inflate Google Ads conversions). Fix in the shared script (src/ads-month1/lp.py): name required, phone needs at least 7 digits, email checked only if typed; red field + message in the page language; nothing sent, no GA4 event.
 2. **Month-1 pages hreflang** listed only the other language; now self + other, same as the industry pages.

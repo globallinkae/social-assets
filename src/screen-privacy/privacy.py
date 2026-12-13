@@ -2,14 +2,19 @@
 
 python3 privacy.py  -> safe/<name>.jpg   (masters every deliverable should copy from)
 
-Start images: ../social-jan2027/img (item 20n blurred greetings) where present, else ../sales-flyers/img.
+Start images: read from git commit b79a768 (before the safe copies replaced them in the img/ folders, item 20o part 2),
+so running this again never blurs an already-blurred copy: social-jan2027/img (item 20n blurred greetings) where present,
+else sales-flyers/img or industry-lp/img.
 Boxes are (x0, y0, x1, y1) in the image's own pixels.
 """
+import io
 import os
+import subprocess
 from PIL import Image, ImageFilter, ImageDraw
 
 D = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(D, '..')
+BASE = 'b79a768'  # last commit with the original screens in the img/ folders
 
 BOXES = {
     # UEC payroll laptop (1400x875): admin user, net-pay total tile, totals line, employee names / IDs / branch / client company, earnings and net pay per row
@@ -32,6 +37,21 @@ BOXES = {
     ]),
     # UEC staff phone: 20n version is complete (header name + greeting)
     'uec-phone': dict(src='social-jan2027/img/uec-phone.jpg', boxes=[]),
+    # CKA class tablet "Who are you?" (910x625): teachers' first names + initial under each avatar (item 20o part 2)
+    'cka-checkin-tablet': dict(src='industry-lp/img/cka-checkin-tablet.jpg', boxes=[
+        # one box per card so the card borders stay clean
+    ] + [(x + 10, 205, x + 147, 231) for x in (30, 203, 376, 550, 723)]
+      + [(x + 10, 385, x + 147, 411) for x in (30, 203, 376, 550)]),
+    # UEC overview dashboard (1000x625): real money figures + client company names (item 20o part 2)
+    'uec-overview': dict(src='industry-lp/img/uec-overview.jpg', boxes=[
+        (838, 8, 995, 42),         # signed-in user (top right)
+        (522, 124, 662, 168),      # payroll this month + gross
+        (679, 124, 815, 182),      # receivable + overdue line
+        (835, 124, 972, 166),      # sales this month + collected
+        (366, 228, 500, 284),      # cash in hand + holders line + change
+        (210, 360, 296, 510),      # client company names (headcount chart)
+        (500, 595, 640, 615),      # receivable / cash changes
+    ]),
     # UEC payslip: employee name already blurred at source
     'uec-payslip': dict(src='sales-flyers/img/uec-payslip.jpg', boxes=[]),
 }
@@ -51,7 +71,8 @@ def blur(im, box, r=9):
 def main():
     os.makedirs(os.path.join(D, 'safe'), exist_ok=True)
     for name, spec in BOXES.items():
-        im = Image.open(os.path.join(SRC, spec['src'])).convert('RGB')
+        raw = subprocess.run(['git', 'show', BASE + ':src/' + spec['src']], cwd=D, check=True, capture_output=True).stdout
+        im = Image.open(io.BytesIO(raw)).convert('RGB')
         for b in spec['boxes']:
             blur(im, b)
         out = os.path.join(D, 'safe', name + '.jpg')

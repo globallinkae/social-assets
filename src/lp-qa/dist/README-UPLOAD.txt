@@ -1,7 +1,11 @@
-Global Link - ALL landing pages in one bundle v1.1 (built 13 Dec 2026, NOT uploaded)
+Global Link - ALL landing pages in one bundle v1.2 (built 14 Dec 2026, NOT uploaded)
 
 This one zip replaces the five separate zips (month-1 pages v1.0 + industry sets 1-4 v1.0). 60 pages
 (30 English + 30 Arabic) + one shared img/ folder (71 images).
+
+WHAT CHANGED IN v1.2 (14 Dec)
+- Privacy: the real client screens (UEC payroll laptop + staff phone, CKA Connect dashboard, staff phone and class
+  tablet) now have every readable personal name and real pay figure blurred (src/screen-privacy). Text and layout unchanged.
 
 WHAT CHANGED IN v1.1 (13 Dec)
 - Form check on every page: an empty form (or one without a name / a phone number with at least 7 digits, or with a

@@ -7,6 +7,9 @@
 - LinkedIn gets post N on day N. Instagram gets the next post of the same week (Fri → Mon), so the two channels never show the same post on the same day, and each image is used once per channel.
 - Arabic posts p04, p09, p14, p19: Instagram caption in Arabic, LinkedIn caption EN + AR.
 
+## v1.2 (14 Dec 2026, item 20o)
+The real UEC / CKA screens now come from src/screen-privacy/safe (copied into img/, sales-flyers/img and industry-lp/img): every readable personal name and real pay figure is blurred. Changed images: p02, p06, p07, p08, p09, p16 (+ xlsx thumbnails and contact sheet). Text unchanged; social-qa: 0 problems.
+
 ## Files (dist/)
 - `images/pNN-<theme>.jpg`: 1080×1350 post images
 - `Global-Link-Social-January-2027.xlsx`: About + Calendar (40 rows, status drop-down) + Posts (thumbnails, dates, alt text)
