@@ -1,0 +1,164 @@
+{
+ "Global-Link-Flyer-01-one-page-website.pdf": {
+  "pages": 2,
+  "kind": "flyer",
+  "fonts": [
+   "IBMPlexSansArabic-Bold",
+   "IBMPlexSansArabic-Regular",
+   "IBMPlexSansArabic-SemiBold",
+   "ManropeExtraLight-ExtraBold",
+   "ManropeExtraLight-Regular",
+   "ManropeExtraLight-SemiBold"
+  ],
+  "fails": [],
+  "warnings": [
+   "p1: image 1024x1024 px placed at 210x209 mm = 124 ppi (< 150)",
+   "p2: image 1024x1024 px placed at 210x209 mm = 124 ppi (< 150)"
+  ]
+ },
+ "Global-Link-Flyer-02-business-website.pdf": {
+  "pages": 2,
+  "kind": "flyer",
+  "fonts": [
+   "IBMPlexSansArabic-Bold",
+   "IBMPlexSansArabic-Regular",
+   "IBMPlexSansArabic-SemiBold",
+   "ManropeExtraLight-ExtraBold",
+   "ManropeExtraLight-Regular",
+   "ManropeExtraLight-SemiBold"
+  ],
+  "fails": [],
+  "warnings": []
+ },
+ "Global-Link-Flyer-03-ai-document-reading.pdf": {
+  "pages": 2,
+  "kind": "flyer",
+  "fonts": [
+   "IBMPlexSansArabic-Bold",
+   "IBMPlexSansArabic-Regular",
+   "IBMPlexSansArabic-SemiBold",
+   "ManropeExtraLight-ExtraBold",
+   "ManropeExtraLight-Regular",
+   "ManropeExtraLight-SemiBold"
+  ],
+  "fails": [],
+  "warnings": []
+ },
+ "Global-Link-Flyer-04-hr-payroll-wps.pdf": {
+  "pages": 2,
+  "kind": "flyer",
+  "fonts": [
+   "IBMPlexSansArabic-Bold",
+   "IBMPlexSansArabic-Regular",
+   "IBMPlexSansArabic-SemiBold",
+   "ManropeExtraLight-ExtraBold",
+   "ManropeExtraLight-Regular",
+   "ManropeExtraLight-SemiBold"
+  ],
+  "fails": [],
+  "warnings": []
+ },
+ "Global-Link-Flyer-05-nursery-platform.pdf": {
+  "pages": 2,
+  "kind": "flyer",
+  "fonts": [
+   "IBMPlexSansArabic-Bold",
+   "IBMPlexSansArabic-Regular",
+   "IBMPlexSansArabic-SemiBold",
+   "ManropeExtraLight-ExtraBold",
+   "ManropeExtraLight-Regular",
+   "ManropeExtraLight-SemiBold"
+  ],
+  "fails": [],
+  "warnings": []
+ },
+ "Global-Link-Flyer-06-iso-9001-quality-portal.pdf": {
+  "pages": 2,
+  "kind": "flyer",
+  "fonts": [
+   "IBMPlexSansArabic-Bold",
+   "IBMPlexSansArabic-Regular",
+   "IBMPlexSansArabic-SemiBold",
+   "ManropeExtraLight-ExtraBold",
+   "ManropeExtraLight-Regular",
+   "ManropeExtraLight-SemiBold"
+  ],
+  "fails": [],
+  "warnings": []
+ },
+ "Global-Link-Flyer-07-operations-portal.pdf": {
+  "pages": 2,
+  "kind": "flyer",
+  "fonts": [
+   "IBMPlexSansArabic-Bold",
+   "IBMPlexSansArabic-Regular",
+   "IBMPlexSansArabic-SemiBold",
+   "ManropeExtraLight-ExtraBold",
+   "ManropeExtraLight-Regular",
+   "ManropeExtraLight-SemiBold"
+  ],
+  "fails": [],
+  "warnings": [
+   "p1: image 1200x896 px placed at 210x156 mm = 145 ppi (< 150)",
+   "p2: image 1200x896 px placed at 210x156 mm = 145 ppi (< 150)"
+  ]
+ },
+ "Global-Link-Flyer-08-managed-social-media.pdf": {
+  "pages": 2,
+  "kind": "flyer",
+  "fonts": [
+   "IBMPlexSansArabic-Bold",
+   "IBMPlexSansArabic-Regular",
+   "IBMPlexSansArabic-SemiBold",
+   "ManropeExtraLight-ExtraBold",
+   "ManropeExtraLight-Regular",
+   "ManropeExtraLight-SemiBold"
+  ],
+  "fails": [],
+  "warnings": [
+   "p1: image 1200x896 px placed at 210x156 mm = 145 ppi (< 150)",
+   "p2: image 1200x896 px placed at 210x156 mm = 145 ppi (< 150)"
+  ]
+ },
+ "Global-Link-Services-Overview-AR.pdf": {
+  "pages": 2,
+  "kind": "overview",
+  "fonts": [
+   "IBMPlexSansArabic-Bold",
+   "IBMPlexSansArabic-Regular",
+   "IBMPlexSansArabic-SemiBold",
+   "ManropeExtraLight-ExtraBold",
+   "ManropeExtraLight-Regular",
+   "ManropeExtraLight-SemiBold"
+  ],
+  "fails": [],
+  "warnings": []
+ },
+ "Global-Link-Services-Overview-EN.pdf": {
+  "pages": 2,
+  "kind": "overview",
+  "fonts": [
+   "ManropeExtraLight-ExtraBold",
+   "ManropeExtraLight-Regular",
+   "ManropeExtraLight-SemiBold"
+  ],
+  "fails": [],
+  "warnings": []
+ },
+ "Global-Link-Proposal-Templates-v1.1.pdf": {
+  "pages": 54,
+  "kind": "proposals",
+  "fonts": [
+   "DejaVuSansMono",
+   "IBMPlexSansArabic-SemiBold",
+   "Inter-Bold",
+   "Inter-Regular",
+   "Inter-SemiBold",
+   "LiberationSans"
+  ],
+  "fails": [],
+  "warnings": [
+   "29 [price] placeholders still open (expected: prices Abrar has to set)"
+  ]
+ }
+}

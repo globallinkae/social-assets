@@ -4,7 +4,7 @@
 Nothing was loaded into the live portal or sent to anyone.
 
 ## Files
-- `dist/Global-Link-Proposal-Templates-v1.0.pdf`: the review book (54 A4 pages). Page 2 is the price list with a status for each line. After that, each template gets about 2 pages, with a yellow review note at the end that is not part of the proposal.
+- `dist/Global-Link-Proposal-Templates-v1.1.pdf`: the review book (v1.1, 13 Dec: same content; Inter is now embedded as TrueType instead of Type 3 system fonts, for print shops) (54 A4 pages). Page 2 is the price list with a status for each line. After that, each template gets about 2 pages, with a yellow review note at the end that is not part of the proposal.
 - `dist/price-list.csv`: one row per item for the portal price list. It opens in Excel (UTF-8 with BOM). The columns are code, group, portal_section (package / module / monthly plan / rate, the sections of portal v1.2), name, unit, list_price_aed, floor_price_aed, price_status, suggested, note and template.
 - `dist/price-list.json`: the same lines plus the full template content, for a future importer.
 - `templates/<CODE>.md`: proposal text per service, ready to paste into the proposal builder. Sections: Summary, Scope (Schedule A), Options and price (Schedule B), Timeline, Payment, After delivery (Schedule C), Not included, Why Global Link, Next steps, Terms. The proposals are in English with Arabic headings.
@@ -29,5 +29,6 @@ The portal v1.2 source is not in this repo; it was lost with an old container. S
 ## Rebuild
 ```
 npm pack @fontsource/ibm-plex-sans-arabic@5.0.20 && tar xzf *.tgz   # Arabic font, anywhere
-ARFONT=<path>/package/files python3 build.py && node pdf.js
+npm pack @fontsource/inter@5.0.20 && tar xzf fontsource-inter-*.tgz     # Latin font (v1.1)
+ARFONT=<plex>/package/files LATFONT=<inter>/package/files python3 build.py && node pdf.js
 ```

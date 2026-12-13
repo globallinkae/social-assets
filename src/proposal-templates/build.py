@@ -2,7 +2,7 @@
 """Build Global Link proposal templates.
 
 python3 build.py            -> templates/*.md, dist/price-list.csv, dist/price-list.json, out/book.html
-node pdf.js                 -> dist/Global-Link-Proposal-Templates-v1.0.pdf
+node pdf.js                 -> dist/Global-Link-Proposal-Templates-v1.1.pdf
 """
 import csv, json, html, os, base64, pathlib
 from services import T, PRICE_LINES, COMMON_EXCLUDED, PROOF, COMPANY
@@ -85,8 +85,16 @@ json.dump({"version": "1.0", "date": "2026-12-09", "currency": "AED",
 # ------------------------------------------------------------------ review book (HTML -> PDF)
 e = html.escape
 FONT = os.environ.get("ARFONT", "")
+LATFONT = os.environ.get("LATFONT", "")  # @fontsource/inter files dir (v1.1): embedded so the PDF gets TrueType fonts, not Type 3 from the system's CFF Inter
 def font_face():
     out = ""
+    for wgt in (400, 600, 700, 800):
+        p = pathlib.Path(LATFONT) / f"inter-latin-{wgt}-normal.woff2"
+        if p.exists():
+            b64 = base64.b64encode(p.read_bytes()).decode()
+            out += "@font-face{font-family:'Inter';font-weight:%d;src:url(data:font/woff2;base64,%s) format('woff2');}" % (wgt, b64)
+            if wgt == 700:
+                out += "@font-face{font-family:'Inter Display';font-weight:700;src:url(data:font/woff2;base64,%s) format('woff2');}" % b64
     for wgt in (400, 600):
         p = pathlib.Path(FONT) / f"ibm-plex-sans-arabic-arabic-{wgt}-normal.woff2"
         if p.exists():
@@ -156,7 +164,7 @@ def h2(en, key):
 pages = []
 pages.append(f"""<div class="page cover"><img src="data:image/png;base64,{logo}" style="width:64px;border-radius:12px">
 <div class="bar"></div><h1>Proposal templates</h1>
-<div class="sub">One template per service in the Sales Plan service list ({len(T)} templates, {len(PRICE_LINES)} price-list lines), with the prices agreed on 8 Dec 2026. Draft v1.0 · 9 Dec 2026 · for review, not sent to anyone.</div>
+<div class="sub">One template per service in the Sales Plan service list ({len(T)} templates, {len(PRICE_LINES)} price-list lines), with the prices agreed on 8 Dec 2026. Draft v1.1 · 13 Dec 2026 (v1.0 9 Dec; v1.1 = print fonts only) · for review, not sent to anyone.</div>
 <div style="margin-top:40mm;font-size:9pt;color:#8A93A6">Legal name on templates: {e(COMPANY)} (rebrand to Global Link Technology Solutions L.L.C – S.P.C not applied yet).</div></div>""")
 
 # how-to + price list page(s)

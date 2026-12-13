@@ -16,6 +16,9 @@ One A4 flyer per main service (English front page + Arabic back page) and a 2-pa
 
 Every page: QR code + WhatsApp +971 50 524 2292 (wa.me link with a pre-filled message per service), global-link.ae, legal line "Global Link International LLC" (rebrand not applied yet).
 
+## Changes
+- 13 Dec 2026 (phase 2 item 20m, print QA): the QR code on each Arabic back page now opens WhatsApp with an Arabic pre-filled text (`WA_AR` in content.py; v1.0 used the English text on both pages). The texts are kept short, so every QR code has modules of at least 0.4 mm at print size. Same file names. Checked with ../print-qa/qa.py: 0 problems.
+
 ## Build
 ```
 pip install qrcode

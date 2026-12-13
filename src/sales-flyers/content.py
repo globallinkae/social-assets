@@ -284,3 +284,18 @@ OV_SERV = {
  'managed-social-media': ('Managed social media', 'Posts and reels in English and Arabic, every month.', 'إدارة التواصل الاجتماعي', 'منشورات وفيديوهات قصيرة بالعربية والإنجليزية كل شهر.'),
 }
 CLIENTS = ['UEC', 'CKA Connect', 'Eastwinds', 'LumiTech', 'Al Ain Civic Center']
+
+# Arabic pre-filled WhatsApp text for the QR code on each Arabic back page (added 13 Dec, print QA item 20m;
+# v1.0 sent the English text from the Arabic page too). Kept short: Arabic is percent-encoded in the link,
+# so a long text makes a dense QR code; these keep every code at version <= 11 (modules >= 0.4 mm at 29 mm)
+WA_AR = {
+ 'one-page-website': 'مرحباً، أرغب في موقع من صفحة واحدة.',
+ 'business-website': 'مرحباً، أرغب في عرض سعر لموقع شركتي.',
+ 'ai-document-reading': 'مرحباً، أود عرضاً لقراءة المستندات بالذكاء الاصطناعي.',
+ 'hr-payroll-wps': 'مرحباً، أود عرضاً لنظام الرواتب وحماية الأجور.',
+ 'nursery-platform': 'مرحباً، أود عرضاً لمنصة الحضانات.',
+ 'iso-9001-quality-portal': 'مرحباً، أود عرضاً لبوابة الجودة أيزو 9001.',
+ 'operations-portal': 'مرحباً، أود عرضاً لبوابة التشغيل.',
+ 'managed-social-media': 'مرحباً، أود معرفة المزيد عن إدارة التواصل الاجتماعي.',
+}
+assert set(WA_AR) == {f['slug'] for f in F}

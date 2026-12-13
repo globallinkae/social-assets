@@ -4,7 +4,7 @@ and the 2-page services overview (EN and AR) into dist/.
 Needs: pip install qrcode; Node + Playwright (render.js). Fonts are taken from ../website-demos/fonts (OFL)."""
 import os, io, shutil, subprocess, urllib.parse, json
 import qrcode, qrcode.image.svg
-from content import F, COMMON, OV, OV_SERV, CLIENTS, WA, WA_SHOW, SITE, LEGAL
+from content import F, COMMON, OV, OV_SERV, CLIENTS, WA, WA_SHOW, SITE, LEGAL, WA_AR
 
 D = os.path.dirname(os.path.abspath(__file__)); OUT = D + '/out'; DIST = D + '/dist'
 if os.path.exists(OUT): shutil.rmtree(OUT)
@@ -154,7 +154,7 @@ def flyer_page(fl, lang):
 <div class="tx"><span class="tag">{t['tag']}</span><h1>{t['h1']}</h1><p class="lead">{t['lead']}</p>{price}</div></div>
 <div class="body"><div><h2>{c['feats_h']}</h2><div class="feats">{feats}</div></div>
 <div><h2>{c['see_h']}</h2><div class="see"><div style="flex:1;min-width:0"><div class="shots n{n}">{shots}</div><div class="note">{t['note']}</div></div><div class="proof">{proof}</div></div></div></div>
-{cta(lang, h, p, wa_url(fl['wa_text']))}</section>'''
+{cta(lang, h, p, wa_url(fl['wa_text'] if lang == 'en' else WA_AR[fl['slug']]))}</section>'''
 
 def overview(lang):
     o = OV[lang]; d = ' dir="rtl" lang="ar"' if lang == 'ar' else ' lang="en"'
