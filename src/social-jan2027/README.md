@@ -7,6 +7,9 @@
 - LinkedIn gets post N on day N. Instagram gets the next post of the same week (Fri → Mon), so the two channels never show the same post on the same day, and each image is used once per channel.
 - Arabic posts p04, p09, p14, p19: Instagram caption in Arabic, LinkedIn caption EN + AR.
 
+## v1.3 (14 Dec 2026, item 20q)
+p04 (Arabic "systems" post) now shows the real Eastwinds Arabic QMS dashboard; the previous laptop screen came from a different client system and was mislabelled. Only p04, the xlsx and the contact sheet changed. social-qa: 0 problems.
+
 ## v1.2 (14 Dec 2026, item 20o)
 The real UEC / CKA screens now come from src/screen-privacy/safe (copied into img/, sales-flyers/img and industry-lp/img): every readable personal name and real pay figure is blurred. Changed images: p02, p06, p07, p08, p09, p16 (+ xlsx thumbnails and contact sheet). Text unchanged; social-qa: 0 problems.
 

@@ -35,3 +35,6 @@ Instagram caption drafts: captions-ig.md. Names blurred also on the Eastwinds in
 
 ## Privacy rebuild (phase 2 item 20p, 14 Dec 2026)
 r02-nursery-staff, r06-payslips, r13-year-end and r14-tablet-signin (tt + ig) were rebuilt from the blurred safe screens of src/screen-privacy (UEC payroll / overview / staff phone, CKA dashboard / staff phone / class tablet). Two more fixes in this rebuild: **img/uec-staff-phone.jpg** (r06-tt) still showed the worker's first name under the header → blurred; **r13-year-end-tt** used img/ops-dashboard-aed.jpg with real AED figures → the scene now shows the SAMPLE screen clean-profit.jpg (invented data), and ops-dashboard-aed.jpg itself is blurred. Frames checked on videos/contact-sheet-r02-r06-r13-r14.jpg: no readable personal names, real figures or child names. Same copy, voices, music seeds as before. Drafts only — plan.json, media/ and Buffer untouched.
+
+## Item 20q (14 Dec 2026)
+r10-daily-pdf-ig rebuilt: img/ew-invoice.jpg now blurs the real project line, subject and every amount (src/screen-privacy). img/qms-chat-phone.jpg and img/uec-attendance.jpg replaced by blurred masters; img/qms-ar-dashboard.jpg is now the Eastwinds Arabic QMS dashboard. Frames: videos/contact-sheet-r10-ig-20q.jpg. Drafts only — plan.json, media/ and Buffer untouched.

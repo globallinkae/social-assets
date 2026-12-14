@@ -32,3 +32,6 @@ render.js reports any page whose content is taller than A4 or overlaps the foote
 - Arabic copy (checked by Claude) and the claims: "650 staff processed by one client in under 2 hours" (AI reading, reused from the month-1 ads), "Eastwinds: integrated management portal built by Global Link" (ISO flyer, screens from the Eastwinds portal), "UEC: in daily use", "CKA Connect built by Global Link", "Clients in four countries".
 - Screens: UEC payroll / phone, CKA dashboard / staff phone, Eastwinds QMS dashboards (names hidden or not readable at print size); AI-reading, operations and IT-desk screens are rendered samples with invented data; website shots are Al Ain Civic Center, LumiTech and the fictional demo set.
 - Not printed, not sent, not uploaded anywhere public.
+
+## Item 20q (14 Dec 2026)
+Flyer 06 (ISO 9001): the second screen was not an Eastwinds QMS screen but a dashboard from a different client system. img/qms-ar-dashboard.jpg is now the real Eastwinds Arabic QMS dashboard (src/screen-privacy/safe). Only flyer 06 rebuilt (print-qa: 0 problems, 0 warnings).

@@ -26,3 +26,6 @@ Copy: `content.py` (image text) and `gig-texts.md` (listing text). Fonts from sr
 
 ## v1.1 (13 Dec 2026, item 20o)
 Real client screens now come from ../screen-privacy/safe/: the UEC payroll laptop screen had readable employee names, IDs, a client company, per-row pay and the net-pay total, and the CKA screens still showed a signed-in user name and a "from <name>" task line although the images say "Real system · names hidden". All are blurred now; the g8 social cards use the v1.1 social post images (p07, p19). Rebuilt images: g1-hr-1, g1-hr-2, g1-hr-1-thumb, g6-nur-1, g6-nur-2, g6-nur-1-thumb, g8-soc-1, g8-soc-2, g8-soc-1-thumb + contact-sheet.pdf. render.js: 34 pages, 0 problems. Text unchanged.
+
+## v1.2 (14 Dec 2026, item 20q)
+g3-qms-2 "Arabic dashboard" now shows the real Eastwinds Arabic QMS dashboard (the old screen came from a different client system). Rebuilt g3-qms-2 + contact-sheet.pdf; render.js 34 pages, 0 problems.

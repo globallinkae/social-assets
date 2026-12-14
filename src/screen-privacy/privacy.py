@@ -64,6 +64,25 @@ BOXES = {
         (740, 386, 812, 460),      # money out amounts
         (735, 520, 812, 625),      # latest expenses amounts
     ]),
+    # Eastwinds invoice (1000x625), r10-daily-pdf-ig video: real project line, subject and every amount (item 20q; bill-to already blurred at source)
+    'ew-invoice': dict(src='social-v2/img/ew-invoice.jpg', boxes=[
+        (360, 338, 720, 380),      # project
+        (780, 338, 930, 380),      # total (header band)
+        (130, 398, 450, 426),      # subject
+        (600, 484, 925, 512),      # qty / unit price / amount
+        (820, 530, 925, 558),      # subtotal
+        (800, 568, 925, 604),      # total AED
+        (68, 576, 340, 600),       # amount in words
+    ]),
+    # Eastwinds QMS chat phone (520x1184): three staff names + @mention (item 20q)
+    'qms-chat-phone': dict(src='social-v2/img/qms-chat-phone.jpg', boxes=[
+        (0, 112, 250, 158), (0, 308, 225, 352), (0, 462, 200, 508), (212, 358, 305, 394),
+    ]),
+    # UEC timesheets grid (1000x625): employee names / IDs / pay type and the signed-in HR user (item 20q)
+    'uec-attendance': dict(src='social-v2/img/uec-attendance.jpg', boxes=[
+        (866, 8, 1000, 44),
+        (218, 122, 380, 522),
+    ]),
     # UEC payslip: employee name already blurred at source
     'uec-payslip': dict(src='sales-flyers/img/uec-payslip.jpg', boxes=[]),
 }
