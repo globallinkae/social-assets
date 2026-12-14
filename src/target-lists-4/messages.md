@@ -1,10 +1,11 @@
-# Global Link · first-message drafts, set 4 (v1.0, 13 Dec 2026)
+# Global Link · first-message drafts, set 4 (v1.1, 14 Dec 2026 — Arabic review; v1.0 13 Dec 2026)
 
 Drafts only. **Nothing has been sent.** Abrar sends every message himself after checking the company.
 
 How to use
 - `{company}` = company name from the list; `{hook}` = one short line you write from the `notes` column (optional; delete it if not used).
 - WhatsApp: send only to the number the company publishes for enquiries (landline-only rows → email or call instead). One message, no follow-up spam; if they say no or ask to stop, mark the row "Do not contact".
+- Greeting: the drafts open with "Good morning" / «صباح الخير». If you send after 12:00, change it to "Good afternoon" / «مساء الخير» (same in the per-row draft in the xlsx).
 - Sign-off everywhere: Muhammad Abrar · Global Link International, Abu Dhabi · +971 50 524 2292 · global-link.ae
 - No client names in cold messages, no Al Falaj, no prices except "One-page website from AED 2,500". The matching landing pages (set 4, not uploaded yet) are lp/ac-mep-maintenance, pest-control, travel-agencies, pharmacies, printing-signage, accounting-firms — add the link only after they are live.
 
@@ -67,7 +68,7 @@ Muhammad Abrar · Global Link · global-link.ae
 ### WhatsApp (AR)
 صباح الخير فريق {company}،
 
-معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لشركات مكافحة الآفات أنظمة باللغتين العربية والإنجليزية: جدولة الزيارات، وتطبيقاً للفنيين لفحص محطات الطُعم مع الصور، وتقرير خدمة يُرسل إلى العميل بالبريد بعد كل زيارة، وتتبّع المبيدات حسب رقم التشغيلة ومخزون كل مركبة، وعقوداً مع زيارات المتابعة، وفواتير.
+معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لشركات مكافحة الآفات أنظمة باللغتين العربية والإنجليزية: جدولة الزيارات، وتطبيقاً للفنيين لفحص محطات الطُعم مع الصور، وتقرير خدمة يُرسل إلى العميل بالبريد الإلكتروني بعد كل زيارة، وتتبّع المبيدات حسب رقم التشغيلة ومخزون كل مركبة، وعقوداً مع زيارات المتابعة، وفواتير.
 
 هل يناسبكم عرض توضيحي لمدة 20 دقيقة في الوقت الذي تختارونه؟ وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
 
@@ -239,7 +240,7 @@ Muhammad Abrar · Global Link · global-link.ae
 ### WhatsApp (AR)
 صباح الخير فريق {company}،
 
-معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لمكاتب المحاسبة والتدقيق أنظمة باللغتين العربية والإنجليزية: العملاء والمهام، ومواعيد ضريبة القيمة المضافة وضريبة الشركات والتدقيق والرواتب، وبوابة آمنة لمستندات العملاء، وسجلات ساعات العمل، والأتعاب والفواتير، ومراحل الاعتماد من المُعِدّ إلى المراجع ثم الشريك.
+معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لمكاتب المحاسبة والتدقيق أنظمة باللغتين العربية والإنجليزية: العملاء والتكليفات، ومواعيد ضريبة القيمة المضافة وضريبة الشركات والتدقيق والرواتب، وبوابة آمنة لمستندات العملاء، وسجلات ساعات العمل، والأتعاب والفواتير، ومراحل الاعتماد من المُعِدّ إلى المراجع ثم الشريك.
 
 هل يناسبكم عرض توضيحي لمدة 20 دقيقة في الوقت الذي تختارونه؟ وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
 

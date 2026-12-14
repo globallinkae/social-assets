@@ -1,10 +1,11 @@
-# Global Link · first-message drafts, set 2 (v1.0, 10 Dec 2026)
+# Global Link · first-message drafts, set 2 (v1.1, 14 Dec 2026 — Arabic review; v1.0 10 Dec 2026)
 
 Drafts only. **Nothing has been sent.** Abrar sends every message himself after checking the company.
 
 How to use
 - `{company}` = company name from the list; `{hook}` = one short line you write from the `notes` column (optional; delete it if not used).
 - WhatsApp: send only to the number the company publishes for enquiries (landline-only rows → email or call instead). One message, no follow-up spam; if they say no or ask to stop, mark the row "Do not contact".
+- Greeting: the drafts open with "Good morning" / «صباح الخير». If you send after 12:00, change it to "Good afternoon" / «مساء الخير» (same in the per-row draft in the xlsx).
 - Sign-off everywhere: Muhammad Abrar · Global Link International, Abu Dhabi · +971 50 524 2292 · global-link.ae
 - Proof lines use only approved wording (no client names in cold messages; no Al Falaj). No prices except "One-page website from AED 2,500".
 
@@ -234,7 +235,7 @@ Muhammad Abrar · Global Link · global-link.ae
 ### WhatsApp (AR)
 صباح الخير فريق {company}،
 
-معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نبني لشركات التجارة أنظمة تشغيل متكاملة: عروض الأسعار وإشعارات التسليم والفواتير والمخزون في نظام واحد باللغتين، مع قراءة فواتير الموردين وأوامر الشراء بالذكاء الاصطناعي حتى لا يعيد فريقكم إدخالها يدوياً.
+معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نبني لشركات التجارة بوابات متكاملة لإدارة العمليات: عروض الأسعار وإشعارات التسليم والفواتير والمخزون في نظام واحد باللغتين، مع قراءة فواتير الموردين وأوامر الشراء بالذكاء الاصطناعي حتى لا يعيد فريقكم إدخالها يدوياً.
 
 هل يناسبكم عرض توضيحي لمدة 20 دقيقة في الوقت الذي تختارونه؟ وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
 
