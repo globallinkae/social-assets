@@ -125,7 +125,7 @@ VIDEOS.update({
  'r13-year-end-tt': dict(music='marimba', seed=113, shift=-3, voice='am_onyx', ac='#FACC15', ink='#2A2200', bg=NAVY,
    blobs=[(600, 100, 700, '#5B2EE0'), (-200, 1200, 600, '#FACC15')], scenes=[
    dict(type='hook', tag='Plan 2027', text='New year. Same spreadsheets?', hl=['Same', 'spreadsheets?'], vo='New year. Same spreadsheets?'),
-   dict(type='screen', img='ops-dashboard-aed.jpg', focus=[0, .15, 1, .17], pill='Profit, live', vo='Start twenty twenty-seven with sales, costs and profit, live.', cap='Start 2027 with sales, costs and profit, live.', capHl=['2027', 'live.']),
+   dict(type='screen', img='clean-profit.jpg', focus=[.18, .09, .8, .11], pill='Profit, live', vo='Start twenty twenty-seven with sales, costs and profit, live.', cap='Start 2027 with sales, costs and profit, live.', capHl=['2027', 'live.']),
    dict(type='screen', img='uec-overview.jpg', focus=[.2, .1, .8, .22], noring=True, pill='HR &amp; payroll', vo='HR and payroll on the same system.'),
    dict(type='stat', num='2–3 weeks', label='to go live, for most portals', vo='Most portals go live in two to three weeks.', cap='Most portals go live in 2–3 weeks', capHl=['2–3', 'weeks']),
    END_TT('Business systems trusted across the UAE and Saudi Arabia')]),

@@ -52,6 +52,18 @@ BOXES = {
         (210, 360, 296, 510),      # client company names (headcount chart)
         (500, 595, 640, 615),      # receivable / cash changes
     ]),
+    # UEC staff phone, r06 video (545x1298): worker's first name under the header (header already blurred at source) (item 20p)
+    'uec-staff-phone': dict(src='social-v2/img/uec-staff-phone.jpg', boxes=[
+        (0, 108, 300, 205),
+    ]),
+    # Operations dashboard with real AED figures (836x625), r13 video: every amount blurred (item 20p; the video now uses a sample screen instead)
+    'ops-dashboard-aed': dict(src='social-v2/img/ops-dashboard-aed.jpg', boxes=[
+        (30, 128, 800, 182),       # sales / spent / profit band + 12-month line
+        (28, 222, 300, 262), (296, 222, 545, 262), (565, 222, 815, 262),
+        (28, 295, 300, 335), (296, 295, 545, 335), (565, 295, 815, 335),
+        (740, 386, 812, 460),      # money out amounts
+        (735, 520, 812, 625),      # latest expenses amounts
+    ]),
     # UEC payslip: employee name already blurred at source
     'uec-payslip': dict(src='sales-flyers/img/uec-payslip.jpg', boxes=[]),
 }
