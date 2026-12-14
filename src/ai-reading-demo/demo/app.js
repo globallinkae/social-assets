@@ -1,4 +1,4 @@
-/* Global Link · AI document reading demo v1.0 */
+/* Global Link · AI document reading demo v1.1 */
 (function () {
   var T = window.T, $ = function (id) { return document.getElementById(id); };
   var busy = false, last = null;
@@ -26,13 +26,23 @@
 
   function reset() { $('work').hidden = true; $('empty').hidden = false; document.querySelectorAll('.smp').forEach(function (x) { x.classList.remove('on'); }); }
 
+  function msg(k) { return (T.errs && T.errs[k]) || T.err; }
+  var OK_TYPES = /^(image\/(jpeg|png|webp|gif)|application\/pdf)$/;
+
   function send(f, isSample) {
-    if (busy) return; busy = true; last = null;
+    if (busy) return;
+    if (f.size > 8 * 1024 * 1024 || (f.type && !OK_TYPES.test(f.type))) {
+      $('empty').hidden = true; $('work').hidden = false; $('acts').hidden = true;
+      $('hdr').innerHTML = ''; $('kpis').innerHTML = ''; $('tbl').innerHTML = ''; $('fl').textContent = '';
+      var pv0 = $('pv'); pv0.className = 'pvimg'; pv0.textContent = ''; pv0.style.backgroundImage = '';
+      return error(msg(f.size > 8 * 1024 * 1024 ? 'too_big' : 'type'));
+    }
+    busy = true; last = null;
     $('empty').hidden = true; $('work').hidden = false; $('acts').hidden = true;
     $('hdr').innerHTML = ''; $('kpis').innerHTML = ''; $('tbl').innerHTML = ''; $('fl').textContent = '';
     var pv = $('pv');
     if (/pdf/.test(f.type)) { pv.className = 'pvimg pdf'; pv.style.backgroundImage = ''; pv.textContent = 'PDF'; }
-    else { pv.className = 'pvimg'; pv.textContent = ''; pv.style.backgroundImage = 'url(' + URL.createObjectURL(f) + ')'; }
+    else { pv.className = 'pvimg'; pv.textContent = ''; if (pv.dataset.url) URL.revokeObjectURL(pv.dataset.url); pv.dataset.url = URL.createObjectURL(f); pv.style.backgroundImage = 'url(' + pv.dataset.url + ')'; }
     $('scan').classList.add('on');
     var st = $('stat'); st.className = 'stat'; st.innerHTML = '<span class="sp"></span>' + esc(T.reading);
     if (innerWidth < 1000) $('out').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -40,7 +50,7 @@
     var fd = new FormData(); fd.append('file', f);
     fetch('read.php', { method: 'POST', body: fd, headers: { 'X-GL-Demo': '1' } })
       .then(function (r) { return r.json().catch(function () { return { ok: false, message: T.err }; }); })
-      .then(function (d) { busy = false; $('scan').classList.remove('on'); if (!d.ok) return error(d.message || T.err); show(d); })
+      .then(function (d) { busy = false; $('scan').classList.remove('on'); if (!d.ok) return error(d.error ? msg(d.error) : T.err); show(d); })
       .catch(function () { busy = false; $('scan').classList.remove('on'); error(T.err); });
   }
 
@@ -77,7 +87,7 @@
 
   function csv() {
     if (!last) return;
-    var q = function (v) { v = String(v == null ? '' : v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+    var q = function (v) { v = String(v == null ? '' : v); if (/^[=+\-@\t\r]/.test(v) && !/^-?\d+(\.\d+)?$/.test(v)) v = "'" + v; return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
     var lines = [['date', 'name', 'employee_id', 'location', 'time_in', 'time_out', 'hours', 'status', 'reasons'].join(',')];
     last.rows.forEach(function (r) { lines.push([r.date, r.name, r.employee_id, r.location, r.time_in, r.time_out, fmtH(r.hours), r.status, r.reasons.join(' ')].map(q).join(',')); });
     var a = document.createElement('a');

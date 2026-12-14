@@ -1,4 +1,14 @@
-Global Link - AI document reading demo v1.0 (built 9 Dec 2026, NOT uploaded)
+Global Link - AI document reading demo v1.1 (14 Dec 2026; v1.0 9 Dec; NOT uploaded)
+
+WHAT CHANGED IN v1.1 (QA pass 14 Dec)
+- Arabic page now shows every error in Arabic (v1.0 showed the server's English messages on ar.html).
+- Files over 8 MB or of the wrong type are refused in the browser before uploading.
+- Very large photos (over 40 megapixels) are refused before decoding (would run out of server memory),
+  and pictures still over the Claude API's 5 MB image limit after resizing get a clear message.
+- PDFs over 5 pages are refused (keeps the cost of one demo read small).
+- Download CSV: a cell starting with = + - @ gets a leading ' so Excel never runs it as a formula.
+- A line whose out time is before its in time (after the break) is flagged and no longer counts as negative hours.
+- WhatsApp links fully URL-encoded; old rate-limit files are cleaned up; asset URLs ?v=1.1.
 
 WHAT IT IS
 A public demo page: a prospect uploads a photo / scan / PDF of a handwritten timesheet (or taps one of

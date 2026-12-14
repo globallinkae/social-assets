@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the AI document reading demo pages (EN + AR) into demo/.
 Upload the demo/ folder to public_html/ai-demo/ on global-link.ae (only after Abrar's Go Ahead)."""
-import os, json, shutil
+import os, json, shutil, urllib.parse
 D = os.path.dirname(os.path.abspath(__file__)); OUT = D + '/demo'
 os.makedirs(OUT + '/img', exist_ok=True)
 shutil.copy(D + '/../ads-month1/lp/img/logo.png', OUT + '/img/logo.png')
@@ -34,6 +34,13 @@ T = {
   next=[('Approve with a PIN', 'Supervisors confirm flagged lines on their phone, with a full audit log.'), ('Payroll and WPS', 'Approved hours become overtime, payroll and the WPS salary file.'), ('Client sheets and invoices', 'Hours per site turn into client timesheets and invoices.'), ('Any document', 'Delivery notes, job cards, forms and receipts can be read the same way.')],
   cta_h='Want to see it with your own sheets?', cta_s='Send us one of your real timesheets on WhatsApp and we will show you the result in a 20-minute call.',
   wa_text='Hello Global Link, I tried the AI timesheet demo and would like to see it with our own sheets.',
+  errs=dict(no_file='Please choose a photo, scan or PDF.', too_big='The file is larger than 8 MB.', type='Please upload a JPG, PNG, WEBP or PDF file.',
+   not_ready='Live AI reading is being switched on. Please try one of the sample sheets for now.',
+   rate_ip='You have read several sheets already. Please try again in an hour, or message us on WhatsApp for a full demo.',
+   rate_day='The demo is very busy today. Please message us on WhatsApp and we will read your sheet for you.',
+   ai_busy='The AI service is busy. Please try again in a minute.', ai_error='The AI could not read this file right now. Please try again or use a sample sheet.',
+   ai_unclear='The AI could not read this file. Please try a clearer photo.', pdf_pages='Please upload a PDF of up to 5 pages.',
+   too_big_ai='This picture is too large to read. Please send a smaller photo or a screenshot of the sheet.'),
   err='Something went wrong. Please try again.', foot='AI document reading by Global Link · Abu Dhabi, UAE', names='Names on the sample sheets are invented.'),
  'ar': dict(
   dir='rtl', file='ar.html', other='index.html', other_lbl='English',
@@ -59,6 +66,13 @@ T = {
   next=[('اعتماد برمز PIN', 'يؤكد المشرفون الأسطر التي عليها تنبيه من هواتفهم مع سجل تدقيق كامل.'), ('الرواتب ونظام حماية الأجور', 'تتحول الساعات المعتمدة إلى عمل إضافي ورواتب وملف حماية الأجور (WPS).'), ('كشوف العملاء والفواتير', 'تتحول ساعات كل موقع إلى كشوف دوام للعملاء وفواتير.'), ('أي مستند', 'يمكن قراءة مذكرات التسليم وبطاقات العمل والنماذج وإيصالات الدفع بالطريقة نفسها.')],
   cta_h='هل تريد تجربته على كشوفك الخاصة؟', cta_s='أرسل لنا أحد كشوف الدوام الفعلية لديك على واتساب وسنعرض لك النتيجة في مكالمة مدتها 20 دقيقة.',
   wa_text='مرحباً جلوبال لينك، جرّبت عرض قراءة كشوف الدوام بالذكاء الاصطناعي وأود رؤيته على كشوفنا.',
+  errs=dict(no_file='يُرجى اختيار صورة أو مسح ضوئي أو ملف PDF.', too_big='حجم الملف أكبر من 8 ميجابايت.', type='يُرجى رفع ملف بصيغة JPG أو PNG أو WEBP أو PDF.',
+   not_ready='يجري الآن تفعيل القراءة المباشرة بالذكاء الاصطناعي. يُرجى تجربة أحد النماذج حالياً.',
+   rate_ip='لقد قرأت عدة كشوف بالفعل. يُرجى المحاولة بعد ساعة، أو راسلنا على واتساب لعرض كامل.',
+   rate_day='العرض مزدحم جداً اليوم. راسلنا على واتساب وسنقرأ الكشف لك.',
+   ai_busy='خدمة الذكاء الاصطناعي مشغولة الآن. يُرجى المحاولة بعد دقيقة.', ai_error='تعذّرت قراءة هذا الملف الآن. يُرجى المحاولة مرة أخرى أو تجربة أحد النماذج.',
+   ai_unclear='تعذّرت قراءة هذا الملف. يُرجى تجربة صورة أوضح.', pdf_pages='يُرجى رفع ملف PDF من 5 صفحات كحد أقصى.',
+   too_big_ai='الصورة كبيرة جداً للقراءة. يُرجى إرسال صورة أصغر أو لقطة شاشة للكشف.'),
   err='حدث خطأ. يُرجى المحاولة مرة أخرى.', foot='قراءة المستندات بالذكاء الاصطناعي من جلوبال لينك · أبوظبي، الإمارات', names='الأسماء في النماذج من نسج الخيال.'),
 }
 
@@ -66,11 +80,11 @@ WA_SVG = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0
 UP_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 16V4m0 0-4 4m4-4 4 4M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>'
 
 def build(lang):
-    t = T[lang]; wa = f"https://wa.me/{WA}?text=" + t['wa_text'].replace(' ', '%20')
+    t = T[lang]; wa = f"https://wa.me/{WA}?text=" + urllib.parse.quote(t['wa_text'])
     samples = ''.join(f'<button type="button" class="smp" data-src="samples/ts-{i}.jpg"><img src="samples/ts-{i}-thumb.jpg" alt="" loading="lazy"><span>{t["s" + str(i)]}</span></button>' for i in (1, 2, 3))
     empty = ''.join(f'<li>{x}</li>' for x in t['empty'])
     nxt = ''.join(f'<div class="card"><div class="num">{i+1}</div><h3>{a}</h3><p>{b}</p></div>' for i, (a, b) in enumerate(t['next']))
-    js_t = {k: t[k] for k in ['reading', 'done', 'sec', 'cols', 'st_ok', 'st_check', 'why', 'preview', 'flag_note', 'flag_none', 'err', 'h_doc', 'h_site', 'h_period', 'h_break', 'k_rows', 'k_hours', 'k_check', 'k_time']}
+    js_t = {k: t[k] for k in ['reading', 'done', 'sec', 'cols', 'st_ok', 'st_check', 'why', 'preview', 'flag_note', 'flag_none', 'err', 'errs', 'h_doc', 'h_site', 'h_period', 'h_break', 'k_rows', 'k_hours', 'k_check', 'k_time']}
     return f"""<!doctype html>
 <html lang="{lang}" dir="{t['dir']}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{t['title']}</title><meta name="description" content="{t['desc']}"><meta name="robots" content="index,follow">
@@ -78,7 +92,7 @@ def build(lang):
 <meta property="og:title" content="{t['title']}"><meta property="og:description" content="{t['desc']}"><meta property="og:image" content="https://global-link.ae/ai-demo/samples/ts-1.jpg">
 <link rel="icon" href="img/logo.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=1.0">
+<link rel="stylesheet" href="app.css?v=1.1">
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{GA}');</script>
 </head><body>
@@ -110,7 +124,7 @@ def build(lang):
 <footer><div class="w"><span>© 2026 Global Link · global-link.ae</span><span>{t['foot']}</span></div></footer>
 <a class="float" data-wa href="{wa}" target="_blank" rel="noopener" aria-label="WhatsApp">{WA_SVG}</a>
 <script>window.T={json.dumps(js_t, ensure_ascii=False)};</script>
-<script src="app.js?v=1.0"></script>
+<script src="app.js?v=1.1"></script>
 </body></html>"""
 
 for lang in T:

@@ -1,6 +1,6 @@
 <?php
 /*
- * Global Link · AI document reading demo · read.php v1.0 (9 Dec 2026)
+ * Global Link · AI document reading demo · read.php v1.1 (14 Dec 2026; v1.0 9 Dec)
  * Receives one photo / scan / PDF of a handwritten timesheet, asks Claude to read it,
  * checks the hours and returns JSON for the demo page.
  *
@@ -14,7 +14,10 @@ header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
 header('Referrer-Policy: same-origin');
 
-const DEMO_VERSION = '1.0';
+const DEMO_VERSION = '1.1';
+const MAX_PIXELS = 40000000;     // larger photos are refused before decoding (GD needs ~5 bytes per pixel)
+const MAX_AI_B64 = 5000000;      // Claude API limit is 5 MB per image (base64); stay under it
+const MAX_PDF_PAGES = 5;         // keeps the cost of one demo read small
 const MAX_BYTES = 8 * 1024 * 1024;
 const LONG_EDGE = 1800;          // images are resized to this before sending (fewer tokens, EXIF removed)
 const OVER_HOURS = 10.0;         // shifts above this are flagged for a person to confirm
@@ -29,6 +32,7 @@ $cfg += [
     'api_key' => '', 'model' => 'claude-sonnet-5-5', 'api_url' => 'https://api.anthropic.com/v1/messages',
     'max_per_ip_hour' => 8, 'max_per_day' => 150, 'data_dir' => dirname($cfgFile) . '/ai-demo-data',
 ];
+@ini_set('memory_limit', '256M');
 $hasKey = is_string($cfg['api_key']) && strlen(trim($cfg['api_key'])) > 20;
 $dataDir = rtrim((string) $cfg['data_dir'], '/');
 if (!is_dir($dataDir)) @mkdir($dataDir, 0700, true);
@@ -85,11 +89,20 @@ function limited(string $file, int $max, int $window): bool {
     flock($fh, LOCK_UN); fclose($fh);
     return $hit;
 }
+if (mt_rand(1, 50) === 1) foreach (glob("$dataDir/rl-*.json") ?: [] as $old) { if (basename($old) !== 'rl-day.json' && filemtime($old) < time() - 7200) @unlink($old); }
 $ipHash = substr(hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? '') . '|gl-demo'), 0, 20);
 if (limited("$dataDir/rl-$ipHash.json", (int) $cfg['max_per_ip_hour'], 3600)) fail(429, 'rate_ip', 'You have read several sheets already. Please try again in an hour, or message us on WhatsApp for a full demo.');
 if (limited("$dataDir/rl-day.json", (int) $cfg['max_per_day'], 86400)) fail(429, 'rate_day', 'The demo is very busy today. Please message us on WhatsApp and we will read your sheet for you.');
 
 /* ---------- prepare the file ---------- */
+if ($mime === 'application/pdf') {
+    $pages = preg_match_all('#/Type\s*/Page(?![a-zA-Z])#', $bytes);
+    if ($pages > MAX_PDF_PAGES) fail(413, 'pdf_pages', 'Please upload a PDF of up to ' . MAX_PDF_PAGES . ' pages.');
+}
+if ($mime !== 'application/pdf') {
+    $sz = @getimagesizefromstring($bytes);
+    if ($sz && $sz[0] * $sz[1] > MAX_PIXELS) fail(413, 'too_big_ai', 'This picture is too large to read. Please send a smaller photo or a screenshot of the sheet.');
+}
 if ($mime !== 'application/pdf' && function_exists('imagecreatefromstring')) {
     $im = @imagecreatefromstring($bytes);
     if ($im) {
@@ -102,6 +115,7 @@ if ($mime !== 'application/pdf' && function_exists('imagecreatefromstring')) {
         imagedestroy($im); imagedestroy($dst);
     }
 }
+if ($mime !== 'application/pdf' && (int) (ceil(strlen($bytes) / 3) * 4) > MAX_AI_B64) fail(413, 'too_big_ai', 'This picture is too large to read. Please send a smaller photo or a screenshot of the sheet.');
 $media = $mime === 'application/pdf'
     ? ['type' => 'document', 'source' => ['type' => 'base64', 'media_type' => 'application/pdf', 'data' => base64_encode($bytes)]]
     : ['type' => 'image', 'source' => ['type' => 'base64', 'media_type' => $mime, 'data' => base64_encode($bytes)]];
@@ -157,12 +171,12 @@ unset($req, $media);
 if ($resp === false || $code !== 200) {
     $msg = $resp ? (json_decode($resp, true)['error']['message'] ?? substr((string) $resp, 0, 200)) : $cerr;
     logerr("api $code " . preg_replace('/sk-ant-[A-Za-z0-9_-]+/', '[key]', (string) $msg));
-    fail(502, 'ai_error', $code === 429 || $code === 529 ? 'The AI service is busy. Please try again in a minute.' : 'The AI could not read this file right now. Please try again or use a sample sheet.');
+    fail(502, $code === 429 || $code === 529 ? 'ai_busy' : 'ai_error', $code === 429 || $code === 529 ? 'The AI service is busy. Please try again in a minute.' : 'The AI could not read this file right now. Please try again or use a sample sheet.');
 }
 $data = json_decode($resp, true);
 $input = null;
 foreach ($data['content'] ?? [] as $blk) if (($blk['type'] ?? '') === 'tool_use') { $input = $blk['input'] ?? null; break; }
-if (!is_array($input)) { logerr('no tool_use in response'); fail(502, 'ai_error', 'The AI could not read this file. Please try a clearer photo.'); }
+if (!is_array($input)) { logerr('no tool_use in response'); fail(502, 'ai_unclear', 'The AI could not read this file. Please try a clearer photo.'); }
 $secs = round(microtime(true) - $t0, 1);
 if ($sample) { $input['_seconds'] = $secs; @file_put_contents($cacheFile, json_encode($input, JSON_UNESCAPED_UNICODE)); }
 out(200, finish($input, 'ai', $secs));
@@ -183,9 +197,10 @@ function finish(array $in, string $mode, float $secs): array {
         $calc = null;
         if ($a !== null && $b !== null) { if ($b < $a) $b += 1440; $calc = round(($b - $a) / 60 - $brk, 2); }
         $hw = isset($r['hours_written']) && is_numeric($r['hours_written']) ? (float) $r['hours_written'] : null;
-        $hours = $hw ?? $calc;
+        $hours = $hw ?? (($calc !== null && $calc > 0) ? $calc : null);   // out before in (after the break) never counts as negative hours
         if (trim((string) ($r['name'] ?? '')) === '' || $a === null || $b === null) $why[] = 'missing';
         if ($hw !== null && $calc !== null && abs($hw - $calc) > 0.1) $why[] = 'mismatch';
+        if ($hw === null && $calc !== null && $calc <= 0) $why[] = 'missing';
         if ($hours !== null && $hours > OVER_HOURS) $why[] = 'long';
         if (($r['confidence'] ?? 'high') !== 'high') $why[] = 'unclear';
         if ($why) $flagged++;
