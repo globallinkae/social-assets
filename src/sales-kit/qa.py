@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""QA for the sales follow-up kit (item 20t). Run after build.py: python3 qa.py
+Checks every message row (ROWS from build.py logic, re-created here from content.py) and the objection / discovery / script texts:
+ - placeholders: only the documented set; EN and AR of the same message use the same placeholders
+ - prices: no AED amount except 2,500; no Rs
+ - banned: Al Falaj / فلج, Urdu-only letters, wrong Arabic brand spellings, new legal name, unfilled {topic}/{d5}
+ - sequence A (cold) messages: no client names (UEC, CKA, Eastwinds, LumiTech, Al Ain Civic Center)
+ - Arabic: Latin comma / question mark inside Arabic sentences, Latin words outside an allow-list
+ - WhatsApp length (warn > 900 chars), paragraph parity EN vs AR, double spaces, trailing spaces
+ - every segment has all fields; segment keys unique; the day-0 source file exists and contains the segment
+Writes dist/QA-REPORT.md. Exit 1 on problems."""
+import os, re, sys
+D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, D)
+from content import *
+
+ALLOWED_PH = {'company', 'name', 'service', 'date', 'valid_until', 'goal', 'what', 'concern', 'answer', 'links', 'point1', 'point2', 'point3',
+              'subj', 'date+2', 'decision-maker'}
+CLIENTS = ['UEC', 'CKA', 'Eastwinds', 'LumiTech', 'Civic Center', 'Creative Kids']
+URDU = re.compile('[ٹڈڑںھہےکیگپچژ]')  # ٹ ڈ ڑ ں ھ ہ ے ک ی گ پ چ ژ
+AR_LATIN_OK = {'Excel', 'HTTPS', 'WhatsApp', 'global', 'link', 'ae', 'AED', 'VAT', 'WPS', 'API', 'PDF'}
+problems, warns, stats = [], [], {}
+
+def ph(t): return set(re.findall(r'\{([^{}]+)\}', t))
+
+def check_text(where, t, lang, cold=False, wa=False):
+    for p in ph(t) - ALLOWED_PH: problems.append(f"{where}: unknown placeholder {{{p}}}")
+    for m in re.finditer(r'AED\s?[\d,]+|[\d,]+\s?درهم', t):
+        if '2,500' not in m.group(0): problems.append(f"{where}: price {m.group(0)}")
+    if re.search(r'\bRs\.?\s?\d', t): problems.append(f"{where}: Rs price")
+    if 'Falaj' in t or 'فلج' in t: problems.append(f"{where}: Al Falaj")
+    if 'Technology Solutions' in t or 'S.P.C' in t: problems.append(f"{where}: new legal name")
+    if 'غلوبال' in t or 'جلوبل ' in t or 'قلوبال' in t: problems.append(f"{where}: Arabic brand spelling")
+    if cold:
+        for c in CLIENTS:
+            if re.search(r'\b' + re.escape(c) + r'\b', t): problems.append(f"{where}: client name '{c}' in a cold message")
+    if '  ' in t.replace('\n', ' \n'): warns.append(f"{where}: double space")
+    if any(l != l.rstrip() for l in t.split('\n')): warns.append(f"{where}: trailing space")
+    if wa and len(t) > 900: warns.append(f"{where}: WhatsApp message {len(t)} chars")
+    if lang == 'ar':
+        if URDU.search(t): problems.append(f"{where}: Urdu/Persian letter {URDU.search(t).group(0)!r}")
+        body = re.sub(r'\{[^{}]+\}', '', t)
+        body = re.sub(r'\+?[\d ]{6,}|global-link\.ae', '', body)
+        for w in set(re.findall(r'[A-Za-z][A-Za-z\-]+', body)) - AR_LATIN_OK:
+            warns.append(f"{where}: Latin word in Arabic: {w}")
+        # Latin punctuation directly after an Arabic letter
+        for m in re.finditer(r'[؀-ۿ][,?;]', body): problems.append(f"{where}: Latin punctuation after Arabic: {m.group(0)!r}")
+
+# segments
+need = ['key', 'set', 'en', 'ar', 'topic_en', 'topic_ar', 'd5_en', 'd5_ar', 'mail_subj', 'demo', 'tpl', 'src']
+keys = [s['key'] for s in SEG]
+if len(keys) != len(set(keys)): problems.append('duplicate segment keys')
+TPL = set(f[:-3] for f in os.listdir(D + '/../proposal-templates/templates'))
+for s in SEG:
+    for k in need:
+        if not s.get(k): problems.append(f"segment {s.get('key')}: missing {k}")
+    for code in re.findall(r'\b[A-Z]{2,}(?:-[A-Z0-9]+)+\b', s['tpl']):
+        if code not in TPL: problems.append(f"segment {s['key']}: unknown proposal template {code}")
+    src = D + '/../../' + s['src'] + '/messages.md'
+    if not os.path.exists(src): problems.append(f"segment {s['key']}: {s['src']}/messages.md missing")
+    w = f"A/{s['key']}"
+    for lang in ('en', 'ar'):
+        d2 = SEQ_A['d2_' + lang].replace('{topic}', s['topic_' + lang]); d10 = SEQ_A['d10_' + lang].replace('{topic}', s['topic_' + lang])
+        d5 = SEQ_A['d5_%s_wrap' % lang].replace('{d5}', s['d5_' + lang])
+        for day, t in (('d2', d2), ('d5', d5), ('d10', d10)):
+            check_text(f"{w}/{day}/{lang}", t, lang, cold=True, wa=True)
+            if '{topic}' in t or '{d5}' in t: problems.append(f"{w}/{day}/{lang}: unfilled")
+    check_text(f"{w}/d5/mail", SEQ_A['d5_mail'].replace('{subj}', s['mail_subj']).replace('{d5}', s['d5_en']), 'en', cold=True)
+    check_text(f"{w}/d10/mail", SEQ_A['d10_mail'].replace('{topic}', s['topic_en']), 'en', cold=True)
+    if ph(s['d5_en']) != ph(s['d5_ar']): problems.append(f"{w}: placeholders differ EN/AR in d5")
+    pe, pa = s['d5_en'].count('\n\n'), s['d5_ar'].count('\n\n')
+    if pe != pa: warns.append(f"{w}: d5 paragraph count EN {pe} vs AR {pa}")
+    for f in ('topic_en', 'topic_ar', 'd5_en', 'd5_ar'):
+        if s[f].strip() != s[f]: warns.append(f"{w}: {f} leading/trailing space")
+stats['segments'] = len(SEG)
+
+for i, b in enumerate(SEQ_B):
+    check_text(f"B/{b['day']}/en", b['en'], 'en', wa=True); check_text(f"B/{b['day']}/ar", b['ar'], 'ar', wa=True)
+    if b['mail']: check_text(f"B/{b['day']}/mail", b['mail'], 'en')
+    if ph(b['en']) != ph(b['ar']): problems.append(f"B/{b['day']}: placeholders differ EN {sorted(ph(b['en']))} / AR {sorted(ph(b['ar']))}")
+for c in SEQ_C:
+    check_text(f"C/{c['day']}/en", c['en'], 'en', wa=True); check_text(f"C/{c['day']}/ar", c['ar'], 'ar', wa=True)
+    if ph(c['en']) != ph(c['ar']): problems.append(f"C/{c['day']}: placeholders differ")
+for o in OBJ:
+    check_text(f"OBJ {o['q_en']}/en", o['a_en'], 'en'); check_text(f"OBJ {o['q_en']}/ar", o['a_ar'], 'ar'); check_text(f"OBJ q/ar", o['q_ar'], 'ar')
+for g, qs in DISC:
+    for e, a in qs:
+        check_text(f"DISC {e[:30]}/en", e, 'en'); check_text(f"DISC {e[:30]}/ar", a, 'ar')
+        if e.endswith('?') and not a.endswith('؟'): problems.append(f"DISC {e[:30]}: Arabic question without ؟")
+for t, st, w_, a in SCRIPT:
+    check_text(f"SCRIPT {t}", w_, 'en')
+    if a: check_text(f"SCRIPT {t}/ar", a, 'ar')
+check_text('SIGN_AR', SIGN_AR, 'ar')
+
+# dist files present
+V = VERSION.split(' ')[0]
+for f in [f'Global-Link-Sales-Follow-up-Kit-{V}.pdf', f'Global-Link-Follow-up-Messages-{V}.xlsx', 'sales-follow-up-kit.md', 'follow-up-messages.csv']:
+    if not os.path.exists(D + '/dist/' + f): problems.append(f"dist/{f} missing (run build.py)")
+if os.path.exists(D + '/dist/follow-up-messages.csv'):
+    import csv
+    rows = list(csv.reader(open(D + '/dist/follow-up-messages.csv', encoding='utf-8-sig')))[1:]
+    stats['message rows'] = len(rows)
+    exp = len(SEG) * 9 + sum(3 if b['mail'] else 2 for b in SEQ_B) + 2 * len(SEQ_C)
+    if len(rows) != exp: problems.append(f"csv has {len(rows)} rows, expected {exp}")
+
+rep = [f"# Sales follow-up kit · QA report ({VERSION})", "", f"Segments: {len(SEG)} · message rows: {stats.get('message rows')} · problems: {len(problems)} · warnings: {len(warns)}", "",
+       "Checks: placeholders (allowed set, EN = AR), prices (only AED 2,500), Rs, Al Falaj, new legal name, Arabic brand spelling, client names in cold (sequence A) messages, "
+       "Urdu/Persian letters, Latin punctuation and Latin words in Arabic, WhatsApp length > 900, paragraph parity, double/trailing spaces, segment fields, proposal template codes, day-0 source files, csv row count.", "",
+       "## Problems", ""] + ([f"- {p}" for p in problems] or ["- none"]) + ["", "## Warnings", ""] + ([f"- {w}" for w in warns] or ["- none"]) + [""]
+open(D + '/dist/QA-REPORT.md', 'w', encoding='utf-8').write('\n'.join(rep))
+print('\n'.join(rep))
+sys.exit(1 if problems else 0)

@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Global Link · sales follow-up kit v1.0 (phase 2 item 16, 11 Dec 2026).
+"""Global Link · sales follow-up kit v1.1 (phase 2 item 16, 11 Dec 2026; v1.1 = item 20t, 14 Dec 2026: +12 segments from sets 3-4, Arabic review).
 All copy in one place (EN + AR). Drafts only: nothing here has been sent to anyone.
 No prospect data in this file (the repo is public). No prices except "One-page website from AED 2,500".
 Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Muhammad Abrar · Global Link."""
 
-VERSION = "v1.0 · 11 Dec 2026"
+VERSION = "v1.1 · 14 Dec 2026"
 SIGN_EN = "Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae"
 SIGN_AR = "محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
 EMAIL_SIGN = "Kind regards,\nMuhammad Abrar\nGlobal Link International, Abu Dhabi\n+971 50 524 2292 · global-link.ae"
@@ -44,20 +44,20 @@ SEG = [
          d5_ar="أعددتُ فيديو قصيراً يعرض صباحاً في الحضانة على نظامنا: تسجيل حضور الأطفال، وتحديث تطبيق أولياء الأمور بصورة، وإرسال تذكير الرسوم تلقائياً. هل أرسله لكم هنا؟ مدته أقل من دقيقة.",
          mail_subj="A one-minute look at a nursery morning in our system",
          demo="Parent app (photos, daily report, fee statement) → morning attendance and pick-up → fees and reminders → staff payroll with the WPS file. Use the CKA Connect screens (names hidden).",
-         tpl="SYS-NURSERY (+ SYS-APP, SYS-CARE)"),
+         tpl="SYS-NURSERY (+ SYS-APP, CARE)"),
     dict(key="contracting", set="Set 1 (item 6)", en="Contracting companies", ar="شركات المقاولات",
          topic_en="site attendance, AI timesheet reading and WPS payroll",
-         topic_ar="حضور المواقع وقراءة جداول الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور",
+         topic_ar="حضور المواقع وقراءة كشوف الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور",
          d5_en="A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, exactly what our AI reads from it — hours, overtime and anything it flags. No cost and no commitment.",
-         d5_ar="عرض سريع: أرسلوا لي صورة لجدول دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه بالضبط: الساعات والعمل الإضافي وأي ملاحظات. دون أي تكلفة أو التزام.",
+         d5_ar="عرض سريع: أرسلوا لي صورة لكشف دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه بالضبط: الساعات والعمل الإضافي وأي ملاحظات. دون أي تكلفة أو التزام.",
          mail_subj="Send us one site timesheet — we'll show you what the AI reads",
          demo="Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Use the UEC payroll and phone screens (names hidden).",
          tpl="SYS-HR + AI-DOC (+ SYS-APP)"),
     dict(key="manpower", set="Set 1 (item 6)", en="Manpower supply companies", ar="شركات توريد العمالة",
          topic_en="AI timesheet reading, client sheets, invoices and WPS payroll",
-         topic_ar="قراءة جداول الدوام بالذكاء الاصطناعي وكشوف العملاء والفواتير ورواتب نظام حماية الأجور",
+         topic_ar="قراءة كشوف الدوام بالذكاء الاصطناعي وكشوف العملاء والفواتير ورواتب نظام حماية الأجور",
          d5_en="A quick offer: send me a photo of one client-site timesheet (names hidden is fine) and I'll send back, the same day, what our AI reads from it and how it fills the client sheet, the invoice hours and the payroll hours in one step. No cost and no commitment.",
-         d5_ar="عرض سريع: أرسلوا لي صورة لجدول دوام واحد من موقع أحد العملاء (لا مانع من إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه وكيف يملأ كشف العميل وساعات الفاتورة وساعات الرواتب في خطوة واحدة. دون أي تكلفة أو التزام.",
+         d5_ar="عرض سريع: أرسلوا لي صورة لكشف دوام واحد من موقع أحد العملاء (لا مانع من إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه وكيف يملأ كشف العميل وساعات الفاتورة وساعات الرواتب في خطوة واحدة. دون أي تكلفة أو التزام.",
          mail_subj="One timesheet in, client sheet + invoice + payroll hours out",
          demo="Client-site timesheet photo → AI reading → client sheet and invoice hours → payroll and WPS file. This is the UEC case: 650 staff processed in under 2 hours.",
          tpl="SYS-HR + AI-DOC (+ SYS-CPORTAL)"),
@@ -119,11 +119,115 @@ SEG = [
          tpl="SYS-OPS or SYS-STOCK + AI-DOC + EINV-CHECK"),
 ]
 
+# ---------------------------------------------------------------- v1.1 (14 Dec 2026): sets 3 + 4 (items 20d / 20j)
+# Topics and demo paths follow the first messages in src/target-lists-3/messages.md and src/target-lists-4/messages.md
+# and the features on the set-3 / set-4 landing pages. Demo screens = the rendered SAMPLE screens of src/industry-lp-3 / -4.
+SEG += [
+    dict(key="garages", set="Set 3 (item 20d)", en="Auto garages & service workshops", ar="الكراجات ومراكز صيانة السيارات",
+         topic_en="the workshop system (job cards with photos, WhatsApp approvals, parts, technician hours and VAT invoices)",
+         topic_ar="نظام الورشة (بطاقات العمل مع الصور، وموافقات العملاء عبر واتساب، وقطع الغيار، وساعات الفنيين، والفواتير الضريبية)",
+         d5_en="Something you might find useful: I can send you three sample screens — a job card with the check-in photos, the WhatsApp message a customer receives to approve extra work, and the profit per car after parts and technician hours. Shall I share them here?",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم ثلاث شاشات نموذجية: بطاقة عمل مع صور استلام السيارة، ورسالة واتساب التي تصل العميل للموافقة على الأعمال الإضافية، وربح كل سيارة بعد احتساب قطع الغيار وساعات الفنيين. هل أشاركها معكم هنا؟",
+         mail_subj="Three workshop screens for {company}: job card, WhatsApp approval, profit per car",
+         demo="Job card with check-in photos → extra work sent to the customer and approved on WhatsApp → parts and technician hours per job → VAT invoice and service reminder. Use the set-3 garage sample screens.",
+         tpl="SYS-OPS + SYS-BOOK (+ WEB-BUSINESS)"),
+    dict(key="fitout", set="Set 3 (item 20d)", en="Interior fit-out companies", ar="شركات التصميم الداخلي والتشطيبات",
+         topic_en="the project system (BOQ and variations, site diary, snagging and handover, purchasing and progress billing)",
+         topic_ar="نظام إدارة المشاريع (جداول الكميات والأوامر التغييرية، ويومية الموقع، وقوائم الملاحظات والتسليم، والمشتريات، والفوترة المرحلية)",
+         d5_en="Something you might find useful: I can send you two sample screens — the daily site diary with photos, and the snag list that turns into the handover report for the client. Shall I share them here?",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: يومية الموقع مع الصور، وقائمة الملاحظات التي تتحول إلى تقرير التسليم للعميل. هل أشاركهما معكم هنا؟",
+         mail_subj="From site diary to handover report — two screens for {company}",
+         demo="BOQ and approved variations → daily site diary with photos → snag list → handover report; then purchasing against the BOQ and progress billing with retention. Use the set-3 fit-out sample screens.",
+         tpl="SYS-OPS (+ SYS-APP)"),
+    dict(key="events", set="Set 3 (item 20d)", en="Events & exhibition companies", ar="شركات تنظيم الفعاليات والمعارض",
+         topic_en="the events system (quotes and budgets, run sheets, crew app, suppliers and equipment)",
+         topic_ar="نظام إدارة الفعاليات (عروض الأسعار والميزانيات، وجداول التشغيل، وتطبيق الطاقم، والموردين، والمعدات)",
+         d5_en="Something you might find useful: I can send you two sample screens — one event's budget against actual cost, and the run sheet your crew and freelancers see on their phones. Shall I share them here?",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: ميزانية فعالية واحدة مقارنةً بالتكلفة الفعلية، وجدول التشغيل الذي يراه الطاقم والمتعاونون على هواتفهم. هل أشاركهما معكم هنا؟",
+         mail_subj="Budget against actual and the crew run sheet — two screens for {company}",
+         demo="Quote and budget per event → run sheet on the crew phone app → supplier bookings and equipment out / back → invoice and budget against actual. Use the set-3 events sample screens.",
+         tpl="SYS-OPS (+ SYS-APP)"),
+    dict(key="security", set="Set 3 (item 20d)", en="Security services companies", ar="شركات خدمات الأمن والحراسة",
+         topic_en="guard rosters, phone check-in at the post, patrol checkpoints and WPS payroll",
+         topic_ar="جداول مناوبات الحراس، وتسجيل الحضور بالهاتف في موقع الحراسة، ونقاط تفتيش الدوريات، ورواتب نظام حماية الأجور",
+         d5_en="A quick offer: send me a photo of one handwritten guard attendance sheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per guard per site, overtime and the lines it flags for checking. No cost and no commitment.",
+         d5_ar="عرض سريع: أرسلوا لي صورة لكشف حضور واحد للحراس مكتوب بخط اليد (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه: ساعات كل حارس في كل موقع، والعمل الإضافي، والأسطر التي تحتاج إلى مراجعة. دون أي تكلفة أو التزام.",
+         mail_subj="Send us one guard attendance sheet — we'll show you what the AI reads",
+         demo="Roster by site → phone check-in at the post and patrol checkpoints → incident report with photos → licence expiry alerts → payroll with the WPS file. Use the set-3 security sample screens.",
+         tpl="SYS-HR + AI-DOC (+ SYS-APP)"),
+    dict(key="laundry", set="Set 3 (item 20d)", en="Laundry & dry cleaning", ar="المغاسل وخدمات التنظيف الجاف",
+         topic_en="the laundry system (item tagging, pickup and delivery, WhatsApp ready messages and corporate accounts)",
+         topic_ar="نظام المغسلة (ترقيم القطع، والاستلام والتوصيل، ورسائل واتساب عند جاهزية الطلب، وحسابات الشركات)",
+         d5_en="Something you might find useful: I can send you two sample screens — an order with tagged items and the WhatsApp message the customer receives when it is ready, and a monthly statement for a corporate linen account. Shall I share them here?",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: طلب بقطع مرقّمة مع رسالة واتساب التي تصل العميل عند جاهزيته، وكشف حساب شهري لعميل من الشركات (المفارش والبياضات). هل أشاركهما معكم هنا؟",
+         mail_subj="Order ready on WhatsApp and a corporate statement — two screens for {company}",
+         demo="Order with tagged items → pickup and delivery run → WhatsApp \"ready\" message → prices per piece / per kilo and monthly plans → corporate linen statement. Use the set-3 laundry sample screens.",
+         tpl="SYS-OPS + SYS-BOOK (+ WEB-BUSINESS)"),
+    dict(key="carrental", set="Set 3 (item 20d)", en="Car rental companies", ar="شركات تأجير السيارات",
+         topic_en="the rental system (digital contracts, check-out and return photos, fines and Salik matching, and fleet maintenance)",
+         topic_ar="نظام التأجير (العقود الرقمية، وصور التسليم والإرجاع، ومطابقة المخالفات وسالك، وصيانة الأسطول)",
+         d5_en="Something you might find useful: I can send you two sample screens — the check-out and return photos side by side for one contract, and the list of traffic fines and Salik charges matched to the right contract and customer. Shall I share them here?",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: صور تسليم السيارة وإرجاعها جنباً إلى جنب لعقد واحد، وقائمة المخالفات المرورية ورسوم سالك مطابَقةً مع العقد والعميل الصحيحين. هل أشاركهما معكم هنا؟",
+         mail_subj="Fines and Salik matched to contracts — two screens for {company}",
+         demo="Booking → digital contract with check-out photos → return photos and damage check → fines and Salik matched to the contract → deposit refund; then fleet maintenance reminders and the booking website. Use the set-3 car-rental sample screens.",
+         tpl="SYS-OPS + SYS-BOOK (+ WEB-BUSINESS)"),
+    dict(key="mep", set="Set 4 (item 20j)", en="AC & MEP maintenance companies", ar="شركات صيانة التكييف والأعمال الكهروميكانيكية",
+         topic_en="the maintenance system (work orders, AMC contracts with planned visits, the technician app and service reports)",
+         topic_ar="نظام الصيانة (أوامر العمل، وعقود الصيانة السنوية مع الزيارات المجدولة، وتطبيق الفنيين، وتقارير الخدمة)",
+         d5_en="Something you might find useful: I can send you two sample screens — an AMC contract that creates its planned maintenance visits for the whole year automatically, and the service report with before/after photos and the customer's signature. Shall I share them here?",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: عقد صيانة سنوي ينشئ زيارات الصيانة المجدولة للسنة كاملة تلقائياً، وتقرير الخدمة مع صور قبل العمل وبعده وتوقيع العميل. هل أشاركهما معكم هنا؟",
+         mail_subj="AMC visits planned automatically — two screens for {company}",
+         demo="AMC contract → planned maintenance work orders created automatically → technician app (photos before / after, customer signature) → asset history and spare parts per van → invoice and AMC renewal reminder. Use the set-4 AC & MEP sample screens.",
+         tpl="SYS-OPS (+ SYS-APP, SYS-CPORTAL)"),
+    dict(key="pest", set="Set 4 (item 20j)", en="Pest control companies", ar="شركات مكافحة الآفات",
+         topic_en="the pest control system (scheduling, the technician app with bait-station checks, service reports and chemicals by batch)",
+         topic_ar="نظام مكافحة الآفات (جدولة الزيارات، وتطبيق الفنيين مع فحص محطات الطُّعوم، وتقارير الخدمة، وتتبع المواد الكيميائية حسب الدفعة)",
+         d5_en="Something you might find useful: I can send you a sample service report — the one your customer would receive by email after each visit, with bait-station checks, photos and the chemicals used by batch. Restaurants and food businesses find it handy for their inspections. Shall I share it here?",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم تقرير خدمة نموذجياً، وهو التقرير الذي يصل عميلكم بالبريد الإلكتروني بعد كل زيارة، ويتضمن فحص محطات الطُّعوم والصور والمواد الكيميائية المستخدمة حسب الدفعة. وتجده المطاعم ومنشآت الأغذية مفيداً عند التفتيش. هل أشاركه معكم هنا؟",
+         mail_subj="The service report your customers receive after every visit — a sample for {company}",
+         demo="Contract and visit schedule → technician app (bait-station checks, photos, chemicals by batch from van stock) → service report emailed to the customer → follow-up visit and invoice. Use the set-4 pest-control sample screens.",
+         tpl="SYS-OPS (+ SYS-APP)"),
+    dict(key="travel", set="Set 4 (item 20j)", en="Travel agencies", ar="وكالات السفر والسياحة",
+         topic_en="the travel agency system (enquiries and quotes, bookings, visa files, supplier cost and margin, and corporate accounts)",
+         topic_ar="نظام وكالة السفر (الاستفسارات وعروض الأسعار، والحجوزات، وملفات التأشيرات، وتكلفة الموردين والهامش، وحسابات الشركات)",
+         d5_en="A quick offer: send me one supplier invoice or booking confirmation (please cover the passenger names) and I'll send back, the same day, what our AI reads from it — supplier, reference, dates and cost — and how the margin for that booking is worked out. No cost and no commitment.",
+         d5_ar="عرض سريع: أرسلوا لي فاتورة مورد واحدة أو تأكيد حجز واحد (يرجى إخفاء أسماء المسافرين)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منها: المورد والمرجع والتواريخ والتكلفة، وكيف يُحتسب هامش الربح لهذا الحجز. دون أي تكلفة أو التزام.",
+         mail_subj="Send us one supplier invoice — we'll show you the margin per booking",
+         demo="Enquiry → quote → booking with supplier cost → AI reading of the supplier invoice → customer payments and balance → margin per booking; then corporate accounts and visa files. Use the set-4 travel sample screens.",
+         tpl="SYS-OPS + AI-DOC (+ WEB-BUSINESS)"),
+    dict(key="pharmacy", set="Set 4 (item 20j)", en="Pharmacies (independent groups)", ar="الصيدليات (المجموعات المستقلة)",
+         topic_en="a back-office system next to your licensed pharmacy system (stock by batch and expiry, purchasing, branch transfers and insurance claim tracking)",
+         topic_ar="نظام للعمليات المساندة يعمل إلى جانب نظام الصيدلية المرخّص لديكم (المخزون حسب الدفعة وتاريخ الانتهاء، والمشتريات، والتحويل بين الفروع، ومتابعة مطالبات التأمين)",
+         d5_en="Something you might find useful: I can send you two sample screens — the items expiring in the next 90 days across all branches, and the suggested transfers that move slow stock to the branch that sells it. Dispensing and e-prescriptions stay in your licensed system. Shall I share them here?",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الأصناف التي تنتهي صلاحيتها خلال الأيام التسعين القادمة في جميع الفروع، والتحويلات المقترحة التي تنقل المخزون بطيء الحركة إلى الفرع الذي يبيعه. ويبقى صرف الأدوية والوصفات الإلكترونية في نظامكم المرخّص. هل أشاركهما معكم هنا؟",
+         mail_subj="Expiry across branches and suggested transfers — two screens for {company}",
+         demo="Stock by batch and expiry across branches → suggested purchasing → branch transfers → insurance claim tracking → WhatsApp / website delivery orders. Say clearly that dispensing and e-prescriptions stay in the pharmacy's licensed system. Use the set-4 pharmacy sample screens.",
+         tpl="SYS-STOCK (+ WEB-SHOP)"),
+    dict(key="printing", set="Set 4 (item 20j)", en="Printing & signage companies", ar="شركات الطباعة واللافتات",
+         topic_en="the print and signage system (quotes, online artwork approval, production board, installation app and job costing)",
+         topic_ar="نظام الطباعة واللافتات (عروض الأسعار، واعتماد التصاميم عبر الإنترنت، ولوحة الإنتاج، وتطبيق التركيب، وتكلفة كل عمل)",
+         d5_en="Something you might find useful: I can send you two sample screens — the page where your customer approves the artwork proof online (so nothing is printed before a written OK), and the cost and profit of one finished job. Shall I share them here?",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الصفحة التي يعتمد منها عميلكم نموذج التصميم عبر الإنترنت (فلا يُطبع شيء قبل موافقة مكتوبة)، وتكلفة عمل منجز وربحه. هل أشاركهما معكم هنا؟",
+         mail_subj="Online artwork approval and job costing — two screens for {company}",
+         demo="Quote → artwork proof approved online by the customer → production board → installation app with photos and sign-off → job costing and invoice. Use the set-4 printing & signage sample screens.",
+         tpl="SYS-OPS (+ SYS-CPORTAL)"),
+    dict(key="accounting", set="Set 4 (item 20j)", en="Accounting & audit firms", ar="مكاتب المحاسبة والتدقيق",
+         topic_en="the practice system (clients and engagements, VAT and corporate tax deadlines, a client document portal, timesheets and sign-off)",
+         topic_ar="نظام إدارة المكتب (العملاء والمهام، ومواعيد ضريبة القيمة المضافة وضريبة الشركات، وبوابة مستندات العملاء، وسجلات الوقت، والاعتماد)",
+         d5_en="Something you might find useful: I can send you two sample screens — the deadline board that shows every client's VAT, corporate tax and payroll dates in one view, and the client portal where documents are uploaded and every access is logged. Shall I share them here?",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: لوحة المواعيد التي تعرض مواعيد ضريبة القيمة المضافة وضريبة الشركات والرواتب لكل عميل في شاشة واحدة، وبوابة العملاء التي تُرفع إليها المستندات ويُسجَّل فيها كل دخول. هل أشاركهما معكم هنا؟",
+         mail_subj="Every client deadline in one view — two screens for {company}",
+         demo="Client and engagement → VAT / corporate tax / audit / payroll deadline board → client document portal with access log → timesheets and fees → preparer → reviewer → partner sign-off. Use the set-4 accounting sample screens.",
+         tpl="SYS-CPORTAL + SYS-OPS (+ AUTO-ALERTS)"),
+]
+SRC = {"Set 1": "src/target-lists", "Set 2": "src/target-lists-2", "Set 3": "src/target-lists-3", "Set 4": "src/target-lists-4"}
+for _s in SEG: _s["src"] = SRC[_s["set"][:5]]
+
 # ---------------------------------------------------------------- sequence A (no reply to the first message)
 SEQ_A = dict(
     title_en="Sequence A · first message had no reply", title_ar="المتابعة (أ) · لم يصل رد على الرسالة الأولى",
     when="Start when the day-0 message (first-message drafts in the target-list kits) gets no reply. Stop at the first reply of any kind.",
-    d0_en="Day 0 — the first message from the segment's messages.md (target-lists or target-lists-2). Status → Contacted.",
+    d0_en="Day 0 — the first message from the segment's messages.md (src/target-lists, -2, -3 or -4). Status → Contacted.",
     d2_en="Good morning {company} team,\n\nJust following up on my message about {topic}. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.\n\n" + SIGN_EN,
     d2_ar="صباح الخير فريق {company}،\n\nأتابع معكم رسالتي السابقة بخصوص {topic}. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.\n\n" + SIGN_AR,
     d5_en_wrap="Hello {company} team,\n\n{d5}\n\n" + SIGN_EN,
@@ -138,7 +242,7 @@ SEQ_A = dict(
 SEQ_B = [
     dict(day="Day 0 (same day as the demo)", goal="Thank, recap what they said, send the proposal or the date it will come.",
          en="Hello {name},\n\nThank you for your time today. To recap what we agreed:\n• Your main goal: {goal}\n• What we showed: {what}\n• Next step: I'll send the proposal for {service} by {date}.\n\nIf I missed anything, just reply here.\n" + SIGN_EN,
-         ar="مرحباً {name}،\n\nشكراً لوقتكم اليوم. وللتلخيص على ما اتفقنا عليه:\n• هدفكم الرئيسي: {goal}\n• ما عرضناه: {what}\n• الخطوة التالية: سأرسل لكم العرض الخاص بـ{service} بتاريخ {date}.\n\nإن فاتني أي شيء، يكفي الرد هنا.\n" + SIGN_AR,
+         ar="مرحباً {name}،\n\nشكراً لوقتكم اليوم. وتلخيصاً لما اتفقنا عليه:\n• هدفكم الرئيسي: {goal}\n• ما عرضناه: {what}\n• الخطوة التالية: سأرسل لكم العرض الخاص بـ{service} في موعد أقصاه {date}.\n\nإن فاتني أي شيء، يكفي الرد هنا.\n" + SIGN_AR,
          mail="Subject: Your Global Link proposal — {service}\n\nDear {name},\n\nThank you for your time today. As promised, the proposal for {service} is attached. It covers the scope we discussed, the timeline, the payment stages and what is included after go-live.\n\nThree points from our conversation:\n1. {point1}\n2. {point2}\n3. {point3}\n\nThe proposal is valid until {valid_until}. I'm happy to walk your team through it on a short call.\n\n" + EMAIL_SIGN),
     dict(day="Day 2", goal="Make it easy to ask questions; offer a short call with whoever decides.",
          en="Hello {name},\n\nDid you get a chance to look at the proposal? If it helps, I can go through it in 15 minutes with you and whoever else will decide — online or at your office.\n" + SIGN_EN,
@@ -174,7 +278,7 @@ SEQ_C = [
 OBJ = [
     dict(q_en="\"It's too expensive.\"", q_ar="«السعر مرتفع.»",
          a_en="That's fair to check. Two things help most companies here: first, you don't need everything on day one — we start with the stage that saves the most time (for example payroll and the WPS file) and add the rest later. Second, the price is fixed in writing before we start and paid in stages, so there are no surprises. If you tell me how many hours your team spends each month on this today, I can show you how quickly it pays for itself.",
-         a_ar="من حقكم التأكد من ذلك. أمران يساعدان معظم الشركات: أولاً، لا تحتاجون إلى كل شيء من اليوم الأول، فنبدأ بالمرحلة التي توفّر أكبر قدر من الوقت (مثل الرواتب وملف نظام حماية الأجور) ونضيف الباقي لاحقاً. ثانياً، السعر ثابت ومكتوب قبل البدء ويُدفع على مراحل، فلا مفاجآت. وإذا أخبرتموني بعدد الساعات التي يقضيها فريقكم شهرياً في هذا العمل اليوم، أستطيع أن أريكم كم بسرعة يغطي النظام تكلفته.",
+         a_ar="من حقكم التأكد من ذلك. أمران يساعدان معظم الشركات: أولاً، لا تحتاجون إلى كل شيء من اليوم الأول، فنبدأ بالمرحلة التي توفّر أكبر قدر من الوقت (مثل الرواتب وملف نظام حماية الأجور) ونضيف الباقي لاحقاً. ثانياً، السعر ثابت ومكتوب قبل البدء ويُدفع على مراحل، فلا مفاجآت. وإذا أخبرتموني بعدد الساعات التي يقضيها فريقكم شهرياً في هذا العمل اليوم، أستطيع أن أريكم خلال كم من الوقت يغطي النظام تكلفته.",
          next_en="Ask: \"Which part costs you the most time today?\" → propose that as stage 1."),
     dict(q_en="\"We use Excel and it works.\"", q_ar="«نستخدم Excel وهو يكفينا.»",
          a_en="Excel is a good start, and we keep it where it helps — you can still export everything to Excel. The difference is that the system does the checking for you: it flags missing hours, expiring documents and unpaid invoices, keeps one version for everyone, and records who changed what. Most of our clients came from Excel when the team or the number of sites grew.",
@@ -190,7 +294,7 @@ OBJ = [
          next_en="Show the Arabic screen in the demo (QMS Arabic dashboard, Arabic payslip)."),
     dict(q_en="\"We already have a system.\"", q_ar="«لدينا نظام بالفعل.»",
          a_en="That's good — then you know what works and what doesn't. Many clients keep their accounting software and use us for the part it doesn't cover well, such as site timesheets, WPS payroll or a parent or customer app. We can also connect to what you have. Which part of your current system do you work around the most?",
-         a_ar="هذا جيد، فأنتم تعرفون ما ينجح وما لا ينجح. كثير من عملائنا يحتفظون ببرنامج المحاسبة لديهم ويستخدموننا للجزء الذي لا يغطيه جيداً، مثل كشوف دوام المواقع أو رواتب نظام حماية الأجور أو تطبيق لأولياء الأمور أو العملاء. ويمكننا أيضاً الربط مع ما لديكم. ما الجزء من نظامكم الحالي الذي تضطرون للالتفاف عليه أكثر من غيره؟",
+         a_ar="هذا جيد، فأنتم تعرفون ما ينجح وما لا ينجح. كثير من عملائنا يحتفظون ببرنامج المحاسبة لديهم ويستخدموننا للجزء الذي لا يغطيه جيداً، مثل كشوف دوام المواقع أو رواتب نظام حماية الأجور أو تطبيق لأولياء الأمور أو العملاء. ويمكننا أيضاً الربط مع ما لديكم. ما الجزء من نظامكم الحالي الذي تضطرون فيه إلى حلول جانبية أكثر من غيره؟",
          next_en="Position as an add-on module or an API connection (API-LINK), not a replacement."),
     dict(q_en="\"Just send me the details.\"", q_ar="«أرسل لي التفاصيل فقط.»",
          a_en="Of course — I'll send a one-page flyer now. Since every company works a little differently, the most useful next step is a 20-minute look at your own process; then the proposal fits you instead of being general. Would Tuesday or Wednesday suit you?",
@@ -218,7 +322,7 @@ OBJ = [
 DISC = [
     ("About the business", [
         ("How many staff do you have, and across how many sites or branches?", "كم عدد موظفيكم، وفي كم موقعاً أو فرعاً؟"),
-        ("Which part of the work takes your team the most time each month?", "ما الجزء من العمل الذي يأخذ أكبر وقت من فريقكم كل شهر؟"),
+        ("Which part of the work takes your team the most time each month?", "ما الجزء من العمل الذي يستغرق معظم وقت فريقكم كل شهر؟"),
         ("Who does this work today, and how many hours does it take?", "من يقوم بهذا العمل اليوم، وكم ساعة يستغرق؟"),
     ]),
     ("How it works today", [
@@ -239,12 +343,12 @@ DISC = [
 # ---------------------------------------------------------------- demo call script (20 minutes)
 SCRIPT = [
     ("0–2 min", "Open", "Thank them, confirm 20 minutes, and set the agenda: \"I'll ask a few questions about how you work, show you the parts that matter to you, and then we decide together if a proposal makes sense.\"",
-     "شكراً لوقتكم. خلال 20 دقيقة سأطرح بعض الأسئلة عن طريقة عملكم، ثم أعرض الأجزاء التي تهمّكم، وبعدها نقرر معاً إن كان العرض المالي مناسباً."),
+     "شكراً لوقتكم. خلال 20 دقيقة سأطرح بعض الأسئلة عن طريقة عملكم، ثم أعرض الأجزاء التي تهمّكم، وبعدها نقرر معاً إن كان من المناسب إعداد عرض لكم."),
     ("2–7 min", "Discover", "Ask 4–5 discovery questions (below). Write down their words for the pain and the goal — you'll repeat them in the recap and the proposal.", ""),
     ("7–15 min", "Show", "Show only 3 screens that match their pain (see \"What to show\" per segment). Start with the result (payslip, parent app, invoice), then show how it gets there. Use their example: \"So your Musaffah site sends this on Sunday…\"", ""),
     ("15–18 min", "Questions", "\"What would stop this from working for you?\" Answer objections with the answers below. Never argue; ask a question back.", ""),
     ("18–20 min", "Next step", "Agree the next step and a date: \"I'll send the proposal by {date}. Can we book 15 minutes on {date+2} with you and {decision-maker} to go through it?\" Status → Proposal, start sequence B.",
-     "سأرسل لكم العرض بتاريخ {date}. هل نحجز 15 دقيقة يوم {date+2} معكم ومع صاحب القرار لمراجعته معاً؟"),
+     "سأرسل لكم العرض في موعد أقصاه {date}. هل نحجز 15 دقيقة يوم {date+2} معكم ومع صاحب القرار لمراجعته معاً؟"),
 ]
 SCRIPT_PREP = [
     "Read the company's website and the notes column in the target list (5 minutes).",
@@ -292,4 +396,6 @@ REVIEW = [
     "Reference calls: confirm which clients agree to take one (UEC, CKA Connect, Eastwinds…).",
     "E-invoicing: the trading day-5 message mentions it without dates; check the current UAE timeline before giving dates to a prospect.",
     "Payment stages, free-fix period and care plan follow the proposal templates (item 5), which are still waiting for Abrar's prices.",
+    "v1.1 segments (sets 3-4): the day-5 offers promise sample screens from the set-3 / set-4 landing pages — confirm Global Link will build those features (fines & Salik matching, WhatsApp approvals, AMC → planned visits, online proof approval, client portal access log, pharmacy branch transfers) before sending, same as the landing-page review.",
+    "Pharmacies: keep the line that dispensing and e-prescriptions stay in the pharmacy's licensed system. Travel: ask prospects to cover passenger names before sending documents.",
 ]

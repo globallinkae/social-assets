@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Build the Global Link sales follow-up kit into dist/:
-  Global-Link-Sales-Follow-up-Kit-v1.0.pdf  (A4 review / desk copy, EN + AR)
+  Global-Link-Sales-Follow-up-Kit-<V>.pdf  (A4 review / desk copy, EN + AR)
   sales-follow-up-kit.md                     (every message written out, paste-ready)
-  Global-Link-Follow-up-Messages-v1.0.xlsx   (message library + checklists, filterable)
+  Global-Link-Follow-up-Messages-<V>.xlsx   (message library + checklists, filterable)
   follow-up-messages.csv                     (one row per message)
 Needs: pip install openpyxl; Node + Playwright (render.js). Fonts from ../website-demos/fonts (OFL)."""
 import os, shutil, subprocess, csv, html
 from content import *
+V = VERSION.split(' ')[0]  # e.g. v1.1
 
 D = os.path.dirname(os.path.abspath(__file__)); OUT = D + '/out'; DIST = D + '/dist'
 if os.path.exists(OUT): shutil.rmtree(OUT)
@@ -23,7 +24,7 @@ def segfill(t, s, lang):
 
 ROWS = []  # sequence, segment, day, channel, language, subject, text
 for s in SEG:
-    ROWS.append(('A', s['en'], 'Day 0', 'WhatsApp / email', 'EN+AR', '', f"First message: see {'src/target-lists' if s['set'].startswith('Set 1') else 'src/target-lists-2'}/messages.md, section {s['en']}."))
+    ROWS.append(('A', s['en'], 'Day 0', 'WhatsApp / email', 'EN+AR', '', f"First message: see {s['src']}/messages.md, section {s['en']}."))
     ROWS.append(('A', s['en'], 'Day 2', 'WhatsApp', 'EN', '', segfill(SEQ_A['d2_en'], s, 'en')))
     ROWS.append(('A', s['en'], 'Day 2', 'WhatsApp', 'AR', '', segfill(SEQ_A['d2_ar'], s, 'ar')))
     ROWS.append(('A', s['en'], 'Day 5', 'WhatsApp', 'EN', '', SEQ_A['d5_en_wrap'].replace('{d5}', s['d5_en'])))
@@ -122,7 +123,7 @@ sheet('Demo script', ['Time', 'Step', 'What to do', 'Arabic line'], [('Before', 
       [('', 'Show: ' + s['en'], s['demo'] + '\nTemplate: ' + s['tpl'], '') for s in SEG], [12, 30, 80, 50], rtl_cols=(3,))
 sheet('Close checklist', ['Stage', 'Check', 'Done'], [(g, x, '') for g, items in CLOSE for x in items], [22, 90, 8])
 sheet('Check before use', ['For Abrar to check'], [(x,) for x in REVIEW], [120])
-wb.save(DIST + '/Global-Link-Follow-up-Messages-v1.0.xlsx')
+wb.save(DIST + f'/Global-Link-Follow-up-Messages-{V}.xlsx')
 
 # ------------------------------------------------------------ PDF html
 E = lambda t: html.escape(t).replace('\n', '<br>')
@@ -171,7 +172,7 @@ h = [f"<!doctype html><html lang=en><head><meta charset=utf-8><title>Global Link
 h.append(f"""<div class=cover><div><div class=b><img src=logo.png>Global Link</div></div>
 <div><div style="font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#F5B82E;font-weight:800">Internal · sales team</div>
 <h1>Sales follow-up kit<br><em>from first message to signed project</em></h1><div class=arh>دليل المتابعة البيعية · من الرسالة الأولى إلى توقيع المشروع</div>
-<ul><li><b>Sequence A</b>No reply to the first message · day 2 / 5 / 10 · 10 segments</li><li><b>Sequence B</b>After the demo and proposal · day 0 / 2 / 5 / 10</li>
+<ul><li><b>Sequence A</b>No reply to the first message · day 2 / 5 / 10 · {len(SEG)} segments</li><li><b>Sequence B</b>After the demo and proposal · day 0 / 2 / 5 / 10</li>
 <li><b>Sequence C</b>Inbound website enquiries · reply within 1 hour</li><li><b>Objections</b>10 answers in English and Arabic</li>
 <li><b>Demo call</b>20-minute script + what to show per segment</li><li><b>Discovery &amp; close</b>12 questions + quote-to-close checklist</li></ul></div>
 <div class=note>{VERSION} · Drafts only — nothing in this kit has been sent to anyone. Every message is written out in full in sales-follow-up-kit.md and the xlsx message library.<br>Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae</div></div>""")
@@ -225,5 +226,5 @@ for g, items in CLOSE:
 h.append("</div><div class=review><h3 style='margin-top:0'>For Abrar to check before use</h3><ul class=rules>" + ''.join(f"<li>{E(x)}</li>" for x in REVIEW) + "</ul></div></div>")
 h.append("</body></html>")
 open(OUT + '/kit.html', 'w', encoding='utf-8').write(''.join(h))
-subprocess.run(['node', D + '/render.js', OUT + '/kit.html', DIST + '/Global-Link-Sales-Follow-up-Kit-v1.0.pdf'], check=True)
+subprocess.run(['node', D + '/render.js', OUT + '/kit.html', DIST + f'/Global-Link-Sales-Follow-up-Kit-{V}.pdf', V], check=True)
 print('rows', len(ROWS))
