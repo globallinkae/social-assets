@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Global Link · Website demo set v2.1 — 12 sample websites (EN + AR) for fictional companies.
-python3 build.py --zip      -> out/ (gallery + 12 sites) and dist/global-link-website-demos-v2.1.zip
+"""Global Link · Website demo set v2.2 — 12 sample websites (EN + AR) for fictional companies.
+python3 build.py --zip      -> out/ (gallery + 12 sites) and dist/global-link-website-demos-v2.2.zip
 v1.0 (9 Dec): sites 1-6 (sites_a, sites_b). v2.0 (10 Dec, phase 2 item 14): + salon, gym, logistics (sites_c), trading, IT, marine (sites_d).
 v2.1 (13 Dec, phase 2 item 20l): hreflang links on the Arabic pages fixed (they pointed to ar/ar/<page>.html and to themselves).
+v2.2 (15 Dec, phase 2 item 20y): Arabic review of all 12 sites (about 75 wording fixes, EN unchanged) + qa/qa_ar.py; build otherwise unchanged.
 Fonts: self-hosted woff2 (SIL OFL, from @fontsource) in fonts/. Photos: AI-generated, Global Link Image Library, in img/.
 Nothing here is uploaded anywhere."""
 import os, re, json, shutil, zipfile, urllib.parse, html as H
@@ -15,7 +16,7 @@ from sites_d import TRADING, ITCO, MARINE
 D = os.path.dirname(os.path.abspath(__file__)); OUT = D + '/out'; DIST = D + '/dist'
 SITES = [NURSERY, CONTRACTING, CLINIC, REALESTATE, RESTAURANT, CLEANING, SALON, GYM, LOGISTICS, TRADING, ITCO, MARINE]
 WA = '971505242292'          # Global Link sales WhatsApp (same as the landing pages)
-VERSION = '2.1'
+VERSION = '2.2'
 PAGES = ['index', 'services', 'about', 'contact']
 
 UI = {
@@ -401,7 +402,7 @@ def gallery(lang):
          'cta': 'اطلب موقعاً لشركتك' if ar else 'Get a website for your business',
          'wa': 'مرحباً جلوبال لينك، شاهدت نماذج المواقع وأرغب في موقع لشركتي.' if ar else 'Hello Global Link, I saw your sample websites and I would like a website for my company.',
          'inc': 'كل موقع يشمل' if ar else 'Every website includes',
-         'incl': (['العربية والإنجليزية (من اليمين لليسار بشكل صحيح)', 'تصميم متجاوب للهاتف والتابلت', 'نموذج تواصل وزر واتساب', 'أساسيات تحسين محركات البحث وسرعة التحميل', 'شهادة SSL ونسخ احتياطي', 'تعديلات مجانية في السنة الأولى'] if ar else
+         'incl': (['العربية والإنجليزية مع اتجاه صحيح من اليمين إلى اليسار', 'تصميم متجاوب للهاتف والتابلت', 'نموذج تواصل وزر واتساب', 'أساسيات تحسين محركات البحث وسرعة التحميل', 'شهادة SSL ونسخ احتياطي', 'تعديلات مجانية في السنة الأولى'] if ar else
                   ['English + proper right-to-left Arabic', 'Mobile-first, works on every screen', 'Contact form and WhatsApp button', 'SEO basics and fast loading', 'SSL certificate and backups', 'Free updates in the first year'])}
     cards = ''
     for s in SITES:

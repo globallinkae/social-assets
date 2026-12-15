@@ -13,3 +13,13 @@ Industries: nursery · contracting · clinic · real estate · restaurant & caf�
 - Checked 10 Dec (v2.0): 96 pages × 2 widths, 0 problems; gallery, salon EN, gym AR phone, logistics AR, marine EN reviewed visually.
 
 - v2.1 (13 Dec, phase 2 item 20l): hreflang links in the <head> of the 48 Arabic pages fixed (pointed to ar/ar/<page>.html and to themselves). Deliverable now `dist/global-link-website-demos-v2.1.zip` (v2.0 zip removed). Full QA of all 98 pages in src/site-qa/: 0 problems.
+
+- v2.2 (15 Dec, phase 2 item 20y): Arabic review of all 12 sites — about 75 wording fixes, English unchanged (list: `qa/ar_fixes_v22.py`).
+  Main ones: «مقاول مبانٍ», «يوميات الموقع», «رؤساء العمال»; clinic «للمراجعين بدون موعد مسبق», «مدخل مهيّأ للكراسي المتحركة»;
+  nursery «موظفون مدرَّبون على الإسعافات الأولية», «أصوات الحروف»; real estate «غرفة للعاملة المنزلية», «التمويل العقاري»;
+  restaurant «بيض بوشيه», «قوائم طعام محددة»; cleaning «المنطقة الصناعية»; gym «349 درهماً شهرياً», «دعوة ضيف», «دراجات ثابتة»;
+  trading «مواد منع التسرب» (sealants, was «مواد عزل» = insulation), «عرض سعر مفصّل»; IT «تمديدات كابلات منظّمة», «الشركات المتنامية»;
+  marine «أعمال الصلب», «موانع التسرب»; «اليوم نفسه / يوم العمل نفسه» everywhere. New `qa/qa_ar.py` (structure EN = AR, numbers in EN
+  also in AR, Latin leftovers, Latin punctuation, Urdu letters, banned terms, glossary; `--selftest` 7/7): 1,260 pairs, 0 problems,
+  6 length warnings (short Arabic headlines, by design). check.js 96 pages × 2 widths: 0 problems; gallery thumbnails re-rendered.
+  Deliverable `dist/global-link-website-demos-v2.2.zip` (v2.1 removed from dist/).

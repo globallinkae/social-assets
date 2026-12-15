@@ -1,0 +1,36 @@
+{
+ "pairs": 1260,
+ "problems": [],
+ "warnings": [
+  {
+   "kind": "length",
+   "where": "little-lanterns-nursery.about.lead",
+   "msg": "AR/EN length 22/41"
+  },
+  {
+   "kind": "length",
+   "where": "sandline-contracting.about.lead",
+   "msg": "AR/EN length 17/33"
+  },
+  {
+   "kind": "length",
+   "where": "amberleaf-salon-spa.special.sections[1][1][0][1]",
+   "msg": "AR/EN length 42/26"
+  },
+  {
+   "kind": "length",
+   "where": "ironpeak-fitness.home.band_h",
+   "msg": "AR/EN length 13/27"
+  },
+  {
+   "kind": "length",
+   "where": "northgate-logistics.home.facts[2][1]",
+   "msg": "AR/EN length 11/26"
+  },
+  {
+   "kind": "length",
+   "where": "bluecircuit-it.home.facts[1][1]",
+   "msg": "AR/EN length 14/26"
+  }
+ ]
+}
