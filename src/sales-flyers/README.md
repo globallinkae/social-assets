@@ -35,3 +35,13 @@ render.js reports any page whose content is taller than A4 or overlaps the foote
 
 ## Item 20q (14 Dec 2026)
 Flyer 06 (ISO 9001): the second screen was not an Eastwinds QMS screen but a dashboard from a different client system. img/qms-ar-dashboard.jpg is now the real Eastwinds Arabic QMS dashboard (src/screen-privacy/safe). Only flyer 06 rebuilt (print-qa: 0 problems, 0 warnings).
+
+## Item 20ab (15 Dec 2026) — Arabic review v1.2
+Arabic wording of the 8 flyers' back pages and the Arabic services overview aligned with the decisions of the landing-page / message reviews (items 20u, 20y, 20z, 20aa). English unchanged; the QR pre-filled texts (WA_AR) unchanged, so every QR code is identical to 20m. 18 fixes, every old → new pair in `ar_fixes_v12.py`:
+- section heading «شاهده أثناء العمل» → «شاهد النظام وهو يعمل» (system flyers) and «شاهد أمثلة» (website flyers 01 / 02 — new `see_web_h`; EN stays "See it working");
+- «جاهز لمحرك جوجل» → «جاهز للظهور في جوجل» (flyers 01, 02); demo / sample notes «التجريبية / تجريبية» → «النموذجية / نموذجية» (flyers 01, 03, 07);
+- AI reading: «يقرؤه الذكاء الاصطناعي ويُدخله إلى نظامك» (was «يقرأه … إلى نظامك»), 650-staff proof «تُعالَج بياناتهم لدى أحد عملائنا في أقل من ساعتين», overview «المكتوبة بخط اليد تُقرأ وتُدخل إلى نظامك»;
+- «إكسل» instead of Latin Excel (flyers 03, 04); «يُستخدم يومياً» instead of «قيد الاستخدام اليومي» (flyer 04 UEC proof, flyer 07 «أنظمة لإدارة العمليات تُستخدم يومياً» — was «أنظمة تشغيل» = operating systems);
+- overview: «ملف نظام حماية الأجور وقسائم الرواتب», «للشركات المتنامية», «الولايات المتحدة» (as in the who-we-are text); flyer 06 headline «محدَّث دائماً وجاهز للتدقيق» (was «حيّ» = alive).
+Kept on purpose: «رمز PIN» (same as the landing pages), «جداول الدوام» (same as the landing pages; open wording call vs «كشوف الدوام» in the messages / sales kit).
+New `qa/qa_ar.py` (266 EN/AR pairs incl. WA_AR: structure, numbers, Latin leftovers, punctuation, Urdu letters, banned terms, prices = only AED 2,500 on flyer 01, glossary, `<em>`; `--selftest` 9/9): before 20 problems, after **0 problems, 3 length warnings** (short Arabic QR texts and one trust label — fine). render.js 0 problems; print-qa 10 PDFs 0 problems, 6 known ppi warnings (flyers 01 / 07 / 08). Rebuilt: flyers 01–08 and the Arabic overview (English overview unchanged).

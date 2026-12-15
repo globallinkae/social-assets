@@ -1,0 +1,21 @@
+{
+ "pairs": 266,
+ "problems": [],
+ "warnings": [
+  {
+   "kind": "length",
+   "where": "OV.trust[1][1]",
+   "msg": "AR/EN length 16/30"
+  },
+  {
+   "kind": "length",
+   "where": "WA_AR.nursery-platform",
+   "msg": "AR/EN length 33/78"
+  },
+  {
+   "kind": "length",
+   "where": "WA_AR.operations-portal",
+   "msg": "AR/EN length 33/64"
+  }
+ ]
+}
