@@ -1,0 +1,65 @@
+{
+ "preset": "cleaning",
+ "slug": "northwind-test",
+ "sample": false,
+ "company": {
+  "en": "Northwind Facility Services",
+  "ar": "نورثويند لخدمات المرافق"
+ },
+ "area": {
+  "en": "Al Mushrif",
+  "ar": "المشرف"
+ },
+ "city": {
+  "en": "Abu Dhabi",
+  "ar": "أبوظبي"
+ },
+ "phone": "+971 2 555 0147",
+ "whatsapp": "050 555 0147",
+ "email": "hello@northwind-test.ae",
+ "address": {
+  "en": "Office 12, Al Mushrif, Abu Dhabi",
+  "ar": "مكتب 12، المشرف، أبوظبي"
+ },
+ "hours": {
+  "en": "Sunday – Friday, 7:00 am – 9:00 pm",
+  "ar": "الأحد – الجمعة، 7:00 صباحاً – 9:00 مساءً"
+ },
+ "map_query": "Al Mushrif, Abu Dhabi",
+ "domain": "https://www.Northwind-Test.ae/",
+ "logo": "Northwind Logo (final).png",
+ "theme": "",
+ "colors": {
+  "pri": "#0f4c81"
+ },
+ "photos": {
+  "gallery": [
+   "cleaning-0010.jpg",
+   "cleaning-0012.jpg"
+  ]
+ },
+ "form": "php",
+ "ga4": "G-TEST12345",
+ "social": {
+  "instagram": "https://instagram.com/example"
+ },
+ "credit": false,
+ "overrides": {
+  "en": {
+   "hero_h": "Clean offices, every morning",
+   "facts": [
+    "Daily office cleaning",
+    "Deep cleaning",
+    "Fixed monthly price"
+   ]
+  },
+  "ar": {
+   "hero_h": "مكاتب نظيفة كل صباح",
+   "facts": [
+    "تنظيف يومي للمكاتب",
+    "تنظيف عميق",
+    "سعر شهري ثابت"
+   ]
+  }
+ }
+}

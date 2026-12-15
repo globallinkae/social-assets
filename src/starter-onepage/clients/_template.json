@@ -1,5 +1,5 @@
 {
- "_note": "Copy to clients/<slug>.json for each order. Text fields: give {\"en\":..,\"ar\":..}. Leave optional fields empty. See README.md.",
+ "_note": "Copy to clients/<slug>.json for each order. Text fields: give {\"en\":..,\"ar\":..}. Leave optional fields empty. Run `python3 build.py --check clients/<slug>.json` first: every placeholder below (phone, WhatsApp, email, domain, address, map_query, company/area names) must be replaced or the build stops. See README.md.",
  "preset": "clinic",
  "slug": "client-slug",
  "sample": false,
@@ -42,9 +42,26 @@
  },
  "credit": true,
  "overrides": {
-  "en": {
-   "hero_h": "(optional) replace any preset text here, e.g. hero_h, facts, services"
+  "_example": {
+   "en": {
+    "hero_h": "Your own headline",
+    "facts": [
+     "Fact 1",
+     "Fact 2",
+     "Fact 3"
+    ]
+   },
+   "ar": {
+    "hero_h": "العنوان الرئيسي",
+    "facts": [
+     "١",
+     "٢",
+     "٣"
+    ]
+   },
+   "_note": "Copy keys into en / ar below only for lines that must change. Lists keep their length: facts 3, points 3, services 6 × [icon, title, text]."
   },
+  "en": {},
   "ar": {}
  }
 }

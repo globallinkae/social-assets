@@ -8,12 +8,13 @@ Target: order confirmed in the morning → client reviews the draft the same aft
 - [ ] Domain: existing (DNS access confirmed) or to be registered by the client / by Global Link with the client's OK.
 
 ## Build (about 2–3 hours)
-1. [ ] `cp samples/<industry>.json clients/<slug>.json` (or `clients/_template.json`) and fill every field. Set `"sample": false`.
+1. [ ] `cp samples/<industry>.json clients/<slug>.json` (or `clients/_template.json`) and fill every field. Set `"sample": false`. WhatsApp with the country code (9715XXXXXXXX), domain without https:// (client.ae).
 2. [ ] Names in EN and AR exactly as on the licence; Arabic checked (spelling, RTL, numbers).
 3. [ ] Read the preset text (presets.py) with the client's answers: replace any line that is not true for this client in `overrides` (facts, services, points). No invented reviews, awards, years or numbers.
 4. [ ] Logo in `clients/` and `"logo": "<file>"`; client photos into `img/` and `"photos": {"hero": ..., "about": ..., "gallery": [4 files]}` (landscape, at least 1600 px wide for the hero).
-5. [ ] Colours: theme (clean, fresh, bold, warm, soft, elegant) and optional `"colors": {"pri": "#…", "acc": "#…"}` from the logo.
+5. [ ] Colours: theme (clean, fresh, bold, warm, soft, elegant, energy, tech, ocean, studio, drive — or leave empty for the industry default) and optional `"colors": {"pri": "#…", "acc": "#…"}` from the logo.
 6. [ ] `map_query` (business name + area) and `domain` set; `ga4` if the client has Google Analytics.
+6b. [ ] `python3 build.py --check clients/<slug>.json` → 0 problems; read every warning (the build refuses a real client file with problems).
 7. [ ] `python3 build.py clients/<slug>.json` → `out/<slug>/` and `dist/<slug>-website.zip`.
 8. [ ] Check: `(cd out && python3 -m http.server 8741 &)` then `node check.js http://localhost:8741 shots <slug>` → 0 problems. Look at the EN + AR desktop and phone screenshots yourself.
 

@@ -8,6 +8,7 @@ contact form (WhatsApp or PHP mail), robots.txt / sitemap.xml, and an upload zip
   python3 build.py clients/acme.json          -> out/<slug>/ + dist/<slug>-website.zip
   python3 build.py --samples                  -> the sample sites + gallery out/index.html
   python3 build.py --kit                      -> dist/global-link-starter-onepage-kit-v<VERSION>.zip
+  python3 build.py --check clients/acme.json  -> v1.8: only check the client file (placeholders, WhatsApp format, overrides, photos)
   python3 build.py --samples-zip              -> dist/global-link-starter-onepage-samples-v<VERSION>.zip (needs out/shots from check.js)
 
 Nothing here uploads anything. Upload the client zip to the client's hosting only after the client approves.
@@ -16,6 +17,7 @@ import os, re, sys, json, shutil, zipfile, html as H, urllib.parse, datetime
 from PIL import Image
 from presets import PRESETS, ORDER
 from themes import THEMES
+from validate import check as check_client, norm_domain, norm_wa  # v1.8
 
 D = os.path.dirname(os.path.abspath(__file__))
 OUT, DIST = D + '/out', D + '/dist'
@@ -23,7 +25,7 @@ def _first(*ps): return next((p for p in ps if os.path.isdir(p)), ps[-1])
 # kit zip ships img/ and fonts/ next to build.py; in the GitHub repo they are shared with src/website-demos/
 IMG_SRC = os.environ.get('IMG_SRC') or _first(D + '/img', os.path.join(D, '..', 'website-demos', 'img'))
 FONT_SRC = os.environ.get('FONT_SRC') or _first(D + '/fonts', os.path.join(D, '..', 'website-demos', 'fonts'))
-VERSION = '1.7'
+VERSION = '1.8'
 e = H.escape
 
 UI = {
@@ -270,7 +272,7 @@ header('Content-Type: application/json');
 if ($_SERVER['REQUEST_METHOD'] !== 'POST' || !empty($_POST['website'])) { echo json_encode(['ok' => false]); exit; }
 $f = function ($k, $n = 300) { return trim(mb_substr(strip_tags($_POST[$k] ?? ''), 0, $n)); };
 $name = $f('name', 120); $phone = $f('phone', 40); $topic = $f('topic', 120); $msg = $f('message', 3000);
-if ($name === '' || $phone === '' || !preg_match('/^[0-9+\s()-]{6,}$/', $phone)) { echo json_encode(['ok' => false]); exit; }
+if ($name === '' || !preg_match('/^[0-9+\s()-]{7,40}$/', $phone) || preg_match_all('/\d/', $phone) < 7) { echo json_encode(['ok' => false]); exit; }
 $body = "Name: $name\nPhone: $phone\nSubject: $topic\n\n$msg\n\nPage: " . ($_POST['page'] ?? '') . "\nTime: " . date('Y-m-d H:i');
 $headers = "From: website@" . preg_replace('/^www\./', '', $_SERVER['HTTP_HOST'] ?? 'localhost') . "\r\nContent-Type: text/plain; charset=UTF-8";
 $ok = @mail($TO, '=?UTF-8?B?' . base64_encode("$SUBJECT_PREFIX: $topic") . '?=', $body, $headers);
@@ -283,10 +285,10 @@ def page(cfg, lang, P, ctx, files):
     c.update({k: fill(v, ctx) for k, v in ov.items()})
     T = THEMES[cfg['_theme']]; tf = T[lang]
     company = ctx['company']; other_file = 'ar.html' if lang == 'en' else 'index.html'
-    wa = re.sub(r'\D', '', cfg.get('whatsapp', '')); phone = cfg.get('phone', ''); email = cfg.get('email', '')
+    wa = norm_wa(cfg.get('whatsapp', ''))[0]; phone = cfg.get('phone', ''); email = cfg.get('email', '')
     wa_link = f'https://wa.me/{wa}?text=' + urllib.parse.quote(c['wa_msg'])
     hero_img, about_img, gal = files['hero'], files['about'], files['gallery']
-    domain = cfg.get('domain', '').strip().rstrip('/'); canonical = (f'https://{domain}/' + ('' if lang == 'en' else 'ar.html')) if domain else ''
+    domain = norm_domain(cfg.get('domain', '')); canonical = (f'https://{domain}/' + ('' if lang == 'en' else 'ar.html')) if domain else ''
     title = f"{company} · {c['tag'].split('·')[0].strip()} · {ctx['city']}"
     desc = c['hero_p']
     logo = (f'<img src="{files["logo"]}" alt="{e(company)}">' if files.get('logo')
@@ -414,17 +416,26 @@ body{{--fh:'{fh}';--fb:'{fb}';--hw:{hw};--hdir:{hdir};--btn-ink:{btn_ink}}}</sty
 # ------------------------------------------------------------------ build one site
 def build(cfg_path, out_root=OUT, zip_it=True):
     cfg = json.load(open(cfg_path, encoding='utf-8'))
+    probs, warns = check_client(cfg, cfg_path)  # v1.8: check the client file first
+    for x in warns: print(f'  warning  {x}', file=sys.stderr)
+    for x in probs: print(f'  PROBLEM  {x}', file=sys.stderr)
+    if probs and not cfg.get('sample') and not os.environ.get('FORCE'):
+        raise SystemExit(f'{cfg_path}: {len(probs)} problem(s) — not built. Fix them (or FORCE=1 for an internal preview).')
+    if probs and cfg.get('preset') not in PRESETS: raise SystemExit(f'{cfg_path}: unknown preset')
     P = PRESETS[cfg['preset']]
     cfg['_theme'] = cfg.get('theme') or P['theme']
     slug = cfg.get('slug') or re.sub(r'[^a-z0-9]+', '-', L(cfg['company'], 'en').lower()).strip('-')
     od = os.path.join(out_root, slug); shutil.rmtree(od, ignore_errors=True)
     for sub in ('assets/img', 'assets/fonts'): os.makedirs(os.path.join(od, sub))
     ph = dict(P['photos']); ph.update({k: v for k, v in (cfg.get('photos') or {}).items() if v})
+    ph['gallery'] = (list(ph['gallery']) + [g for g in P['photos']['gallery'] if g not in ph['gallery']])[:4]  # v1.8: always 4 (fewer broke the grid)
     files = dict(hero=put_img(ph['hero'], od + '/assets/img', 1920, 78), about=put_img(ph['about'], od + '/assets/img', 1000),
                  gallery=[put_img(g, od + '/assets/img', 1000 if n in (0, 3) else 700) for n, g in enumerate(ph['gallery'][:4])])
     if cfg.get('logo'):
         lp = cfg['logo'] if os.path.isabs(cfg['logo']) else os.path.join(os.path.dirname(os.path.abspath(cfg_path)), cfg['logo'])
-        shutil.copy(lp, od + '/assets/img/' + os.path.basename(lp)); files['logo'] = 'assets/img/' + os.path.basename(lp)
+        stem, ext = os.path.splitext(os.path.basename(lp).lower())
+        ln = 'logo-' + (re.sub(r'[^a-z0-9]+', '-', stem).strip('-') or 'client') + ext  # v1.8: safe file name in the HTML
+        shutil.copy(lp, od + '/assets/img/' + ln); files['logo'] = 'assets/img/' + ln
     for lang in ('en', 'ar'): files['fontcss_' + lang] = font_files(cfg['_theme'], lang, od + '/assets/fonts')
     for lang, fn in (('en', 'index.html'), ('ar', 'ar.html')):
         ctx = {k: L(cfg.get(k), lang) for k in ('company', 'area', 'city')}
@@ -432,7 +443,7 @@ def build(cfg_path, out_root=OUT, zip_it=True):
     cols = dict(THEMES[cfg['_theme']]['colors']); cols.update(cfg.get('colors') or {})
     open(od + '/favicon.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="{cols["pri"]}"/>'
         f'<g transform="translate(3 3) scale(.75)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{ICONS[P["icon"]]}</g></svg>')
-    dom = cfg.get('domain', '').strip().rstrip('/')
+    dom = norm_domain(cfg.get('domain', ''))
     if cfg.get('sample'): open(od + '/robots.txt', 'w').write('User-agent: *\nDisallow: /\n')
     else:
         open(od + '/robots.txt', 'w').write('User-agent: *\nAllow: /\n' + (f'Sitemap: https://{dom}/sitemap.xml\n' if dom else ''))
@@ -467,7 +478,7 @@ h1{{margin:0 0 6px}}p{{color:#5b6b7c;margin:0 0 28px}}.grid{{display:grid;grid-t
 def kit_zip():
     os.makedirs(DIST, exist_ok=True); zp = os.path.join(DIST, f'global-link-starter-onepage-kit-v{VERSION}.zip')
     with zipfile.ZipFile(zp, 'w', zipfile.ZIP_DEFLATED) as z:
-        for f in ('build.py', 'presets.py', 'themes.py', 'check.js', 'README.md', 'INTAKE.md', 'DELIVERY-CHECKLIST.md', 'clients/_template.json'):
+        for f in ('build.py', 'presets.py', 'themes.py', 'check.js', 'README.md', 'INTAKE.md', 'DELIVERY-CHECKLIST.md', 'clients/_template.json', 'validate.py'):
             z.write(os.path.join(D, f), 'starter-onepage/' + f)
         for f in sorted(os.listdir(D + '/samples')): z.write(os.path.join(D, 'samples', f), 'starter-onepage/samples/' + f)
         need, heroes = set(), {p['photos']['hero'] for p in PRESETS.values()}
@@ -505,6 +516,15 @@ def samples_zip():
 if __name__ == '__main__':
     a = sys.argv[1:]
     if not a: print(__doc__); sys.exit(0)
+    if '--check' in a:  # v1.8
+        from validate import check_file
+        bad = 0
+        for p in [x for x in a if x.endswith('.json')]:
+            pr, wr = check_file(p); bad += bool(pr)
+            print(f'{p}: {len(pr)} problem(s), {len(wr)} warning(s)')
+            for x in pr: print('  PROBLEM  ' + x)
+            for x in wr: print('  warning  ' + x)
+        sys.exit(1 if bad else 0)
     if '--samples' in a:
         built = [build(os.path.join(D, 'samples', p + '.json')) for p in ORDER]
         open(OUT + '/index.html', 'w', encoding='utf-8').write(gallery(built)); print('samples:', ', '.join(s for s, _ in built))
