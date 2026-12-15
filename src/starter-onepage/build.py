@@ -25,7 +25,7 @@ def _first(*ps): return next((p for p in ps if os.path.isdir(p)), ps[-1])
 # kit zip ships img/ and fonts/ next to build.py; in the GitHub repo they are shared with src/website-demos/
 IMG_SRC = os.environ.get('IMG_SRC') or _first(D + '/img', os.path.join(D, '..', 'website-demos', 'img'))
 FONT_SRC = os.environ.get('FONT_SRC') or _first(D + '/fonts', os.path.join(D, '..', 'website-demos', 'fonts'))
-VERSION = '1.8'
+VERSION = '1.9'
 e = H.escape
 
 UI = {
@@ -478,7 +478,7 @@ h1{{margin:0 0 6px}}p{{color:#5b6b7c;margin:0 0 28px}}.grid{{display:grid;grid-t
 def kit_zip():
     os.makedirs(DIST, exist_ok=True); zp = os.path.join(DIST, f'global-link-starter-onepage-kit-v{VERSION}.zip')
     with zipfile.ZipFile(zp, 'w', zipfile.ZIP_DEFLATED) as z:
-        for f in ('build.py', 'presets.py', 'themes.py', 'check.js', 'README.md', 'INTAKE.md', 'DELIVERY-CHECKLIST.md', 'clients/_template.json', 'validate.py'):
+        for f in ('build.py', 'presets.py', 'themes.py', 'check.js', 'README.md', 'INTAKE.md', 'DELIVERY-CHECKLIST.md', 'clients/_template.json', 'validate.py', 'qa_presets.py'):
             z.write(os.path.join(D, f), 'starter-onepage/' + f)
         for f in sorted(os.listdir(D + '/samples')): z.write(os.path.join(D, 'samples', f), 'starter-onepage/samples/' + f)
         need, heroes = set(), {p['photos']['hero'] for p in PRESETS.values()}
