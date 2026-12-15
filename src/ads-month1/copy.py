@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Ad copy for month 1. Checks Google RSA limits (headline <=30, description <=90) and writes ads/Global-Link-Ad-Copy-Month1.md"""
 import os
-D = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.abspath(D + '/../Global-Link-Ad-Copy-Month1.md')
+D = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(D, 'Global-Link-Ad-Copy-Month1.md')  # 15 Dec: was D/../ (outside this folder)
 URL = 'https://global-link.ae/lp/'
 G = {
  'Campaign 1 · Websites (Search) · AED 1,500/month (~50/day)': dict(
@@ -35,13 +35,13 @@ G = {
      'Payroll for 650 staff in under 2 hours at a UAE manpower client. Book your demo today.',
      'Unclear entries are flagged for a person to check. Approved hours go straight to payroll.',
      'Phone check-in, WPS SIF file, bilingual payslips with PIN approval. English and Arabic.'],
-  h_ar=['توقف عن إدخال جداول الدوام', 'الذكاء الاصطناعي يقرأ خط اليد', 'من جدول الدوام إلى الرواتب', 'برنامج رواتب في الإمارات', 'ملف حماية الأجور بنقرة',
-        'رواتب لفرق مواقع العمل', 'احجز عرضاً لمدة 20 دقيقة', 'تمييز الإدخالات غير الواضحة', 'قسائم رواتب بلغتين', 'جداول العملاء تلقائياً',
-        'لشركات العمالة والمقاولات', 'أرسل جدولاً وشاهد النتيجة', 'تسجيل الحضور بالهاتف', 'مصمم لشركات الإمارات', 'رواتب جلوبال لينك'],
+  h_ar=['توقف عن إدخال جداول الدوام', 'الذكاء الاصطناعي يقرأ خط اليد', 'من جدول الدوام إلى الرواتب', 'برنامج رواتب في الإمارات', 'ملف نظام حماية الأجور بنقرة',
+        'رواتب لفرق مواقع العمل', 'احجز عرضاً لمدة 20 دقيقة', 'تمييز الإدخالات غير الواضحة', 'قسائم رواتب بلغتين', 'كشوف العملاء تلقائياً',
+        'لشركات العمالة والمقاولات', 'أرسل جدولاً وشاهد النتيجة', 'تسجيل الحضور بالهاتف', 'مصمم لشركات الإمارات', 'نظام رواتب جلوبال لينك'],
   d_ar=['ارفع صور جداول الدوام المكتوبة بخط اليد، فيعبّئ الذكاء الاصطناعي الدوام والرواتب.',
         'رواتب 650 موظفاً في أقل من ساعتين لدى عميل في توريد العمالة. احجز عرضك اليوم.',
         'الإدخالات غير الواضحة تُميَّز ليراجعها شخص، والساعات المعتمدة تذهب مباشرة إلى الرواتب.',
-        'تسجيل حضور بالهاتف، وملف SIF لحماية الأجور، وقسائم بلغتين تُعتمد برمز PIN.'],
+        'تسجيل الحضور بالهاتف، وملف SIF لنظام حماية الأجور، وقسائم بلغتين تُعتمد برمز PIN.'],
   kw=['"timesheet software uae"', '"payroll software uae"', '"wps payroll software"', '"hr software abu dhabi"', '"payroll system uae"',
       '"manpower payroll software"', '"construction timesheet software"', '"handwritten timesheet"', '"timesheet ocr"', '"attendance system uae"',
       '"برنامج رواتب"', '"نظام حماية الأجور"', '"برنامج موارد بشرية"', '"نظام حضور وانصراف"'],
@@ -54,13 +54,13 @@ M = {
   en=dict(primary='Your website is often the first thing a client sees. We build business websites in English and proper Arabic, fast on every phone, live in about two weeks.\n\n✔ One-page websites from AED 2,500\n✔ Enquiries straight to your WhatsApp\n✔ First year of updates free\n\nMessage us on WhatsApp for a free quote.', headline='Websites that look established', desc='English & Arabic · ~2 weeks', cta='Send WhatsApp message',
           greeting='Hello! Thanks for contacting Global Link. What kind of business is the website for, and do you already have a domain?'),
   ar=dict(primary='موقعك الإلكتروني هو غالباً أول ما يراه عميلك. نبني مواقع للشركات بالعربية السليمة والإنجليزية، سريعة على كل الهواتف، وجاهزة خلال أسبوعين تقريباً.\n\n✔ موقع من صفحة واحدة ابتداءً من 2,500 درهم\n✔ الاستفسارات تصلك مباشرة على واتساب\n✔ تحديثات مجانية للسنة الأولى\n\nراسلنا على واتساب للحصول على عرض سعر مجاني.', headline='مواقع تمنح شركتك حضوراً راسخاً', desc='عربي وإنجليزي · خلال أسبوعين', cta='إرسال رسالة واتساب',
-          greeting='أهلاً بك! شكراً لتواصلك مع جلوبال لينك. ما نوع النشاط الذي تريد له الموقع، وهل لديك اسم نطاق (دومين)؟')),
+          greeting='أهلاً بك! شكراً لتواصلك مع جلوبال لينك. ما نشاط شركتك الذي تريد الموقع له، وهل لديك اسم نطاق (دومين)؟')),
  'Meta 2 · AI document reading video + retargeting · AED 500/month': dict(
   audience='Video: UAE, 28–60, job titles/interests HR manager, payroll, operations manager, finance manager, construction, facility management, manpower/recruitment. Retargeting: website visitors 30 days + video viewers 50%+. Optimise for WhatsApp conversations or leads.',
   creative='Video: ad-ai-timesheets.mp4 (15.8 s, 9:16, voice-over + captions). Label as containing AI-generated elements only if required by Meta (the screens are product mock-ups with invented names; no AI people).',
   en=dict(primary='Still typing handwritten timesheets every week?\n\nSnap the sheet. AI reads the handwriting and fills the timesheet, the client sheet and the payroll hours. Anything unclear is flagged for your team to check.\n\nIn daily use at a UAE manpower company: payroll for 650 staff in under 2 hours.\n\nSend us one of your sheets on WhatsApp and see the result.', headline='Stop typing handwritten timesheets', desc='AI reading → payroll · UAE', cta='Send WhatsApp message',
           greeting='Hello! Thanks for contacting Global Link. Send us a photo of one of your timesheets (you can hide names) and we will show you what the AI reads.'),
-  ar=dict(primary='ما زلتم تُدخلون جداول الدوام المكتوبة بخط اليد كل أسبوع؟\n\nصوّر الجدول، فيقرأ الذكاء الاصطناعي الخط ويعبّئ جدول الدوام وكشف العميل وساعات الرواتب. وأي إدخال غير واضح يُميَّز ليراجعه فريقك.\n\nقيد الاستخدام اليومي لدى شركة توريد عمالة في الإمارات: رواتب 650 موظفاً في أقل من ساعتين.\n\nأرسل لنا أحد جداولك على واتساب وشاهد النتيجة.', headline='توقف عن إدخال جداول الدوام يدوياً', desc='قراءة بالذكاء الاصطناعي ← الرواتب', cta='إرسال رسالة واتساب',
+  ar=dict(primary='ما زلتم تُدخلون جداول الدوام المكتوبة بخط اليد كل أسبوع؟\n\nصوّروا الجدول، فيقرأ الذكاء الاصطناعي الخط ويعبّئ جدول الدوام وكشف العميل وساعات الرواتب. وأي إدخال غير واضح يُميَّز ليراجعه فريقكم.\n\nيُستخدم يومياً لدى شركة توريد عمالة في الإمارات: رواتب 650 موظفاً في أقل من ساعتين.\n\nأرسلوا لنا أحد جداولكم على واتساب وشاهدوا النتيجة.', headline='توقف عن إدخال جداول الدوام يدوياً', desc='قراءة بالذكاء الاصطناعي ← الرواتب', cta='إرسال رسالة واتساب',
           greeting='أهلاً بك! شكراً لتواصلك مع جلوبال لينك. أرسل لنا صورة لأحد جداول الدوام (يمكنك إخفاء الأسماء) وسنريك ما يقرؤه الذكاء الاصطناعي.'))}
 
 err = []

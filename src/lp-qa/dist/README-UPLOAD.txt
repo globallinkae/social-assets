@@ -1,7 +1,12 @@
-Global Link - ALL landing pages in one bundle v1.3 (built 15 Dec 2026, NOT uploaded)
+Global Link - ALL landing pages in one bundle v1.4 (built 15 Dec 2026, NOT uploaded)
 
 This one zip replaces the five separate zips (month-1 pages v1.0 + industry sets 1-4 v1.0). 60 pages
 (30 English + 30 Arabic) + one shared img/ folder (71 images).
+
+WHAT CHANGED IN v1.4 (15 Dec, later run)
+- Arabic wording on the 2 month-1 ad pages (websites-ar, ai-payroll-ar) reviewed (English unchanged): 17 fixes, e.g.
+  «يُستخدم يومياً لدى…», «ملف نظام حماية الأجور», «15 صفحة أو أكثر», grammar of the upload line. Full list:
+  src/ads-month1/ar_fixes_m1.py. Pictures and layout unchanged; the other 56 pages are the same as v1.3.
 
 WHAT CHANGED IN v1.3 (15 Dec)
 - Arabic wording on the 28 industry pages reviewed (English unchanged): about 30 wording fixes, e.g. sample-screen

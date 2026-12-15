@@ -1,0 +1,11 @@
+{
+ "pairs": 189,
+ "problems": [],
+ "warnings": [
+  {
+   "kind": "length",
+   "where": "ai-payroll.tag",
+   "msg": "AR/EN length 60/34"
+  }
+ ]
+}
