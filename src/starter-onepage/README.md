@@ -1,4 +1,4 @@
-# Starter one-page website kit v1.9 (phase 2 item 19, 11 Dec 2026; v1.1 = +4 presets, item 20a; v1.2 = +5 presets, item 20c; v1.3 = +security services, item 20f; v1.4 = +AC & MEP maintenance and accounting & tax, item 20g; v1.5 = +pest control and printing & signage, item 20h; v1.6 = +travel agency and pharmacy, item 20i; v1.7 = QA fixes, item 20l; v1.8 = client-file check, item 20w; v1.9 = Arabic review of all 24 presets + copy QA, item 20x) — nothing uploaded
+# Starter one-page website kit v1.10 (phase 2 item 19, 11 Dec 2026; v1.1 = +4 presets, item 20a; v1.2 = +5 presets, item 20c; v1.3 = +security services, item 20f; v1.4 = +AC & MEP maintenance and accounting & tax, item 20g; v1.5 = +pest control and printing & signage, item 20h; v1.6 = +travel agency and pharmacy, item 20i; v1.7 = QA fixes, item 20l; v1.8 = client-file check, item 20w; v1.9 = Arabic review of all 24 presets + copy QA, item 20x; v1.10 = docs QA + hand-over message, item 20ad) — nothing uploaded
 
 A fast-delivery template so a **one-page website order (from AED 2,500)** can be built and checked in an afternoon:
 one client file (JSON) → a finished bilingual one-page site (EN `index.html` + AR `ar.html`) and an upload zip.
@@ -23,7 +23,8 @@ Pages weigh about 0.8–1.1 MB with all photos and fonts; no external requests e
 - `validate.py` — v1.8 client-file check, run automatically before every build (see v1.8 below).
 - `qa/` — v1.8 end-to-end test client (fictional Northwind Facility Services, logo, own gallery, PHP form, GA4, overrides) and a deliberately broken copy.
 - `check.js` — Playwright check (overflow, broken images, script errors, 1440 + 390 px) and screenshots.
-- `INTAKE.md` — what to ask the client (EN + AR). `DELIVERY-CHECKLIST.md` — same-day build → review → go-live steps.
+- `INTAKE.md` — what to ask the client (EN + AR). `DELIVERY-CHECKLIST.md` — same-day build → review → go-live steps. `HANDOVER.md` — v1.10 hand-over message after go-live (EN + AR, {placeholders}).
+- `qa_docs.py` — v1.10 check of the docs against the code; `python3 qa_docs.py [--zip dist/<kit>.zip]` → qa/docs-QA-REPORT.md, `--selftest`.
 
 ## Rules
 - Preset text is generic. Before delivery, confirm every fact with the client or replace it via `overrides`; no invented reviews, awards, years or numbers.
@@ -58,3 +59,8 @@ New `qa_presets.py`: 0 problems; 6 warnings by design (contracting, salon and re
 
 ## INTAKE.md fix (15 Dec 2026, phase 2 item 20ab)
 Question 9 asked for the client's "hosting login" while the note under the table says we never ask for passwords in chat → now "the name of their hosting company … (no passwords — see below)" in EN + AR. Arabic: question 11 lists the platforms, quotes as «…». The kit zip v1.9 still carries the old INTAKE.md; use the standalone INTAKE.md (OneDrive folder 19) — the next kit build includes the new one.
+
+## v1.10 (16 Dec 2026, phase 2 item 20ad — docs QA + hand-over message)
+No new presets; build.py only changes its version number, so the 24 sample sites are the same as v1.9 (samples zip v1.9 stays current). The kit zip now carries the corrected INTAKE.md (question 9: no hosting login, item 20ab) and two new files:
+- `HANDOVER.md` — the hand-over message the checklist's last step asks for, EN + AR, with {placeholders}: live links (EN + `/ar.html`), what is included (one page EN + AR, phone-first, WhatsApp / call / map / form, Google set-up + sitemap, https), first-year updates free and how to ask for a change, hosting and domain renewal dates. No prices, no passwords, no number of change rounds (still to be decided: proposal WEB-1P says 2, the checklist says 1).
+- `qa_docs.py` — checks INTAKE.md (business types EN + AR = presets.py, photo / service / point counts = builder, no login / password asks, no Latin words or wrong brand spelling in the Arabic column), DELIVERY-CHECKLIST.md (themes = themes.py, build.py options exist, check.js step, hero width = validate.py, only price AED 2,500, points to HANDOVER.md), HANDOVER.md (EN = AR placeholders, no prices / passwords / rounds), README.md (version, preset / theme / sample counts, listed files exist) and with `--zip` that the kit zip carries the current files. Result: 0 problems, 1 warning (one vs two rounds of changes — Abrar's call); `--selftest` catches 12/12 injected faults. On the v1.9 kit zip it reports the stale INTAKE.md / README.md (fixed in v1.10).

@@ -27,4 +27,4 @@ Target: order confirmed in the morning → client reviews the draft the same aft
 - [ ] SSL on (https), www → non-www (or the reverse), test both languages on a phone.
 - [ ] Test the WhatsApp button, phone link, form, map, language switch.
 - [ ] Google Search Console: add the domain and submit sitemap.xml. Optional: Google Business Profile link to the site.
-- [ ] Hand-over message: what is included, first-year updates, how to request changes, renewal date for hosting/domain.
+- [ ] Hand-over message (HANDOVER.md, EN + AR — fill the {placeholders}): what is included, first-year updates, how to request changes, renewal dates for hosting/domain.
