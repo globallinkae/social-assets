@@ -1002,32 +1002,35 @@
   {
    "date": "2026-12-17",
    "channel": "instagram",
-   "status": "todo",
+   "status": "scheduled",
    "asset": "batch3/i07-quiz-phone.jpg",
    "kind": "image",
    "title": "Homework that marks itself.",
    "text": "Practice questions and quizzes on the student’s phone, marked instantly — and teachers see the weak topics the next morning.\n\nglobal-link.ae\n\n#edtech #school #students #teachers #GlobalLink",
-   "batch": "batch3"
+   "batch": "batch3",
+   "buffer_id": "6b20d31c54d6a426baa057b9"
   },
   {
    "date": "2026-12-17",
    "channel": "linkedin",
-   "status": "todo",
+   "status": "scheduled",
    "asset": "batch3/l07-learning-gap.jpg",
    "kind": "image",
    "title": "Most learning gaps are visible weeks before the exam — if you measure them.",
    "text": "Most learning gaps are visible weeks before the exam — if you measure them. Self-marking practice and quizzes show each class’s weak topics while there is still time to teach them again.\n\nglobal-link.ae\n\n#education #edtech #schools #teachers #learning",
-   "batch": "batch3"
+   "batch": "batch3",
+   "buffer_id": "6b20d31c08e878e28e768d55"
   },
   {
    "date": "2026-12-17",
    "channel": "tiktok",
-   "status": "todo",
+   "status": "hold-privacy",
    "asset": "batch3/r07-quiz.mp4",
    "kind": "video",
    "title": "Thirty students. One teacher.",
    "text": "Practice, self-marking quizzes and ask-the-teacher — your school’s own app. global-link.ae #edtech #school #teachers #students #GlobalLink",
-   "batch": "batch3"
+   "batch": "batch3",
+   "note": "held 15 Dec: AI classroom with clearly visible teenage student faces in foreground (rulebook: no children faces); frame 1 is also not a title frame"
   },
   {
    "date": "2026-12-18",
