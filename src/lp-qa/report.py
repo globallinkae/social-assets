@@ -4,7 +4,7 @@ import json, os, zipfile, subprocess, collections
 D = os.path.dirname(os.path.abspath(__file__)); O = D + '/out'
 res = json.load(open(O + '/check-results.json')); lint = subprocess.run(['python3', D + '/lint.py', O + '/lp', O], capture_output=True, text=True).stdout.strip().splitlines()
 bad = [r for r in res if r['problems']]
-L = ['# Global Link landing pages — QA report (14 Dec 2026, bundle v1.2)', '',
+L = ['# Global Link landing pages — QA report (15 Dec 2026, bundle v1.3)', '',
  f'Pages tested: **{len(res)}** (30 English + 30 Arabic), served over http as /lp/, Chromium (Playwright).', '',
  '## Result', '', f'- Layout + form test: **{len(bad)} pages with problems**.', f'- Static checks: **{lint[-1]}**.', '',
  '## What was tested on every page', '',
@@ -14,6 +14,8 @@ L = ['# Global Link landing pages — QA report (14 Dec 2026, bundle v1.2)', '',
  '- Form, filled, contact.php OK: POST to /contact.php with type, page, source, channel, campaign (UTM test values passed through), thank-you message shown.',
  '- Form, filled, contact.php failing (HTTP 500): WhatsApp opens with the name and details filled in.',
  '- Static: lang/dir (Arabic = rtl), title, meta description 50–200 characters, canonical, hreflang EN↔AR pair (self + other), the other-language page exists, all local links and images exist, form type value, GA4 id + generate_lead, one WhatsApp number only, no banned words (Al Falaj, Rs/INR, Urdu, Darsgah, Mr Cleaner, national-dress words, legal name, lorem/TODO/{placeholders}, $/USD), no AED amount except 2,500, no long English text on Arabic pages (brand names allowed), no duplicate titles/descriptions, no unused images.', '',
+ '## v1.3 (15 Dec)', '',
+ '- Arabic copy review of the 28 industry pages (sets 1–4) + new src/lp-ar-qa/qa_ar.py (1,046 EN/AR pairs: 0 problems). English unchanged; layout re-tested below.', '',
  '## v1.2 (14 Dec)', '',
  '- Real client screens swapped for the blurred masters from src/screen-privacy (uec-pay, uec-phone, uec-payslip, cka-dashboard, cka-staff-phone, cka-checkin-tablet): every readable personal name and real pay figure is blurred. Used on ai-payroll, contracting, manpower and nurseries (EN + AR). No other change.', '',
  '## Found and fixed in v1.1 (13 Dec)', '',
@@ -26,7 +28,7 @@ L = ['# Global Link landing pages — QA report (14 Dec 2026, bundle v1.2)', '',
  '## Per page', '', '| Page | WhatsApp links | form type | problems |', '|---|---|---|---|']
 for r in res: L.append(f"| {r['page']} | {r.get('wa','')} | {r.get('type','')} | {'; '.join(r['problems']) or 'none'} |")
 open(O + '/QA-REPORT.md', 'w').write('\n'.join(L) + '\n')
-os.makedirs(D + '/dist', exist_ok=True); z = D + '/dist/global-link-landing-pages-all-v1.2.zip'
+os.makedirs(D + '/dist', exist_ok=True); z = D + '/dist/global-link-landing-pages-all-v1.3.zip'
 with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as zf:
     for f in ['README-UPLOAD.txt', 'pages.csv', 'QA-REPORT.md']: zf.write(O + '/' + f, f)
     for dp, _, fs in os.walk(O + '/lp'):

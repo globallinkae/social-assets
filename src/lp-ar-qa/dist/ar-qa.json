@@ -1,0 +1,21 @@
+{
+ "pairs": 1046,
+ "problems": [],
+ "warnings": [
+  {
+   "kind": "length",
+   "where": "COMMON.trust[1][1]",
+   "msg": "AR/EN length 16/30"
+  },
+  {
+   "kind": "length",
+   "where": "industry-lp:retail.needs_en[0]",
+   "msg": "AR/EN length 14/30"
+  },
+  {
+   "kind": "length",
+   "where": "industry-lp-3:events.pain[2][0]",
+   "msg": "AR/EN length 13/33"
+  }
+ ]
+}

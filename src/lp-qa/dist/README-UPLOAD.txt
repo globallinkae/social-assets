@@ -1,7 +1,12 @@
-Global Link - ALL landing pages in one bundle v1.2 (built 14 Dec 2026, NOT uploaded)
+Global Link - ALL landing pages in one bundle v1.3 (built 15 Dec 2026, NOT uploaded)
 
 This one zip replaces the five separate zips (month-1 pages v1.0 + industry sets 1-4 v1.0). 60 pages
 (30 English + 30 Arabic) + one shared img/ folder (71 images).
+
+WHAT CHANGED IN v1.3 (15 Dec)
+- Arabic wording on the 28 industry pages reviewed (English unchanged): about 30 wording fixes, e.g. sample-screen
+  captions now say (نموذج) instead of (تجريبي), clinics "no-shows" = التغيّب عن المواعيد, garages = ورش ومراكز صيانة
+  السيارات, Excel / Google written in Arabic. Full list: src/lp-ar-qa/ar_fixes_v13.py. Pictures and layout unchanged.
 
 WHAT CHANGED IN v1.2 (14 Dec)
 - Privacy: the real client screens (UEC payroll laptop + staff phone, CKA Connect dashboard, staff phone and class
