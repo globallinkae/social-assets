@@ -33,5 +33,5 @@ Notes
   - No Global Link prices anywhere. Real-estate, menu, salon and gym prices are invented sample figures.
   - v2.2 replaces v2.1, v2.0 and v1.0: upload this one zip only (it contains all 12 sites and the updated gallery).
   - v2.1 (13 Dec): only fix = the hreflang links in the <head> of the 48 Arabic pages (pointed to ar/ar/<page>.html).
-  - v2.2 (15 Dec): Arabic wording review of all 12 sites (about 75 fixes; English, photos and layout unchanged). Please read the Arabic pages before upload.
     Text, pictures and layout are unchanged. Full QA of all 98 pages: see "20l Demo sites and starter samples QA" on OneDrive.
+  - v2.2 (15 Dec): Arabic wording review of all 12 sites (about 75 fixes; English, photos and layout unchanged). Please read the Arabic pages before upload.
