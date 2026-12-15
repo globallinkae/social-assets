@@ -23,6 +23,16 @@ BANNED = [r'al\s*falaj', r'الفلج', r'\bdubai\b', r'دبي', r'burj', r'mr\.
           r'we provide e-invoicing', r'lorem', r'\{\{', r'\[price\]', r'TODO']
 PRICE = r'(AED|د\.إ|درهم|\$|USD)\s?\d|\d[\d,]*\s?(AED|درهم)'
 URDU = re.compile('[ٹڈڑںھہےۓ]')
+AR_GLOSSARY = [  # (pattern, decided wording)
+    (r'(مواقع|شاشات?|بيانات|ورقة) تجريبي', 'نموذجية / نموذج (sample screens and demo sites)'),
+    (r'تصدير إلى Excel', 'إكسل in Arabic text'),
+    (r'المكتوبة باليد', 'بخط اليد'),
+    (r'جاهز(ة)? لمحركات? (البحث|جوجل)', 'جاهز للظهور في جوجل'),
+    (r'ملف حماية الأجور', 'ملف نظام حماية الأجور'),
+    (r'قيد الاستخدام اليومي', 'يُستخدم يومياً'),
+    (r'أنظمة تشغيل', 'أنظمة لإدارة العمليات'),
+    (r'شاهده أثناء العمل', 'شاهد النظام وهو يعمل'),
+]
 CLIENTS_OK = ['UEC', 'CKA', 'Creative Kids Academy', 'Eastwinds', 'LumiTech', 'Al Ain Civic Center']
 PEOPLE_OK = ['Rizwan Ulhaq', 'Marwa Balasmeh']
 NOT_PEOPLE = ['Nursery Director', 'Managing Director', 'Eastwinds Marine']   # quotes approved in the facts bank (LinkedIn only)
@@ -92,6 +102,9 @@ for p in POSTS:
     if URDU.search(imgtxt): P(pid, 'Image', 'Urdu-only letter')
     if 'من الخيال' in imgtxt + p['ig'] + p['li']: P(pid, 'Image', 'Arabic "من الخيال" reads oddly — use "افتراضيون"/"افتراضية"')
     if 'أكاديمية الأطفال المبدعين' in imgtxt + p['ig'] + p['li']: P(pid, 'Image', 'unofficial Arabic translation of Creative Kids Academy — keep the Latin name')
+    # Arabic glossary shared with the landing pages / flyers / sales kit (items 20u-20ac)
+    for bad, good in AR_GLOSSARY:
+        if re.search(bad, imgtxt + '\n' + p['ig'] + '\n' + p['li']): P(pid, 'Arabic', f'glossary: /{bad}/ → {good}')
     if p['lang'] == 'ar':
         lat = [w for w in latin_words(imgtxt) if w not in ('PDF', 'QR', 'PIN', 'EYFS', 'CKA', 'Connect', 'Excel', 'English', 'global', 'link', 'demo')]
         if lat: W(pid, 'Image', 'Latin words on the Arabic image: ' + ', '.join(sorted(set(lat))))
@@ -158,5 +171,12 @@ L = [f'# Social drafts January 2027 · QA report', '', f'Run {stamp} · src/soci
 open(OUTD + '/QA-RESULTS.md', 'w').write('\n'.join(L) + '\n')
 with open(OUTD + '/posts.csv', 'w', newline='', encoding='utf-8-sig') as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+if '--selftest' in sys.argv:
+    tests = ['مواقع تجريبية لشركات خيالية', 'تصدير إلى Excel', 'أوراق الدوام المكتوبة باليد', 'جاهز لمحركات البحث',
+             'ملف حماية الأجور', 'قيد الاستخدام اليومي', 'أنظمة تشغيل', 'شاهده أثناء العمل']
+    ok = sum(1 for t in tests if any(re.search(b, t) for b, _ in AR_GLOSSARY))
+    clean = ['مواقع نموذجية لشركات خيالية', 'تصدير إلى إكسل', 'المكتوبة بخط اليد', 'جاهز للظهور في جوجل', 'العرض التجريبي']
+    fp = sum(1 for t in clean if any(re.search(b, t) for b, _ in AR_GLOSSARY))
+    print(f'selftest glossary: {ok}/{len(tests)} caught, {fp} false positives'); sys.exit(0 if ok == len(tests) and fp == 0 else 1)
 if '--json' in sys.argv: json.dump(dict(problems=problems, warnings=warns), open(sys.argv[sys.argv.index('--json') + 1], 'w'), ensure_ascii=False, indent=1)
 sys.exit(1 if problems else 0)

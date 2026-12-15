@@ -265,7 +265,7 @@ from openpyxl.drawing.image import Image as XImg
 wb = Workbook(); ws = wb.active; ws.title = 'About'
 NAVY = PatternFill('solid', fgColor='0B1330'); LIGHT = PatternFill('solid', fgColor='EEF1F8'); AMB = PatternFill('solid', fgColor='FFF4D6')
 about = [('Global Link · social post drafts · January 2027', True),
-         ('Phase 2 item 15 · built 11 Dec 2026 · v1.1 13 Dec 2026 (QA item 20n: Instagram 5 hashtags, Arabic fixes p04 / p09 / p19) · v1.2 14 Dec 2026 (item 20o: names and pay figures blurred on the UEC / CKA screens in p02, p06, p07, p08, p09, p16) · v1.3 14 Dec 2026 (item 20q: p04 now shows the Eastwinds Arabic QMS dashboard)', False), ('', False),
+         ('Phase 2 item 15 · built 11 Dec 2026 · v1.1 13 Dec 2026 (QA item 20n: Instagram 5 hashtags, Arabic fixes p04 / p09 / p19) · v1.2 14 Dec 2026 (item 20o: names and pay figures blurred on the UEC / CKA screens in p02, p06, p07, p08, p09, p16) · v1.3 14 Dec 2026 (item 20q: p04 now shows the Eastwinds Arabic QMS dashboard) · v1.4 15 Dec 2026 (item 20ac: Arabic wording of p04 / p14 / p19 aligned with the landing pages and flyers)', False), ('', False),
          ('DRAFTS ONLY — nothing is in Buffer, nothing is scheduled or posted.', True),
          ('20 posts × 2 channels = 40 entries, Mon–Fri 4–29 Jan 2027 at 09:00 Dubai (LinkedIn + Instagram).', False),
          ('Weekly rhythm: Mon tip · Tue client story · Wed product screen · Thu Arabic · Fri behind the build / websites / industries / call to action.', False),

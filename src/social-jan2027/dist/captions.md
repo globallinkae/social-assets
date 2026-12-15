@@ -526,9 +526,9 @@ Alt text: Arabic post: two sample websites (Arabic restaurant site and a nursery
 ```
 موقع شركتك بالعربية والإنجليزية 🌐
 
-مع جلوبال لينك تحصل على موقع سريع يناسب الهاتف، وزر واتساب في كل صفحة، وصفحات جاهزة لمحركات البحث — مع تحديثات مجانية في السنة الأولى.
+مع جلوبال لينك تحصل على موقع سريع يناسب الهاتف، وزر واتساب في كل صفحة، وصفحات جاهزة للظهور في جوجل — مع تحديثات مجانية في السنة الأولى.
 
-(المواقع في الصورة مواقع تجريبية لشركات خيالية.)
+(المواقع في الصورة مواقع نموذجية لشركات خيالية.)
 
 ابدأ موقعك اليوم — الرابط في البايو.
 
@@ -541,9 +541,9 @@ Alt text: Arabic post: two sample websites (Arabic restaurant site and a nursery
 Your company website, in Arabic and English — ready for the phone.
 موقع شركتك باللغتين، وجاهز للهاتف.
 
-• Mobile-first, fast pages · تصميم سريع يناسب الهاتف أولًا
+• Mobile-first, fast pages · صفحات سريعة مصمَّمة للهاتف أولًا
 • WhatsApp on every page · زر واتساب في كل صفحة
-• Google-ready · جاهز لمحركات البحث
+• Google-ready · جاهز للظهور في جوجل
 • Free updates in the first year · تحديثات مجانية في السنة الأولى
 
 The sites shown are demo websites for fictional companies.
@@ -709,12 +709,12 @@ Alt text: Arabic post: a phone photographing a paper timesheet and a laptop with
 ```
 صوّر ورقة الدوام… واحصل على جدول جاهز 📸
 
-تقنية قراءة المستندات بالذكاء الاصطناعي من جلوبال لينك تحوّل أوراق الدوام المكتوبة باليد إلى جدول منظم خلال ثوانٍ:
+تقنية قراءة المستندات بالذكاء الاصطناعي من جلوبال لينك تحوّل أوراق الدوام المكتوبة بخط اليد إلى جدول منظم خلال ثوانٍ:
 
 • مطابقة الساعات مع أوقات الدخول والخروج
 • تنبيه للورديات الأطول من 10 ساعات
 • تنبيه للخانات الناقصة أو غير الواضحة
-• تصدير إلى Excel أو إرسال مباشر إلى الرواتب
+• تصدير إلى إكسل أو إرسال مباشر إلى الرواتب
 
 جرّبها على ورقة نموذجية — الرابط في البايو.
 
@@ -730,7 +730,7 @@ Photograph the timesheet — get a ready table.
 • Hours checked against in/out times · مطابقة الساعات مع أوقات الدخول والخروج
 • Shifts over 10 hours flagged · تنبيه للورديات الأطول من 10 ساعات
 • Missing or unclear entries flagged · تنبيه للخانات الناقصة أو غير الواضحة
-• Export to Excel, or straight into payroll · تصدير إلى Excel أو إلى الرواتب مباشرة
+• Export to Excel, or straight into payroll · تصدير إلى إكسل أو إرسال مباشر إلى الرواتب
 
 Screens shown are samples. https://global-link.ae
 

@@ -7,6 +7,9 @@
 - LinkedIn gets post N on day N. Instagram gets the next post of the same week (Fri → Mon), so the two channels never show the same post on the same day, and each image is used once per channel.
 - Arabic posts p04, p09, p14, p19: Instagram caption in Arabic, LinkedIn caption EN + AR.
 
+## v1.4 (15 Dec 2026, item 20ac)
+Arabic wording of the Arabic posts aligned with the decisions in the landing pages, flyers and sales kit (English unchanged; every old → new pair in `ar_fixes_v14.py`): p04 «بدّل اللغة بضغطة واحدة مع بقاء البيانات نفسها»; p14 demo-site note «مواقع نموذجية» (was «تجريبية» = trial), Google-ready «جاهز للظهور في جوجل», «صفحات سريعة مصمَّمة للهاتف أولًا»; p19 «بخط اليد», «إكسل» in Arabic text, LinkedIn line matches the Instagram line. Changed images: p04, p14, p19 (+ xlsx, calendar.csv, captions.md, contact sheet). social-qa now has an Arabic glossary check (`--selftest`: 8/8 caught, 0 false positives); before 4 problems, after 0 problems / 1 intended warning. render.js 0 problems; the 3 images reviewed visually.
+
 ## v1.3 (14 Dec 2026, item 20q)
 p04 (Arabic "systems" post) now shows the real Eastwinds Arabic QMS dashboard; the previous laptop screen came from a different client system and was mislabelled. Only p04, the xlsx and the contact sheet changed. social-qa: 0 problems.
 

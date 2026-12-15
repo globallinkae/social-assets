@@ -84,7 +84,7 @@ dict(id='p03', pillar='Product screen', theme='AI', lang='en', layout='showcase'
 
 dict(id='p04', pillar='Arabic', theme='Systems', lang='ar', layout='showcase',
   photo=None, tag='عربي · English', h='أنظمة أعمال <em>بالعربية والإنجليزية</em> في كل شاشة',
-  sub='من لوحة الإدارة إلى تطبيق الهاتف: بدّل اللغة بضغطة واحدة، والبيانات نفسها.',
+  sub='من لوحة الإدارة إلى تطبيق الهاتف: بدّل اللغة بضغطة واحدة مع بقاء البيانات نفسها.',
   dev=[('laptop', 'qms-ar-dashboard.jpg')],
   chips=['ملفات PDF موثّقة برمز QR', 'اعتمادات برمز PIN', 'سجل تدقيق لكل تعديل', 'تطبيق على الهاتف'],
   note='',
@@ -292,19 +292,19 @@ dict(id='p13', pillar='Product screen', theme='ISO / QMS', lang='en', layout='sh
 
 dict(id='p14', pillar='Arabic', theme='Websites', lang='ar', layout='showcase',
   photo=None, tag='مواقع الشركات', h='موقع شركتك <em>باللغتين</em>، وجاهز للهاتف',
-  sub='تصميم سريع يناسب الهاتف أولًا، وزر واتساب في كل صفحة، وتحديثات مجانية في السنة الأولى.',
+  sub='صفحات سريعة مصمَّمة للهاتف أولًا، وزر واتساب في كل صفحة، وتحديثات مجانية في السنة الأولى.',
   dev=[('web', 'demo-saffron-and-salt-ar.jpg'), ('web', 'demo-little-lanterns-nursery.jpg')],
-  chips=['عربي وإنجليزي', 'زر واتساب في كل صفحة', 'جاهز لمحركات البحث'],
-  note='مواقع تجريبية لشركات خيالية', foot='ابدأ موقعك · واتساب ' + WA,
+  chips=['عربي وإنجليزي', 'زر واتساب في كل صفحة', 'جاهز للظهور في جوجل'],
+  note='مواقع نموذجية لشركات خيالية', foot='ابدأ موقعك · واتساب ' + WA,
   alt='Arabic post: two sample websites (Arabic restaurant site and a nursery site), headline "Your company website in both languages, ready for the phone".',
   ig=("موقع شركتك بالعربية والإنجليزية 🌐\n\n"
-      "مع جلوبال لينك تحصل على موقع سريع يناسب الهاتف، وزر واتساب في كل صفحة، وصفحات جاهزة لمحركات البحث — مع تحديثات مجانية في السنة الأولى.\n\n"
-      "(المواقع في الصورة مواقع تجريبية لشركات خيالية.)\n\n"
+      "مع جلوبال لينك تحصل على موقع سريع يناسب الهاتف، وزر واتساب في كل صفحة، وصفحات جاهزة للظهور في جوجل — مع تحديثات مجانية في السنة الأولى.\n\n"
+      "(المواقع في الصورة مواقع نموذجية لشركات خيالية.)\n\n"
       "ابدأ موقعك اليوم — الرابط في البايو."),
   ig_tags='#أبوظبي #الإمارات #تصميم_مواقع #موقع_إلكتروني #تسويق_رقمي #WebsiteDesignUAE #AbuDhabi #GlobalLinkAE',
   li=("Your company website, in Arabic and English — ready for the phone.\nموقع شركتك باللغتين، وجاهز للهاتف.\n\n"
-      "• Mobile-first, fast pages · تصميم سريع يناسب الهاتف أولًا\n• WhatsApp on every page · زر واتساب في كل صفحة\n"
-      "• Google-ready · جاهز لمحركات البحث\n• Free updates in the first year · تحديثات مجانية في السنة الأولى\n\n"
+      "• Mobile-first, fast pages · صفحات سريعة مصمَّمة للهاتف أولًا\n• WhatsApp on every page · زر واتساب في كل صفحة\n"
+      "• Google-ready · جاهز للظهور في جوجل\n• Free updates in the first year · تحديثات مجانية في السنة الأولى\n\n"
       "The sites shown are demo websites for fictional companies.\n\nhttps://global-link.ae"),
   li_tags='#WebDesign #Arabic #UAE #AbuDhabi #SMEs'),
 
@@ -390,21 +390,21 @@ dict(id='p18', pillar='Product screen', theme='Operations', lang='en', layout='s
 
 dict(id='p19', pillar='Arabic', theme='AI', lang='ar', layout='showcase',
   photo=None, tag='قراءة المستندات بالذكاء الاصطناعي', h='صوّر ورقة الدوام… <em>واحصل على جدول جاهز</em>',
-  sub='يقرأ الذكاء الاصطناعي أوراق الدوام المكتوبة باليد خلال ثوانٍ، ويتحقق منها قبل صرف الرواتب.',
+  sub='يقرأ الذكاء الاصطناعي أوراق الدوام المكتوبة بخط اليد خلال ثوانٍ، ويتحقق منها قبل صرف الرواتب.',
   dev=[('laptop', 'ts-filled.jpg'), ('phone', 'ts-camera.jpg')],
-  chips=['مطابقة الساعات مع أوقات الدخول والخروج', 'تنبيه للخانات الناقصة أو غير الواضحة', 'تصدير إلى Excel'],
+  chips=['مطابقة الساعات مع أوقات الدخول والخروج', 'تنبيه للخانات الناقصة أو غير الواضحة', 'تصدير إلى إكسل'],
   note='شاشات نموذجية · شركة وموظفون افتراضيون', foot='واتساب ' + WA + ' · global-link.ae',
   alt='Arabic post: a phone photographing a paper timesheet and a laptop with the resulting table, headline "Photograph the timesheet… get a ready table".',
   ig=("صوّر ورقة الدوام… واحصل على جدول جاهز 📸\n\n"
-      "تقنية قراءة المستندات بالذكاء الاصطناعي من جلوبال لينك تحوّل أوراق الدوام المكتوبة باليد إلى جدول منظم خلال ثوانٍ:\n\n"
-      "• مطابقة الساعات مع أوقات الدخول والخروج\n• تنبيه للورديات الأطول من 10 ساعات\n• تنبيه للخانات الناقصة أو غير الواضحة\n• تصدير إلى Excel أو إرسال مباشر إلى الرواتب\n\n"
+      "تقنية قراءة المستندات بالذكاء الاصطناعي من جلوبال لينك تحوّل أوراق الدوام المكتوبة بخط اليد إلى جدول منظم خلال ثوانٍ:\n\n"
+      "• مطابقة الساعات مع أوقات الدخول والخروج\n• تنبيه للورديات الأطول من 10 ساعات\n• تنبيه للخانات الناقصة أو غير الواضحة\n• تصدير إلى إكسل أو إرسال مباشر إلى الرواتب\n\n"
       "جرّبها على ورقة نموذجية — الرابط في البايو."),
   ig_tags='#أبوظبي #الإمارات #ذكاء_اصطناعي #الرواتب #الموارد_البشرية #أتمتة #AI #GlobalLinkAE',
   li=("Photograph the timesheet — get a ready table.\nصوّر ورقة الدوام… واحصل على جدول جاهز.\n\n"
       "• Hours checked against in/out times · مطابقة الساعات مع أوقات الدخول والخروج\n"
       "• Shifts over 10 hours flagged · تنبيه للورديات الأطول من 10 ساعات\n"
       "• Missing or unclear entries flagged · تنبيه للخانات الناقصة أو غير الواضحة\n"
-      "• Export to Excel, or straight into payroll · تصدير إلى Excel أو إلى الرواتب مباشرة\n\n"
+      "• Export to Excel, or straight into payroll · تصدير إلى إكسل أو إرسال مباشر إلى الرواتب\n\n"
       "Screens shown are samples. https://global-link.ae"),
   li_tags='#AI #Payroll #Automation #UAE #Arabic'),
 
