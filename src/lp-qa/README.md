@@ -1,11 +1,11 @@
 # lp-qa — all Global Link landing pages: one bundle + one test suite (13 Dec 2026)
 
-Merges the month-1 ad pages (src/ads-month1/lp) and industry landing pages sets 1–4 (src/industry-lp, -2, -3, -4)
-into one upload folder (60 pages, shared img/) and tests every page.
+Merges the month-1 ad pages (src/ads-month1/lp) and industry landing pages sets 1–5 (src/industry-lp, -2, -3, -4, -5)
+into one upload folder (72 pages since v1.6, shared img/) and tests every page.
 
 ```
 python3 ../ads-month1/lp.py            # month-1 pages (HTML only if the original screens are not present)
-for s in industry-lp industry-lp-2 industry-lp-3 industry-lp-4; do (cd ../$s && python3 build.py); done
+for s in industry-lp industry-lp-2 industry-lp-3 industry-lp-4 industry-lp-5; do (cd ../$s && python3 build.py); done
 python3 bundle.py                      # -> out/lp + out/README-UPLOAD.txt + out/pages.csv
 python3 lint.py out/lp out             # static checks
 OUT=out/check-results.json node check.js out/lp   # Playwright: layout 1440/390, WhatsApp, form empty/OK/fail

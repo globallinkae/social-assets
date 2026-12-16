@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Merge ALL Global Link landing pages (month-1 + industry sets 1-4) into ONE upload bundle:
-out/lp/ (60 pages + img/), dist/global-link-landing-pages-all-v1.5.zip with README-UPLOAD.txt + pages.csv + QA-REPORT.md.
+"""Merge ALL Global Link landing pages (month-1 + industry sets 1-5) into ONE upload bundle:
+out/lp/ (72 pages + img/), dist/global-link-landing-pages-all-v1.6.zip with README-UPLOAD.txt + pages.csv + QA-REPORT.md.
 Run the set builders first (src/ads-month1/lp.py, src/industry-lp*/build.py), then: python3 bundle.py && python3 lint.py out/lp out && node check.js out/lp"""
 import os, re, shutil, zipfile, hashlib, csv, html
 D = os.path.dirname(os.path.abspath(__file__)); S = os.path.abspath(D + '/..'); OUT = D + '/out/lp'; DIST = D + '/dist'
 SETS = [('Month-1 ad pages', S + '/ads-month1/lp'), ('Industry set 1', S + '/industry-lp/out/lp'), ('Industry set 2', S + '/industry-lp-2/out/lp'),
-        ('Industry set 3', S + '/industry-lp-3/out/lp'), ('Industry set 4', S + '/industry-lp-4/out/lp')]
+        ('Industry set 3', S + '/industry-lp-3/out/lp'), ('Industry set 4', S + '/industry-lp-4/out/lp'),
+        ('Industry set 5', S + '/industry-lp-5/out/lp')]
 SKIP = {'README-UPLOAD.txt', 'lt-phone.jpg'}   # lt-phone.jpg is not used by any page
 if os.path.exists(D + '/out'): shutil.rmtree(D + '/out')
 os.makedirs(OUT + '/img'); os.makedirs(DIST, exist_ok=True)
@@ -32,9 +33,13 @@ for r in rows:
 by = {}
 for r in rows:
     if r['lang'] == 'English': by.setdefault(r['set'], []).append(r['page'][:-5])
-lines = ['Global Link - ALL landing pages in one bundle v1.5 (built 16 Dec 2026, NOT uploaded)', '',
- f'This one zip replaces the five separate zips (month-1 pages v1.0 + industry sets 1-4 v1.0). {len(rows)} pages',
+lines = ['Global Link - ALL landing pages in one bundle v1.6 (built 16 Dec 2026, NOT uploaded)', '',
+ f'This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-5 v1.0). {len(rows)} pages',
  f'({len(rows)//2} English + {len(rows)//2} Arabic) + one shared img/ folder ({len(os.listdir(OUT + "/img"))} images).', '',
+ 'WHAT CHANGED IN v1.6 (16 Dec, later run)',
+ '- NEW industry set 5 (12 pages): engineering-consultancies, law-firms, catering, recruitment-agencies,',
+ '  furniture-joinery, veterinary-clinics (EN + AR; sample screens with invented companies; no prices, no client',
+ '  names). contact.php must accept their 6 new type values (full list below). The other 60 pages are the same as v1.5.', '',
  'WHAT CHANGED IN v1.5 (16 Dec)',
  '- Upload dry run (src/upload-dryrun): the zip was unpacked exactly as below into a test public_html/lp/ and every',
  '  page was sent once to a test contact.php. One fix: if contact.php answers "200 OK" but its JSON says it refused',
@@ -61,12 +66,12 @@ lines = ['Global Link - ALL landing pages in one bundle v1.5 (built 16 Dec 2026,
  '- Text, pictures and layout are unchanged.', '',
  'UPLOAD (only after Abrar\'s Go Ahead)',
  '1. cPanel > File Manager > public_html/ > create the folder lp (if it is not there yet).',
- '2. Upload the CONTENTS of the lp/ folder in this zip into public_html/lp/ (60 .html files + img/). Overwrite is fine.',
+ '2. Upload the CONTENTS of the lp/ folder in this zip into public_html/lp/ (72 .html files + img/). Overwrite is fine.',
  '3. Test: open https://global-link.ae/lp/websites.html and one industry page on a phone; press the form button once',
  '   with the form empty (it must show the red message and send nothing), then send one real test enquiry.',
  '4. Check the test enquiry ARRIVED where contact.php delivers leads (mailbox / leads list) with its type, page and',
  '   campaign. A thank-you on the page alone does not prove it: if contact.php drops unknown types without an error,',
- '   nothing arrives. Test one page of each set (e.g. websites, nurseries, marine, laundry, pharmacies).',
+ '   nothing arrives. Test one page of each set (e.g. websites, nurseries, marine, laundry, pharmacies, law-firms).',
  '5. Links on every page to "/" and "/privacy.html" use the main site; both must exist on global-link.ae.', '',
  'FORM + TRACKING',
  '- Every form posts to /contact.php with: name, company, phone, email, need, message, type, source, channel, campaign,',
@@ -84,6 +89,6 @@ lines += ['', 'Full list with titles and URLs: pages.csv (opens in Excel). Test 
  '  Center (retail), LumiTech (it-companies), Eastwinds (marine; contracting screen with names blurred). All other',
  '  screens are SAMPLE screens with invented companies and people, labelled under the screen.',
  '- Legal name is not shown anywhere (footer "Global Link"), so the coming rebrand needs no change here.',
- '- Claims to confirm before upload: see the "Waiting for Abrar" notes for items 7, 13, 20b and 20e.']
+ '- Claims to confirm before upload: see the "Waiting for Abrar" notes for items 7, 13, 20b, 20e and 20ag.']
 open(D + '/out/README-UPLOAD.txt', 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
 print('\n'.join(lines[:6])); print('pages', len(rows), 'types', len(types))

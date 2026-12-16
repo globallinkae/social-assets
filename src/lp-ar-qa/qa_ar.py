@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Industry landing pages (sets 1-4, 28 industries + COMMON): Arabic copy QA (phase 2 item 20z).
+"""Industry landing pages (sets 1-5, 34 industries + COMMON): Arabic copy QA (phase 2 item 20z).
 Usage: python3 qa_ar.py [--selftest] [--out DIR]
 Checks every EN/AR pair in src/industry-lp*/content.py (en/ar dicts, proof/proof_ar, needs_en/needs_ar, COMMON):
  structure (same keys / list lengths, no empty AR) · numbers in EN also in AR · Latin leftovers in AR (allow-list:
@@ -8,7 +8,7 @@ Checks every EN/AR pair in src/industry-lp*/content.py (en/ar dicts, proof/proof
  · <em> markup kept in h1 · AR much longer/shorter than EN (warning)."""
 import os, re, sys, json, copy, importlib.util
 S = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SETS = ['industry-lp', 'industry-lp-2', 'industry-lp-3', 'industry-lp-4']
+SETS = ['industry-lp', 'industry-lp-2', 'industry-lp-3', 'industry-lp-4', 'industry-lp-5']
 ALLOW = {'PDF', 'SIF', 'PIN', 'WPS', 'QR', 'NFC', 'CCTV', 'AMC', 'PPM', 'BOQ', 'TRN', 'VAT', 'GPS', 'CKA', 'Connect', 'Al', 'Ain',
          'Civic', 'Center', 'Eastwinds', 'Marine', 'Consultancy', 'UEC', 'LumiTech', 'ISO', 'NCR', 'DSR', 'Salik', 'HSE', 'SLA', 'LPO', 'IT'}
 URDU = re.compile('[ٹپچڈڑژکگںھہۃیے]')

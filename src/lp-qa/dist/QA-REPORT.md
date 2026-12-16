@@ -1,11 +1,11 @@
-# Global Link landing pages — QA report (16 Dec 2026, bundle v1.5)
+# Global Link landing pages — QA report (16 Dec 2026, bundle v1.6)
 
-Pages tested: **60** (30 English + 30 Arabic), served over http as /lp/, Chromium (Playwright).
+Pages tested: **72** (36 English + 36 Arabic), served over http as /lp/, Chromium (Playwright).
 
 ## Result
 
 - Layout + form test: **0 pages with problems**.
-- Static checks: **pages 60 problems 0**.
+- Static checks: **pages 72 problems 0**.
 
 ## What was tested on every page
 
@@ -15,6 +15,10 @@ Pages tested: **60** (30 English + 30 Arabic), served over http as /lp/, Chromiu
 - Form, filled, contact.php OK: POST to /contact.php with type, page, source, channel, campaign (UTM test values passed through), thank-you message shown.
 - Form, filled, contact.php failing (HTTP 500): WhatsApp opens with the name and details filled in.
 - Static: lang/dir (Arabic = rtl), title, meta description 50–200 characters, canonical, hreflang EN↔AR pair (self + other), the other-language page exists, all local links and images exist, form type value, GA4 id + generate_lead, one WhatsApp number only, no banned words (Al Falaj, Rs/INR, Urdu, Darsgah, Mr Cleaner, national-dress words, legal name, lorem/TODO/{placeholders}, $/USD), no AED amount except 2,500, no long English text on Arabic pages (brand names allowed), no duplicate titles/descriptions, no unused images.
+
+## v1.6 (16 Dec, later run)
+
+- Industry set 5 added (12 pages: engineering-consultancies, law-firms, catering, recruitment-agencies, furniture-joinery, veterinary-clinics). Arabic checked with src/lp-ar-qa/qa_ar.py (now sets 1–5). Other 60 pages unchanged.
 
 ## v1.5 (16 Dec)
 
@@ -57,14 +61,20 @@ Pages tested: **60** (30 English + 30 Arabic), served over http as /lp/, Chromiu
 | auto-garages.html | 3 | auto-garages | none |
 | car-rental-ar.html | 3 | car-rental | none |
 | car-rental.html | 3 | car-rental | none |
+| catering-ar.html | 3 | catering | none |
+| catering.html | 3 | catering | none |
 | cleaning-ar.html | 3 | cleaning | none |
 | cleaning.html | 3 | cleaning | none |
 | clinics-ar.html | 3 | clinics | none |
 | clinics.html | 3 | clinics | none |
 | contracting-ar.html | 3 | contracting | none |
 | contracting.html | 3 | contracting | none |
+| engineering-consultancies-ar.html | 3 | engineering-consultancies | none |
+| engineering-consultancies.html | 3 | engineering-consultancies | none |
 | events-ar.html | 3 | events | none |
 | events.html | 3 | events | none |
+| furniture-joinery-ar.html | 3 | furniture-joinery | none |
+| furniture-joinery.html | 3 | furniture-joinery | none |
 | gyms-ar.html | 3 | gyms | none |
 | gyms.html | 3 | gyms | none |
 | interior-fitout-ar.html | 3 | interior-fitout | none |
@@ -73,6 +83,8 @@ Pages tested: **60** (30 English + 30 Arabic), served over http as /lp/, Chromiu
 | it-companies.html | 3 | it-companies | none |
 | laundry-ar.html | 3 | laundry | none |
 | laundry.html | 3 | laundry | none |
+| law-firms-ar.html | 3 | law-firms | none |
+| law-firms.html | 3 | law-firms | none |
 | logistics-ar.html | 3 | logistics | none |
 | logistics.html | 3 | logistics | none |
 | manpower-ar.html | 3 | manpower | none |
@@ -91,6 +103,8 @@ Pages tested: **60** (30 English + 30 Arabic), served over http as /lp/, Chromiu
 | private-offices.html | 3 | private-offices | none |
 | real-estate-ar.html | 3 | real-estate | none |
 | real-estate.html | 3 | real-estate | none |
+| recruitment-agencies-ar.html | 3 | recruitment-agencies | none |
+| recruitment-agencies.html | 3 | recruitment-agencies | none |
 | restaurants-ar.html | 3 | restaurants | none |
 | restaurants.html | 3 | restaurants | none |
 | retail-ar.html | 3 | retail | none |
@@ -105,5 +119,7 @@ Pages tested: **60** (30 English + 30 Arabic), served over http as /lp/, Chromiu
 | trading.html | 3 | trading | none |
 | travel-agencies-ar.html | 3 | travel-agencies | none |
 | travel-agencies.html | 3 | travel-agencies | none |
+| veterinary-clinics-ar.html | 3 | veterinary-clinics | none |
+| veterinary-clinics.html | 3 | veterinary-clinics | none |
 | websites-ar.html | 3 | website | none |
 | websites.html | 3 | website | none |

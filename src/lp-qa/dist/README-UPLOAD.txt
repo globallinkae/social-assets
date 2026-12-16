@@ -1,7 +1,12 @@
-Global Link - ALL landing pages in one bundle v1.5 (built 16 Dec 2026, NOT uploaded)
+Global Link - ALL landing pages in one bundle v1.6 (built 16 Dec 2026, NOT uploaded)
 
-This one zip replaces the five separate zips (month-1 pages v1.0 + industry sets 1-4 v1.0). 60 pages
-(30 English + 30 Arabic) + one shared img/ folder (71 images).
+This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-5 v1.0). 72 pages
+(36 English + 36 Arabic) + one shared img/ folder (83 images).
+
+WHAT CHANGED IN v1.6 (16 Dec, later run)
+- NEW industry set 5 (12 pages): engineering-consultancies, law-firms, catering, recruitment-agencies,
+  furniture-joinery, veterinary-clinics (EN + AR; sample screens with invented companies; no prices, no client
+  names). contact.php must accept their 6 new type values (full list below). The other 60 pages are the same as v1.5.
 
 WHAT CHANGED IN v1.5 (16 Dec)
 - Upload dry run (src/upload-dryrun): the zip was unpacked exactly as below into a test public_html/lp/ and every
@@ -34,19 +39,19 @@ WHAT CHANGED IN v1.1 (13 Dec)
 
 UPLOAD (only after Abrar's Go Ahead)
 1. cPanel > File Manager > public_html/ > create the folder lp (if it is not there yet).
-2. Upload the CONTENTS of the lp/ folder in this zip into public_html/lp/ (60 .html files + img/). Overwrite is fine.
+2. Upload the CONTENTS of the lp/ folder in this zip into public_html/lp/ (72 .html files + img/). Overwrite is fine.
 3. Test: open https://global-link.ae/lp/websites.html and one industry page on a phone; press the form button once
    with the form empty (it must show the red message and send nothing), then send one real test enquiry.
 4. Check the test enquiry ARRIVED where contact.php delivers leads (mailbox / leads list) with its type, page and
    campaign. A thank-you on the page alone does not prove it: if contact.php drops unknown types without an error,
-   nothing arrives. Test one page of each set (e.g. websites, nurseries, marine, laundry, pharmacies).
+   nothing arrives. Test one page of each set (e.g. websites, nurseries, marine, laundry, pharmacies, law-firms).
 5. Links on every page to "/" and "/privacy.html" use the main site; both must exist on global-link.ae.
 
 FORM + TRACKING
 - Every form posts to /contact.php with: name, company, phone, email, need, message, type, source, channel, campaign,
   page, gclid. If contact.php answers with an error, WhatsApp +971 50 524 2292 opens with the details filled in.
 - If contact.php only accepts a fixed list of "type" values, it must accept ALL of these:
-  ai-payroll, website, cleaning, clinics, contracting, it-companies, manpower, nurseries, private-offices, retail, gyms, logistics, marine, real-estate, restaurants, salons-spas, schools-training, trading, auto-garages, car-rental, events, interior-fitout, laundry, security-services, ac-mep-maintenance, accounting-firms, pest-control, pharmacies, printing-signage, travel-agencies
+  ai-payroll, website, cleaning, clinics, contracting, it-companies, manpower, nurseries, private-offices, retail, gyms, logistics, marine, real-estate, restaurants, salons-spas, schools-training, trading, auto-garages, car-rental, events, interior-fitout, laundry, security-services, ac-mep-maintenance, accounting-firms, pest-control, pharmacies, printing-signage, travel-agencies, catering, engineering-consultancies, furniture-joinery, law-firms, recruitment-agencies, veterinary-clinics
   (the websites pages send "website"; every other page sends its page name).
 - GA4 G-LHDRMET5RN: generate_lead on form submit and on every WhatsApp click (+ whatsapp_click). UTM tags + gclid kept.
 
@@ -56,6 +61,7 @@ PAGES BY SET (each also has an Arabic page: <name>-ar.html)
   Industry set 2: gyms, logistics, marine, real-estate, restaurants, salons-spas, schools-training, trading
   Industry set 3: auto-garages, car-rental, events, interior-fitout, laundry, security-services
   Industry set 4: ac-mep-maintenance, accounting-firms, pest-control, pharmacies, printing-signage, travel-agencies
+  Industry set 5: catering, engineering-consultancies, furniture-joinery, law-firms, recruitment-agencies, veterinary-clinics
 
 Full list with titles and URLs: pages.csv (opens in Excel). Test results: QA-REPORT.md.
 
@@ -65,4 +71,4 @@ CONTENT NOTES (unchanged from the set READMEs)
   Center (retail), LumiTech (it-companies), Eastwinds (marine; contracting screen with names blurred). All other
   screens are SAMPLE screens with invented companies and people, labelled under the screen.
 - Legal name is not shown anywhere (footer "Global Link"), so the coming rebrand needs no change here.
-- Claims to confirm before upload: see the "Waiting for Abrar" notes for items 7, 13, 20b and 20e.
+- Claims to confirm before upload: see the "Waiting for Abrar" notes for items 7, 13, 20b, 20e and 20ag.
