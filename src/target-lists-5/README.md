@@ -1,4 +1,4 @@
-# Target client lists, set 5 (phase-2 item 20ah) — first messages ready, prospect rows 2/6 segments (engineering, law — 16 Dec, OneDrive only), NOT CONTACTED
+# Target client lists, set 5 (phase-2 item 20ah) — first messages ready, prospect rows 4/6 segments (engineering, law, catering, recruitment — 16 Dec, OneDrive only), NOT CONTACTED
 
 Segments (the set-5 landing-page industries, src/industry-lp-5): engineering & design consultancies, law firms, catering companies & central kitchens, recruitment agencies, furniture & joinery workshops, veterinary clinics. Planned: ~20 mid-size independent UAE companies each (Abu Dhabi + Al Ain first), public business info only, no named individuals.
 
@@ -12,3 +12,4 @@ Segments (the set-5 landing-page industries, src/industry-lp-5): engineering & d
 
 ## Status
 - 16 Dec 2026 (item 20ai): engineering consultancies 20 + law firms 20 researched (public business info, mostly directory / embassy lawyer lists — confirm before contacting). Data + xlsx in OneDrive folder 20ah only. Still to do: catering, recruitment, joinery, vet.
+- 16 Dec 2026 (later run): catering & central kitchens 20 + recruitment agencies 20 researched (same rules; mostly directory — confirm). OneDrive folder 20ah only. Still to do: joinery, vet.
