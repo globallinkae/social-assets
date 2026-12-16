@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Merge ALL Global Link landing pages (month-1 + industry sets 1-4) into ONE upload bundle:
-out/lp/ (60 pages + img/), dist/global-link-landing-pages-all-v1.4.zip with README-UPLOAD.txt + pages.csv + QA-REPORT.md.
+out/lp/ (60 pages + img/), dist/global-link-landing-pages-all-v1.5.zip with README-UPLOAD.txt + pages.csv + QA-REPORT.md.
 Run the set builders first (src/ads-month1/lp.py, src/industry-lp*/build.py), then: python3 bundle.py && python3 lint.py out/lp out && node check.js out/lp"""
 import os, re, shutil, zipfile, hashlib, csv, html
 D = os.path.dirname(os.path.abspath(__file__)); S = os.path.abspath(D + '/..'); OUT = D + '/out/lp'; DIST = D + '/dist'
@@ -32,9 +32,15 @@ for r in rows:
 by = {}
 for r in rows:
     if r['lang'] == 'English': by.setdefault(r['set'], []).append(r['page'][:-5])
-lines = ['Global Link - ALL landing pages in one bundle v1.4 (built 15 Dec 2026, NOT uploaded)', '',
+lines = ['Global Link - ALL landing pages in one bundle v1.5 (built 16 Dec 2026, NOT uploaded)', '',
  f'This one zip replaces the five separate zips (month-1 pages v1.0 + industry sets 1-4 v1.0). {len(rows)} pages',
  f'({len(rows)//2} English + {len(rows)//2} Arabic) + one shared img/ folder ({len(os.listdir(OUT + "/img"))} images).', '',
+ 'WHAT CHANGED IN v1.5 (16 Dec)',
+ '- Upload dry run (src/upload-dryrun): the zip was unpacked exactly as below into a test public_html/lp/ and every',
+ '  page was sent once to a test contact.php. One fix: if contact.php answers "200 OK" but its JSON says it refused',
+ '  the enquiry ({"ok":false}, {"success":false}, {"status":"error"} or an "error" field), the page used to show',
+ '  "thank you" and the lead was lost silently. Now that answer counts as a failure: WhatsApp opens with the details',
+ '  filled in, like an HTTP error. Plain-text / HTML / redirect answers still count as sent. Text and layout unchanged.', '',
  'WHAT CHANGED IN v1.4 (15 Dec, later run)',
  '- Arabic wording on the 2 month-1 ad pages (websites-ar, ai-payroll-ar) reviewed (English unchanged): 17 fixes, e.g.',
  '  «يُستخدم يومياً لدى…», «ملف نظام حماية الأجور», «15 صفحة أو أكثر», grammar of the upload line. Full list:',
@@ -57,7 +63,11 @@ lines = ['Global Link - ALL landing pages in one bundle v1.4 (built 15 Dec 2026,
  '1. cPanel > File Manager > public_html/ > create the folder lp (if it is not there yet).',
  '2. Upload the CONTENTS of the lp/ folder in this zip into public_html/lp/ (60 .html files + img/). Overwrite is fine.',
  '3. Test: open https://global-link.ae/lp/websites.html and one industry page on a phone; press the form button once',
- '   with the form empty (it must show the red message and send nothing), then send one real test enquiry.', '',
+ '   with the form empty (it must show the red message and send nothing), then send one real test enquiry.',
+ '4. Check the test enquiry ARRIVED where contact.php delivers leads (mailbox / leads list) with its type, page and',
+ '   campaign. A thank-you on the page alone does not prove it: if contact.php drops unknown types without an error,',
+ '   nothing arrives. Test one page of each set (e.g. websites, nurseries, marine, laundry, pharmacies).',
+ '5. Links on every page to "/" and "/privacy.html" use the main site; both must exist on global-link.ae.', '',
  'FORM + TRACKING',
  '- Every form posts to /contact.php with: name, company, phone, email, need, message, type, source, channel, campaign,',
  '  page, gclid. If contact.php answers with an error, WhatsApp +971 50 524 2292 opens with the details filled in.',

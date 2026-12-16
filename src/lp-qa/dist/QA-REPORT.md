@@ -1,4 +1,4 @@
-# Global Link landing pages — QA report (15 Dec 2026, bundle v1.4)
+# Global Link landing pages — QA report (16 Dec 2026, bundle v1.5)
 
 Pages tested: **60** (30 English + 30 Arabic), served over http as /lp/, Chromium (Playwright).
 
@@ -15,6 +15,10 @@ Pages tested: **60** (30 English + 30 Arabic), served over http as /lp/, Chromiu
 - Form, filled, contact.php OK: POST to /contact.php with type, page, source, channel, campaign (UTM test values passed through), thank-you message shown.
 - Form, filled, contact.php failing (HTTP 500): WhatsApp opens with the name and details filled in.
 - Static: lang/dir (Arabic = rtl), title, meta description 50–200 characters, canonical, hreflang EN↔AR pair (self + other), the other-language page exists, all local links and images exist, form type value, GA4 id + generate_lead, one WhatsApp number only, no banned words (Al Falaj, Rs/INR, Urdu, Darsgah, Mr Cleaner, national-dress words, legal name, lorem/TODO/{placeholders}, $/USD), no AED amount except 2,500, no long English text on Arabic pages (brand names allowed), no duplicate titles/descriptions, no unused images.
+
+## v1.5 (16 Dec)
+
+- Upload dry run (src/upload-dryrun, PHP built-in server + test contact.php): all 60 pages opened from /lp/ with UTM + gclid; POST fields = README list, type = README list, attribution kept across pages. Fix in the shared script: a contact.php answer of HTTP 200 with JSON ok:false / success:false / status:error / error now opens the WhatsApp fallback instead of a false thank-you.
 
 ## v1.4 (15 Dec, later run)
 

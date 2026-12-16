@@ -102,7 +102,7 @@ def js(page, wa_text):
    g('event','generate_lead',{method:'form',page:P});
    var msg=WT+'\\n\\n'+['name','company','phone','email','need','message'].map(function(k){var v=fd.get(k);return v?k+': '+v:''}).filter(Boolean).join('\\n');
    var done=function(){f.querySelector('.ok').style.display='block';f.querySelector('button').disabled=true;};
-   fetch('/contact.php',{method:'POST',body:fd}).then(function(r){if(!r.ok)throw 0;done();}).catch(function(){done();window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank');});
+   fetch('/contact.php',{method:'POST',body:fd}).then(function(r){if(!r.ok)throw 0;return r.text();}).then(function(t){var j=null;try{j=JSON.parse(t)}catch(e){}if(j&&typeof j==='object'&&(j.ok===false||j.success===false||j.status==='error'||j.error))throw 0;done();}).catch(function(){done();window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank');});
  });
 })();
 </script>""" % (json.dumps(page), WA, json.dumps(wa_text))
