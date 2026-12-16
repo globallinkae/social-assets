@@ -2,12 +2,12 @@
 
 Internal sales kit for Global Link: follow-up sequences, objection answers, demo-call script, discovery questions and a quote-to-close checklist, in English and Arabic. **Drafts only — nothing has been sent to anyone.** No prospect data and no prices in this folder (only "one-page website from AED 2,500").
 
-- `content.py` — all copy (EN + AR): ground rules, status flow, sequence A (no reply; day 2/5/10 × 22 segments), sequence B (after demo; day 0/2/5/10), sequence C (inbound website enquiries), 10 objection answers, 12 discovery questions, 20-minute demo script + what to show per segment, quote-to-close checklist, review notes.
-- `build.py` — builds `dist/`: `Global-Link-Sales-Follow-up-Kit-v1.1.pdf` (17 A4 pages), `sales-follow-up-kit.md` (every message written out), `Global-Link-Follow-up-Messages-v1.1.xlsx` (Messages sheet, 216 rows, filterable + Objections / Discovery / Demo script / Close checklist / Check before use), `follow-up-messages.csv`.
+- `content.py` — all copy (EN + AR): ground rules, status flow, sequence A (no reply; day 2/5/10 × 28 segments), sequence B (after demo; day 0/2/5/10), sequence C (inbound website enquiries), 10 objection answers, 12 discovery questions, 20-minute demo script + what to show per segment, quote-to-close checklist, review notes.
+- `build.py` — builds `dist/`: `Global-Link-Sales-Follow-up-Kit-v1.2.pdf` (20 A4 pages), `sales-follow-up-kit.md` (every message written out), `Global-Link-Follow-up-Messages-v1.2.xlsx` (Messages sheet, 270 rows, filterable + Objections / Discovery / Demo script / Close checklist / Check before use), `follow-up-messages.csv`.
 - `render.js` — Playwright A4 PDF with page numbers; fails on broken images or script errors.
 
 Rebuild: `pip install openpyxl && python3 build.py` (fonts from ../website-demos/fonts, logo from ../sales-flyers/img).
-Day-0 messages live in ../target-lists/messages.md and ../target-lists-2/messages.md. Proposal template codes refer to ../proposal-templates/.
+Day-0 messages live in ../target-lists, -2, -3, -4 and -5 (messages.md). Proposal template codes refer to ../proposal-templates/.
 
 - `qa.py` — QA after build: placeholders (allowed set, EN = AR), prices (only AED 2,500), Rs, Al Falaj, Arabic brand spelling, client names in cold messages, Urdu/Persian letters, Latin punctuation / words in Arabic, WhatsApp length, segment fields, proposal template codes, day-0 sources, csv row count → `dist/QA-REPORT.md` (exit 1 on problems).
 
@@ -16,3 +16,8 @@ Day-0 messages live in ../target-lists/messages.md and ../target-lists-2/message
 - Arabic review pass: 9 wording fixes (e.g. «وتلخيصاً لما اتفقنا عليه», «في موعد أقصاه {date}», «يستغرق معظم وقت فريقكم», «كشف دوام» used consistently).
 - Fixed template code SYS-CARE → CARE; day-0 note now points to the right target-list folder for every set; file names follow VERSION.
 - Rebuild: `python3 build.py && python3 qa.py` (QA: 0 problems, 0 warnings).
+
+## v1.2 (16 Dec 2026, phase 2 item 20ah)
+- Sequence A extended from 22 to **28 segments**: + set 5 (engineering & design consultancies, law firms, catering companies & central kitchens, recruitment agencies, furniture & joinery workshops, veterinary clinics) — topic, day-5 offer (two sample screens from the set-5 landing pages, EN + AR, email subject), demo path and proposal template per segment, matching the new first messages in ../target-lists-5/messages.md.
+- Law firms = practice management only (no legal advice, no court-system link); catering = no certification promised; recruitment = candidate consent recorded. Review note added.
+- qa.py: 0 problems, 0 warnings. PDF 20 A4 pages, render 0 errors / broken images. v1.1 PDF / xlsx removed from dist/.

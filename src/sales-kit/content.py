@@ -4,7 +4,7 @@ All copy in one place (EN + AR). Drafts only: nothing here has been sent to anyo
 No prospect data in this file (the repo is public). No prices except "One-page website from AED 2,500".
 Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Muhammad Abrar · Global Link."""
 
-VERSION = "v1.1 · 14 Dec 2026"
+VERSION = "v1.2 · 16 Dec 2026"
 SIGN_EN = "Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae"
 SIGN_AR = "محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
 EMAIL_SIGN = "Kind regards,\nMuhammad Abrar\nGlobal Link International, Abu Dhabi\n+971 50 524 2292 · global-link.ae"
@@ -220,14 +220,67 @@ SEG += [
          demo="Client and engagement → VAT / corporate tax / audit / payroll deadline board → client document portal with access log → timesheets and fees → preparer → reviewer → partner sign-off. Use the set-4 accounting sample screens.",
          tpl="SYS-CPORTAL + SYS-OPS (+ AUTO-ALERTS)"),
 ]
-SRC = {"Set 1": "src/target-lists", "Set 2": "src/target-lists-2", "Set 3": "src/target-lists-3", "Set 4": "src/target-lists-4"}
+# ---------------------------------------------------------------- v1.2 (16 Dec 2026): set 5 (item 20ah)
+# Topics and demo paths follow the first messages in src/target-lists-5/messages.md and the features on the
+# set-5 landing pages. Demo screens = the rendered SAMPLE screens of src/industry-lp-5 (invented companies / people).
+SEG += [
+    dict(key="engineering", set="Set 5 (item 20ah)", en="Engineering & design consultancies", ar="المكاتب الاستشارية الهندسية ومكاتب التصميم",
+         topic_en="the project system (timesheets per project, a drawing register with revisions and transmittals, site inspections and fees by stage)",
+         topic_ar="نظام إدارة المشاريع (سجلات الوقت لكل مشروع، وسجل المخططات بإصداراتها ومذكرات الإرسال، والتفتيش الميداني، والأتعاب حسب المرحلة)",
+         d5_en="Something you might find useful: I can send you two sample screens — hours against the budget for every project and stage, and a site inspection report written on the phone with photos and actions. Shall I share them here?",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الساعات مقارنةً بالميزانية لكل مشروع ومرحلة، وتقرير تفتيش ميداني يُكتب على الهاتف مع الصور والإجراءات المطلوبة. هل أشاركهما معكم هنا؟",
+         mail_subj="Hours against budget and a site inspection report — two screens for {company}",
+         demo="Project and stages → timesheets against budget hours → drawing register with revisions and transmittals → site inspection report with photos and RFIs → fees invoiced by stage. Use the set-5 engineering sample screens.",
+         tpl="SYS-OPS (+ SYS-QMS, SYS-APP)"),
+    dict(key="law", set="Set 5 (item 20ah)", en="Law firms", ar="مكاتب المحاماة",
+         topic_en="the practice management system (matters, a hearings and deadlines calendar, documents by matter, timesheets, billing and a client portal)",
+         topic_ar="نظام إدارة المكتب (القضايا، وتقويم الجلسات والمهل، ومستندات كل قضية، وسجلات الوقت، والفوترة، وبوابة الموكّلين)",
+         d5_en="Something you might find useful: I can send you two sample screens — the matters list with every next hearing and deadline, and the phone screen where a lawyer records time and the outcome right after a hearing. Shall I share them here?",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: قائمة القضايا مع الجلسة القادمة والمهلة لكل قضية، وشاشة الهاتف التي يسجّل منها المحامي الوقت ونتيجة الجلسة فور انتهائها. هل أشاركهما معكم هنا؟",
+         mail_subj="Every next hearing in one list — two screens for {company}",
+         demo="Matter and client → hearings and deadlines calendar with reminders → documents under the matter with access by role → time entry after a hearing → invoice or retainer statement → client portal. Practice management only: no legal advice, no court-system link. Use the set-5 law-firm sample screens.",
+         tpl="SYS-CPORTAL + SYS-OPS (+ AUTO-ALERTS)"),
+    dict(key="catering", set="Set 5 (item 20ah)", en="Catering companies & central kitchens", ar="شركات التموين والمطابخ المركزية",
+         topic_en="the kitchen system (orders and headcounts, production sheets from recipes, stock by batch and expiry, and the driver app)",
+         topic_ar="نظام المطبخ (الطلبات والأعداد، وكشوف الإنتاج من الوصفات، والمخزون حسب الدفعة وتاريخ الانتهاء، وتطبيق السائقين)",
+         d5_en="Something you might find useful: I can send you two sample screens — tomorrow's production plan built from the confirmed orders and your recipes, and the driver app that records the delivery temperature and the client's signature. Shall I share them here?",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: خطة إنتاج الغد المبنية على الطلبات المؤكدة ووصفاتكم، وتطبيق السائق الذي يسجّل حرارة الطعام عند التسليم وتوقيع العميل. هل أشاركهما معكم هنا؟",
+         mail_subj="Tomorrow's production plan and the delivery temperature check — two screens for {company}",
+         demo="Client confirms tomorrow's headcount → production sheets and ingredient lists from recipes → stock by batch and expiry with suggested purchasing → driver app with delivery temperature and signature → food safety checklists on a tablet. No certification is promised. Use the set-5 catering sample screens.",
+         tpl="SYS-STOCK + SYS-OPS (+ SYS-APP)"),
+    dict(key="recruitment", set="Set 5 (item 20ah)", en="Recruitment agencies", ar="وكالات التوظيف",
+         topic_en="the recruitment system (job orders, AI reading of CVs, client shortlist links, interviews and placement fees)",
+         topic_ar="نظام التوظيف (طلبات التوظيف، وقراءة السير الذاتية بالذكاء الاصطناعي، وروابط القوائم المختصرة للعملاء، والمقابلات، ورسوم التعيين)",
+         d5_en="Something you might find useful: I can send you two sample screens — open jobs with their shortlists, and the shortlist your client opens on the phone to reply \"interview\" or \"reject\". Candidate consent is recorded in the system. Shall I share them here?",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الوظائف المفتوحة مع قوائمها المختصرة، والقائمة المختصرة التي يفتحها عميلكم على الهاتف ليرد بطلب مقابلة أو بالرفض. ويسجّل النظام موافقة كل مرشح. هل أشاركهما معكم هنا؟",
+         mail_subj="Shortlists your clients answer on the phone — two screens for {company}",
+         demo="Job order → CV uploaded and read by AI, checked by the consultant → shortlist link sent to the client → interview and offer → joining-documents checklist → placement fee, replacement period and invoice. Mention that candidate consent is recorded. Use the set-5 recruitment sample screens.",
+         tpl="SYS-OPS + AI-DOC (+ SYS-CPORTAL)"),
+    dict(key="joinery", set="Set 5 (item 20ah)", en="Furniture & joinery workshops", ar="ورش الأثاث والنجارة",
+         topic_en="the workshop system (quotes from drawings, a production board by workshop stage, cutting lists, the installation app and job costing)",
+         topic_ar="نظام الورشة (عروض الأسعار من المخططات، ولوحة الإنتاج حسب مرحلة الورشة، وقوائم القص، وتطبيق التركيب، وتكلفة كل عمل)",
+         d5_en="Something you might find useful: I can send you two sample screens — the production board that shows every order by workshop stage, and the installation app where the client signs off on the phone with photos. Shall I share them here?",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: لوحة الإنتاج التي تعرض كل طلب حسب مرحلة الورشة، وتطبيق التركيب الذي يعتمد منه العميل العمل على الهاتف مع الصور. هل أشاركهما معكم هنا؟",
+         mail_subj="Every order by workshop stage — two screens for {company}",
+         demo="Quote from drawings → drawings approved online by the client → production board (cutting, assembly, finishing, quality check) → materials and cutting lists → installation app with photos and sign-off → job costing against the quote and stage payments. Use the set-5 furniture & joinery sample screens.",
+         tpl="SYS-OPS (+ SYS-APP, SYS-CPORTAL)"),
+    dict(key="vet", set="Set 5 (item 20ah)", en="Veterinary clinics", ar="العيادات البيطرية",
+         topic_en="the clinic system (appointments, pet records, WhatsApp vaccination reminders and medicine stock)",
+         topic_ar="نظام العيادة (المواعيد، وسجلات الحيوانات الأليفة، وتذكيرات التطعيم عبر واتساب، ومخزون الأدوية)",
+         d5_en="Something you might find useful: I can send you two sample screens — today's appointments by vet and room, and what the owner sees on the phone: the pet's record and the next vaccination reminder. Shall I share them here?",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: مواعيد اليوم حسب الطبيب والغرفة، وما يراه صاحب الحيوان على هاتفه: سجل حيوانه الأليف وتذكير التطعيم القادم. هل أشاركهما معكم هنا؟",
+         mail_subj="Today's appointments and the owner's reminder — two screens for {company}",
+         demo="Online or WhatsApp booking → today's appointments by vet and room → pet record with allergies and history → treatment notes and medicine issued from stock by batch → WhatsApp vaccination reminder → invoice; grooming and boarding. Use the set-5 veterinary sample screens.",
+         tpl="SYS-BOOK + SYS-STOCK (+ AUTO-ALERTS, WEB-BUSINESS)"),
+]
+SRC = {"Set 1": "src/target-lists", "Set 2": "src/target-lists-2", "Set 3": "src/target-lists-3", "Set 4": "src/target-lists-4", "Set 5": "src/target-lists-5"}
 for _s in SEG: _s["src"] = SRC[_s["set"][:5]]
 
 # ---------------------------------------------------------------- sequence A (no reply to the first message)
 SEQ_A = dict(
     title_en="Sequence A · first message had no reply", title_ar="المتابعة (أ) · لم يصل رد على الرسالة الأولى",
     when="Start when the day-0 message (first-message drafts in the target-list kits) gets no reply. Stop at the first reply of any kind.",
-    d0_en="Day 0 — the first message from the segment's messages.md (src/target-lists, -2, -3 or -4). Status → Contacted.",
+    d0_en="Day 0 — the first message from the segment's messages.md (src/target-lists, -2, -3, -4 or -5). Status → Contacted.",
     d2_en="Good morning {company} team,\n\nJust following up on my message about {topic}. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.\n\n" + SIGN_EN,
     d2_ar="صباح الخير فريق {company}،\n\nأتابع معكم رسالتي السابقة بخصوص {topic}. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.\n\n" + SIGN_AR,
     d5_en_wrap="Hello {company} team,\n\n{d5}\n\n" + SIGN_EN,
@@ -397,5 +450,6 @@ REVIEW = [
     "E-invoicing: the trading day-5 message mentions it without dates; check the current UAE timeline before giving dates to a prospect.",
     "Payment stages, free-fix period and care plan follow the proposal templates (item 5), which are still waiting for Abrar's prices.",
     "v1.1 segments (sets 3-4): the day-5 offers promise sample screens from the set-3 / set-4 landing pages — confirm Global Link will build those features (fines & Salik matching, WhatsApp approvals, AMC → planned visits, online proof approval, client portal access log, pharmacy branch transfers) before sending, same as the landing-page review.",
+    "v1.2 segments (set 5): the day-5 offers promise sample screens from the set-5 landing pages — confirm Global Link will build those features (drawing register + transmittals, law-firm client portal, production sheets from recipes + client headcount page, client shortlist links + AI CV reading, installation sign-off, WhatsApp vaccination reminders). Law firms: practice management only, no legal advice. Catering: no certification promised. Recruitment: candidate consent recorded.",
     "Pharmacies: keep the line that dispensing and e-prescriptions stay in the pharmacy's licensed system. Travel: ask prospects to cover passenger names before sending documents.",
 ]

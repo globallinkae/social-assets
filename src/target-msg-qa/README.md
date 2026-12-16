@@ -32,3 +32,5 @@ QA before the fixes: 8 problems (all glossary); after: 0 problems, 0 warnings.
 
 The xlsx files (v1.1, same rows, Messages sheet + About updated) are built outside this repo from the private
 data CSVs on OneDrive and stored only there.
+
+16 Dec 2026 (item 20ah): set 5 (src/target-lists-5, 6 segments) added → 84 messages, 0 problems, 0 warnings; selftest 5/5.

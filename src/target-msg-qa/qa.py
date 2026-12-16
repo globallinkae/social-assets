@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""QA for the first-message drafts of target client lists sets 1-4 (phase-2 item 20u).
+"""QA for the first-message drafts of target client lists sets 1-5 (phase-2 item 20u).
 Reads src/target-lists*/messages.md (drafts only - no prospect data) and checks:
  - structure: every segment has WhatsApp (EN), WhatsApp (AR), Email (EN); email has a Subject line
  - placeholders: only {company} and {hook}; WhatsApp EN and AR use the same set; {hook} only in emails
@@ -14,7 +14,7 @@ Reads src/target-lists*/messages.md (drafts only - no prospect data) and checks:
 Usage: python3 qa.py [--selftest]   Writes dist/QA-REPORT.md and dist/messages-check.csv. Exit 1 on problems."""
 import csv, os, re, sys, pathlib
 HERE = pathlib.Path(__file__).parent; SRC = HERE.parent
-SETS = [('Set 1', 'target-lists'), ('Set 2', 'target-lists-2'), ('Set 3', 'target-lists-3'), ('Set 4', 'target-lists-4')]
+SETS = [('Set 1', 'target-lists'), ('Set 2', 'target-lists-2'), ('Set 3', 'target-lists-3'), ('Set 4', 'target-lists-4'), ('Set 5', 'target-lists-5')]
 CLIENTS = ['UEC', 'CKA', 'Eastwinds', 'LumiTech', 'Civic Center', 'Creative Kids']
 URDU = re.compile('[ٹڈڑںھہےکیگپچژ]')
 AR_LATIN_OK = {'WhatsApp', 'AED', 'VAT', 'WPS', 'Excel'}
@@ -105,7 +105,7 @@ if __name__ == '__main__':
     out = HERE / 'dist'; out.mkdir(exist_ok=True)
     with open(out / 'messages-check.csv', 'w', newline='', encoding='utf-8-sig') as f:
         w = csv.DictWriter(f, fieldnames=['set', 'segment', 'kind', 'chars', 'placeholders']); w.writeheader(); w.writerows(rows)
-    rep = ['# Target-list first messages (sets 1-4) - QA report', '',
+    rep = ['# Target-list first messages (sets 1-5) - QA report', '',
            f'Messages checked: {len(rows)} ({len(rows)//3} segments x WhatsApp EN + WhatsApp AR + email EN)', '',
            f'## Problems: {len(problems)}'] + [f'- {x}' for x in problems] + ['', f'## Warnings: {len(warns)}'] + [f'- {x}' for x in warns]
     (out / 'QA-REPORT.md').write_text('\n'.join(rep) + '\n', encoding='utf-8')

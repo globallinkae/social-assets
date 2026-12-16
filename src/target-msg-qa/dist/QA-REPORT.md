@@ -1,6 +1,6 @@
-# Target-list first messages (sets 1-4) - QA report
+# Target-list first messages (sets 1-5) - QA report
 
-Messages checked: 66 (22 segments x WhatsApp EN + WhatsApp AR + email EN)
+Messages checked: 84 (28 segments x WhatsApp EN + WhatsApp AR + email EN)
 
 ## Problems: 0
 
