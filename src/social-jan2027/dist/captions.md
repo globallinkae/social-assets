@@ -51,14 +51,14 @@ See one running: https://demo.global-link.ae/?biz=workforce
 ## P02 · Client story · Payroll
 Image: `images/p02-payroll.jpg`  
 LinkedIn: Tue 05 Jan 2027 09:00 · Instagram: Mon 04 Jan 2027 09:00  
-Alt text: Stat card: "Under 2 hours — payroll that used to take about a week" for UEC, with the UEC payroll screen on a laptop and the staff app on a phone.
+Alt text: Client story card: "In daily use — payroll from the site gate to the bank file" for UEC, with a sample payroll screen on a laptop and a sample worker app on a phone.
 
 **Instagram**
 
 ```
-From about a week to under 2 hours. ⏱️
+From the site gate to the bank file. ⏱️
 
-UEC, a contracting and manpower company in Saudi Arabia, runs payroll for about 650 employees on the portal Global Link built for them. Staff check in on their phones inside the site geofence, hours become timesheets, timesheets become payroll and client invoices — and the WPS bank file comes out in one click.
+UEC, a contracting and manpower company in Saudi Arabia, runs its payroll every day on the portal Global Link built for them. Staff check in on their phones inside the site geofence, hours become timesheets, timesheets become payroll and client invoices — and the WPS bank file comes out in one click.
 
 Salaries are released only after pin approval.
 
@@ -70,9 +70,9 @@ Want the same for your team? Link in bio.
 **LinkedIn**
 
 ```
-Payroll at UEC used to take about a week. Today it takes under 2 hours.
+Payroll at UEC no longer takes the week it used to.
 
-UEC Projects Services for Contracting runs about 650 employees on the portal Global Link built around how their business really works:
+UEC Projects Services for Contracting runs its whole workforce on the portal Global Link built around how their business really works:
 • phone check-in inside the site geofence
 • timesheets that feed payroll and client invoices
 • the WPS (Mudad) bank file in one click
@@ -207,7 +207,7 @@ What would you want live first? https://global-link.ae
 ## P06 · Tip · Payroll
 Image: `images/p06-payroll.jpg`  
 LinkedIn: Mon 11 Jan 2027 09:00 · Instagram: Fri 15 Jan 2027 09:00  
-Alt text: Payroll checklist card with five points to check before releasing salaries, next to a payslip on a phone.
+Alt text: Payroll checklist card with five points to check before releasing salaries, next to a sample payslip with invented data.
 
 **Instagram**
 
@@ -249,7 +249,7 @@ What else is on your salary-day checklist?
 ## P07 · Client story · Nursery
 Image: `images/p07-nursery.jpg`  
 LinkedIn: Tue 12 Jan 2027 09:00 · Instagram: Mon 11 Jan 2027 09:00  
-Alt text: CKA Connect nursery platform on a laptop, class tablet and staff phone, with the headline "One nursery. Four connected apps."
+Alt text: Nursery platform sample screens on a laptop, class tablet and staff phone, with the headline "One nursery. Four connected apps."
 
 **Instagram**
 
@@ -289,7 +289,7 @@ Running a nursery? See the demo: https://demo.global-link.ae/?biz=nursery
 ## P08 · Product screen · Attendance
 Image: `images/p08-attendance.jpg`  
 LinkedIn: Wed 13 Jan 2027 09:00 · Instagram: Tue 12 Jan 2027 09:00  
-Alt text: Site team photo with a phone showing the staff check-in screen and the headline "Check-in that only works on site".
+Alt text: Site team photo with a phone showing a sample staff check-in screen and the headline "Check-in that only works on site".
 
 **Instagram**
 
@@ -315,7 +315,7 @@ Global Link's staff app lets workers check in on their own phones, and only insi
 • timesheets feed payroll and overtime
 • the same hours produce the client invoice
 
-One source of truth, from the site gate to the bank file. This is how UEC runs about 650 employees in Saudi Arabia.
+One source of truth, from the site gate to the bank file. This is how UEC runs its workforce every day in Saudi Arabia.
 
 Try the workforce demo: https://demo.global-link.ae/?biz=workforce
 
@@ -325,7 +325,7 @@ Try the workforce demo: https://demo.global-link.ae/?biz=workforce
 ## P09 · Arabic · Nursery · Arabic
 Image: `images/p09-nursery.jpg`  
 LinkedIn: Thu 14 Jan 2027 09:00 · Instagram: Wed 13 Jan 2027 09:00  
-Alt text: Arabic post: nursery platform on a laptop and a phone, headline "Management, teachers and parents in one system".
+Alt text: Arabic post: nursery platform sample screens on a laptop and a phone, headline "Management, teachers and parents in one system".
 
 **Instagram**
 
@@ -587,7 +587,7 @@ Which industry should we cover next? https://global-link.ae
 ## P16 · Tip · Controls
 Image: `images/p16-controls.jpg`  
 LinkedIn: Mon 25 Jan 2027 09:00 · Instagram: Fri 29 Jan 2027 09:00  
-Alt text: Card explaining four reasons every salary release should need a pin, with a payslip on a phone.
+Alt text: Card explaining four reasons every salary release should need a pin, with a sample payslip with invented data.
 
 **Instagram**
 

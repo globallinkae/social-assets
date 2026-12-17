@@ -7,6 +7,9 @@
 - LinkedIn gets post N on day N. Instagram gets the next post of the same week (Fri → Mon), so the two channels never show the same post on the same day, and each image is used once per channel.
 - Arabic posts p04, p09, p14, p19: Instagram caption in Arabic, LinkedIn caption EN + AR.
 
+## v1.6 (18 Dec 2026, item 20an)
+No post shows a real client screen any more (17 Dec rule: screens use sample data only, no real figures). p02 / p08 use the SAMPLE manpower payroll + worker phone from src/industry-lp (20am) and a new sample site check-in phone; p06 / p16 a new sample bilingual payslip (invented worker, adds up: 1,600 + 225 + 300 − 100 = 2,025); p07 / p09 the sample nursery dashboard, class tablet and staff policies phone. New screens: `shots_v16.py` → img/site-checkin-ph.jpg, img/payslip-doc.jpg. UEC's staff count and payroll time removed from p02 (now "In daily use — payroll from the site gate to the bank file") and the p08 LinkedIn caption; client quotes unchanged. Sample notes added under p07 / p08 / p09. Eastwinds screens in p04 / p12 / p13 kept (Eastwinds is the named proof, as on the marine landing page). social-qa: 0 problems, 1 intended warning; render 0 problems.
+
 ## v1.5 (17 Dec 2026, priority P5)
 Client name fixed: **Al Ain Community Center** (was "Al Ain Civic Center") in p17 (image chip, sub line, alt text, IG + LinkedIn captions), and p17 now shows the center's current home page (same screenshot as the live landing pages). Caption line reworded to "a garden shopping address in Al Jimi". Only p17, the xlsx, calendar.csv, captions.md and the contact sheet changed.
 

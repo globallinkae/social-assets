@@ -41,19 +41,19 @@ dict(id='p01', pillar='Tip', theme='Payroll', lang='en', layout='list',
 
 dict(id='p02', pillar='Client story', theme='Payroll', lang='en', layout='stat',
   photo='construction-0037.jpg',
-  tag='Client result · UEC', big='Under 2 hours', h='Payroll that used to take <em>about a week</em>',
-  sub='About 650 employees on one system. The WPS bank file in one click. Salaries released only after pin approval.',
-  dev=[('laptop', 'uec-pay.jpg'), ('phone', 'uec-phone.jpg')],
+  tag='Client story · UEC', big='In daily use', h='Payroll from the site gate <em>to the bank file</em>',
+  sub='Phone check-in, AI-read timesheets, the WPS bank file in one click, salaries released only after pin approval. Screens: samples with invented data.',
+  dev=[('laptop', 'mp-pay.jpg'), ('phone', 'mp-ph.jpg')],
   foot='UEC Projects Services for Contracting · Saudi Arabia',
-  alt='Stat card: "Under 2 hours — payroll that used to take about a week" for UEC, with the UEC payroll screen on a laptop and the staff app on a phone.',
-  ig=("From about a week to under 2 hours. ⏱️\n\n"
-      "UEC, a contracting and manpower company in Saudi Arabia, runs payroll for about 650 employees on the portal Global Link built for them. "
+  alt='Client story card: "In daily use — payroll from the site gate to the bank file" for UEC, with a sample payroll screen on a laptop and a sample worker app on a phone.',
+  ig=("From the site gate to the bank file. ⏱️\n\n"
+      "UEC, a contracting and manpower company in Saudi Arabia, runs its payroll every day on the portal Global Link built for them. "
       "Staff check in on their phones inside the site geofence, hours become timesheets, timesheets become payroll and client invoices — "
       "and the WPS bank file comes out in one click.\n\n"
       "Salaries are released only after pin approval.\n\nWant the same for your team? Link in bio."),
   ig_tags=CORE_IG + ' ' + PAY_IG + ' #Contracting',
-  li=("Payroll at UEC used to take about a week. Today it takes under 2 hours.\n\n"
-      "UEC Projects Services for Contracting runs about 650 employees on the portal Global Link built around how their business really works:\n"
+  li=("Payroll at UEC no longer takes the week it used to.\n\n"
+      "UEC Projects Services for Contracting runs its whole workforce on the portal Global Link built around how their business really works:\n"
       "• phone check-in inside the site geofence\n• timesheets that feed payroll and client invoices\n"
       "• the WPS (Mudad) bank file in one click\n• salaries released only after pin approval\n\n"
       "\"Global Link turned our vision for the UEC Portal into something better than we imagined. It is beautifully designed, easy to use and built around how our business really works.\"\n"
@@ -127,13 +127,13 @@ dict(id='p05', pillar='Behind the build', theme='Process', lang='en', layout='st
 
 # ---------------- WEEK 2 ----------------
 dict(id='p06', pillar='Tip', theme='Payroll', lang='en', layout='list',
-  photo='globallink-0026.jpg', dev=[('doc', 'uec-payslip.jpg')],
+  photo='globallink-0026.jpg', dev=[('doc', 'payslip-doc.jpg')],
   tag='WPS checklist', h='Before you release salaries: <em>a 5-point check</em>',
   items=['Every ID and IBAN matches the bank file', 'Leave, overtime and deductions are approved',
          'New joiners and leavers are included', 'Totals match last month — or the difference is explained',
          'A second person approves, with a pin'],
   foot='Ask us for the full checklist · WhatsApp ' + WA,
-  alt='Payroll checklist card with five points to check before releasing salaries, next to a payslip on a phone.',
+  alt='Payroll checklist card with five points to check before releasing salaries, next to a sample payslip with invented data.',
   ig=("Salary day checklist ✅ Save this for your next payroll run.\n\n"
       "1. Every ID and IBAN matches the bank file\n2. Leave, overtime and deductions are approved\n3. New joiners and leavers are included\n"
       "4. Totals match last month — or the difference is explained\n5. A second person approves, with a pin\n\n"
@@ -152,11 +152,11 @@ dict(id='p06', pillar='Tip', theme='Payroll', lang='en', layout='list',
 dict(id='p07', pillar='Client story', theme='Nursery', lang='en', layout='showcase',
   photo='nursery-0009.jpg', tag='Client story · CKA Connect', h='One nursery. <em>Four connected apps.</em>',
   sub='Office, class tablets, staff and parents — all on CKA Connect, built by Global Link for Creative Kids Academy, Abu Dhabi.',
-  dev=[('laptop', 'cka-dashboard.jpg'), ('tablet', 'cka-checkin-tablet.jpg'), ('phone', 'cka-staff-phone.jpg')],
+  dev=[('laptop', 'nursery.jpg'), ('tablet', 'nursery-tab.jpg'), ('phone', 'nursery-policy-ph.jpg')],
   chips=['English & Arabic on every screen', 'EYFS observations ready for ADEK', 'A pin for every teacher'],
   quote='"Our parents absolutely love it."', quote_by='Nursery Director, Creative Kids Academy',
-  note='', foot='Nursery demo · ' + DEMO,
-  alt='CKA Connect nursery platform on a laptop, class tablet and staff phone, with the headline "One nursery. Four connected apps."',
+  note='Sample screens · invented nursery and staff', foot='Nursery demo · ' + DEMO,
+  alt='Nursery platform sample screens on a laptop, class tablet and staff phone, with the headline "One nursery. Four connected apps."',
   ig=("One nursery. Four connected apps. 🧸\n\n"
       "CKA Connect runs Creative Kids Academy in Abu Dhabi: the office portal, shared class tablets (a pin for every teacher), the staff app and the parent app.\n\n"
       "EYFS observations are ready for ADEK, parents sign policies in the app with QR-checked PDFs, and every screen works in English and Arabic.\n\n"
@@ -175,10 +175,10 @@ dict(id='p07', pillar='Client story', theme='Nursery', lang='en', layout='showca
 dict(id='p08', pillar='Product screen', theme='Attendance', lang='en', layout='showcase',
   photo='construction-0003.jpg', tag='Phone check-in', h='Check-in that only works <em>on site</em>',
   sub='Staff check in on their phones inside the site geofence. Hours flow to timesheets, payroll and client invoices.',
-  dev=[('phone', 'uec-phone.jpg')],
+  dev=[('phone', 'site-checkin-ph.jpg')],
   chips=['Inside the site geofence', 'Timesheets build themselves', 'Client invoices from timesheets'],
-  note='', foot='Workforce demo · ' + DEMO,
-  alt='Site team photo with a phone showing the staff check-in screen and the headline "Check-in that only works on site".',
+  note='Sample screen · invented company and staff', foot='Workforce demo · ' + DEMO,
+  alt='Site team photo with a phone showing a sample staff check-in screen and the headline "Check-in that only works on site".',
   ig=("No more buddy punching. No more paper sign-in sheets. 📍\n\n"
       "With Global Link's staff app, workers check in on their own phones — and it only works inside the site geofence. "
       "Hours flow into timesheets, timesheets into payroll and into client invoices.\n\n"
@@ -187,17 +187,17 @@ dict(id='p08', pillar='Product screen', theme='Attendance', lang='en', layout='s
   li=("For contracting and manpower companies, attendance is not an HR detail — it is the invoice.\n\n"
       "Global Link's staff app lets workers check in on their own phones, and only inside the site geofence. From there:\n"
       "• hours become timesheets automatically\n• timesheets feed payroll and overtime\n• the same hours produce the client invoice\n\n"
-      "One source of truth, from the site gate to the bank file. This is how UEC runs about 650 employees in Saudi Arabia.\n\n"
+      "One source of truth, from the site gate to the bank file. This is how UEC runs its workforce every day in Saudi Arabia.\n\n"
       "Try the workforce demo: https://demo.global-link.ae/?biz=workforce"),
   li_tags='#Contracting #Manpower #Attendance #UAE #HRTech'),
 
 dict(id='p09', pillar='Arabic', theme='Nursery', lang='ar', layout='showcase',
   photo='nursery-0005.jpg', tag='منصّة الحضانات', h='الإدارة والمعلمات وأولياء الأمور <em>في نظام واحد</em>',
   sub='منصّة CKA Connect التي طوّرتها جلوبال لينك لحضانة Creative Kids Academy في أبوظبي.',
-  dev=[('laptop', 'cka-dashboard.jpg'), ('phone', 'cka-policy-phone.jpg')],
+  dev=[('laptop', 'nursery.jpg'), ('phone', 'nursery-policy-ph.jpg')],
   chips=['ملاحظات EYFS جاهزة لدائرة التعليم والمعرفة', 'رمز PIN لكل معلمة على أجهزة الصف', 'توقيع السياسات من التطبيق'],
-  note='', foot='عرض الحضانات · ' + DEMO,
-  alt='Arabic post: nursery platform on a laptop and a phone, headline "Management, teachers and parents in one system".',
+  note='شاشات نموذجية · بيانات افتراضية', foot='عرض الحضانات · ' + DEMO,
+  alt='Arabic post: nursery platform sample screens on a laptop and a phone, headline "Management, teachers and parents in one system".',
   ig=("حضانتك كلها في نظام واحد 🧸\n\n"
       "منصّة CKA Connect من جلوبال لينك تربط الإدارة وأجهزة الصفوف وتطبيق المعلمات وتطبيق أولياء الأمور.\n\n"
       "• ملاحظات EYFS جاهزة لدائرة التعليم والمعرفة\n• رمز PIN لكل معلمة على أجهزة الصف المشتركة\n"
@@ -329,12 +329,12 @@ dict(id='p15', pillar='Industries', theme='Brand', lang='en', layout='mosaic',
 
 # ---------------- WEEK 4 ----------------
 dict(id='p16', pillar='Tip', theme='Controls', lang='en', layout='list',
-  photo='globallink-0014.jpg', dev=[('doc', 'uec-payslip.jpg')],
+  photo='globallink-0014.jpg', dev=[('doc', 'payslip-doc.jpg')],
   tag='Finance tip', h='Why every salary release should <em>need a pin</em>',
   items=['One person prepares, another approves', 'Every approval is recorded in the audit trail',
          'Nothing changes after approval without a new one', 'Every PDF carries a QR code anyone can verify'],
   foot='See approvals in the demo · ' + DEMO,
-  alt='Card explaining four reasons every salary release should need a pin, with a payslip on a phone.',
+  alt='Card explaining four reasons every salary release should need a pin, with a sample payslip with invented data.',
   ig=("The most expensive payroll mistake is the one nobody approved. 🔐\n\n"
       "In every Global Link system:\n• one person prepares, another approves — with a pin\n• every approval is recorded in the audit trail\n"
       "• nothing changes after approval without a new one\n• every PDF carries a QR code anyone can verify\n\n"
