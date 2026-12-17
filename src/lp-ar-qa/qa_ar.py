@@ -15,11 +15,12 @@ URDU = re.compile('[ٹپچڈڑژکگںھہۃیے]')
 BANNED = [(r'فلج|Falaj', 'Al Falaj'), (r'غلوبال|جلوبل لينك|قلوبال|جلوبال لنك', 'Arabic brand spelling is جلوبال لينك'),
           (r'Technology Solutions|تكنولوجي سوليوشنز', 'new legal name not applied yet'), (r'\bRs\b|روبية', 'Rs'),
           (r'\bAED\b|درهم', 'no prices on the landing pages')]
-GLOSSARY = [  # (bad, better) — decided in the 20u / 20x / 20y / 20z reviews
+GLOSSARY = [  # (bad, better) — decided in the 20u / 20x / 20y / 20z / 20al reviews
  ('(تجريبي)', '(نموذج) for sample screens'), ('أي غموض', 'أي إدخال غير واضح'), ('أنظمة تشغيل', 'أنظمة لإدارة العمليات'),
  ('المواعيد الفائتة|مواعيد فائتة', 'التغيّب عن المواعيد'), ('ملف حماية الأجور', 'ملف نظام حماية الأجور (20u)'),
  ('نفس اليوم', 'اليوم نفسه'), ('غرفة خادمة', 'غرفة للعاملة المنزلية'), ('للكراجات', 'لورش ومراكز صيانة السيارات'),
- ('المفارش', 'البياضات'), ('لوحة المديرة', 'لوحة الإدارة'), ('صرف الوصفات', 'pharmacy pages: dispensing stays in the licensed system')]
+ ('المفارش', 'البياضات'), ('لوحة المديرة', 'لوحة الإدارة'), ('صرف الوصفات', 'pharmacy pages: dispensing stays in the licensed system'),
+ ('موعد واحد فائت|توصيلة', 'تفويت موعد / طلب يُسلَّم (20al)'), ('سهلة البحث', 'في متناول البحث (20al)'), ('فقط من تحدد', 'لا يراها إلا من تحدد (20al)')]
 NUM = re.compile(r'\d[\d,.:]*\d|\d')
 WORDS = {'2': ('ساعتين', 'مرتين', 'يومين'), '3': ('ثلاث',), '4': ('أربع',), '1': ('واحد', 'واحدة')}
 def load(name):

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Merge ALL Global Link landing pages (month-1 + industry sets 1-5) into ONE upload bundle:
-out/lp/ (72 pages + img/), dist/global-link-landing-pages-all-v1.6.zip with README-UPLOAD.txt + pages.csv + QA-REPORT.md.
+out/lp/ (72 pages + img/), dist/global-link-landing-pages-all-v1.7.zip with README-UPLOAD.txt + pages.csv + QA-REPORT.md.
 Run the set builders first (src/ads-month1/lp.py, src/industry-lp*/build.py), then: python3 bundle.py && python3 lint.py out/lp out && node check.js out/lp"""
 import os, re, shutil, zipfile, hashlib, csv, html
 D = os.path.dirname(os.path.abspath(__file__)); S = os.path.abspath(D + '/..'); OUT = D + '/out/lp'; DIST = D + '/dist'
@@ -33,9 +33,14 @@ for r in rows:
 by = {}
 for r in rows:
     if r['lang'] == 'English': by.setdefault(r['set'], []).append(r['page'][:-5])
-lines = ['Global Link - ALL landing pages in one bundle v1.6 (built 16 Dec 2026, NOT uploaded)', '',
+lines = ['Global Link - ALL landing pages in one bundle v1.7 (built 17 Dec 2026, NOT uploaded)', '',
  f'This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-5 v1.0). {len(rows)} pages',
  f'({len(rows)//2} English + {len(rows)//2} Arabic) + one shared img/ folder ({len(os.listdir(OUT + "/img"))} images).', '',
+ 'WHAT CHANGED IN v1.7 (17 Dec)',
+ '- Arabic wording on the 12 set-5 pages reviewed (English unchanged): 22 fixes, e.g. recruitment headline',
+ '  «كل سيرة ذاتية في متناول البحث», catering «وكل طلب يُسلَّم في موعده», law-firm access answer «لا يراها إلا من',
+ '  تحددهم أنت», vet «رقم شريحته الإلكترونية». Full list: src/lp-ar-qa/ar_fixes_set5.py. Pictures, layout and the',
+ '  other 60 pages are the same as v1.6.', '',
  'WHAT CHANGED IN v1.6 (16 Dec, later run)',
  '- NEW industry set 5 (12 pages): engineering-consultancies, law-firms, catering, recruitment-agencies,',
  '  furniture-joinery, veterinary-clinics (EN + AR; sample screens with invented companies; no prices, no client',

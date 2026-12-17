@@ -26,3 +26,16 @@ block). The two month-1 ad pages (websites, ai-payroll) are not part of this pas
 ## Left as is (decide later)
 - The pages use «جداول الدوام» for timesheets; the 20u target-list messages and the sales kit use «كشوف الدوام». Both are
   understood in the UAE; changing the pages would touch ~40 lines and the month-1 ads too — Abrar's call.
+
+## Set 5 review (phase 2 item 20al, 17 Dec 2026)
+Read the Arabic of the 12 set-5 pages (src/industry-lp-5/content.py: engineering consultancies, law firms, catering,
+recruitment agencies, furniture & joinery, veterinary clinics). 22 wording fixes, English unchanged — every old → new
+pair in `ar_fixes_set5.py`. Main ones: engineering «تأخر فواتير المراحل», «لدى الجهات المختصة حتى ورود الرد», fees
+«حسب المرحلة أو كنسبة مئوية», FAQ answer made grammatical («يمكن إدارة ضبط الوثائق…»); law firms «وتفويت موعد واحد أكثر
+مما يُحتمل» (was «موعد واحد فائت يكفي لخسارة كبيرة» — stronger than the English), access answer «لا يراها إلا من تحددهم
+أنت. ويُسجَّل فتح كل مستند»; catering headline «وكل طلب يُسلَّم في موعده» (was colloquial «توصيلة»), «الحد الأدنى للمخزون»;
+recruitment headline «كل سيرة ذاتية في متناول البحث، وكل تعيين بفاتورته» (was «سهلة البحث» = "easy to search" said of a
+CV), «موعدها النهائي», AI CV line «ليملأ الذكاء الاصطناعي… ثم تراجعها أنت»; joinery «أعمال مسعّرة بأقل من تكلفتها»,
+installation «ويوقّع العميل على الهاتف» (EN "signs"); vet headline «السجل الكامل لكل حيوان أليف», «رقم شريحته
+الإلكترونية», reminders sentence order, stock «ويُخصم ما يُصرف في كل زيارة». Glossary +3 entries (on the old text they
+flag 4 lines). Result: qa_ar.py sets 1–5, 1,256 pairs: **0 problems, 3 length warnings**; selftest 8/8.

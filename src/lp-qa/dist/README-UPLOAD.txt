@@ -1,7 +1,13 @@
-Global Link - ALL landing pages in one bundle v1.6 (built 16 Dec 2026, NOT uploaded)
+Global Link - ALL landing pages in one bundle v1.7 (built 17 Dec 2026, NOT uploaded)
 
 This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-5 v1.0). 72 pages
 (36 English + 36 Arabic) + one shared img/ folder (83 images).
+
+WHAT CHANGED IN v1.7 (17 Dec)
+- Arabic wording on the 12 set-5 pages reviewed (English unchanged): 22 fixes, e.g. recruitment headline
+  «كل سيرة ذاتية في متناول البحث», catering «وكل طلب يُسلَّم في موعده», law-firm access answer «لا يراها إلا من
+  تحددهم أنت», vet «رقم شريحته الإلكترونية». Full list: src/lp-ar-qa/ar_fixes_set5.py. Pictures, layout and the
+  other 60 pages are the same as v1.6.
 
 WHAT CHANGED IN v1.6 (16 Dec, later run)
 - NEW industry set 5 (12 pages): engineering-consultancies, law-firms, catering, recruitment-agencies,

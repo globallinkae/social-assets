@@ -4,7 +4,7 @@ import json, os, zipfile, subprocess, collections
 D = os.path.dirname(os.path.abspath(__file__)); O = D + '/out'
 res = json.load(open(O + '/check-results.json')); lint = subprocess.run(['python3', D + '/lint.py', O + '/lp', O], capture_output=True, text=True).stdout.strip().splitlines()
 bad = [r for r in res if r['problems']]
-L = ['# Global Link landing pages — QA report (16 Dec 2026, bundle v1.6)', '',
+L = ['# Global Link landing pages — QA report (17 Dec 2026, bundle v1.7)', '',
  f'Pages tested: **{len(res)}** ({len(res)//2} English + {len(res)//2} Arabic), served over http as /lp/, Chromium (Playwright).', '',
  '## Result', '', f'- Layout + form test: **{len(bad)} pages with problems**.', f'- Static checks: **{lint[-1]}**.', '',
  '## What was tested on every page', '',
@@ -14,6 +14,8 @@ L = ['# Global Link landing pages — QA report (16 Dec 2026, bundle v1.6)', '',
  '- Form, filled, contact.php OK: POST to /contact.php with type, page, source, channel, campaign (UTM test values passed through), thank-you message shown.',
  '- Form, filled, contact.php failing (HTTP 500): WhatsApp opens with the name and details filled in.',
  '- Static: lang/dir (Arabic = rtl), title, meta description 50–200 characters, canonical, hreflang EN↔AR pair (self + other), the other-language page exists, all local links and images exist, form type value, GA4 id + generate_lead, one WhatsApp number only, no banned words (Al Falaj, Rs/INR, Urdu, Darsgah, Mr Cleaner, national-dress words, legal name, lorem/TODO/{placeholders}, $/USD), no AED amount except 2,500, no long English text on Arabic pages (brand names allowed), no duplicate titles/descriptions, no unused images.', '',
+ '## v1.7 (17 Dec)', '',
+ '- Arabic copy review of the 12 set-5 pages (22 fixes, English unchanged; src/lp-ar-qa/ar_fixes_set5.py). qa_ar.py sets 1–5: 0 problems; layout re-tested below.', '',
  '## v1.6 (16 Dec, later run)', '',
  '- Industry set 5 added (12 pages: engineering-consultancies, law-firms, catering, recruitment-agencies, furniture-joinery, veterinary-clinics). Arabic checked with src/lp-ar-qa/qa_ar.py (now sets 1–5). Other 60 pages unchanged.', '',
  '## v1.5 (16 Dec)', '',
@@ -34,7 +36,7 @@ L = ['# Global Link landing pages — QA report (16 Dec 2026, bundle v1.6)', '',
  '## Per page', '', '| Page | WhatsApp links | form type | problems |', '|---|---|---|---|']
 for r in res: L.append(f"| {r['page']} | {r.get('wa','')} | {r.get('type','')} | {'; '.join(r['problems']) or 'none'} |")
 open(O + '/QA-REPORT.md', 'w').write('\n'.join(L) + '\n')
-os.makedirs(D + '/dist', exist_ok=True); z = D + '/dist/global-link-landing-pages-all-v1.6.zip'
+os.makedirs(D + '/dist', exist_ok=True); z = D + '/dist/global-link-landing-pages-all-v1.7.zip'
 with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as zf:
     for f in ['README-UPLOAD.txt', 'pages.csv', 'QA-REPORT.md']: zf.write(O + '/' + f, f)
     for dp, _, fs in os.walk(O + '/lp'):
