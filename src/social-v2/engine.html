@@ -69,6 +69,7 @@ function init(spec){
  spec.scenes.forEach((s,i)=>{s.t0=t;t+=s.dur;const d=document.createElement('div');d.className='sc '+s.type;d.id='s'+i;
   if(s.type==='hook'){d.innerHTML=(s.tag?`<div class="tag">${s.tag}</div>`:'')+`<div class="big">${s.text.split(' ').map(w=>`<span class="${(s.hl||[]).includes(w)?'hl':''}">${w}</span>`).join(' ')}</div>`;}
   if(s.type==='screen'){const dev=s.dev||'laptop';d.innerHTML=`<div class="stage"><div class="${dev}">${dev==='laptop'?'<div class="lid">':''}<div class="scr"><img src="img/${s.img}"><div class="ring"></div></div>${dev==='laptop'?'</div><div class="base"></div>':''}</div></div>`+(s.pill?`<div class="pill">${s.pill}</div>`:'');}
+  if(s.type==='photo'){d.innerHTML=`<div class="stage"><img class="ph" src="img/${s.img}" style="width:${s.w||880}px;filter:drop-shadow(0 40px 60px rgba(0,0,0,.5))"></div>`+(s.pill?`<div class="pill">${s.pill}</div>`:'');}
   if(s.type==='stat'){d.innerHTML=`<div class="num">${s.num}</div><div class="lbl">${s.label}</div>`+(s.was?`<div class="was">${s.was}</div>`:'');}
   if(s.type==='list'){d.innerHTML=`<div class="t">${s.title}</div>`+s.items.map(x=>`<div class="it"><i>✓</i><span>${x}</span></div>`).join('');}
   if(s.type==='end'){d.innerHTML=`<img src="img/logo.png"><div class="n">${s.name}</div><div class="l">${s.line}</div><div class="cta">${s.cta.map((c,k)=>`<span class="${k===0&&s.wa?'wa':''}">${c}</span>`).join('')}</div>`;}
@@ -104,6 +105,7 @@ function render(t){
    if(s.focus&&!s.noring){r.style.left=(x+f[0]*iw*z-10)+'px';r.style.top=(y+f[1]*ih*z-10)+'px';r.style.width=(f[2]*iw*z+20)+'px';r.style.height=(f[3]*ih*z+20)+'px';r.style.opacity=ra;}
    const p=d.querySelector('.pill');if(p){const pa=eo(sg(lt,(s.zs||.6)+1.1,(s.zs||.6)+1.4));p.style.opacity=pa;p.style.transform=`translateX(-50%) scale(${.7+.3*pa})`;}
   }
+  if(s.type==='photo'){const im=d.querySelector('.ph');im.style.transform=`scale(${1+.08*lt/s.dur}) rotate(${-1+2*lt/s.dur}deg)`;const p=d.querySelector('.pill');if(p){const pa=eo(sg(lt,.5,.8));p.style.opacity=pa;p.style.transform=`translateX(-50%) scale(${.7+.3*pa})`;}}
   if(s.type==='stat'){const n=d.querySelector('.num');if(s.count){const v=s.count*eo(sg(lt,.1,1.1));n.textContent=(s.pre||'')+Math.round(v).toLocaleString('en-US')+(s.suf||'');} n.style.transform=`scale(${1+.04*Math.sin(lt*5)})`;}
   if(s.type==='list'){[...d.querySelectorAll('.it')].forEach((e,k)=>{const q=eo(sg(lt,.35+k*.45,.65+k*.45));e.style.opacity=q;e.style.transform=`translateX(${(1-q)*-80}px)`;});}
   if(s.type==='end'){[...d.children].forEach((e,k)=>{const q=eo(sg(lt,.1+k*.15,.45+k*.15));e.style.opacity=q;e.style.transform=`translateY(${(1-q)*40}px)`;});}

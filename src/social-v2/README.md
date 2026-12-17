@@ -38,3 +38,6 @@ r02-nursery-staff, r06-payslips, r13-year-end and r14-tablet-signin (tt + ig) we
 
 ## Item 20q (14 Dec 2026)
 r10-daily-pdf-ig rebuilt: img/ew-invoice.jpg now blurs the real project line, subject and every amount (src/screen-privacy). img/qms-chat-phone.jpg and img/uec-attendance.jpg replaced by blurred masters; img/qms-ar-dashboard.jpg is now the Eastwinds Arabic QMS dashboard. Frames: videos/contact-sheet-r10-ig-20q.jpg. Drafts only — plan.json, media/ and Buffer untouched.
+
+## Priority P3 (17 Dec 2026): AI timesheet-pack reel
+`ai-pack-tt` / `ai-pack-ig` (specs_b5.py) — AI reading of a paper timesheet pack, SAMPLE screens from src/social-ai-pack/shots.py (paper-stack.png, pack-upload, pack-review, pack-flow, pack-phone in img/). engine.html has a new scene type `photo` (image without a device frame, slow zoom; existing scenes unchanged). videos/ai-pack-tt.mp4 21.2 s, ai-pack-ig.mp4 18.7 s, contact sheet videos/contact-sheet-ai-pack.jpg. Drafts only — plan.json, media/ and Buffer untouched.
