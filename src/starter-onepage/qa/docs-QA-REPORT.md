@@ -1,4 +1,4 @@
-# Starter kit v1.10 · docs QA (qa_docs.py)
+# Starter kit v1.11 · docs QA (qa_docs.py)
 
 Problems: 0 · warnings: 1
 

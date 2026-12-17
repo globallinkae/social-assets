@@ -25,7 +25,7 @@ def _first(*ps): return next((p for p in ps if os.path.isdir(p)), ps[-1])
 # kit zip ships img/ and fonts/ next to build.py; in the GitHub repo they are shared with src/website-demos/
 IMG_SRC = os.environ.get('IMG_SRC') or _first(D + '/img', os.path.join(D, '..', 'website-demos', 'img'))
 FONT_SRC = os.environ.get('FONT_SRC') or _first(D + '/fonts', os.path.join(D, '..', 'website-demos', 'fonts'))
-VERSION = '1.10'
+VERSION = '1.11'
 e = H.escape
 
 UI = {
@@ -47,7 +47,8 @@ SCHEMA_TYPE = dict(nursery='ChildCare', clinic='MedicalClinic', cleaning='HomeAn
                    gym='ExerciseGym', it='ProfessionalService', logistics='LocalBusiness', marine='LocalBusiness',
                    garage='AutoRepair', fitout='HomeAndConstructionBusiness', events='ProfessionalService', laundry='DryCleaningOrLaundry', carrental='AutoRental', security='ProfessionalService',
                    mep='HVACBusiness', accounting='AccountingService', pest='LocalBusiness', printing='LocalBusiness',
-                   travel='TravelAgency', pharmacy='Pharmacy')
+                   travel='TravelAgency', pharmacy='Pharmacy',
+                   catering='FoodEstablishment', engineering='ProfessionalService', recruitment='EmploymentAgency', law='LegalService')
 
 # ------------------------------------------------------------------ icons (own 24px stroke drawings)
 ICONS = {
@@ -102,6 +103,7 @@ ICONS = {
  'tyre': '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3v5.5M12 15.5V21M3 12h5.5M15.5 12H21"/>',
  'bug': '<ellipse cx="12" cy="14" rx="5" ry="6"/><path d="M12 8v12M9 6.5L7.5 4M15 6.5L16.5 4M7 12H3M7 16l-3.5 2M17 12h4M17 16l3.5 2M9.5 8.5a2.5 2.5 0 015 0"/>',
  'plane': '<path d="M10.5 21l1.5-1 1.5 1v-3.5L20 13v-2l-6.5 2V5.5a1.5 1.5 0 00-3 0V13L4 11v2l6.5 4.5z"/>',
+ 'scale': '<path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 006 0zM19 7l-3 6a3 3 0 006 0z"/>',
  'pill': '<rect x="3.5" y="8.5" width="17" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M9.5 9.5l5 5"/>',
  'printer': '<path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/><path d="M17 12h.01"/>',
  'fan': '<circle cx="12" cy="12" r="1.5"/><path d="M12 10.5C11 7 12 3 15 4s1 5.5-1.5 7M13.5 12c3.5-1 7.5 0 6.5 3s-5.5 1-7-1.5M12 13.5c1 3.5 0 7.5-3 6.5s-1-5.5 1.5-7M10.5 12C7 13 3 12 4 9s5.5-1 7 1.5"/>',
@@ -488,7 +490,7 @@ def kit_zip():
             if os.path.getsize(src) > 120_000:
                 import io; buf = io.BytesIO(); im = Image.open(src).convert('RGB')
                 if f not in heroes and im.width > 1000: im = im.resize((1000, round(im.height * 1000 / im.width)), Image.LANCZOS)
-                im.save(buf, 'JPEG', quality=76, optimize=True, progressive=True)
+                im.save(buf, 'JPEG', quality=70, optimize=True, progressive=True)  # v1.11: q70 (28 presets)
                 if buf.tell() < os.path.getsize(src): z.writestr('starter-onepage/img/' + f, buf.getvalue()); continue
             z.write(src, 'starter-onepage/img/' + f)
         fd = os.path.normpath(FONT_SRC)
@@ -503,15 +505,20 @@ def samples_zip():
     shots = os.path.join(OUT, 'shots'); built = [s for s in sorted(os.listdir(OUT)) if os.path.exists(os.path.join(OUT, s, 'index.html'))]
     missing = [s for s in built if not os.path.exists(os.path.join(shots, s + '.jpg'))]
     if missing: sys.exit('gallery thumbnails missing (run check.js with out/shots first): ' + ', '.join(missing))
-    os.makedirs(DIST, exist_ok=True); zp = os.path.join(DIST, f'global-link-starter-onepage-samples-v{VERSION}.zip')
-    with zipfile.ZipFile(zp, 'w', zipfile.ZIP_DEFLATED) as z:
-        z.write(os.path.join(OUT, 'index.html'), 'index.html')
-        for s in built:
-            im = Image.open(os.path.join(shots, s + '.jpg')).convert('RGB'); im = im.resize((640, round(im.height * 640 / im.width)), Image.LANCZOS)
-            tmp = os.path.join(shots, f'.{s}-640.jpg'); im.save(tmp, quality=68, optimize=True); z.write(tmp, f'shots/{s}.jpg'); os.remove(tmp)
-            for r, _, fs in os.walk(os.path.join(OUT, s)):
-                for f in sorted(fs): z.write(os.path.join(r, f), os.path.relpath(os.path.join(r, f), OUT))
-    return zp
+    # v1.11: two parts (each < 20 MB, the repo limit); unzip both into the same folder. Part 1 = gallery + all thumbnails + first half of the sites.
+    os.makedirs(DIST, exist_ok=True); half = (len(built) + 1) // 2; zps = []
+    for part, sites in ((1, built[:half]), (2, built[half:])):
+        zp = os.path.join(DIST, f'global-link-starter-onepage-samples-v{VERSION}-part{part}.zip'); zps.append(zp)
+        with zipfile.ZipFile(zp, 'w', zipfile.ZIP_DEFLATED) as z:
+            if part == 1:
+                z.write(os.path.join(OUT, 'index.html'), 'index.html')
+                for s in built:
+                    im = Image.open(os.path.join(shots, s + '.jpg')).convert('RGB'); im = im.resize((640, round(im.height * 640 / im.width)), Image.LANCZOS)
+                    tmp = os.path.join(shots, f'.{s}-640.jpg'); im.save(tmp, quality=68, optimize=True); z.write(tmp, f'shots/{s}.jpg'); os.remove(tmp)
+            for s in sites:
+                for r, _, fs in os.walk(os.path.join(OUT, s)):
+                    for f in sorted(fs): z.write(os.path.join(r, f), os.path.relpath(os.path.join(r, f), OUT))
+    return ', '.join(zps)
 
 if __name__ == '__main__':
     a = sys.argv[1:]

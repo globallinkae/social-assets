@@ -1,6 +1,6 @@
 # Starter kit presets - copy QA (EN + AR)
 
-Presets checked: 24
+Presets checked: 28
 
 | preset | EN chars | AR chars | AR/EN |
 |---|---|---|---|
@@ -28,6 +28,10 @@ Presets checked: 24
 | printing | 1603 | 1400 | 0.87 |
 | travel | 1510 | 1299 | 0.86 |
 | pharmacy | 1429 | 1242 | 0.87 |
+| catering | 1644 | 1437 | 0.87 |
+| engineering | 1700 | 1452 | 0.85 |
+| recruitment | 1664 | 1464 | 0.88 |
+| law | 1514 | 1280 | 0.85 |
 
 ## Problems: 0
 
