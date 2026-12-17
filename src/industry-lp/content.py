@@ -46,8 +46,8 @@ COMMON = {
 P = {}
 
 P['nurseries'] = dict(
- hero=('cka-dashboard.jpg', 'cka-staff-phone.jpg'), og='cka-dashboard.jpg',
- shots=[('cka-checkin-tablet.jpg', 0), ('cka-policy-phone.jpg', 1), ('cka-dashboard.jpg', 2)],
+ hero=('nursery.jpg', 'nursery-ph.jpg'), og='nursery.jpg',
+ shots=[('nursery-tab.jpg', 0), ('nursery-policy-ph.jpg', 1), ('nursery.jpg', 2)],
  proof=[('Parent app', 'Installs from the browser, no app-store wait'), ('EN + AR', 'For parents and staff'), ('Daily', 'Reports, photos and notices to parents')],
  proof_ar=[('تطبيق أولياء الأمور', 'يُثبَّت من المتصفح دون انتظار متجر التطبيقات'), ('عربي + إنجليزي', 'لأولياء الأمور والموظفين'), ('يومياً', 'تقارير وصور وإعلانات لأولياء الأمور')],
  needs_en=['Under 50 children', '50 – 150 children', '150 – 300 children', 'More than one branch'],
@@ -64,7 +64,7 @@ P['nurseries'] = dict(
   mods=[('Tablet sign-in', 'Children signed in and out at the door, with who collected them.'), ('Daily reports', 'Meals, nap, mood and activities, sent to parents in a tap.'),
         ('Parent app', 'Today, reports, news and fees in one app, with child code and PIN.'), ('Fees', 'Term invoices, fees owed and reminders; teachers never see fees.'),
         ('Staff', 'Staff check-in, tasks, leave and documents for every teacher.'), ('Policies & safety', 'Health, medication and safeguarding policies read and signed.')],
-  caps=['Class tablet: tap to sign in', 'Policies read and signed on the phone', 'Manager dashboard: today at a glance'],
+  caps=['Class tablet: tap to sign in (sample)', 'Policies read and signed on the phone (sample)', 'Manager dashboard: today at a glance (sample)'],
   faq=[('Do parents need to download from the App Store?', 'No. The parent app installs straight from the browser on iPhone and Android, so you can start right away.')],
   wa_text='Hello Global Link, I would like a demo of the nursery system and parent app.'),
  ar=dict(
@@ -79,16 +79,16 @@ P['nurseries'] = dict(
   mods=[('تسجيل بالجهاز اللوحي', 'تسجيل دخول الأطفال وخروجهم عند الباب، مع اسم من استلمهم.'), ('تقارير يومية', 'الوجبات والنوم والمزاج والأنشطة، تُرسل لأولياء الأمور بلمسة.'),
         ('تطبيق أولياء الأمور', 'اليوم والتقارير والأخبار والرسوم في تطبيق واحد، برمز الطفل ورمز PIN.'), ('الرسوم', 'فواتير الفصول والمبالغ المستحقة والتذكيرات، ولا يرى المعلمون الرسوم.'),
         ('الموظفون', 'حضور الموظفين والمهام والإجازات والمستندات لكل معلم.'), ('السياسات والسلامة', 'سياسات الصحة والأدوية وحماية الطفل تُقرأ وتُوقّع.')],
-  caps=['جهاز الفصل: لمسة لتسجيل الحضور', 'قراءة السياسات وتوقيعها على الهاتف', 'لوحة الإدارة: اليوم بنظرة واحدة'],
+  caps=['جهاز الفصل: لمسة لتسجيل الحضور (نموذج)', 'قراءة السياسات وتوقيعها على الهاتف (نموذج)', 'لوحة الإدارة: اليوم بنظرة واحدة (نموذج)'],
   faq=[('هل يحتاج أولياء الأمور إلى التحميل من متجر التطبيقات؟', 'لا. يُثبَّت تطبيق أولياء الأمور مباشرة من المتصفح على آيفون وأندرويد، فتبدأ فوراً.')],
   wa_text='مرحباً جلوبال لينك، أرغب في عرض توضيحي لنظام الحضانة وتطبيق أولياء الأمور.'))
 
 P['contracting'] = dict(
  hero=('ts-filled.jpg', 'ts-camera.jpg'), og='ts-filled.jpg',
- shots=[('dsr-laptop.jpg', 0), ('uec-overview.jpg', 1), ('qms-compliance.jpg', 2)],
- proof=[('650 staff', 'payroll run in under 2 hours'), ('400+', 'handwritten timesheets read by AI, not typed'), ('1 click', 'WPS salary file for the bank')],
- proof_ar=[('650 موظفاً', 'تُحتسب رواتبهم في أقل من ساعتين'), ('+400', 'جدول دوام مكتوب بخط اليد يقرؤه الذكاء الاصطناعي'), ('نقرة واحدة', 'ملف رواتب للبنك وفق نظام حماية الأجور')],
- proof_s_en='Results from UEC, a UAE manpower and contracting client.', proof_s_ar='نتائج من UEC، أحد عملائنا في توريد العمالة والمقاولات في الإمارات.',
+ shots=[('site-report.jpg', 0), ('hr-overview.jpg', 1), ('hse.jpg', 2)],
+ proof=[('Whole month', 'one PDF pack, one page or hundreds'), ('Self-checked', 'against the total written on each sheet'), ('1 click', 'WPS salary file for the bank')],
+ proof_ar=[('الشهر كاملاً', 'ملف PDF واحد، من صفحة واحدة إلى مئات الصفحات'), ('تدقيق ذاتي', 'مقابل المجموع المكتوب على كل جدول'), ('نقرة واحدة', 'لإعداد ملف نظام حماية الأجور للبنك')],
+ proof_s_en='Payroll and AI timesheet reading are in daily use at UEC, a UAE manpower and contracting client. Screens on this page are samples with invented data.', proof_s_ar='الرواتب وقراءة جداول الدوام بالذكاء الاصطناعي تُستخدم يومياً لدى UEC، أحد عملائنا في توريد العمالة والمقاولات في الإمارات. الشاشات في هذه الصفحة نموذجية ببيانات افتراضية.',
  needs_en=['Under 50 staff', '50 – 200 staff', '200 – 500 staff', '500+ staff'], needs_ar=['أقل من 50 موظفاً', '50 – 200 موظف', '200 – 500 موظف', 'أكثر من 500 موظف'],
  en=dict(
   title='Software for contracting companies in the UAE | Global Link',
@@ -102,7 +102,7 @@ P['contracting'] = dict(
   mods=[('Site attendance', 'Workers check in on site from the phone, with location.'), ('AI timesheet reading', 'Photos of handwritten sheets become hours; anything unclear is flagged.'),
         ('Daily site reports', 'Progress, photos, manpower and issues, signed off and saved as PDF.'), ('Payroll & WPS', 'Overtime, allowances and deductions, then the SIF file in one click.'),
         ('Client billing', 'Approved hours become client timesheets and invoices.'), ('Quality & HSE', 'Inspections, non-conformities and corrective actions tracked to closure.')],
-  caps=['Daily site report, signed off and saved as PDF', 'HR overview: staff, documents and alerts', 'Quality and compliance at a glance'],
+  caps=['Daily site report, signed off and saved as PDF (sample)', 'HR overview: staff, documents and alerts (sample)', 'Quality and safety at a glance (sample)'],
   faq=[('Can it read our own timesheet format?', 'Yes. Send us one of your real sheets on WhatsApp and we show you the result in the demo.')],
   wa_text='Hello Global Link, I would like a demo of the system for contracting companies.'),
  ar=dict(
@@ -117,7 +117,7 @@ P['contracting'] = dict(
   mods=[('حضور المواقع', 'يسجّل العمال حضورهم في الموقع من الهاتف مع تحديد المكان.'), ('قراءة جداول الدوام بالذكاء الاصطناعي', 'صور الجداول المكتوبة باليد تتحول إلى ساعات، وأي إدخال غير واضح يُميَّز للمراجعة.'),
         ('تقارير الموقع اليومية', 'التقدم والصور والعمالة والمشكلات، تُعتمد وتُحفظ بصيغة PDF.'), ('الرواتب وحماية الأجور', 'العمل الإضافي والبدلات والخصومات، ثم ملف SIF بنقرة واحدة.'),
         ('فوترة العملاء', 'تتحول الساعات المعتمدة إلى جداول دوام وفواتير للعملاء.'), ('الجودة والسلامة', 'الفحوصات وحالات عدم المطابقة والإجراءات التصحيحية حتى الإغلاق.')],
-  caps=['تقرير الموقع اليومي معتمد ومحفوظ بصيغة PDF', 'نظرة عامة على الموارد البشرية: الموظفون والمستندات والتنبيهات', 'الجودة والامتثال بنظرة واحدة'],
+  caps=['تقرير الموقع اليومي معتمد ومحفوظ بصيغة PDF (نموذج)', 'نظرة عامة على الموارد البشرية: الموظفون والمستندات والتنبيهات (نموذج)', 'الجودة والسلامة بنظرة واحدة (نموذج)'],
   faq=[('هل يقرأ نموذج جدول الدوام الخاص بنا؟', 'نعم. أرسل لنا أحد جداولك الحقيقية على واتساب ونريك النتيجة في العرض التوضيحي.')],
   wa_text='مرحباً جلوبال لينك، أرغب في عرض توضيحي لنظام شركات المقاولات.'))
 
@@ -158,11 +158,11 @@ P['clinics'] = dict(
   wa_text='مرحباً جلوبال لينك، أرغب في عرض توضيحي لنظام حجز وإدارة العيادات.'))
 
 P['manpower'] = dict(
- hero=('uec-pay.jpg', 'uec-phone.jpg'), og='uec-pay.jpg',
- shots=[('ts-filled.jpg', 0), ('uec-overview.jpg', 1), ('uec-payslip.jpg', 2)],
- proof=[('650 staff', 'payroll run in under 2 hours'), ('400+', 'handwritten timesheets read by AI, not typed'), ('1 click', 'WPS salary file for the bank')],
- proof_ar=[('650 موظفاً', 'تُحتسب رواتبهم في أقل من ساعتين'), ('+400', 'جدول دوام مكتوب بخط اليد يقرؤه الذكاء الاصطناعي'), ('نقرة واحدة', 'ملف رواتب للبنك وفق نظام حماية الأجور')],
- proof_s_en='Results from UEC, a UAE manpower and contracting client.', proof_s_ar='نتائج من UEC، أحد عملائنا في توريد العمالة والمقاولات في الإمارات.',
+ hero=('mp-pay.jpg', 'mp-ph.jpg'), og='mp-pay.jpg',
+ shots=[('ts-filled.jpg', 0), ('mp-pay.jpg', 1), ('mp-payslip-ph.jpg', 2)],
+ proof=[('Whole month', 'one PDF pack, one page or hundreds'), ('Self-checked', 'against the total written on each sheet'), ('1 click', 'WPS salary file for the bank')],
+ proof_ar=[('الشهر كاملاً', 'ملف PDF واحد، من صفحة واحدة إلى مئات الصفحات'), ('تدقيق ذاتي', 'مقابل المجموع المكتوب على كل جدول'), ('نقرة واحدة', 'لإعداد ملف نظام حماية الأجور للبنك')],
+ proof_s_en='Payroll and AI timesheet reading are in daily use at UEC, a UAE manpower and contracting client. Screens on this page are samples with invented data.', proof_s_ar='الرواتب وقراءة جداول الدوام بالذكاء الاصطناعي تُستخدم يومياً لدى UEC، أحد عملائنا في توريد العمالة والمقاولات في الإمارات. الشاشات في هذه الصفحة نموذجية ببيانات افتراضية.',
  needs_en=['Under 100 workers', '100 – 300 workers', '300 – 700 workers', '700+ workers'], needs_ar=['أقل من 100 عامل', '100 – 300 عامل', '300 – 700 عامل', 'أكثر من 700 عامل'],
  en=dict(
   title='HR, payroll & WPS system for manpower suppliers, UAE | Global Link',
@@ -176,7 +176,7 @@ P['manpower'] = dict(
   mods=[('AI timesheet reading', 'Photos and scans of client sheets become hours; unclear entries are flagged.'), ('Payroll & WPS', 'Allowances, overtime, advances and deductions, then the SIF file in one click.'),
         ('Payslips EN + AR', 'Bilingual payslips, approved with a PIN before release.'), ('Client invoicing', 'The same hours become client timesheets and invoices, with no retyping.'),
         ('Document alerts', 'Visas, Emirates IDs, labour cards and contracts flagged before expiry.'), ('Staff phone app', 'Check-in, payslips, leave and requests on the worker\'s phone.')],
-  caps=['AI-read timesheets, ready for payroll', 'HR overview: staff, clients and alerts', 'Bilingual payslip with WPS details'],
+  caps=['AI-read timesheets, ready for payroll (sample)', 'Payroll by client from approved timesheets (sample)', 'Bilingual payslip, paid through WPS (sample)'],
   faq=[('Can it handle different rates per client?', 'Yes. Each client and worker can have their own rates, overtime rules and billing terms.')],
   wa_text='Hello Global Link, I would like a demo of the HR, payroll and WPS system for manpower companies.'),
  ar=dict(
@@ -191,7 +191,7 @@ P['manpower'] = dict(
   mods=[('قراءة جداول الدوام بالذكاء الاصطناعي', 'صور جداول العملاء تتحول إلى ساعات، وأي إدخال غير واضح يُميَّز للمراجعة.'), ('الرواتب وحماية الأجور', 'البدلات والعمل الإضافي والسلف والخصومات، ثم ملف SIF بنقرة واحدة.'),
         ('قسائم رواتب بلغتين', 'قسائم بالعربية والإنجليزية تُعتمد برمز PIN قبل إصدارها.'), ('فوترة العملاء', 'الساعات نفسها تتحول إلى جداول دوام وفواتير للعملاء دون إعادة إدخال.'),
         ('تنبيهات المستندات', 'تنبيه قبل انتهاء التأشيرات والهويات وبطاقات العمل والعقود.'), ('تطبيق الموظف', 'الحضور والقسائم والإجازات والطلبات على هاتف العامل.')],
-  caps=['جداول دوام مقروءة بالذكاء الاصطناعي وجاهزة للرواتب', 'نظرة عامة على الموارد البشرية: الموظفون والعملاء والتنبيهات', 'قسيمة راتب بلغتين مع بيانات حماية الأجور'],
+  caps=['جداول دوام مقروءة بالذكاء الاصطناعي وجاهزة للرواتب (نموذج)', 'الرواتب حسب العميل من جداول الدوام المعتمدة (نموذج)', 'قسيمة راتب بلغتين، تُصرف عبر نظام حماية الأجور (نموذج)'],
   faq=[('هل يدعم أسعاراً مختلفة لكل عميل؟', 'نعم. لكل عميل وعامل أسعاره وقواعد العمل الإضافي وشروط الفوترة الخاصة به.')],
   wa_text='مرحباً جلوبال لينك، أرغب في عرض توضيحي لنظام الموارد البشرية والرواتب وحماية الأجور لشركات توريد العمالة.'))
 

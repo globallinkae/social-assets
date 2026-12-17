@@ -1,7 +1,15 @@
-Global Link - ALL landing pages in one bundle v1.9 (built 17 Dec 2026, NOT uploaded)
+Global Link - ALL landing pages in one bundle v1.10 (built 17 Dec 2026, NOT uploaded)
 
 This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-6 v1.0). 74 pages
-(37 English + 37 Arabic) + one shared img/ folder (87 images).
+(37 English + 37 Arabic) + one shared img/ folder (89 images).
+
+WHAT CHANGED IN v1.10 (17 Dec, night)
+- nurseries, contracting, manpower (EN + AR): the blurred REAL client screens (CKA dashboard / staff phone / class
+  tablet / policy phone, UEC payroll / phone / overview / payslip, Eastwinds daily site report + QMS compliance) were
+  replaced by SAMPLE screens with invented companies, people and figures (img/nursery*, site-report, hr-overview,
+  hse, mp-pay, mp-ph, mp-payslip-ph); captions now say (sample) / (نموذج). Contracting + manpower proof bands no
+  longer show UEC figures (650 staff, 400+); UEC named only as "in daily use". Text otherwise unchanged; the other
+  68 pages are the same as v1.9.
 
 WHAT CHANGED IN v1.9 (17 Dec, later)
 - NEW industry set 6 (2 pages): equipment-rental + equipment-rental-ar (equipment & crane rental: crane timesheets

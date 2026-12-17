@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Merge ALL Global Link landing pages (month-1 + industry sets 1-6) into ONE upload bundle:
-out/lp/ (74 pages + img/), dist/global-link-landing-pages-all-v1.9.zip with README-UPLOAD.txt + pages.csv + QA-REPORT.md.
+out/lp/ (74 pages + img/), dist/global-link-landing-pages-all-v1.10.zip with README-UPLOAD.txt + pages.csv + QA-REPORT.md.
 Run the set builders first (src/ads-month1/lp.py, src/industry-lp*/build.py), then: python3 bundle.py && python3 lint.py out/lp out && node check.js out/lp"""
 import os, re, shutil, zipfile, hashlib, csv, html
 D = os.path.dirname(os.path.abspath(__file__)); S = os.path.abspath(D + '/..'); OUT = D + '/out/lp'; DIST = D + '/dist'
 SETS = [('Month-1 ad pages', S + '/ads-month1/lp'), ('Industry set 1', S + '/industry-lp/out/lp'), ('Industry set 2', S + '/industry-lp-2/out/lp'),
         ('Industry set 3', S + '/industry-lp-3/out/lp'), ('Industry set 4', S + '/industry-lp-4/out/lp'),
         ('Industry set 5', S + '/industry-lp-5/out/lp'), ('Industry set 6', S + '/industry-lp-6/out/lp')]
-SKIP = {'README-UPLOAD.txt', 'lt-phone.jpg'}   # lt-phone.jpg is not used by any page
+SKIP = {'README-UPLOAD.txt', 'lt-phone.jpg', 'uec-pay.jpg', 'uec-phone.jpg'}   # not used by any page (uec-* real screens dropped from ai-payroll in v1.8)
 if os.path.exists(D + '/out'): shutil.rmtree(D + '/out')
 os.makedirs(OUT + '/img'); os.makedirs(DIST, exist_ok=True)
 rows = []; seen = {}
@@ -33,9 +33,16 @@ for r in rows:
 by = {}
 for r in rows:
     if r['lang'] == 'English': by.setdefault(r['set'], []).append(r['page'][:-5])
-lines = ['Global Link - ALL landing pages in one bundle v1.9 (built 17 Dec 2026, NOT uploaded)', '',
+lines = ['Global Link - ALL landing pages in one bundle v1.10 (built 17 Dec 2026, NOT uploaded)', '',
  f'This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-6 v1.0). {len(rows)} pages',
  f'({len(rows)//2} English + {len(rows)//2} Arabic) + one shared img/ folder ({len(os.listdir(OUT + "/img"))} images).', '',
+ 'WHAT CHANGED IN v1.10 (17 Dec, night)',
+ '- nurseries, contracting, manpower (EN + AR): the blurred REAL client screens (CKA dashboard / staff phone / class',
+ '  tablet / policy phone, UEC payroll / phone / overview / payslip, Eastwinds daily site report + QMS compliance) were',
+ '  replaced by SAMPLE screens with invented companies, people and figures (img/nursery*, site-report, hr-overview,',
+ '  hse, mp-pay, mp-ph, mp-payslip-ph); captions now say (sample) / (نموذج). Contracting + manpower proof bands no',
+ '  longer show UEC figures (650 staff, 400+); UEC named only as "in daily use". Text otherwise unchanged; the other',
+ '  68 pages are the same as v1.9.', '',
  'WHAT CHANGED IN v1.9 (17 Dec, later)',
  '- NEW industry set 6 (2 pages): equipment-rental + equipment-rental-ar (equipment & crane rental: crane timesheets',
  '  read by AI, standard day / overtime / Friday / public holiday / breakdown rules per contract, monthly rental',
