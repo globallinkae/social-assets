@@ -9,7 +9,7 @@ Checks every EN/AR pair in content.py (COMMON, the 8 flyers, OV, OV_SERV) and WA
 import os, re, sys, json, copy, importlib.util
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ALLOW = {'PDF', 'SIF', 'PIN', 'WPS', 'QR', 'SSL', 'CKA', 'Connect', 'Al', 'Ain', 'Civic', 'Center', 'Eastwinds', 'UEC',
-         'LumiTech', 'Search', 'Console', 'Google', 'Analytics', 'Global', 'Link', 'International', 'LLC', 'PNG', 'SVG'}
+         'LumiTech', 'Search', 'Console', 'Claude', 'API', 'Anthropic', 'QuickBooks', 'Online', 'Google', 'Analytics', 'Global', 'Link', 'International', 'LLC', 'PNG', 'SVG'}
 URDU = re.compile('[ٹپچڈڑژکگںھہۃیے]')
 BANNED = [(r'فلج|Falaj', 'Al Falaj'), (r'غلوبال|جلوبل لينك|قلوبال|جلوبال لنك', 'Arabic brand spelling is جلوبال لينك'),
           (r'Technology Solutions|تكنولوجي سوليوشنز', 'new legal name not applied yet'), (r'\bRs\b|روبية', 'Rs')]
@@ -80,7 +80,7 @@ def selftest(m):
     mm.F[1]['ar']['lead'] += ' مع غلوبال لينك'                                   # banned spelling
     mm.F[2]['ar']['tag'] = 'ذكاء, وأتمتة'                                          # punctuation
     mm.F[3]['ar']['note'] = 'شاشات تجريبية'                                        # glossary
-    mm.F[2]['ar']['proof'][0] = ('651 موظفاً', 'x')                                # numbers
+    mm.F[2]['en']['proof'][0] = ('48 hours', 'x')                                 # numbers (EN number missing in AR)
     mm.F[4]['ar']['feats'] = mm.F[4]['ar']['feats'][:5]                            # structure
     mm.F[5]['ar']['tag'] = 'الجودة کاملة'                                          # Persian kaf
     mm.F[6]['ar']['lead'] += ' بسعر 9,000 درهم'                                    # price

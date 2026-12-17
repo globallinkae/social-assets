@@ -68,6 +68,10 @@ h2:before{content:"";width:16px;height:4px;border-radius:2px;background:var(--pu
 .shot.phone{height:100%;aspect-ratio:9/19;flex:none;border:3px solid var(--navy);border-radius:14px}
 .n3 .shot.phone{aspect-ratio:9/16;border-width:2px}
 .note{font-size:9px;color:var(--mu);margin-top:5px}
+.hc .see .shots{height:33mm}
+.cost{margin-top:2mm;border:1px solid var(--ln);border-left:4px solid var(--am);border-radius:10px;padding:5px 10px;font-size:9.8px;line-height:1.42;color:var(--tx);background:#FFFBF0}
+[dir=rtl] .cost{border-left:1px solid var(--ln);border-right:4px solid var(--am);font-size:10.2px;line-height:1.55}
+.cost b{color:var(--navy)}
 .proof{width:46mm;display:flex;flex-direction:column;gap:7px;flex:none}
 .pf{flex:1;border:1px solid var(--ln);border-radius:12px;padding:8px 11px;display:flex;flex-direction:column;justify-content:center}
 .pf b{font-size:17px;font-weight:800;color:var(--pur);line-height:1.15}
@@ -148,12 +152,14 @@ def flyer_page(fl, lang):
     shots = ''.join(f'<div class="shot {k}"><img src="img/{f}" alt=""></div>' for f, k in fl['shots'])
     proof = ''.join(f'<div class="pf"><b>{a}</b><span>{b}</span></div>' for a, b in t['proof'])
     price = f'<div class="price">{t["price"]}</div>' if t.get('price') else ''
+    cost = f'<div class="cost"><b>{t["cost"][0]}:</b> {t["cost"][1]}</div>' if t.get('cost') else ''
     h, p = (c['cta_web_h'], c['cta_web_p']) if fl.get('web') else (c['cta_h'], c['cta_p'])
-    return f'''<section class="pg"{d}>{topbar(lang, c['flyer'] + ' · ' + fl['num'])}
+    hc = ' hc' if t.get('cost') else ''
+    return f'''<section class="pg{hc}"{d}>{topbar(lang, c['flyer'] + ' · ' + fl['num'])}
 <div class="hero"><div class="ph" style="background-image:url(img/{fl['photo']})"></div><div class="sh"></div>
 <div class="tx"><span class="tag">{t['tag']}</span><h1>{t['h1']}</h1><p class="lead">{t['lead']}</p>{price}</div></div>
 <div class="body"><div><h2>{c['feats_h']}</h2><div class="feats">{feats}</div></div>
-<div><h2>{c['see_web_h'] if fl.get('web') else c['see_h']}</h2><div class="see"><div style="flex:1;min-width:0"><div class="shots n{n}">{shots}</div><div class="note">{t['note']}</div></div><div class="proof">{proof}</div></div></div></div>
+<div><h2>{c['see_web_h'] if fl.get('web') else c['see_h']}</h2><div class="see"><div style="flex:1;min-width:0"><div class="shots n{n}">{shots}</div><div class="note">{t['note']}</div>{cost}</div><div class="proof">{proof}</div></div></div></div>
 {cta(lang, h, p, wa_url(fl['wa_text'] if lang == 'en' else WA_AR[fl['slug']]))}</section>'''
 
 def overview(lang):
