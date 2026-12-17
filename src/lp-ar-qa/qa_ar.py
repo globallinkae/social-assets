@@ -8,7 +8,7 @@ Checks every EN/AR pair in src/industry-lp*/content.py (en/ar dicts, proof/proof
  · <em> markup kept in h1 · AR much longer/shorter than EN (warning)."""
 import os, re, sys, json, copy, importlib.util
 S = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SETS = ['industry-lp', 'industry-lp-2', 'industry-lp-3', 'industry-lp-4', 'industry-lp-5']
+SETS = ['industry-lp', 'industry-lp-2', 'industry-lp-3', 'industry-lp-4', 'industry-lp-5', 'industry-lp-6']
 ALLOW = {'PDF', 'SIF', 'PIN', 'WPS', 'QR', 'NFC', 'CCTV', 'AMC', 'PPM', 'BOQ', 'TRN', 'VAT', 'GPS', 'CKA', 'Connect', 'Al', 'Ain',
          'Center', 'Eastwinds', 'Marine', 'Consultancy', 'UEC', 'LumiTech', 'ISO', 'NCR', 'DSR', 'Salik', 'HSE', 'SLA', 'LPO', 'IT'}
 URDU = re.compile('[ٹپچڈڑژکگںھہۃیے]')

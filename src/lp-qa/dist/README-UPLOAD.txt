@@ -1,7 +1,13 @@
-Global Link - ALL landing pages in one bundle v1.8 (built 17 Dec 2026, NOT uploaded)
+Global Link - ALL landing pages in one bundle v1.9 (built 17 Dec 2026, NOT uploaded)
 
-This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-5 v1.0). 72 pages
-(36 English + 36 Arabic) + one shared img/ folder (84 images).
+This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-6 v1.0). 74 pages
+(37 English + 37 Arabic) + one shared img/ folder (87 images).
+
+WHAT CHANGED IN v1.9 (17 Dec, later)
+- NEW industry set 6 (2 pages): equipment-rental + equipment-rental-ar (equipment & crane rental: crane timesheets
+  read by AI, standard day / overtime / Friday / public holiday / breakdown rules per contract, monthly rental
+  invoices, operator overtime, handover & return custody record). 3 SAMPLE screens with an invented company.
+  New form type value: equipment-rental. The other 72 pages are the same as v1.8.
 
 WHAT CHANGED IN v1.8 (17 Dec, afternoon)
 - ai-payroll + ai-payroll-ar: what the AI reading does since portal v2.16.0 - whole monthly scanned packs read page
@@ -59,7 +65,7 @@ WHAT CHANGED IN v1.1 (13 Dec)
 
 UPLOAD (only after Abrar's Go Ahead)
 1. cPanel > File Manager > public_html/ > create the folder lp (if it is not there yet).
-2. Upload the CONTENTS of the lp/ folder in this zip into public_html/lp/ (72 .html files + img/). Overwrite is fine.
+2. Upload the CONTENTS of the lp/ folder in this zip into public_html/lp/ (74 .html files + img/). Overwrite is fine.
 3. Test: open https://global-link.ae/lp/websites.html and one industry page on a phone; press the form button once
    with the form empty (it must show the red message and send nothing), then send one real test enquiry.
 4. Check the test enquiry ARRIVED where contact.php delivers leads (mailbox / leads list) with its type, page and
@@ -71,7 +77,7 @@ FORM + TRACKING
 - Every form posts to /contact.php with: name, company, phone, email, need, message, type, source, channel, campaign,
   page, gclid. If contact.php answers with an error, WhatsApp +971 50 524 2292 opens with the details filled in.
 - If contact.php only accepts a fixed list of "type" values, it must accept ALL of these:
-  ai-payroll, website, cleaning, clinics, contracting, it-companies, manpower, nurseries, private-offices, retail, gyms, logistics, marine, real-estate, restaurants, salons-spas, schools-training, trading, auto-garages, car-rental, events, interior-fitout, laundry, security-services, ac-mep-maintenance, accounting-firms, pest-control, pharmacies, printing-signage, travel-agencies, catering, engineering-consultancies, furniture-joinery, law-firms, recruitment-agencies, veterinary-clinics
+  ai-payroll, website, cleaning, clinics, contracting, it-companies, manpower, nurseries, private-offices, retail, gyms, logistics, marine, real-estate, restaurants, salons-spas, schools-training, trading, auto-garages, car-rental, events, interior-fitout, laundry, security-services, ac-mep-maintenance, accounting-firms, pest-control, pharmacies, printing-signage, travel-agencies, catering, engineering-consultancies, furniture-joinery, law-firms, recruitment-agencies, veterinary-clinics, equipment-rental
   (the websites pages send "website"; every other page sends its page name).
 - GA4 G-LHDRMET5RN: generate_lead on form submit and on every WhatsApp click (+ whatsapp_click). UTM tags + gclid kept.
 
@@ -82,6 +88,7 @@ PAGES BY SET (each also has an Arabic page: <name>-ar.html)
   Industry set 3: auto-garages, car-rental, events, interior-fitout, laundry, security-services
   Industry set 4: ac-mep-maintenance, accounting-firms, pest-control, pharmacies, printing-signage, travel-agencies
   Industry set 5: catering, engineering-consultancies, furniture-joinery, law-firms, recruitment-agencies, veterinary-clinics
+  Industry set 6: equipment-rental
 
 Full list with titles and URLs: pages.csv (opens in Excel). Test results: QA-REPORT.md.
 

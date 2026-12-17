@@ -1,11 +1,11 @@
-# Global Link landing pages — QA report (17 Dec 2026, bundle v1.8)
+# Global Link landing pages — QA report (17 Dec 2026, bundle v1.9)
 
-Pages tested: **72** (36 English + 36 Arabic), served over http as /lp/, Chromium (Playwright).
+Pages tested: **74** (37 English + 37 Arabic), served over http as /lp/, Chromium (Playwright).
 
 ## Result
 
 - Layout + form test: **0 pages with problems**.
-- Static checks: **pages 72 problems 0**.
+- Static checks: **pages 74 problems 0**.
 
 ## What was tested on every page
 
@@ -15,6 +15,10 @@ Pages tested: **72** (36 English + 36 Arabic), served over http as /lp/, Chromiu
 - Form, filled, contact.php OK: POST to /contact.php with type, page, source, channel, campaign (UTM test values passed through), thank-you message shown.
 - Form, filled, contact.php failing (HTTP 500): WhatsApp opens with the name and details filled in.
 - Static: lang/dir (Arabic = rtl), title, meta description 50–200 characters, canonical, hreflang EN↔AR pair (self + other), the other-language page exists, all local links and images exist, form type value, GA4 id + generate_lead, one WhatsApp number only, no banned words (Al Falaj, Rs/INR, Urdu, Darsgah, Mr Cleaner, "Civic Center", national-dress words, legal name, lorem/TODO/{placeholders}, $/USD), no AED amount except 2,500, no long English text on Arabic pages (brand names allowed), no duplicate titles/descriptions, no unused images.
+
+## v1.9 (17 Dec, later)
+
+- Industry set 6 added (equipment-rental EN + AR, 3 sample screens). Arabic checked with src/lp-ar-qa/qa_ar.py (now sets 1–6): 0 problems. Other 72 pages unchanged.
 
 ## v1.8 (17 Dec, afternoon)
 
@@ -79,6 +83,8 @@ Pages tested: **72** (36 English + 36 Arabic), served over http as /lp/, Chromiu
 | contracting.html | 3 | contracting | none |
 | engineering-consultancies-ar.html | 3 | engineering-consultancies | none |
 | engineering-consultancies.html | 3 | engineering-consultancies | none |
+| equipment-rental-ar.html | 3 | equipment-rental | none |
+| equipment-rental.html | 3 | equipment-rental | none |
 | events-ar.html | 3 | events | none |
 | events.html | 3 | events | none |
 | furniture-joinery-ar.html | 3 | furniture-joinery | none |

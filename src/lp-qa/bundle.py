@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Merge ALL Global Link landing pages (month-1 + industry sets 1-5) into ONE upload bundle:
-out/lp/ (72 pages + img/), dist/global-link-landing-pages-all-v1.8.zip with README-UPLOAD.txt + pages.csv + QA-REPORT.md.
+"""Merge ALL Global Link landing pages (month-1 + industry sets 1-6) into ONE upload bundle:
+out/lp/ (74 pages + img/), dist/global-link-landing-pages-all-v1.9.zip with README-UPLOAD.txt + pages.csv + QA-REPORT.md.
 Run the set builders first (src/ads-month1/lp.py, src/industry-lp*/build.py), then: python3 bundle.py && python3 lint.py out/lp out && node check.js out/lp"""
 import os, re, shutil, zipfile, hashlib, csv, html
 D = os.path.dirname(os.path.abspath(__file__)); S = os.path.abspath(D + '/..'); OUT = D + '/out/lp'; DIST = D + '/dist'
 SETS = [('Month-1 ad pages', S + '/ads-month1/lp'), ('Industry set 1', S + '/industry-lp/out/lp'), ('Industry set 2', S + '/industry-lp-2/out/lp'),
         ('Industry set 3', S + '/industry-lp-3/out/lp'), ('Industry set 4', S + '/industry-lp-4/out/lp'),
-        ('Industry set 5', S + '/industry-lp-5/out/lp')]
+        ('Industry set 5', S + '/industry-lp-5/out/lp'), ('Industry set 6', S + '/industry-lp-6/out/lp')]
 SKIP = {'README-UPLOAD.txt', 'lt-phone.jpg'}   # lt-phone.jpg is not used by any page
 if os.path.exists(D + '/out'): shutil.rmtree(D + '/out')
 os.makedirs(OUT + '/img'); os.makedirs(DIST, exist_ok=True)
@@ -33,9 +33,14 @@ for r in rows:
 by = {}
 for r in rows:
     if r['lang'] == 'English': by.setdefault(r['set'], []).append(r['page'][:-5])
-lines = ['Global Link - ALL landing pages in one bundle v1.8 (built 17 Dec 2026, NOT uploaded)', '',
- f'This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-5 v1.0). {len(rows)} pages',
+lines = ['Global Link - ALL landing pages in one bundle v1.9 (built 17 Dec 2026, NOT uploaded)', '',
+ f'This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-6 v1.0). {len(rows)} pages',
  f'({len(rows)//2} English + {len(rows)//2} Arabic) + one shared img/ folder ({len(os.listdir(OUT + "/img"))} images).', '',
+ 'WHAT CHANGED IN v1.9 (17 Dec, later)',
+ '- NEW industry set 6 (2 pages): equipment-rental + equipment-rental-ar (equipment & crane rental: crane timesheets',
+ '  read by AI, standard day / overtime / Friday / public holiday / breakdown rules per contract, monthly rental',
+ '  invoices, operator overtime, handover & return custody record). 3 SAMPLE screens with an invented company.',
+ '  New form type value: equipment-rental. The other 72 pages are the same as v1.8.', '',
  'WHAT CHANGED IN v1.8 (17 Dec, afternoon)',
  '- ai-payroll + ai-payroll-ar: what the AI reading does since portal v2.16.0 - whole monthly scanned packs read page',
  '  by page in the background, handwritten / partly bilingual / rotated sheets, both layouts, self-check against the',
@@ -84,7 +89,7 @@ lines = ['Global Link - ALL landing pages in one bundle v1.8 (built 17 Dec 2026,
  '- Text, pictures and layout are unchanged.', '',
  'UPLOAD (only after Abrar\'s Go Ahead)',
  '1. cPanel > File Manager > public_html/ > create the folder lp (if it is not there yet).',
- '2. Upload the CONTENTS of the lp/ folder in this zip into public_html/lp/ (72 .html files + img/). Overwrite is fine.',
+ '2. Upload the CONTENTS of the lp/ folder in this zip into public_html/lp/ (74 .html files + img/). Overwrite is fine.',
  '3. Test: open https://global-link.ae/lp/websites.html and one industry page on a phone; press the form button once',
  '   with the form empty (it must show the red message and send nothing), then send one real test enquiry.',
  '4. Check the test enquiry ARRIVED where contact.php delivers leads (mailbox / leads list) with its type, page and',
