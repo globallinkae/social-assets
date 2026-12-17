@@ -35,14 +35,14 @@ VIDEOS = {
  's3-website-tt': dict(music='electro', seed=51, voice='bm_george', ac='#22D3EE', ink='#03222A', bg='radial-gradient(1200px 1400px at 50% 40%,#0B2A4A 0%,#050B16 72%)',
    blobs=[(500, 50, 700, '#2563EB'), (-200, 1150, 600, '#22D3EE')], scenes=[
    dict(type='hook', tag='Global Link · Websites', text='Does your website look old on a phone?', hl=['old', 'phone?'], vo='Does your website look old on a phone?'),
-   dict(type='screen', img='aacc-web.jpg', focus=[.04, .07, .42, .52], noring=True, pill='Al Ain Civic Center', vo='From shopping centres in Al Ain,'),
+   dict(type='screen', img='aacc-web.jpg', focus=[.04, .07, .42, .52], noring=True, pill='Al Ain Community Center', vo='From shopping centres in Al Ain,'),
    dict(type='screen', dev='phone', img='ew-phone.jpg', focus=[0, .08, 1, .4], noring=True, pill='English + Arabic', vo='to marine consultancies in Abu Dhabi, in English and Arabic.', capHl=['English', 'Arabic.']),
    dict(type='list', title='Trusted by clients in', items=['United Arab Emirates', 'Saudi Arabia', 'United Kingdom &amp; USA'], vo='Websites and business systems for clients across the UAE, Saudi Arabia, the UK and the USA.', cap='Clients across the UAE, Saudi Arabia, the UK and the USA', capHl=['UAE,', 'Saudi', 'Arabia,', 'UK', 'USA']),
    END_TT('Websites and business systems across the UAE')]),
  's3-website-ig': dict(music='oud', seed=61, voice='af_sarah', ac='#FBBF24', ink='#2A1A00', bg='radial-gradient(1200px 1400px at 50% 40%,#3A2A12 0%,#120C05 72%)',
    blobs=[(500, 50, 650, '#B45309'), (-250, 1150, 650, '#7C3AED')], scenes=[
    dict(type='hook', tag='Global Link · Websites', text='Websites that make your business look established.', hl=['established.'], vo='Websites that make your business look established.'),
-   dict(type='screen', dev='phone', img='aacc-phone.jpg', focus=[0, .05, 1, .5], noring=True, pill='Al Ain Civic Center', vo='Shopping centres,'),
+   dict(type='screen', dev='phone', img='aacc-phone.jpg', focus=[0, .05, 1, .5], noring=True, pill='Al Ain Community Center', vo='Shopping centres,'),
    dict(type='screen', img='ew-web.jpg', focus=[.05, .15, .5, .45], noring=True, pill='Eastwinds Marine', vo='marine consultancies,'),
    dict(type='screen', dev='phone', img='lt-phone.jpg', focus=[0, .05, 1, .55], noring=True, pill='LumiTech LED', vo='and technology brands across the UAE.'),
    dict(type='list', title='Every site includes', items=['English &amp; Arabic', 'Fast on any phone', 'Enquiries to your inbox'], vo='Both languages, fast on any phone, and enquiries straight to your inbox.', cap='Both languages · fast on phones · enquiries to your inbox'),

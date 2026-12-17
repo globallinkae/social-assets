@@ -27,12 +27,12 @@ WA = '971505242292'
 A4 = (595.28, 841.89)
 AR = re.compile(r'[؀-ۿ]')
 URDU = re.compile(r'[ٹڈڑںھہےۓ]')  # ٹ ڈ ڑ ں ھ ہ ے ۓ
-BANNED = [(re.compile(r'al[\s-]*falaj', re.I), 'Al Falaj'), (re.compile('فلج'), 'Falaj (AR)'),
+BANNED = [(re.compile(r'civic\s*cent', re.I), 'old client name (Al Ain Community Center)'), (re.compile(r'al[\s-]*falaj', re.I), 'Al Falaj'), (re.compile('فلج'), 'Falaj (AR)'),
           (re.compile('غلوبال'), 'wrong AR brand spelling غلوبال'), (re.compile(r'\bRs\.?\s?\d|\bPKR\b|\bINR\b'), 'Rs/PKR/INR price'),
           (re.compile(r'Technology Solutions', re.I), 'new legal name (not applied yet)'),
           (re.compile(r'lorem|ipsum|TODO|FIXME|\{\{?\s*\w+\s*\}?\}', re.I), 'placeholder text')]
 # Latin words allowed on Arabic pages (brands, products, standards, units)
-ALLOWED_LATIN = set('''global link ae www com wa me whatsapp iso uec cka connect eastwinds lumitech al ain civic center centre
+ALLOWED_LATIN = set('''global link ae www com wa me whatsapp iso uec cka connect eastwinds lumitech al ain civic community center centre
 llc aed wps pdf excel ai qms ims vat pin qr gps nfc it api sms ksa uk usa uae seo m365 ios android app store google play
 linkedin instagram tiktok facebook claude dsr ncr hr pro gl international abu dhabi'''.split())
 AED = re.compile(r'(?:AED|د\.إ|درهم)\s?([\d][\d,\.]*)|([\d][\d,\.]*)\s?(?:AED|درهم)')

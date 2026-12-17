@@ -23,7 +23,7 @@ FORM + TRACKING (same as the month-1 pages)
 CONTENT NOTES
 - No prices on these pages (systems are "fixed quote after the demo").
 - Client names used: UEC (contracting + manpower, the 650-staff / 400+ timesheets / 1-click WPS results already on ai-payroll),
-  CKA Connect (nurseries), Al Ain Civic Center website (retail), LumiTech website (IT), Eastwinds daily site report screen
+  CKA Connect (nurseries), Al Ain Community Center website (retail), LumiTech website (IT), Eastwinds daily site report screen
   (contracting, names blurred). No client is named on clinics, cleaning or private offices.
 - Clinics, cleaning, IT, retail stock and private-office screens are SAMPLE screens with invented companies and people
   (src/industry-lp/shots.py). The pages say so under the screens.

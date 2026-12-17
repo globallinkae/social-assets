@@ -1,6 +1,6 @@
 # Social drafts January 2027 · QA report
 
-Run 2026-12-15 17:58 UTC · src/social-qa/qa.py over src/social-jan2027 (content.py + dist/).
+Run 2026-12-17 15:00 UTC · src/social-qa/qa.py over src/social-jan2027 (content.py + dist/).
 
 **0 problems · 1 warnings** · 20 posts · 40 calendar rows · 20 images
 
@@ -48,8 +48,8 @@ Run 2026-12-15 17:58 UTC · src/social-qa/qa.py over src/social-jan2027 (content
 | p15 | LinkedIn | en | 525 | 5 | 0 | 76 |
 | p16 | Instagram | en | 428 | 5 | 1 | 64 |
 | p16 | LinkedIn | en | 613 | 5 | 0 | 135 |
-| p17 | Instagram | en | 500 | 5 | 1 | 69 |
-| p17 | LinkedIn | en | 560 | 5 | 0 | 49 |
+| p17 | Instagram | en | 508 | 5 | 1 | 69 |
+| p17 | LinkedIn | en | 568 | 5 | 0 | 49 |
 | p18 | Instagram | en | 441 | 5 | 1 | 62 |
 | p18 | LinkedIn | en | 552 | 5 | 0 | 114 |
 | p19 | Instagram | ar | 414 | 5 | 1 | 39 |

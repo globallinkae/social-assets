@@ -16,7 +16,7 @@ RULES = [
     "Maximum four touches per company per sequence (day 0, 2, 5, 10). After day 10 with no reply, mark Not interested and wait at least 3 months.",
     "Best sending times (UAE): Monday to Friday 9:30–12:00 and 16:00–18:00. Avoid Friday 12:00–14:30, weekends, and Ramadan evenings.",
     "Write in the language they used. If they reply in Arabic, continue in Arabic.",
-    "No client names in cold messages. Named proof (UEC, CKA Connect, Eastwinds, LumiTech, Al Ain Civic Center) only in demos and proposals.",
+    "No client names in cold messages. Named proof (UEC, CKA Connect, Eastwinds, LumiTech, Al Ain Community Center) only in demos and proposals.",
     "No prices in messages except \"One-page website from AED 2,500\". Systems always get a fixed quote after the demo.",
     "Log every touch in the target-list xlsx: status, date and the reply / next step.",
 ]

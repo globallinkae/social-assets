@@ -20,7 +20,7 @@ block). The two month-1 ad pages (websites, ai-payroll) are not part of this pas
 - Clinics: no-shows = «التغيّب عن المواعيد» (was «مواعيد فائتة» = "missed / passed appointments"); «نظام السجلات الطبية».
 - Nursery: «لوحة الإدارة» (was feminine «لوحة المديرة»). Manpower: «يُستخدم يومياً لدى…», «قسائم رواتب».
 - Cleaning: «أنظمة لإدارة العمليات» (was «أنظمة تشغيل» = operating systems). IT: van stock = «مخزون سيارات الخدمة».
-- Retail: «يعتمد علينا Al Ain Civic Center في موقعه…». Salons: «التغيّب عن المواعيد». Garages: «ورش ومراكز صيانة السيارات»
+- Retail: «يعتمد علينا Al Ain Community Center في موقعه…». Salons: «التغيّب عن المواعيد». Garages: «ورش ومراكز صيانة السيارات»
   (was «الكراجات», same as 20u). AC & MEP / accounting: «إكسل» instead of Latin "Excel"; salons «جوجل» instead of "Google".
 
 ## Left as is (decide later)

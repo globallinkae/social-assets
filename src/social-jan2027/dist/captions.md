@@ -628,7 +628,7 @@ See them in the demo: https://demo.global-link.ae
 ## P17 · Client story · Websites
 Image: `images/p17-websites.jpg`  
 LinkedIn: Tue 26 Jan 2027 09:00 · Instagram: Mon 25 Jan 2027 09:00  
-Alt text: Three client websites built by Global Link: LumiTech, Al Ain Civic Center and Eastwinds Marine Consultancy.
+Alt text: Three client websites built by Global Link: LumiTech, Al Ain Community Center and Eastwinds Marine Consultancy.
 
 **Instagram**
 
@@ -636,7 +636,7 @@ Alt text: Three client websites built by Global Link: LumiTech, Al Ain Civic Cen
 Three brands, three very different websites — one team behind them. ✨
 
 LumiTech (LED displays, Abu Dhabi): a hand-built site that replaced a site builder — the whole site is under 3 MB.
-Al Ain Civic Center: a community shopping destination, online.
+Al Ain Community Center: a garden shopping address in Al Jimi, online.
 Eastwinds Marine Consultancy: English and Arabic, with vessel specification sheets.
 
 "A beautiful, modern website that reflects our brand perfectly." — LumiTech
@@ -652,7 +652,7 @@ Yours next? Link in bio.
 A website should feel like the company behind it.
 
 • LumiTech (LED display solutions, Abu Dhabi) — a hand-built site that replaced a site builder; the whole site is under 3 MB, so it opens fast on any phone.
-• Al Ain Civic Center — a community shopping destination, presented online.
+• Al Ain Community Center — a garden shopping address in Al Jimi, presented online.
 • Eastwinds Marine Consultancy — English and Arabic, with vessel specification sheets.
 
 "A beautiful, modern website that reflects our brand perfectly. The process was smooth from start to finish." — LumiTech

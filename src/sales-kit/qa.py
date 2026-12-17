@@ -4,7 +4,7 @@ Checks every message row (ROWS from build.py logic, re-created here from content
  - placeholders: only the documented set; EN and AR of the same message use the same placeholders
  - prices: no AED amount except 2,500; no Rs
  - banned: Al Falaj / فلج, Urdu-only letters, wrong Arabic brand spellings, new legal name, unfilled {topic}/{d5}
- - sequence A (cold) messages: no client names (UEC, CKA, Eastwinds, LumiTech, Al Ain Civic Center)
+ - sequence A (cold) messages: no client names (UEC, CKA, Eastwinds, LumiTech, Al Ain Community Center)
  - Arabic: Latin comma / question mark inside Arabic sentences, Latin words outside an allow-list
  - WhatsApp length (warn > 900 chars), paragraph parity EN vs AR, double spaces, trailing spaces
  - every segment has all fields; segment keys unique; the day-0 source file exists and contains the segment
@@ -15,7 +15,7 @@ from content import *
 
 ALLOWED_PH = {'company', 'name', 'service', 'date', 'valid_until', 'goal', 'what', 'concern', 'answer', 'links', 'point1', 'point2', 'point3',
               'subj', 'date+2', 'decision-maker'}
-CLIENTS = ['UEC', 'CKA', 'Eastwinds', 'LumiTech', 'Civic Center', 'Creative Kids']
+CLIENTS = ['UEC', 'CKA', 'Eastwinds', 'LumiTech', 'Community Center', 'Creative Kids']
 URDU = re.compile('[ٹڈڑںھہےکیگپچژ]')  # ٹ ڈ ڑ ں ھ ہ ے ک ی گ پ چ ژ
 AR_LATIN_OK = {'Excel', 'HTTPS', 'WhatsApp', 'global', 'link', 'ae', 'AED', 'VAT', 'WPS', 'API', 'PDF'}
 problems, warns, stats = [], [], {}

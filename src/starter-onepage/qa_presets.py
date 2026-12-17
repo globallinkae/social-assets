@@ -20,7 +20,7 @@ KEYS = ['tag', 'hero_h', 'hero_p', 'cta1', 'cta2', 'facts', 'services_h', 'servi
 PH_OK = {'company', 'area', 'city'}
 URDU = re.compile('[ٹڈڑںھہےکیگپچژ]')
 AR_LATIN_OK = {'WhatsApp', 'LED', 'VAT', 'WPS', 'CCTV', 'IT', 'AMC', 'Microsoft', 'Google', 'Workspace', 'HIIT'}  # product / class names
-CLIENTS = ['UEC', 'CKA', 'Eastwinds', 'LumiTech', 'Civic Center', 'Creative Kids', 'Global Link', 'جلوبال لينك']
+CLIENTS = ['UEC', 'CKA', 'Eastwinds', 'LumiTech', 'Community Center', 'Creative Kids', 'Global Link', 'جلوبال لينك']
 HYPE = re.compile(r'\b(award|best|#1|number one|leading|years of experience|guarantee[d]?|cheapest|lowest price)\b', re.I)
 HYPE_AR = re.compile('الأفضل|الأرخص|رائدة|حائزة|جائزة|سنوات من الخبرة|نضمن')  # «حفلات ... الجوائز» = award nights (events), allowed
 # one Arabic term per idea across the presets (bad -> why)

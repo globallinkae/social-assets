@@ -265,13 +265,13 @@ from openpyxl.drawing.image import Image as XImg
 wb = Workbook(); ws = wb.active; ws.title = 'About'
 NAVY = PatternFill('solid', fgColor='0B1330'); LIGHT = PatternFill('solid', fgColor='EEF1F8'); AMB = PatternFill('solid', fgColor='FFF4D6')
 about = [('Global Link · social post drafts · January 2027', True),
-         ('Phase 2 item 15 · built 11 Dec 2026 · v1.1 13 Dec 2026 (QA item 20n: Instagram 5 hashtags, Arabic fixes p04 / p09 / p19) · v1.2 14 Dec 2026 (item 20o: names and pay figures blurred on the UEC / CKA screens in p02, p06, p07, p08, p09, p16) · v1.3 14 Dec 2026 (item 20q: p04 now shows the Eastwinds Arabic QMS dashboard) · v1.4 15 Dec 2026 (item 20ac: Arabic wording of p04 / p14 / p19 aligned with the landing pages and flyers)', False), ('', False),
+         ('Phase 2 item 15 · built 11 Dec 2026 · v1.1 13 Dec 2026 (QA item 20n: Instagram 5 hashtags, Arabic fixes p04 / p09 / p19) · v1.2 14 Dec 2026 (item 20o: names and pay figures blurred on the UEC / CKA screens in p02, p06, p07, p08, p09, p16) · v1.3 14 Dec 2026 (item 20q: p04 now shows the Eastwinds Arabic QMS dashboard) · v1.4 15 Dec 2026 (item 20ac: Arabic wording of p04 / p14 / p19 aligned with the landing pages and flyers) · v1.5 17 Dec 2026 (priority P5: client name Al Ain Community Center + its current home-page screen in p17)', False), ('', False),
          ('DRAFTS ONLY — nothing is in Buffer, nothing is scheduled or posted.', True),
          ('20 posts × 2 channels = 40 entries, Mon–Fri 4–29 Jan 2027 at 09:00 Dubai (LinkedIn + Instagram).', False),
          ('Weekly rhythm: Mon tip · Tue client story · Wed product screen · Thu Arabic · Fri behind the build / websites / industries / call to action.', False),
          ('Same day = different post on each channel (Instagram shows the next post of the week). Each image is used once per channel.', False),
          ('Images: images/ folder (1080×1350 JPG). Captions: Calendar sheet and captions.md (with hashtags and alt text).', False),
-         ('Client names used: UEC, CKA Connect / Creative Kids Academy, Eastwinds, LumiTech, Al Ain Civic Center. No prices. No Al Falaj.', False),
+         ('Client names used: UEC, CKA Connect / Creative Kids Academy, Eastwinds, LumiTech, Al Ain Community Center. No prices. No Al Falaj.', False),
          ('Sample screens (AI reading, cleaning operations) and demo websites are labelled on the image.', False),
          ('Weekends (Sat–Sun) and TikTok are not in this set — TikTok needs videos (item 18).', False), ('', False),
          ('To review before scheduling: Arabic wording (p04, p09, p14, p19), the quotes (UEC, CKA, Eastwinds, LumiTech), the Eastwinds "integrated management portal" line, and whether to keep the Status column for tracking.', False)]

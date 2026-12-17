@@ -67,7 +67,7 @@ for line in [
     "Public business information only (company name, website, published phone/email, area). No named individuals.",
     "Most contacts come from directories (see source_url and 'directory — confirm' in notes) — confirm on the company's own site before contacting.",
     "Blank = not found (never guessed). Rows marked 'check' had conflicting sources.",
-    "Excluded on purpose: existing clients (CKA, UEC, Eastwinds, LumiTech, Al Ain Civic Center), Al Falaj, large chains/groups, government entities, dealership service centres, international franchises and online marketplaces, web/software agencies.",
+    "Excluded on purpose: existing clients (CKA, UEC, Eastwinds, LumiTech, Al Ain Community Center), Al Falaj, large chains/groups, government entities, dealership service centres, international franchises and online marketplaces, web/software agencies.",
     "Message drafts v1.1 (14 Dec: Arabic review, greeting note): Messages sheet (EN + AR WhatsApp, EN email for all 6 segments). Before 12:00 'Good morning', after 12:00 'Good afternoon' / مساء الخير. Abrar sends every message himself; honour any 'stop' reply.",
     "Status column has a drop-down: Not contacted / Contacted / Replied / Demo booked / Proposal / Won / Not interested / Do not contact.",
 ]:

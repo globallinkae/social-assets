@@ -7,6 +7,9 @@
 - LinkedIn gets post N on day N. Instagram gets the next post of the same week (Fri → Mon), so the two channels never show the same post on the same day, and each image is used once per channel.
 - Arabic posts p04, p09, p14, p19: Instagram caption in Arabic, LinkedIn caption EN + AR.
 
+## v1.5 (17 Dec 2026, priority P5)
+Client name fixed: **Al Ain Community Center** (was "Al Ain Civic Center") in p17 (image chip, sub line, alt text, IG + LinkedIn captions), and p17 now shows the center's current home page (same screenshot as the live landing pages). Caption line reworded to "a garden shopping address in Al Jimi". Only p17, the xlsx, calendar.csv, captions.md and the contact sheet changed.
+
 ## v1.4 (15 Dec 2026, item 20ac)
 Arabic wording of the Arabic posts aligned with the decisions in the landing pages, flyers and sales kit (English unchanged; every old → new pair in `ar_fixes_v14.py`): p04 «بدّل اللغة بضغطة واحدة مع بقاء البيانات نفسها»; p14 demo-site note «مواقع نموذجية» (was «تجريبية» = trial), Google-ready «جاهز للظهور في جوجل», «صفحات سريعة مصمَّمة للهاتف أولًا»; p19 «بخط اليد», «إكسل» in Arabic text, LinkedIn line matches the Instagram line. Changed images: p04, p14, p19 (+ xlsx, calendar.csv, captions.md, contact sheet). social-qa now has an Arabic glossary check (`--selftest`: 8/8 caught, 0 false positives); before 4 problems, after 0 problems / 1 intended warning. render.js 0 problems; the 3 images reviewed visually.
 
@@ -28,4 +31,4 @@ The real UEC / CKA screens now come from src/screen-privacy/safe (copied into im
 Pictures are taken from earlier builds in this repo: library photos (Global Link Image Library) and screens from src/sales-flyers, src/industry-lp, src/industry-lp-2 and src/website-demos. Fonts come from src/website-demos/fonts (OFL).
 
 ## Rules applied
-No prices. Client names only UEC, CKA Connect / Creative Kids Academy, Eastwinds, LumiTech and Al Ain Civic Center. No Al Falaj. Invented people only, no national dress. Sample screens and demo websites are labelled on the image. Big-company tone. Emoji and hashtag counts follow the social rulebook (LinkedIn ≤ 1 emoji and 5 hashtags, Instagram ≤ 3 emoji and **5 hashtags** — Instagram's limit since Dec 2025; v1.1 13 Dec 2026, see src/social-qa).
+No prices. Client names only UEC, CKA Connect / Creative Kids Academy, Eastwinds, LumiTech and Al Ain Community Center. No Al Falaj. Invented people only, no national dress. Sample screens and demo websites are labelled on the image. Big-company tone. Emoji and hashtag counts follow the social rulebook (LinkedIn ≤ 1 emoji and 5 hashtags, Instagram ≤ 3 emoji and **5 hashtags** — Instagram's limit since Dec 2025; v1.1 13 Dec 2026, see src/social-qa).

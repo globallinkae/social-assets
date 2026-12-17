@@ -18,7 +18,7 @@ IG_MAX_TAGS = 5            # Instagram limit announced 18 Dec 2025 (@creators): 
 IG_MAX_CHARS = 2200; LI_MAX_CHARS = 3000
 LI_TAGS = (3, 6); IG_EMOJI = 3; LI_EMOJI = 1
 IG_HOOK = 125              # Instagram feed shows about the first 125 characters before "more"
-BANNED = [r'al\s*falaj', r'الفلج', r'\bdubai\b', r'دبي', r'burj', r'mr\.?\s*cleaner', r'darsgah', r'\bhamdan\b', r'\bRs\.?\s?\d', r'\bPKR\b',
+BANNED = [r'civic\s*cent', r'المركز المدني', r'al\s*falaj', r'الفلج', r'\bdubai\b', r'دبي', r'burj', r'mr\.?\s*cleaner', r'darsgah', r'\bhamdan\b', r'\bRs\.?\s?\d', r'\bPKR\b',
           r'غلوبال', r'جلوبل\b', r'technology solutions', r's\.p\.c', r'revolutionary', r'cutting-edge', r'game-changing', r'best in the uae',
           r'we provide e-invoicing', r'lorem', r'\{\{', r'\[price\]', r'TODO']
 PRICE = r'(AED|د\.إ|درهم|\$|USD)\s?\d|\d[\d,]*\s?(AED|درهم)'
@@ -33,7 +33,7 @@ AR_GLOSSARY = [  # (pattern, decided wording)
     (r'أنظمة تشغيل', 'أنظمة لإدارة العمليات'),
     (r'شاهده أثناء العمل', 'شاهد النظام وهو يعمل'),
 ]
-CLIENTS_OK = ['UEC', 'CKA', 'Creative Kids Academy', 'Eastwinds', 'LumiTech', 'Al Ain Civic Center']
+CLIENTS_OK = ['UEC', 'CKA', 'Creative Kids Academy', 'Eastwinds', 'LumiTech', 'Al Ain Community Center']
 PEOPLE_OK = ['Rizwan Ulhaq', 'Marwa Balasmeh']
 NOT_PEOPLE = ['Nursery Director', 'Managing Director', 'Eastwinds Marine']   # quotes approved in the facts bank (LinkedIn only)
 UAE_HOLIDAYS_2027 = {datetime.date(2027, 1, 1)}  # New Year; Ramadan starts ~8 Feb 2027 (outside January)

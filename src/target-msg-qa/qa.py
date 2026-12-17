@@ -5,7 +5,7 @@ Reads src/target-lists*/messages.md (drafts only - no prospect data) and checks:
  - placeholders: only {company} and {hook}; WhatsApp EN and AR use the same set; {hook} only in emails
  - sign-off: WhatsApp ends with the short sign-off, email with name + legal name + phone + website
  - prices: no AED amount except 2,500, no Rs; no Al Falaj; no new legal name; Arabic brand spelling (جلوبال لينك)
- - cold messages: no client names (UEC, CKA, Eastwinds, LumiTech, Al Ain Civic Center, Creative Kids)
+ - cold messages: no client names (UEC, CKA, Eastwinds, LumiTech, Al Ain Community Center, Creative Kids)
  - the "650 staff in under 2 hours" proof: EN and AR of the same segment agree (both or neither)
  - opt-out line present in EN and AR WhatsApp ("won't message again" / «لن أراسلكم مجدداً»)
  - Arabic: Urdu/Persian letters, Latin words outside an allow-list, Latin , ? ; after an Arabic letter,
@@ -15,7 +15,7 @@ Usage: python3 qa.py [--selftest]   Writes dist/QA-REPORT.md and dist/messages-c
 import csv, os, re, sys, pathlib
 HERE = pathlib.Path(__file__).parent; SRC = HERE.parent
 SETS = [('Set 1', 'target-lists'), ('Set 2', 'target-lists-2'), ('Set 3', 'target-lists-3'), ('Set 4', 'target-lists-4'), ('Set 5', 'target-lists-5')]
-CLIENTS = ['UEC', 'CKA', 'Eastwinds', 'LumiTech', 'Civic Center', 'Creative Kids']
+CLIENTS = ['UEC', 'CKA', 'Eastwinds', 'LumiTech', 'Community Center', 'Creative Kids']
 URDU = re.compile('[ٹڈڑںھہےکیگپچژ]')
 AR_LATIN_OK = {'WhatsApp', 'AED', 'VAT', 'WPS', 'Excel'}
 GLOSSARY_BAD = {'ملف حماية الأجور': 'use «ملف نظام حماية الأجور»', 'جداول الدوام': 'use «كشوف الدوام»',

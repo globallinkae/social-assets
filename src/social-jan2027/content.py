@@ -349,21 +349,21 @@ dict(id='p16', pillar='Tip', theme='Controls', lang='en', layout='list',
 
 dict(id='p17', pillar='Client story', theme='Websites', lang='en', layout='showcase',
   photo=None, tag='Our work · websites', h='Websites that <em>reflect the brand</em>',
-  sub='LumiTech, Al Ain Civic Center and Eastwinds — hand-built websites by Global Link, fast on every phone.',
+  sub='LumiTech, Al Ain Community Center and Eastwinds — hand-built websites by Global Link, fast on every phone.',
   dev=[('web', 'lt-web.jpg'), ('web', 'aacc-web.jpg'), ('web', 'ew-web.jpg')],
-  chips=['LumiTech: whole site under 3 MB', 'Al Ain Civic Center', 'Eastwinds: English & Arabic'],
+  chips=['LumiTech: whole site under 3 MB', 'Al Ain Community Center', 'Eastwinds: English & Arabic'],
   quote='"A beautiful, modern website that reflects our brand perfectly."', quote_by='LumiTech',
   note='', foot='Your website next · ' + SITE,
-  alt='Three client websites built by Global Link: LumiTech, Al Ain Civic Center and Eastwinds Marine Consultancy.',
+  alt='Three client websites built by Global Link: LumiTech, Al Ain Community Center and Eastwinds Marine Consultancy.',
   ig=("Three brands, three very different websites — one team behind them. ✨\n\n"
       "LumiTech (LED displays, Abu Dhabi): a hand-built site that replaced a site builder — the whole site is under 3 MB.\n"
-      "Al Ain Civic Center: a community shopping destination, online.\n"
+      "Al Ain Community Center: a garden shopping address in Al Jimi, online.\n"
       "Eastwinds Marine Consultancy: English and Arabic, with vessel specification sheets.\n\n"
       "\"A beautiful, modern website that reflects our brand perfectly.\" — LumiTech\n\nYours next? Link in bio."),
   ig_tags=CORE_IG + ' #WebsiteDesignUAE #WebDesign #Portfolio',
   li=("A website should feel like the company behind it.\n\n"
       "• LumiTech (LED display solutions, Abu Dhabi) — a hand-built site that replaced a site builder; the whole site is under 3 MB, so it opens fast on any phone.\n"
-      "• Al Ain Civic Center — a community shopping destination, presented online.\n"
+      "• Al Ain Community Center — a garden shopping address in Al Jimi, presented online.\n"
       "• Eastwinds Marine Consultancy — English and Arabic, with vessel specification sheets.\n\n"
       "\"A beautiful, modern website that reflects our brand perfectly. The process was smooth from start to finish.\" — LumiTech\n\n"
       "https://global-link.ae"),

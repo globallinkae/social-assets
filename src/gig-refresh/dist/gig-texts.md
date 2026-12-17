@@ -2,7 +2,7 @@
 
 Phase 2 item 17. Nothing here has been entered on Fiverr, Upwork or Hsoub. Abrar copies what he approves, or says Go Ahead for Claude to enter it with him at the PC.
 
-Same rules as the Nov packs (claude/fiverr-pack.md, claude/upwork-pack.md): demo/sample data only on screens; approved client names only (UEC, CKA Connect, Eastwinds, LumiTech, Al Ain Civic Center); no phone numbers, emails, website addresses or QR codes in gig text or images (both sites ban off-platform contact); title **Lead Developer, Global Link International**; legal name unchanged; prices in USD are **suggestions** for the two new gigs (marked ▲) — Abrar sets the final numbers.
+Same rules as the Nov packs (claude/fiverr-pack.md, claude/upwork-pack.md): demo/sample data only on screens; approved client names only (UEC, CKA Connect, Eastwinds, LumiTech, Al Ain Community Center); no phone numbers, emails, website addresses or QR codes in gig text or images (both sites ban off-platform contact); title **Lead Developer, Global Link International**; legal name unchanged; prices in USD are **suggestions** for the two new gigs (marked ▲) — Abrar sets the final numbers.
 
 What is new in this refresh:
 1. Two new gigs / catalog listings: **AI document reading** (G9) and **One-page website** (G10).

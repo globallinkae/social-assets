@@ -11,7 +11,7 @@ Checks every EN/AR message pair in content.py:
 Writes dist/QA-REPORT.md. Exit 1 on problems."""
 import os, re, sys, copy, importlib
 D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, D)
-CLIENTS = ['UEC', 'CKA', 'Eastwinds', 'LumiTech', 'Civic Center', 'AACC', 'Creative Kids']
+CLIENTS = ['UEC', 'CKA', 'Eastwinds', 'LumiTech', 'Community Center', 'AACC', 'Creative Kids']
 URDU = re.compile('[ٹڈڑںھہےکیگپچژ]')
 AR_LATIN_OK = {'https', 'portal_url', 'test_url', 'domain', 'Google', 'Search', 'Console', 'Analytics', 'Business', 'Profile', 'PIN', 'ISO', 'WhatsApp'}
 GLOSSARY = [('ملف حماية الأجور', 'ملف نظام حماية الأجور'), ('Excel', 'إكسل'), ('لمحرك جوجل', 'جاهز للظهور في جوجل'), ('غلوبال', 'جلوبال'),

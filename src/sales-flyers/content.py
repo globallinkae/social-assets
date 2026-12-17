@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Copy for the Global Link sales flyers (A4, English front + Arabic back) and the 2-page services overview.
 Rules: big-company tone, no small counts, approved client names only (UEC, CKA Connect, Eastwinds, LumiTech,
-Al Ain Civic Center), no prices except "One-page website from AED 2,500", invented people only, no national dress,
+Al Ain Community Center), no prices except "One-page website from AED 2,500", invented people only, no national dress,
 legal name Global Link International LLC (rebrand not applied yet). Arabic brand spelling: جلوبال لينك."""
 
 WA = '971505242292'
@@ -63,7 +63,7 @@ flyer(slug='business-website', num='02', photo='globallink-0026.jpg', web=True,
            ('Secure by default', 'SSL, security headers, spam-protected forms, backups.'),
            ('Care after launch', 'First year of updates free; hosting and care plans available.')],
     proof=[('2–4 weeks', 'Live, depending on size'), ('EN + AR', 'Every page in both'), ('Year 1', 'Updates free')],
-    note='Websites built by Global Link for Al Ain Civic Center and LumiTech.'),
+    note='Websites built by Global Link for Al Ain Community Center and LumiTech.'),
   ar=dict(tag='المواقع الإلكترونية', h1='موقع لشركتك <em>يكسب الثقة من الزيارة الأولى.</em>',
     lead='موقع ثنائي اللغة بألوان علامتك التجارية، مع صفحة لكل خدمة، ومشاريعك، وطرق واضحة للتواصل. مصمم ليظهر في جوجل ويحوّل الزوار إلى رسائل واتساب واستفسارات.',
     feats=[('تصميم خاص بك', 'علامتك التجارية وألوانك، بالعربية والإنجليزية.'),
@@ -73,7 +73,7 @@ flyer(slug='business-website', num='02', photo='globallink-0026.jpg', web=True,
            ('آمن من البداية', 'شهادة SSL، وإعدادات حماية، ونماذج محمية من الرسائل المزعجة، ونسخ احتياطي.'),
            ('رعاية بعد الإطلاق', 'تحديثات مجانية في السنة الأولى، مع خطط للاستضافة والصيانة.')],
     proof=[('2–4 أسابيع', 'حسب حجم الموقع'), ('عربي + إنجليزي', 'كل صفحة باللغتين'), ('السنة الأولى', 'تحديثات مجانية')],
-    note='مواقع نفّذتها جلوبال لينك لـ Al Ain Civic Center وLumiTech.'))
+    note='مواقع نفّذتها جلوبال لينك لـ Al Ain Community Center وLumiTech.'))
 
 flyer(slug='ai-document-reading', num='03', photo='globallink-0005.jpg',
   shots=[('ai-pack.jpg', 'wide'), ('ts-camera.jpg', 'phone')],
@@ -246,7 +246,7 @@ OV = {
        ('Fast delivery', 'One-page websites in a week; first system versions in weeks, not months.'),
        ('Long-term partner', 'Support, training and improvements long after go-live.')],
   trust=[('UAE · KSA · UK · USA', 'Clients in four countries'), ('EN + AR', 'Every screen in both languages'), ('Your data', 'Access by role, audit log, daily backups')],
-  work_h='Our work', work_note='CKA Connect nursery platform · UEC payroll portal · Al Ain Civic Center website. Personal details hidden.',
+  work_h='Our work', work_note='CKA Connect nursery platform · UEC payroll portal · Al Ain Community Center website. Personal details hidden.',
   ind_h='Industries we serve',
   ind=['Contracting & construction', 'Manpower supply', 'Marine & engineering', 'Nurseries & schools', 'Clinics', 'Cleaning & facility services', 'Retail & malls', 'IT & security', 'Private offices', 'Trading', 'Real estate', 'Restaurants & cafés'],
   cta_h='Book a free 20-minute demo', cta_p='Message us on WhatsApp or visit our website. We reply within working hours.'),
@@ -271,7 +271,7 @@ OV = {
        ('تسليم سريع', 'موقع الصفحة الواحدة خلال أسبوع، والنسخ الأولى من الأنظمة خلال أسابيع لا أشهر.'),
        ('شريك على المدى الطويل', 'دعم وتدريب وتحسينات مستمرة بعد التشغيل.')],
   trust=[('الإمارات · السعودية · بريطانيا · الولايات المتحدة', 'عملاء في أربع دول'), ('عربي + إنجليزي', 'كل شاشة باللغتين'), ('بياناتك محمية', 'صلاحيات حسب الدور، سجل تدقيق، نسخ احتياطي يومي')],
-  work_h='من أعمالنا', work_note='منصة CKA Connect للحضانات · بوابة الرواتب لدى UEC · موقع Al Ain Civic Center. البيانات الشخصية مخفية.',
+  work_h='من أعمالنا', work_note='منصة CKA Connect للحضانات · بوابة الرواتب لدى UEC · موقع Al Ain Community Center. البيانات الشخصية مخفية.',
   ind_h='القطاعات التي نخدمها',
   ind=['المقاولات والبناء', 'توريد العمالة', 'القطاع البحري والهندسة', 'الحضانات والمدارس', 'العيادات', 'التنظيف وخدمات المرافق', 'التجزئة ومراكز التسوق', 'تقنية المعلومات والأنظمة الأمنية', 'المكاتب الخاصة', 'التجارة', 'العقارات', 'المطاعم والمقاهي'],
   cta_h='احجز عرضاً توضيحياً مجانياً لمدة 20 دقيقة', cta_p='راسلنا على واتساب أو زر موقعنا. نرد خلال ساعات العمل.'),
@@ -287,7 +287,7 @@ OV_SERV = {
  'operations-portal': ('Operations portal', 'Quotes, job cards, field teams, invoices and profit per job.', 'بوابة التشغيل', 'عروض الأسعار وبطاقات العمل والفرق الميدانية والفواتير والربح لكل مهمة.'),
  'managed-social-media': ('Managed social media', 'Posts and reels in English and Arabic, every month.', 'إدارة التواصل الاجتماعي', 'منشورات وفيديوهات قصيرة بالعربية والإنجليزية كل شهر.'),
 }
-CLIENTS = ['UEC', 'CKA Connect', 'Eastwinds', 'LumiTech', 'Al Ain Civic Center']
+CLIENTS = ['UEC', 'CKA Connect', 'Eastwinds', 'LumiTech', 'Al Ain Community Center']
 
 # Arabic pre-filled WhatsApp text for the QR code on each Arabic back page (added 13 Dec, print QA item 20m;
 # v1.0 sent the English text from the Arabic page too). Kept short: Arabic is percent-encoded in the link,

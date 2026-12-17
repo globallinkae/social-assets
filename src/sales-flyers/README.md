@@ -30,7 +30,7 @@ render.js reports any page whose content is taller than A4 or overlaps the foote
 
 ## Review points for Abrar
 - Arabic copy (checked by Claude) and the claims: "650 staff processed by one client in under 2 hours" (AI reading, reused from the month-1 ads), "Eastwinds: integrated management portal built by Global Link" (ISO flyer, screens from the Eastwinds portal), "UEC: in daily use", "CKA Connect built by Global Link", "Clients in four countries".
-- Screens: UEC payroll / phone, CKA dashboard / staff phone, Eastwinds QMS dashboards (names hidden or not readable at print size); AI-reading, operations and IT-desk screens are rendered samples with invented data; website shots are Al Ain Civic Center, LumiTech and the fictional demo set.
+- Screens: UEC payroll / phone, CKA dashboard / staff phone, Eastwinds QMS dashboards (names hidden or not readable at print size); AI-reading, operations and IT-desk screens are rendered samples with invented data; website shots are Al Ain Community Center, LumiTech and the fictional demo set.
 - Not printed, not sent, not uploaded anywhere public.
 
 ## Item 20q (14 Dec 2026)
@@ -52,3 +52,6 @@ Only flyers 03 (AI document reading) and 04 (HR, payroll & WPS) changed; same fi
 - **Flyer 04:** new tile "Paper timesheets read by AI"; "Client approval to WPS"; "Bill clients, sync accounts" (QuickBooks Online); lead mentions AI-read timesheets and client approval. Screens are now SAMPLE screens (client sheets → payroll flow, sample payslip phone) instead of the blurred real portal screens; UEC stays named only as "In daily use for payroll and attendance".
 - **Cost line on both** (new `cost` field, amber box under the screens): "runs on your own Claude API account (you pay Anthropic directly and set your own spend limit), or we bill AI usage monthly." No per-page price.
 - qa/qa_ar.py: allow-list + Claude, API, Anthropic, QuickBooks, Online; number self-test moved off the old proof box (selftest 9/9). 270 pairs: 0 problems, 3 known length warnings. render.js 0 problems; print-qa 10 PDFs 0 problems, 6 known ppi warnings; flyer 03 EN + AR and 04 AR reviewed visually.
+
+## Priority P5 (17 Dec 2026) — client name fix
+The client is **Al Ain Community Center** (not "Al Ain Civic Center"). Flyer 02 (business website: screen note EN + AR) and the services overview EN + AR ("Trusted by" chip, "Our work" note) now use the right name, and img/aacc-web.jpg is the center's current home page (same screenshot as the live landing pages). The Arabic pages keep the Latin name, as before. Other flyers unchanged. qa/qa_ar.py and ../print-qa/qa.py now flag the old name. print-qa: 0 problems (6 known ppi warnings).
