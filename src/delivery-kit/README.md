@@ -16,3 +16,12 @@ Internal drafts for the step after the sale — test version → go-live → fir
 Rules: no prices, no passwords, no client names; scope, rounds of changes and free periods come from each client's signed proposal
 (free website updates in year 1, free bug fixes 60 days after a system go-live — from the proposal templates). Nothing is sent by Claude.
 `out/` is git-ignored.
+
+## v1.1 (17 Dec 2026, phase 2 item 20ak) — Arabic review
+Arabic of all 30 EN/AR pairs re-read; 15 wording fixes, English unchanged (every old → new pair in `ar_fixes_v11.py`):
+web-live «إن بدا لكم أي شيء غير صحيح» (was «إن لاحظتم أي ملاحظة»), «يحين موعد تجديد الاستضافة والنطاق» (renewal date, not auto-renewal),
+«وربط Google Analytics»; sys-test «قائمة التحقق التي شاركناها معكم»; sys-d7 «فكيف يجده فريق العمل لديكم؟» (verb agreement);
+sys-d50 «فترة الإصلاح المجاني للأخطاء الخاصة بـ{system}»; sys-report «أرقام هويات الموظفين أو أرقام الحسابات البنكية كاملةً»;
+HR welcome «تسجّل حضورك وانصرافك» + «يجب أن تكون في موقع العمل وأن تكون خدمة تحديد الموقع مفعّلة في هاتفك» (site vs location);
+QMS welcome «ستكون مستندات الجودة…» (tense); AI {system} = «نظام قراءة المستندات بالذكاء الاصطناعي», photo tips reworded.
+qa.py glossary +4 entries (catches the old wording); 0 problems, 0 warnings; selftest 10/10. PDF 13 pages, render 0 errors.

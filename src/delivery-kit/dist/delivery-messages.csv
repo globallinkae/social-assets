@@ -39,14 +39,14 @@ Business website,web-live,Go-live day,Hand-over: what is live and how to ask for
 ما يشمله الموقع:
 - صفحات باللغتين العربية والإنجليزية، مصمَّمة للهاتف أولاً
 - زر واتساب، واتصال بنقرة واحدة، وخريطة جوجل، ونماذج للاستفسارات ({form_destination})
-- تهيئة للظهور في جوجل: عناوين الصفحات وأوصافها، وإرسال خريطة الموقع إلى Google Search Console، وGoogle Analytics
+- تهيئة للظهور في جوجل: عناوين الصفحات وأوصافها، وإرسال خريطة الموقع إلى Google Search Console، وربط Google Analytics
 - اتصال آمن عبر https ونسخ احتياطية يومية
 
 التعديلات: التحديثات مجانية خلال السنة الأولى. أرسلوا لنا النص أو الصور الجديدة عبر واتساب مع توضيح المطلوب، وسنؤكد لكم عند الانتهاء.
 
-التجديد: تتجدد الاستضافة والنطاق {domain} في {renewal_date}.
+التجديد: يحين موعد تجديد الاستضافة والنطاق {domain} في {renewal_date}.
 
-نرجو إرسال استفسار تجريبي واحد من نموذج الموقع، والضغط على زر واتساب مرة واحدة من هاتفكم، وإبلاغنا إن لاحظتم أي ملاحظة.
+نرجو إرسال استفسار تجريبي واحد من نموذج الموقع، والضغط على زر واتساب مرة واحدة من هاتفكم، وإبلاغنا إن بدا لكم أي شيء غير صحيح.
 
 شكراً لاختياركم جلوبال لينك."
 Business website,web-d7,Day 7,Check enquiries arrive; offer the Google Business Profile tip,Global Link → client,EN,"Good morning {client_contact},
@@ -96,7 +96,7 @@ HR & payroll with WPS,sys-test,Test version handed over,Test version + what to t
 
 المطلوب هذا الأسبوع:
 - تسجيل الدخول بالحسابات التي أنشأناها معكم خلال المكالمة
-- تجربة عملكم اليومي المعتاد بأمثلة حقيقية (راجعوا القائمة التي أرسلناها)
+- تجربة عملكم اليومي المعتاد بأمثلة حقيقية (راجعوا قائمة التحقق التي شاركناها معكم)
 - إرسال أي خطأ أو نقص في قائمة واحدة عبر واتساب
 
 تستمر فترة التجربة حتى {test_until}. نرجو تأكيد اسم الشخص الذي سيعتمد النظام من جهتكم قبل التشغيل الفعلي.
@@ -118,7 +118,7 @@ HR & payroll with WPS,sys-golive,Go-live day,"Live address, who to contact, free
 
 - يتولى مسؤول النظام لديكم {admin_name} إنشاء حسابات الموظفين وإغلاقها، ويختار كل شخص كلمة المرور الخاصة به عند أول تسجيل دخول.
 - الدعم: راسلونا عبر واتساب على ⁦+971 50 524 2292⁩ مع صورة للشاشة ووصف لما كنتم تقومون به.
-- إصلاح الأخطاء مجاني حتى {bugfix_until} (60 يوماً بعد التشغيل الفعلي). وبعد ذلك يستمر الدعم والنسخ الاحتياطي والتحديثات ضمن خطة الرعاية الخاصة بكم.
+- إصلاح الأخطاء مجاني حتى {bugfix_until} (60 يوماً من التشغيل الفعلي). وبعد ذلك يستمر الدعم والنسخ الاحتياطي والتحديثات ضمن خطة الرعاية الخاصة بكم.
 
 شكراً لثقتكم بجلوبال لينك في إدارة عملكم اليومي."
 HR & payroll with WPS,sys-d7,Day 7,First-week check,Global Link → client,EN,"Good morning {client_contact},
@@ -128,7 +128,7 @@ One week on the new system — how is it going for your team? If anything is slo
 Global Link"
 HR & payroll with WPS,sys-d7,Day 7,First-week check,Global Link → client,AR,"صباح الخير {client_contact}،
 
-مضى أسبوع على استخدام النظام الجديد، فكيف تجده فرق العمل لديكم؟ إن كان هناك ما هو بطيء أو غير واضح أو ناقص، فأرسلوه لنا في قائمة واحدة لنراجعه معكم.
+مضى أسبوع على استخدام النظام الجديد، فكيف يجده فريق العمل لديكم؟ إن كان هناك ما هو بطيء أو غير واضح أو ناقص، فأرسلوه لنا في قائمة واحدة لنراجعه معاً.
 
 جلوبال لينك"
 HR & payroll with WPS,sys-d50,Day 50,Free bug-fix period ends soon; collect open points,Global Link → client,EN,"Good morning {client_contact},
@@ -140,9 +140,9 @@ Open points on our list: {point1}; {point2}.
 Global Link"
 HR & payroll with WPS,sys-d50,Day 50,Free bug-fix period ends soon; collect open points,Global Link → client,AR,"صباح الخير {client_contact}،
 
-للتذكير: تنتهي فترة إصلاح الأخطاء المجانية لـنظام الموارد البشرية والرواتب في {bugfix_until}. إن لاحظتم أي شيء لا يعمل كما يجب، نرجو إرساله إلينا قبل هذا التاريخ.
+للتذكير: تنتهي في {bugfix_until} فترة الإصلاح المجاني للأخطاء الخاصة بـنظام الموارد البشرية والرواتب. إن لاحظتم أي شيء لا يعمل كما يجب، نرجو إرساله إلينا قبل هذا التاريخ.
 
-النقاط المفتوحة لدينا: {point1}؛ {point2}.
+النقاط المفتوحة في قائمتنا: {point1}؛ {point2}.
 
 جلوبال لينك"
 HR & payroll with WPS,sys-report,Any time,How to report a problem (send to the client admin once),Global Link → client,EN,"How to report a problem to Global Link (WhatsApp +971 50 524 2292):
@@ -158,7 +158,7 @@ HR & payroll with WPS,sys-report,Any time,How to report a problem (send to the c
 3. ما الذي ضغطتم عليه قبلها مباشرة
 4. ما الذي كنتم تتوقعون حدوثه
 
-نرجو عدم إرسال كلمات المرور أو أرقام الهوية أو الحسابات البنكية كاملة في الرسالة."
+نرجو عدم إرسال كلمات المرور أو أرقام هويات الموظفين أو أرقام الحسابات البنكية كاملةً في الرسالة."
 HR & payroll with WPS,hr-welcome,Go-live day,Welcome text for Staff (phone check-in),Client admin → own staff / parents,EN,"Hello {staff_name},
 
 From {golive_date} you check in and out on your phone at the site: open https://{portal_url}, press ""Check in"" when you arrive and ""Check out"" when you leave. Your phone must be at the site (location on).
@@ -170,7 +170,7 @@ Your payslip will also appear in the app each month.
 {company} HR"
 HR & payroll with WPS,hr-welcome,Go-live day,Welcome text for Staff (phone check-in),Client admin → own staff / parents,AR,"مرحباً {staff_name}،
 
-ابتداءً من {golive_date} يتم تسجيل الحضور والانصراف من هاتفك في موقع العمل: افتح https://{portal_url}، واضغط «تسجيل الحضور» عند الوصول و«تسجيل الانصراف» عند المغادرة. يجب أن يكون هاتفك في الموقع مع تفعيل خدمة تحديد الموقع.
+ابتداءً من {golive_date} تسجّل حضورك وانصرافك من هاتفك في موقع العمل: افتح https://{portal_url}، واضغط «تسجيل الحضور» عند الوصول و«تسجيل الانصراف» عند المغادرة. يجب أن تكون في موقع العمل وأن تكون خدمة تحديد الموقع مفعّلة في هاتفك.
 
 يسلّمك المشرف رمز PIN الخاص بك شخصياً. لا تشارك رمز PIN مع أي شخص.
 
@@ -196,7 +196,7 @@ Operations portal,sys-test,Test version handed over,Test version + what to try +
 
 المطلوب هذا الأسبوع:
 - تسجيل الدخول بالحسابات التي أنشأناها معكم خلال المكالمة
-- تجربة عملكم اليومي المعتاد بأمثلة حقيقية (راجعوا القائمة التي أرسلناها)
+- تجربة عملكم اليومي المعتاد بأمثلة حقيقية (راجعوا قائمة التحقق التي شاركناها معكم)
 - إرسال أي خطأ أو نقص في قائمة واحدة عبر واتساب
 
 تستمر فترة التجربة حتى {test_until}. نرجو تأكيد اسم الشخص الذي سيعتمد النظام من جهتكم قبل التشغيل الفعلي.
@@ -218,7 +218,7 @@ Operations portal,sys-golive,Go-live day,"Live address, who to contact, free bug
 
 - يتولى مسؤول النظام لديكم {admin_name} إنشاء حسابات الموظفين وإغلاقها، ويختار كل شخص كلمة المرور الخاصة به عند أول تسجيل دخول.
 - الدعم: راسلونا عبر واتساب على ⁦+971 50 524 2292⁩ مع صورة للشاشة ووصف لما كنتم تقومون به.
-- إصلاح الأخطاء مجاني حتى {bugfix_until} (60 يوماً بعد التشغيل الفعلي). وبعد ذلك يستمر الدعم والنسخ الاحتياطي والتحديثات ضمن خطة الرعاية الخاصة بكم.
+- إصلاح الأخطاء مجاني حتى {bugfix_until} (60 يوماً من التشغيل الفعلي). وبعد ذلك يستمر الدعم والنسخ الاحتياطي والتحديثات ضمن خطة الرعاية الخاصة بكم.
 
 شكراً لثقتكم بجلوبال لينك في إدارة عملكم اليومي."
 Operations portal,sys-d7,Day 7,First-week check,Global Link → client,EN,"Good morning {client_contact},
@@ -228,7 +228,7 @@ One week on the new system — how is it going for your team? If anything is slo
 Global Link"
 Operations portal,sys-d7,Day 7,First-week check,Global Link → client,AR,"صباح الخير {client_contact}،
 
-مضى أسبوع على استخدام النظام الجديد، فكيف تجده فرق العمل لديكم؟ إن كان هناك ما هو بطيء أو غير واضح أو ناقص، فأرسلوه لنا في قائمة واحدة لنراجعه معكم.
+مضى أسبوع على استخدام النظام الجديد، فكيف يجده فريق العمل لديكم؟ إن كان هناك ما هو بطيء أو غير واضح أو ناقص، فأرسلوه لنا في قائمة واحدة لنراجعه معاً.
 
 جلوبال لينك"
 Operations portal,sys-d50,Day 50,Free bug-fix period ends soon; collect open points,Global Link → client,EN,"Good morning {client_contact},
@@ -240,9 +240,9 @@ Open points on our list: {point1}; {point2}.
 Global Link"
 Operations portal,sys-d50,Day 50,Free bug-fix period ends soon; collect open points,Global Link → client,AR,"صباح الخير {client_contact}،
 
-للتذكير: تنتهي فترة إصلاح الأخطاء المجانية لـبوابة إدارة العمليات في {bugfix_until}. إن لاحظتم أي شيء لا يعمل كما يجب، نرجو إرساله إلينا قبل هذا التاريخ.
+للتذكير: تنتهي في {bugfix_until} فترة الإصلاح المجاني للأخطاء الخاصة بـبوابة إدارة العمليات. إن لاحظتم أي شيء لا يعمل كما يجب، نرجو إرساله إلينا قبل هذا التاريخ.
 
-النقاط المفتوحة لدينا: {point1}؛ {point2}.
+النقاط المفتوحة في قائمتنا: {point1}؛ {point2}.
 
 جلوبال لينك"
 Operations portal,sys-report,Any time,How to report a problem (send to the client admin once),Global Link → client,EN,"How to report a problem to Global Link (WhatsApp +971 50 524 2292):
@@ -258,7 +258,7 @@ Operations portal,sys-report,Any time,How to report a problem (send to the clien
 3. ما الذي ضغطتم عليه قبلها مباشرة
 4. ما الذي كنتم تتوقعون حدوثه
 
-نرجو عدم إرسال كلمات المرور أو أرقام الهوية أو الحسابات البنكية كاملة في الرسالة."
+نرجو عدم إرسال كلمات المرور أو أرقام هويات الموظفين أو أرقام الحسابات البنكية كاملةً في الرسالة."
 Operations portal,ops-welcome,Go-live day,Welcome text for Field team (job app),Client admin → own staff / parents,EN,"Hello {staff_name},
 
 From {golive_date} your jobs come to your phone: open https://{portal_url} to see today's jobs. On each job, add photos before and after, write a short note and ask the customer to sign on the screen.
@@ -292,7 +292,7 @@ ISO 9001 quality portal,sys-test,Test version handed over,Test version + what to
 
 المطلوب هذا الأسبوع:
 - تسجيل الدخول بالحسابات التي أنشأناها معكم خلال المكالمة
-- تجربة عملكم اليومي المعتاد بأمثلة حقيقية (راجعوا القائمة التي أرسلناها)
+- تجربة عملكم اليومي المعتاد بأمثلة حقيقية (راجعوا قائمة التحقق التي شاركناها معكم)
 - إرسال أي خطأ أو نقص في قائمة واحدة عبر واتساب
 
 تستمر فترة التجربة حتى {test_until}. نرجو تأكيد اسم الشخص الذي سيعتمد النظام من جهتكم قبل التشغيل الفعلي.
@@ -314,7 +314,7 @@ ISO 9001 quality portal,sys-golive,Go-live day,"Live address, who to contact, fr
 
 - يتولى مسؤول النظام لديكم {admin_name} إنشاء حسابات الموظفين وإغلاقها، ويختار كل شخص كلمة المرور الخاصة به عند أول تسجيل دخول.
 - الدعم: راسلونا عبر واتساب على ⁦+971 50 524 2292⁩ مع صورة للشاشة ووصف لما كنتم تقومون به.
-- إصلاح الأخطاء مجاني حتى {bugfix_until} (60 يوماً بعد التشغيل الفعلي). وبعد ذلك يستمر الدعم والنسخ الاحتياطي والتحديثات ضمن خطة الرعاية الخاصة بكم.
+- إصلاح الأخطاء مجاني حتى {bugfix_until} (60 يوماً من التشغيل الفعلي). وبعد ذلك يستمر الدعم والنسخ الاحتياطي والتحديثات ضمن خطة الرعاية الخاصة بكم.
 
 شكراً لثقتكم بجلوبال لينك في إدارة عملكم اليومي."
 ISO 9001 quality portal,sys-d7,Day 7,First-week check,Global Link → client,EN,"Good morning {client_contact},
@@ -324,7 +324,7 @@ One week on the new system — how is it going for your team? If anything is slo
 Global Link"
 ISO 9001 quality portal,sys-d7,Day 7,First-week check,Global Link → client,AR,"صباح الخير {client_contact}،
 
-مضى أسبوع على استخدام النظام الجديد، فكيف تجده فرق العمل لديكم؟ إن كان هناك ما هو بطيء أو غير واضح أو ناقص، فأرسلوه لنا في قائمة واحدة لنراجعه معكم.
+مضى أسبوع على استخدام النظام الجديد، فكيف يجده فريق العمل لديكم؟ إن كان هناك ما هو بطيء أو غير واضح أو ناقص، فأرسلوه لنا في قائمة واحدة لنراجعه معاً.
 
 جلوبال لينك"
 ISO 9001 quality portal,sys-d50,Day 50,Free bug-fix period ends soon; collect open points,Global Link → client,EN,"Good morning {client_contact},
@@ -336,9 +336,9 @@ Open points on our list: {point1}; {point2}.
 Global Link"
 ISO 9001 quality portal,sys-d50,Day 50,Free bug-fix period ends soon; collect open points,Global Link → client,AR,"صباح الخير {client_contact}،
 
-للتذكير: تنتهي فترة إصلاح الأخطاء المجانية لـبوابة إدارة الجودة ISO 9001 في {bugfix_until}. إن لاحظتم أي شيء لا يعمل كما يجب، نرجو إرساله إلينا قبل هذا التاريخ.
+للتذكير: تنتهي في {bugfix_until} فترة الإصلاح المجاني للأخطاء الخاصة بـبوابة إدارة الجودة ISO 9001. إن لاحظتم أي شيء لا يعمل كما يجب، نرجو إرساله إلينا قبل هذا التاريخ.
 
-النقاط المفتوحة لدينا: {point1}؛ {point2}.
+النقاط المفتوحة في قائمتنا: {point1}؛ {point2}.
 
 جلوبال لينك"
 ISO 9001 quality portal,sys-report,Any time,How to report a problem (send to the client admin once),Global Link → client,EN,"How to report a problem to Global Link (WhatsApp +971 50 524 2292):
@@ -354,7 +354,7 @@ ISO 9001 quality portal,sys-report,Any time,How to report a problem (send to the
 3. ما الذي ضغطتم عليه قبلها مباشرة
 4. ما الذي كنتم تتوقعون حدوثه
 
-نرجو عدم إرسال كلمات المرور أو أرقام الهوية أو الحسابات البنكية كاملة في الرسالة."
+نرجو عدم إرسال كلمات المرور أو أرقام هويات الموظفين أو أرقام الحسابات البنكية كاملةً في الرسالة."
 ISO 9001 quality portal,qms-welcome,Go-live day,"Welcome text for Staff (documents, reports, training records)",Client admin → own staff / parents,EN,"Hello {staff_name},
 
 From {golive_date} our quality documents, forms and reports are in one place: https://{portal_url}
@@ -366,7 +366,7 @@ Your sign-in details come from the quality manager in person.
 {company} quality team"
 ISO 9001 quality portal,qms-welcome,Go-live day,"Welcome text for Staff (documents, reports, training records)",Client admin → own staff / parents,AR,"مرحباً {staff_name}،
 
-ابتداءً من {golive_date} أصبحت مستندات الجودة والنماذج والتقارير في مكان واحد: https://{portal_url}
+ابتداءً من {golive_date} ستكون مستندات الجودة والنماذج والتقارير في مكان واحد: https://{portal_url}
 
 استخدم دائماً النسخة الحالية من البوابة، فالنسخ المطبوعة للاطلاع فقط. وأبلغ عن أي حالة عدم مطابقة أو فكرة للتحسين من خلال البوابة حتى تتم متابعتها.
 
@@ -392,7 +392,7 @@ Nursery platform,sys-test,Test version handed over,Test version + what to try + 
 
 المطلوب هذا الأسبوع:
 - تسجيل الدخول بالحسابات التي أنشأناها معكم خلال المكالمة
-- تجربة عملكم اليومي المعتاد بأمثلة حقيقية (راجعوا القائمة التي أرسلناها)
+- تجربة عملكم اليومي المعتاد بأمثلة حقيقية (راجعوا قائمة التحقق التي شاركناها معكم)
 - إرسال أي خطأ أو نقص في قائمة واحدة عبر واتساب
 
 تستمر فترة التجربة حتى {test_until}. نرجو تأكيد اسم الشخص الذي سيعتمد النظام من جهتكم قبل التشغيل الفعلي.
@@ -414,7 +414,7 @@ Nursery platform,sys-golive,Go-live day,"Live address, who to contact, free bug-
 
 - يتولى مسؤول النظام لديكم {admin_name} إنشاء حسابات الموظفين وإغلاقها، ويختار كل شخص كلمة المرور الخاصة به عند أول تسجيل دخول.
 - الدعم: راسلونا عبر واتساب على ⁦+971 50 524 2292⁩ مع صورة للشاشة ووصف لما كنتم تقومون به.
-- إصلاح الأخطاء مجاني حتى {bugfix_until} (60 يوماً بعد التشغيل الفعلي). وبعد ذلك يستمر الدعم والنسخ الاحتياطي والتحديثات ضمن خطة الرعاية الخاصة بكم.
+- إصلاح الأخطاء مجاني حتى {bugfix_until} (60 يوماً من التشغيل الفعلي). وبعد ذلك يستمر الدعم والنسخ الاحتياطي والتحديثات ضمن خطة الرعاية الخاصة بكم.
 
 شكراً لثقتكم بجلوبال لينك في إدارة عملكم اليومي."
 Nursery platform,sys-d7,Day 7,First-week check,Global Link → client,EN,"Good morning {client_contact},
@@ -424,7 +424,7 @@ One week on the new system — how is it going for your team? If anything is slo
 Global Link"
 Nursery platform,sys-d7,Day 7,First-week check,Global Link → client,AR,"صباح الخير {client_contact}،
 
-مضى أسبوع على استخدام النظام الجديد، فكيف تجده فرق العمل لديكم؟ إن كان هناك ما هو بطيء أو غير واضح أو ناقص، فأرسلوه لنا في قائمة واحدة لنراجعه معكم.
+مضى أسبوع على استخدام النظام الجديد، فكيف يجده فريق العمل لديكم؟ إن كان هناك ما هو بطيء أو غير واضح أو ناقص، فأرسلوه لنا في قائمة واحدة لنراجعه معاً.
 
 جلوبال لينك"
 Nursery platform,sys-d50,Day 50,Free bug-fix period ends soon; collect open points,Global Link → client,EN,"Good morning {client_contact},
@@ -436,9 +436,9 @@ Open points on our list: {point1}; {point2}.
 Global Link"
 Nursery platform,sys-d50,Day 50,Free bug-fix period ends soon; collect open points,Global Link → client,AR,"صباح الخير {client_contact}،
 
-للتذكير: تنتهي فترة إصلاح الأخطاء المجانية لـمنصة الحضانة في {bugfix_until}. إن لاحظتم أي شيء لا يعمل كما يجب، نرجو إرساله إلينا قبل هذا التاريخ.
+للتذكير: تنتهي في {bugfix_until} فترة الإصلاح المجاني للأخطاء الخاصة بـمنصة الحضانة. إن لاحظتم أي شيء لا يعمل كما يجب، نرجو إرساله إلينا قبل هذا التاريخ.
 
-النقاط المفتوحة لدينا: {point1}؛ {point2}.
+النقاط المفتوحة في قائمتنا: {point1}؛ {point2}.
 
 جلوبال لينك"
 Nursery platform,sys-report,Any time,How to report a problem (send to the client admin once),Global Link → client,EN,"How to report a problem to Global Link (WhatsApp +971 50 524 2292):
@@ -454,7 +454,7 @@ Nursery platform,sys-report,Any time,How to report a problem (send to the client
 3. ما الذي ضغطتم عليه قبلها مباشرة
 4. ما الذي كنتم تتوقعون حدوثه
 
-نرجو عدم إرسال كلمات المرور أو أرقام الهوية أو الحسابات البنكية كاملة في الرسالة."
+نرجو عدم إرسال كلمات المرور أو أرقام هويات الموظفين أو أرقام الحسابات البنكية كاملةً في الرسالة."
 Nursery platform,nur-welcome,Go-live day,Welcome text for Parents (parent app),Client admin → own staff / parents,EN,"Dear parents,
 
 From {golive_date} you can follow your child's day in our new parent app: open https://{portal_url} on your phone and add it to your home screen.
@@ -484,11 +484,11 @@ Thank you,
 Global Link"
 AI document reading,sys-test,Test version handed over,Test version + what to try + one sign-off person,Global Link → client,AR,"صباح الخير {client_contact}،
 
-النسخة التجريبية من قراءة المستندات بالذكاء الاصطناعي جاهزة: https://{test_url}
+النسخة التجريبية من نظام قراءة المستندات بالذكاء الاصطناعي جاهزة: https://{test_url}
 
 المطلوب هذا الأسبوع:
 - تسجيل الدخول بالحسابات التي أنشأناها معكم خلال المكالمة
-- تجربة عملكم اليومي المعتاد بأمثلة حقيقية (راجعوا القائمة التي أرسلناها)
+- تجربة عملكم اليومي المعتاد بأمثلة حقيقية (راجعوا قائمة التحقق التي شاركناها معكم)
 - إرسال أي خطأ أو نقص في قائمة واحدة عبر واتساب
 
 تستمر فترة التجربة حتى {test_until}. نرجو تأكيد اسم الشخص الذي سيعتمد النظام من جهتكم قبل التشغيل الفعلي.
@@ -506,11 +506,11 @@ AI document reading,sys-golive,Go-live day,"Live address, who to contact, free b
 Thank you for trusting Global Link with your daily work."
 AI document reading,sys-golive,Go-live day,"Live address, who to contact, free bug-fix period",Global Link → client,AR,"صباح الخير {client_contact}،
 
-تم تشغيل قراءة المستندات بالذكاء الاصطناعي لدى {company} رسمياً على العنوان: https://{portal_url}
+تم تشغيل نظام قراءة المستندات بالذكاء الاصطناعي لدى {company} رسمياً على العنوان: https://{portal_url}
 
 - يتولى مسؤول النظام لديكم {admin_name} إنشاء حسابات الموظفين وإغلاقها، ويختار كل شخص كلمة المرور الخاصة به عند أول تسجيل دخول.
 - الدعم: راسلونا عبر واتساب على ⁦+971 50 524 2292⁩ مع صورة للشاشة ووصف لما كنتم تقومون به.
-- إصلاح الأخطاء مجاني حتى {bugfix_until} (60 يوماً بعد التشغيل الفعلي). وبعد ذلك يستمر الدعم والنسخ الاحتياطي والتحديثات ضمن خطة الرعاية الخاصة بكم.
+- إصلاح الأخطاء مجاني حتى {bugfix_until} (60 يوماً من التشغيل الفعلي). وبعد ذلك يستمر الدعم والنسخ الاحتياطي والتحديثات ضمن خطة الرعاية الخاصة بكم.
 
 شكراً لثقتكم بجلوبال لينك في إدارة عملكم اليومي."
 AI document reading,sys-d7,Day 7,First-week check,Global Link → client,EN,"Good morning {client_contact},
@@ -520,7 +520,7 @@ One week on the new system — how is it going for your team? If anything is slo
 Global Link"
 AI document reading,sys-d7,Day 7,First-week check,Global Link → client,AR,"صباح الخير {client_contact}،
 
-مضى أسبوع على استخدام النظام الجديد، فكيف تجده فرق العمل لديكم؟ إن كان هناك ما هو بطيء أو غير واضح أو ناقص، فأرسلوه لنا في قائمة واحدة لنراجعه معكم.
+مضى أسبوع على استخدام النظام الجديد، فكيف يجده فريق العمل لديكم؟ إن كان هناك ما هو بطيء أو غير واضح أو ناقص، فأرسلوه لنا في قائمة واحدة لنراجعه معاً.
 
 جلوبال لينك"
 AI document reading,sys-d50,Day 50,Free bug-fix period ends soon; collect open points,Global Link → client,EN,"Good morning {client_contact},
@@ -532,9 +532,9 @@ Open points on our list: {point1}; {point2}.
 Global Link"
 AI document reading,sys-d50,Day 50,Free bug-fix period ends soon; collect open points,Global Link → client,AR,"صباح الخير {client_contact}،
 
-للتذكير: تنتهي فترة إصلاح الأخطاء المجانية لـقراءة المستندات بالذكاء الاصطناعي في {bugfix_until}. إن لاحظتم أي شيء لا يعمل كما يجب، نرجو إرساله إلينا قبل هذا التاريخ.
+للتذكير: تنتهي في {bugfix_until} فترة الإصلاح المجاني للأخطاء الخاصة بـنظام قراءة المستندات بالذكاء الاصطناعي. إن لاحظتم أي شيء لا يعمل كما يجب، نرجو إرساله إلينا قبل هذا التاريخ.
 
-النقاط المفتوحة لدينا: {point1}؛ {point2}.
+النقاط المفتوحة في قائمتنا: {point1}؛ {point2}.
 
 جلوبال لينك"
 AI document reading,sys-report,Any time,How to report a problem (send to the client admin once),Global Link → client,EN,"How to report a problem to Global Link (WhatsApp +971 50 524 2292):
@@ -550,7 +550,7 @@ AI document reading,sys-report,Any time,How to report a problem (send to the cli
 3. ما الذي ضغطتم عليه قبلها مباشرة
 4. ما الذي كنتم تتوقعون حدوثه
 
-نرجو عدم إرسال كلمات المرور أو أرقام الهوية أو الحسابات البنكية كاملة في الرسالة."
+نرجو عدم إرسال كلمات المرور أو أرقام هويات الموظفين أو أرقام الحسابات البنكية كاملةً في الرسالة."
 AI document reading,ai-welcome,Go-live day,Welcome text for Office team (upload & review),Client admin → own staff / parents,EN,"Hello {staff_name},
 
 From {golive_date} we upload handwritten and scanned documents at https://{portal_url} instead of typing them. AI reads each page; you check the highlighted entries and approve before anything is saved.
@@ -562,6 +562,6 @@ AI document reading,ai-welcome,Go-live day,Welcome text for Office team (upload 
 
 ابتداءً من {golive_date} نرفع المستندات المكتوبة بخط اليد والممسوحة ضوئياً على https://{portal_url} بدلاً من كتابتها يدوياً. يقرأ الذكاء الاصطناعي كل صفحة، ثم تراجع الإدخالات المميَّزة وتعتمدها قبل حفظ أي شيء.
 
-نصائح: صفحة واحدة في كل صورة، مستوية وبإضاءة جيدة. الإدخالات غير الواضحة تُميَّز ولا يتم تخمينها أبداً، فنرجو مراجعة كل إدخال مميَّز.
+نصائح: صفحة واحدة في كل صورة، والورقة مستوية والإضاءة جيدة. تُميَّز الإدخالات غير الواضحة ولا تُخمَّن أبداً، فنرجو مراجعة كل إدخال مميَّز.
 
 {company}"

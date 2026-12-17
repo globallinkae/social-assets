@@ -4,7 +4,7 @@ For business websites and systems (after the sale: test version → go-live → 
 Internal drafts. Nothing here is sent by the scheduled run; Abrar / the team send each message themselves.
 No prices, no passwords, no client names, no number of change rounds (taken from each client's own proposal)."""
 
-VERSION = 'v1.0 (16 Dec 2026)'
+VERSION = 'v1.1 (17 Dec 2026)'
 
 PLACEHOLDERS = {
     'client_contact': 'first name of the client contact',
@@ -88,14 +88,14 @@ Thank you for choosing Global Link.""",
 ما يشمله الموقع:
 - صفحات باللغتين العربية والإنجليزية، مصمَّمة للهاتف أولاً
 - زر واتساب، واتصال بنقرة واحدة، وخريطة جوجل، ونماذج للاستفسارات ({form_destination})
-- تهيئة للظهور في جوجل: عناوين الصفحات وأوصافها، وإرسال خريطة الموقع إلى Google Search Console، وGoogle Analytics
+- تهيئة للظهور في جوجل: عناوين الصفحات وأوصافها، وإرسال خريطة الموقع إلى Google Search Console، وربط Google Analytics
 - اتصال آمن عبر https ونسخ احتياطية يومية
 
 التعديلات: التحديثات مجانية خلال السنة الأولى. أرسلوا لنا النص أو الصور الجديدة عبر واتساب مع توضيح المطلوب، وسنؤكد لكم عند الانتهاء.
 
-التجديد: تتجدد الاستضافة والنطاق {domain} في {renewal_date}.
+التجديد: يحين موعد تجديد الاستضافة والنطاق {domain} في {renewal_date}.
 
-نرجو إرسال استفسار تجريبي واحد من نموذج الموقع، والضغط على زر واتساب مرة واحدة من هاتفكم، وإبلاغنا إن لاحظتم أي ملاحظة.
+نرجو إرسال استفسار تجريبي واحد من نموذج الموقع، والضغط على زر واتساب مرة واحدة من هاتفكم، وإبلاغنا إن بدا لكم أي شيء غير صحيح.
 
 شكراً لاختياركم جلوبال لينك."""),
     dict(id='web-d7', day='Day 7', goal='Check enquiries arrive; offer the Google Business Profile tip',
@@ -177,7 +177,7 @@ Global Link""",
 
 المطلوب هذا الأسبوع:
 - تسجيل الدخول بالحسابات التي أنشأناها معكم خلال المكالمة
-- تجربة عملكم اليومي المعتاد بأمثلة حقيقية (راجعوا القائمة التي أرسلناها)
+- تجربة عملكم اليومي المعتاد بأمثلة حقيقية (راجعوا قائمة التحقق التي شاركناها معكم)
 - إرسال أي خطأ أو نقص في قائمة واحدة عبر واتساب
 
 تستمر فترة التجربة حتى {test_until}. نرجو تأكيد اسم الشخص الذي سيعتمد النظام من جهتكم قبل التشغيل الفعلي.
@@ -200,7 +200,7 @@ Thank you for trusting Global Link with your daily work.""",
 
 - يتولى مسؤول النظام لديكم {admin_name} إنشاء حسابات الموظفين وإغلاقها، ويختار كل شخص كلمة المرور الخاصة به عند أول تسجيل دخول.
 - الدعم: راسلونا عبر واتساب على ⁦+971 50 524 2292⁩ مع صورة للشاشة ووصف لما كنتم تقومون به.
-- إصلاح الأخطاء مجاني حتى {bugfix_until} (60 يوماً بعد التشغيل الفعلي). وبعد ذلك يستمر الدعم والنسخ الاحتياطي والتحديثات ضمن خطة الرعاية الخاصة بكم.
+- إصلاح الأخطاء مجاني حتى {bugfix_until} (60 يوماً من التشغيل الفعلي). وبعد ذلك يستمر الدعم والنسخ الاحتياطي والتحديثات ضمن خطة الرعاية الخاصة بكم.
 
 شكراً لثقتكم بجلوبال لينك في إدارة عملكم اليومي."""),
     dict(id='sys-d7', day='Day 7', goal='First-week check',
@@ -211,7 +211,7 @@ One week on the new system — how is it going for your team? If anything is slo
 Global Link""",
          ar="""صباح الخير {client_contact}،
 
-مضى أسبوع على استخدام النظام الجديد، فكيف تجده فرق العمل لديكم؟ إن كان هناك ما هو بطيء أو غير واضح أو ناقص، فأرسلوه لنا في قائمة واحدة لنراجعه معكم.
+مضى أسبوع على استخدام النظام الجديد، فكيف يجده فريق العمل لديكم؟ إن كان هناك ما هو بطيء أو غير واضح أو ناقص، فأرسلوه لنا في قائمة واحدة لنراجعه معاً.
 
 جلوبال لينك"""),
     dict(id='sys-d50', day='Day 50', goal='Free bug-fix period ends soon; collect open points',
@@ -224,9 +224,9 @@ Open points on our list: {point1}; {point2}.
 Global Link""",
          ar="""صباح الخير {client_contact}،
 
-للتذكير: تنتهي فترة إصلاح الأخطاء المجانية لـ{system} في {bugfix_until}. إن لاحظتم أي شيء لا يعمل كما يجب، نرجو إرساله إلينا قبل هذا التاريخ.
+للتذكير: تنتهي في {bugfix_until} فترة الإصلاح المجاني للأخطاء الخاصة بـ{system}. إن لاحظتم أي شيء لا يعمل كما يجب، نرجو إرساله إلينا قبل هذا التاريخ.
 
-النقاط المفتوحة لدينا: {point1}؛ {point2}.
+النقاط المفتوحة في قائمتنا: {point1}؛ {point2}.
 
 جلوبال لينك"""),
     dict(id='sys-report', day='Any time', goal='How to report a problem (send to the client admin once)',
@@ -243,7 +243,7 @@ Please do not send passwords or full staff ID / bank numbers in the message.""",
 3. ما الذي ضغطتم عليه قبلها مباشرة
 4. ما الذي كنتم تتوقعون حدوثه
 
-نرجو عدم إرسال كلمات المرور أو أرقام الهوية أو الحسابات البنكية كاملة في الرسالة."""),
+نرجو عدم إرسال كلمات المرور أو أرقام هويات الموظفين أو أرقام الحسابات البنكية كاملةً في الرسالة."""),
 ]
 
 # ---------------------------------------------------------------- per-system parts
@@ -262,7 +262,7 @@ Your payslip will also appear in the app each month.
 {company} HR""",
          welcome_ar="""مرحباً {staff_name}،
 
-ابتداءً من {golive_date} يتم تسجيل الحضور والانصراف من هاتفك في موقع العمل: افتح https://{portal_url}، واضغط «تسجيل الحضور» عند الوصول و«تسجيل الانصراف» عند المغادرة. يجب أن يكون هاتفك في الموقع مع تفعيل خدمة تحديد الموقع.
+ابتداءً من {golive_date} تسجّل حضورك وانصرافك من هاتفك في موقع العمل: افتح https://{portal_url}، واضغط «تسجيل الحضور» عند الوصول و«تسجيل الانصراف» عند المغادرة. يجب أن تكون في موقع العمل وأن تكون خدمة تحديد الموقع مفعّلة في هاتفك.
 
 يسلّمك المشرف رمز PIN الخاص بك شخصياً. لا تشارك رمز PIN مع أي شخص.
 
@@ -313,7 +313,7 @@ Your sign-in details come from the quality manager in person.
 {company} quality team""",
          welcome_ar="""مرحباً {staff_name}،
 
-ابتداءً من {golive_date} أصبحت مستندات الجودة والنماذج والتقارير في مكان واحد: https://{portal_url}
+ابتداءً من {golive_date} ستكون مستندات الجودة والنماذج والتقارير في مكان واحد: https://{portal_url}
 
 استخدم دائماً النسخة الحالية من البوابة، فالنسخ المطبوعة للاطلاع فقط. وأبلغ عن أي حالة عدم مطابقة أو فكرة للتحسين من خلال البوابة حتى تتم متابعتها.
 
@@ -351,7 +351,7 @@ You will see daily reports (meals, nap, activities), news from the nursery and f
                 "Teacher role tested: cannot see fees.",
                 "Parent codes and PINs handed over by the nursery privately — never by Global Link, never in a group chat.",
                 "Children's data: role-based access, audit log and daily backups switched on; no child photo used in any Global Link marketing."]),
-    dict(key='ai', system_en='AI document reading', system_ar='قراءة المستندات بالذكاء الاصطناعي',
+    dict(key='ai', system_en='AI document reading', system_ar='نظام قراءة المستندات بالذكاء الاصطناعي',
          users_en='Office team (upload & review)', users_ar='فريق المكتب (الرفع والمراجعة)',
          welcome_en="""Hello {staff_name},
 
@@ -364,7 +364,7 @@ Tips: one page per photo, flat and in good light. Unclear entries are flagged �
 
 ابتداءً من {golive_date} نرفع المستندات المكتوبة بخط اليد والممسوحة ضوئياً على https://{portal_url} بدلاً من كتابتها يدوياً. يقرأ الذكاء الاصطناعي كل صفحة، ثم تراجع الإدخالات المميَّزة وتعتمدها قبل حفظ أي شيء.
 
-نصائح: صفحة واحدة في كل صورة، مستوية وبإضاءة جيدة. الإدخالات غير الواضحة تُميَّز ولا يتم تخمينها أبداً، فنرجو مراجعة كل إدخال مميَّز.
+نصائح: صفحة واحدة في كل صورة، والورقة مستوية والإضاءة جيدة. تُميَّز الإدخالات غير الواضحة ولا تُخمَّن أبداً، فنرجو مراجعة كل إدخال مميَّز.
 
 {company}""",
          train=[("Office team (45 min)", ["Uploading from phone and scanner; one page per photo", "Reviewing flagged entries and approving",
