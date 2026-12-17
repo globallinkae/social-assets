@@ -1,4 +1,4 @@
-# Global Link landing pages — QA report (17 Dec 2026, bundle v1.7)
+# Global Link landing pages — QA report (17 Dec 2026, bundle v1.8)
 
 Pages tested: **72** (36 English + 36 Arabic), served over http as /lp/, Chromium (Playwright).
 
@@ -14,7 +14,11 @@ Pages tested: **72** (36 English + 36 Arabic), served over http as /lp/, Chromiu
 - Form, empty: pressing the button sends **nothing** and shows a red message (fixed in v1.1 — before, a blank enquiry was sent and counted as a lead in GA4).
 - Form, filled, contact.php OK: POST to /contact.php with type, page, source, channel, campaign (UTM test values passed through), thank-you message shown.
 - Form, filled, contact.php failing (HTTP 500): WhatsApp opens with the name and details filled in.
-- Static: lang/dir (Arabic = rtl), title, meta description 50–200 characters, canonical, hreflang EN↔AR pair (self + other), the other-language page exists, all local links and images exist, form type value, GA4 id + generate_lead, one WhatsApp number only, no banned words (Al Falaj, Rs/INR, Urdu, Darsgah, Mr Cleaner, national-dress words, legal name, lorem/TODO/{placeholders}, $/USD), no AED amount except 2,500, no long English text on Arabic pages (brand names allowed), no duplicate titles/descriptions, no unused images.
+- Static: lang/dir (Arabic = rtl), title, meta description 50–200 characters, canonical, hreflang EN↔AR pair (self + other), the other-language page exists, all local links and images exist, form type value, GA4 id + generate_lead, one WhatsApp number only, no banned words (Al Falaj, Rs/INR, Urdu, Darsgah, Mr Cleaner, "Civic Center", national-dress words, legal name, lorem/TODO/{placeholders}, $/USD), no AED amount except 2,500, no long English text on Arabic pages (brand names allowed), no duplicate titles/descriptions, no unused images.
+
+## v1.8 (17 Dec, afternoon)
+
+- ai-payroll EN + AR: AI-reading points from portal v2.16.0 (monthly packs, self-check, flagged cells, overtime forms, matching, client approval → payroll / WPS / QuickBooks Online), cost-model line, UEC figures removed, sample screen img/ai-pack.jpg instead of the real UEC payroll screen. AACC name fix on retail + websites (EN + AR) and real AACC screenshot. src/ads-month1/qa_ar.py and src/lp-ar-qa/qa_ar.py: 0 problems; layout re-tested below.
 
 ## v1.7 (17 Dec)
 

@@ -10,10 +10,11 @@ import os, re, sys, json
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path = [x for x in sys.path if os.path.abspath(x or '.') != D]  # this folder has its own copy.py
 import copy
-ALLOW = {'PDF', 'SIF', 'PIN', 'WPS', 'SSL', 'UEC', 'Al', 'Ain', 'Civic', 'Center', 'Eastwinds', 'Marine', 'LumiTech', 'LED', 'English'}
+ALLOW = {'PDF', 'SIF', 'PIN', 'WPS', 'SSL', 'UEC', 'Al', 'Ain', 'Center', 'Claude', 'API', 'Anthropic', 'QuickBooks', 'Online', 'Eastwinds', 'Marine', 'LumiTech', 'LED', 'English'}
 URDU = re.compile('[ٹپچڈڑژکگںھہۃیے]')
 BANNED = [(r'فلج|Falaj', 'Al Falaj'), (r'غلوبال|جلوبل لينك|قلوبال|جلوبال لنك', 'Arabic brand spelling is جلوبال لينك'),
-          (r'Technology Solutions|تكنولوجي سوليوشنز', 'new legal name not applied yet'), (r'\bRs\b|روبية', 'Rs')]
+          (r'Technology Solutions|تكنولوجي سوليوشنز', 'new legal name not applied yet'), (r'\bRs\b|روبية', 'Rs'),
+          (r'Civic Center|المركز المدني', 'client name is Al Ain Community Center / مركز العين المجتمعي (17 Dec)')]
 GLOSSARY = [
  ('ملف حماية الأجور', 'ملف نظام حماية الأجور (20u)'), ('قيد الاستخدام اليومي', 'يُستخدم يومياً (20z)'),
  ('تستهلك أكثر وقت', 'تستغرق معظم وقت (20t)'), ('جداول العملاء', 'كشوف العملاء / كشف العميل'),

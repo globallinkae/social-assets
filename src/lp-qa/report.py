@@ -4,7 +4,7 @@ import json, os, zipfile, subprocess, collections
 D = os.path.dirname(os.path.abspath(__file__)); O = D + '/out'
 res = json.load(open(O + '/check-results.json')); lint = subprocess.run(['python3', D + '/lint.py', O + '/lp', O], capture_output=True, text=True).stdout.strip().splitlines()
 bad = [r for r in res if r['problems']]
-L = ['# Global Link landing pages — QA report (17 Dec 2026, bundle v1.7)', '',
+L = ['# Global Link landing pages — QA report (17 Dec 2026, bundle v1.8)', '',
  f'Pages tested: **{len(res)}** ({len(res)//2} English + {len(res)//2} Arabic), served over http as /lp/, Chromium (Playwright).', '',
  '## Result', '', f'- Layout + form test: **{len(bad)} pages with problems**.', f'- Static checks: **{lint[-1]}**.', '',
  '## What was tested on every page', '',
@@ -13,7 +13,9 @@ L = ['# Global Link landing pages — QA report (17 Dec 2026, bundle v1.7)', '',
  '- Form, empty: pressing the button sends **nothing** and shows a red message (fixed in v1.1 — before, a blank enquiry was sent and counted as a lead in GA4).',
  '- Form, filled, contact.php OK: POST to /contact.php with type, page, source, channel, campaign (UTM test values passed through), thank-you message shown.',
  '- Form, filled, contact.php failing (HTTP 500): WhatsApp opens with the name and details filled in.',
- '- Static: lang/dir (Arabic = rtl), title, meta description 50–200 characters, canonical, hreflang EN↔AR pair (self + other), the other-language page exists, all local links and images exist, form type value, GA4 id + generate_lead, one WhatsApp number only, no banned words (Al Falaj, Rs/INR, Urdu, Darsgah, Mr Cleaner, national-dress words, legal name, lorem/TODO/{placeholders}, $/USD), no AED amount except 2,500, no long English text on Arabic pages (brand names allowed), no duplicate titles/descriptions, no unused images.', '',
+ '- Static: lang/dir (Arabic = rtl), title, meta description 50–200 characters, canonical, hreflang EN↔AR pair (self + other), the other-language page exists, all local links and images exist, form type value, GA4 id + generate_lead, one WhatsApp number only, no banned words (Al Falaj, Rs/INR, Urdu, Darsgah, Mr Cleaner, "Civic Center", national-dress words, legal name, lorem/TODO/{placeholders}, $/USD), no AED amount except 2,500, no long English text on Arabic pages (brand names allowed), no duplicate titles/descriptions, no unused images.', '',
+ '## v1.8 (17 Dec, afternoon)', '',
+ '- ai-payroll EN + AR: AI-reading points from portal v2.16.0 (monthly packs, self-check, flagged cells, overtime forms, matching, client approval → payroll / WPS / QuickBooks Online), cost-model line, UEC figures removed, sample screen img/ai-pack.jpg instead of the real UEC payroll screen. AACC name fix on retail + websites (EN + AR) and real AACC screenshot. src/ads-month1/qa_ar.py and src/lp-ar-qa/qa_ar.py: 0 problems; layout re-tested below.', '',
  '## v1.7 (17 Dec)', '',
  '- Arabic copy review of the 12 set-5 pages (22 fixes, English unchanged; src/lp-ar-qa/ar_fixes_set5.py). qa_ar.py sets 1–5: 0 problems; layout re-tested below.', '',
  '## v1.6 (16 Dec, later run)', '',
@@ -36,7 +38,7 @@ L = ['# Global Link landing pages — QA report (17 Dec 2026, bundle v1.7)', '',
  '## Per page', '', '| Page | WhatsApp links | form type | problems |', '|---|---|---|---|']
 for r in res: L.append(f"| {r['page']} | {r.get('wa','')} | {r.get('type','')} | {'; '.join(r['problems']) or 'none'} |")
 open(O + '/QA-REPORT.md', 'w').write('\n'.join(L) + '\n')
-os.makedirs(D + '/dist', exist_ok=True); z = D + '/dist/global-link-landing-pages-all-v1.7.zip'
+os.makedirs(D + '/dist', exist_ok=True); z = D + '/dist/global-link-landing-pages-all-v1.8.zip'
 with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as zf:
     for f in ['README-UPLOAD.txt', 'pages.csv', 'QA-REPORT.md']: zf.write(O + '/' + f, f)
     for dp, _, fs in os.walk(O + '/lp'):

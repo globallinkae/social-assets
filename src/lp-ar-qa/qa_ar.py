@@ -10,11 +10,12 @@ import os, re, sys, json, copy, importlib.util
 S = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SETS = ['industry-lp', 'industry-lp-2', 'industry-lp-3', 'industry-lp-4', 'industry-lp-5']
 ALLOW = {'PDF', 'SIF', 'PIN', 'WPS', 'QR', 'NFC', 'CCTV', 'AMC', 'PPM', 'BOQ', 'TRN', 'VAT', 'GPS', 'CKA', 'Connect', 'Al', 'Ain',
-         'Civic', 'Center', 'Eastwinds', 'Marine', 'Consultancy', 'UEC', 'LumiTech', 'ISO', 'NCR', 'DSR', 'Salik', 'HSE', 'SLA', 'LPO', 'IT'}
+         'Center', 'Eastwinds', 'Marine', 'Consultancy', 'UEC', 'LumiTech', 'ISO', 'NCR', 'DSR', 'Salik', 'HSE', 'SLA', 'LPO', 'IT'}
 URDU = re.compile('[ٹپچڈڑژکگںھہۃیے]')
 BANNED = [(r'فلج|Falaj', 'Al Falaj'), (r'غلوبال|جلوبل لينك|قلوبال|جلوبال لنك', 'Arabic brand spelling is جلوبال لينك'),
           (r'Technology Solutions|تكنولوجي سوليوشنز', 'new legal name not applied yet'), (r'\bRs\b|روبية', 'Rs'),
-          (r'\bAED\b|درهم', 'no prices on the landing pages')]
+          (r'\bAED\b|درهم', 'no prices on the landing pages'),
+          (r'Civic Center|المركز المدني', 'client name is Al Ain Community Center / مركز العين المجتمعي (17 Dec)')]
 GLOSSARY = [  # (bad, better) — decided in the 20u / 20x / 20y / 20z / 20al reviews
  ('(تجريبي)', '(نموذج) for sample screens'), ('أي غموض', 'أي إدخال غير واضح'), ('أنظمة تشغيل', 'أنظمة لإدارة العمليات'),
  ('المواعيد الفائتة|مواعيد فائتة', 'التغيّب عن المواعيد'), ('ملف حماية الأجور', 'ملف نظام حماية الأجور (20u)'),

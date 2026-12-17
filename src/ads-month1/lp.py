@@ -137,7 +137,7 @@ T = {
   lead='English and Arabic, fast on every phone, with enquiries going straight to your inbox and WhatsApp. Designed, built and launched in about two weeks.',
   cta1='Chat on WhatsApp', cta2='Get a free quote', offer='<b>Launch offer:</b> first year of updates and changes free',
   work_h='Recent work', work_s='Shopping centres, marine consultancies and technology brands trust Global Link with their websites.',
-  work=[('aacc-web.jpg', 'Al Ain Civic Center', 'Shopping centre website, English & Arabic'), ('ew-web.jpg', 'Eastwinds Marine', 'Marine consultancy, Abu Dhabi'), ('lt-web.jpg', 'LumiTech LED', 'Technology brand, UAE')],
+  work=[('aacc-web.jpg', 'Al Ain Community Center', 'Shopping centre website, English & Arabic'), ('ew-web.jpg', 'Eastwinds Marine', 'Marine consultancy, Abu Dhabi'), ('lt-web.jpg', 'LumiTech LED', 'Technology brand, UAE')],
   pk_h='Choose your website', pk_s='Every website is fully bilingual, mobile-first and yours to keep. Tell us what you need and we send a clear fixed quote.',
   pk=[('One-page website', 'from AED 2,500', ['One elegant page: who you are, services, contact', 'English + Arabic', 'WhatsApp button and enquiry form', 'On your own hosting'], False),
       ('Business website', 'Fixed quote', ['Up to 10 pages', 'Services, projects and gallery', 'Quote form to your inbox', 'Google search basics + Google Maps profile'], True),
@@ -156,7 +156,7 @@ T = {
   lead='بالعربية والإنجليزية، سريعة على كل الهواتف، وتصلك الاستفسارات مباشرة على بريدك وواتساب. تصميم وبناء وإطلاق خلال أسبوعين تقريباً.',
   cta1='تحدّث معنا على واتساب', cta2='اطلب عرض سعر مجاني', offer='<b>عرض الإطلاق:</b> التحديثات والتعديلات مجانية للسنة الأولى',
   work_h='من أعمالنا', work_s='مراكز تسوق وشركات استشارات بحرية وعلامات تقنية تثق بجلوبال لينك في مواقعها.',
-  work=[('aacc-web.jpg', 'Al Ain Civic Center', 'موقع مركز تسوق بالعربية والإنجليزية'), ('ew-web.jpg', 'Eastwinds Marine', 'استشارات بحرية، أبوظبي'), ('lt-web.jpg', 'LumiTech LED', 'علامة تقنية، الإمارات')],
+  work=[('aacc-web.jpg', 'مركز العين المجتمعي', 'موقع مركز تسوق بالعربية والإنجليزية'), ('ew-web.jpg', 'Eastwinds Marine', 'استشارات بحرية، أبوظبي'), ('lt-web.jpg', 'LumiTech LED', 'علامة تقنية، الإمارات')],
   pk_h='اختر موقعك', pk_s='كل موقع ثنائي اللغة بالكامل، مصمم للهاتف أولاً، وملك لك. أخبرنا بما تحتاجه ونرسل لك عرض سعر ثابت وواضح.',
   pk=[('موقع من صفحة واحدة', 'ابتداءً من 2,500 درهم', ['صفحة واحدة أنيقة: نبذة عن شركتك، الخدمات، التواصل', 'العربية + الإنجليزية', 'زر واتساب ونموذج استفسار', 'على استضافتك الخاصة'], False),
       ('موقع الأعمال', 'عرض سعر ثابت', ['حتى 10 صفحات', 'الخدمات والمشاريع ومعرض الصور', 'نموذج طلب عرض سعر يصل إلى بريدك', 'أساسيات الظهور في بحث جوجل وملف خرائط جوجل'], True),
@@ -199,37 +199,53 @@ def websites(lang):
 # ---------------- AI READING + PAYROLL ----------------
 A = {
  'en': dict(
-  title='AI reads your handwritten timesheets | HR & payroll UAE | Global Link', desc='Upload photos of handwritten timesheets. AI reads them and fills timesheets, client sheets and payroll hours. WPS payroll for UAE companies.',
+  title='AI reads your handwritten timesheets | HR & payroll UAE | Global Link', desc='Upload your monthly timesheet pack. AI reads every page, checks it against the written totals and flags what needs a person. Then payroll and WPS.',
   wa='WhatsApp us', lang='العربية', tag='AI document reading · HR & payroll', h1='Stop typing <em>handwritten timesheets.</em>',
-  lead='Upload photos or scans of your site timesheets. AI reads the handwriting and fills the timesheet, the client sheet and the payroll hours. Your team only checks what is flagged.',
-  cta1='See a demo on WhatsApp', cta2='Book a demo', offer='In daily use at a UAE manpower company',
-  flow_h='How it works', flow=[('Upload', 'Supervisors snap the sheet on a phone, or the office uploads scans and PDFs in bulk.'), ('AI reads', 'Names, IDs, dates, in and out times and hours are read in seconds.'), ('You check', 'Anything unclear or unusual, like a 12-hour shift, is flagged for a person to confirm.'), ('Done', 'Approved hours flow into payroll, client timesheets and invoices.')],
-  proof=[('400+', 'handwritten timesheets read by AI, not typed'), ('650 staff', 'payroll run in under 2 hours'), ('1 click', 'WPS salary file for the bank')],
-  proof_s='Results from UEC, a UAE manpower and contracting client.',
+  lead='Upload the whole month’s scanned timesheet pack, one page or hundreds. AI reads the handwriting page by page in the background, checks each page against the total written on it and fills the client sheet and the payroll hours. Your team only checks what is flagged.',
+  cta1='See a demo on WhatsApp', cta2='Book a demo', offer='In daily use at UEC, a UAE manpower and contracting company',
+  flow_h='How it works', flow=[('Upload', 'Upload the month’s scanned pack as one PDF, or supervisors snap sheets on a phone. It is read in the background, so nobody waits at the screen.'), ('AI reads', 'Handwritten and partly bilingual forms, rotated pages, days across or one row per date. It reads each day’s total hours, and overtime where the sheet has its own overtime column.'), ('You check', 'If the hours read do not match the total written on the sheet, the page is read again. Cells it cannot read for sure are flagged for a person to confirm.'), ('Approve & pay', 'Hours go to the client sheet as a draft. Once the client approves, they flow to payroll, the WPS file and payslips, and to QuickBooks Online.')],
+  proof=[('Whole month', 'one PDF pack, one page or hundreds'), ('Self-checked', 'against the total written on each sheet'), ('1 click', 'WPS salary file for the bank')],
+  proof_s='AI timesheet reading is in daily use at UEC, a UAE manpower and contracting client. Screens on this page are samples with invented workers.',
+  smart_h='Built for real paperwork', smart_s='What the AI reading handles, so your team does not have to.',
+  smart=[('Whole monthly packs', 'Scan the month’s sheets into one PDF. Every page is read in the background and you see when it is done.'),
+         ('Real-world sheets', 'Handwriting, forms partly in two languages, rotated pages, and both layouts: days across in columns or one row per date.'),
+         ('Checks its own work', 'When the hours it read do not add up to the total written on the sheet, it reads the page again and keeps the read that matches.'),
+         ('Flags, never guesses', 'Cells it cannot read for sure are flagged for a person to confirm. Pages from another month are flagged too.'),
+         ('Overtime counted once', 'Overtime forms and applications are read as overtime and never double-counted with the timesheet.'),
+         ('Right person, right rate', 'People are matched by ID or name, with close name matches offered, never matched silently. New workers are added automatically; their billing rate is never guessed.')],
   any_h='Not only timesheets', any_s='The same AI reads almost any handwritten, scanned or photographed document and turns it into records in your portal.',
   any=['Attendance sheets', 'Job cards and daily reports', 'Delivery notes', 'Invoices and receipts', 'Application and HR forms', 'Inspection checklists'],
   hr_h='Behind it: a complete HR & payroll system', hr_s='Built for UAE companies with site teams, in English and Arabic.',
-  hr=[('Phone check-in', 'Staff check in at the site from their phones, with location.'), ('Payroll & WPS', 'Allowances, overtime and deductions, then the WPS SIF file in one click.'), ('Payslips EN + AR', 'Bilingual payslips, approved with a PIN before release.'), ('Client billing', 'Hours become client timesheets and invoices automatically.')],
-  note='<b>Straight answers:</b> very messy writing can be misread, so the system never guesses silently: unclear entries are flagged for a person. Documents are processed by a secure AI service and the records stay in your own portal; this is written into your agreement.',
-  form_h='Book a 20-minute demo', form_s='Send us one of your real timesheets on WhatsApp and we will show you the result, or book a call below.',
+  hr=[('Phone check-in', 'Staff check in at the site from their phones, with location.'), ('Payroll & WPS', 'Allowances, overtime and deductions, then the WPS SIF file in one click.'), ('Payslips EN + AR', 'Bilingual payslips, approved with a PIN before release.'), ('Client billing', 'Approved hours become client timesheets and invoices, and can be sent to QuickBooks Online.')],
+  pack_alt='Sample screen: a monthly timesheet pack read by AI, with matched, re-read and flagged pages',
+  note='<b>Straight answers:</b> very messy writing can be misread, so the system never guesses silently: unclear entries are flagged for a person. AI reading runs on your own Claude API account (you pay Anthropic directly and set your own spend limit), or we bill AI usage monthly. The records stay in your own portal; this is written into your agreement.',
+  form_h='Book a 20-minute demo', form_s='Send us one real timesheet page on WhatsApp and we will show you the result, or book a call below.',
   f=dict(name='Your name', company='Company', phone='WhatsApp / phone', email='Email (optional)', need='Number of staff', needs=['Under 50', '50 – 200', '200 – 500', '500+'], msg='What paperwork takes your team the longest? (optional)', send='Book my demo', ok='Thank you. We will contact you shortly to arrange your demo.'),
-  wa_text='Hello Global Link, I would like a demo of AI reading for handwritten timesheets.'),
+  wa_text='Hello Global Link, I would like a demo of AI reading for our monthly timesheet pack.'),
  'ar': dict(
-  title='الذكاء الاصطناعي يقرأ جداول الدوام المكتوبة بخط اليد | الموارد البشرية والرواتب | جلوبال لينك', desc='ارفع صور جداول الدوام المكتوبة بخط اليد، فيقرأها الذكاء الاصطناعي ويعبّئ جداول الدوام وكشوف العملاء وساعات الرواتب. رواتب عبر نظام حماية الأجور للشركات في الإمارات.',
+  title='الذكاء الاصطناعي يقرأ جداول الدوام المكتوبة بخط اليد | الموارد البشرية والرواتب | جلوبال لينك', desc='ارفع ملف جداول الدوام الشهري، فيقرأ الذكاء الاصطناعي كل صفحة ويطابقها مع المجموع المكتوب عليها ويميّز ما يحتاج إلى مراجعة شخص، ثم الرواتب ونظام حماية الأجور.',
   wa='تواصل عبر واتساب', lang='English', tag='قراءة المستندات بالذكاء الاصطناعي · الموارد البشرية والرواتب', h1='توقف عن إدخال <em>جداول الدوام المكتوبة بخط اليد.</em>',
-  lead='ارفع صوراً أو نسخاً ممسوحة ضوئياً لجداول الدوام من مواقع العمل، فيقرأ الذكاء الاصطناعي الخط ويعبّئ جدول الدوام وكشف العميل وساعات الرواتب. ولا يراجع فريقك إلا ما يُميَّز للمراجعة.',
-  cta1='شاهد عرضاً على واتساب', cta2='احجز عرضاً توضيحياً', offer='يُستخدم يومياً لدى شركة توريد عمالة في الإمارات',
-  flow_h='كيف يعمل', flow=[('الرفع', 'يصوّر المشرف الجدول بالهاتف، أو يرفع المكتب الملفات الممسوحة ضوئياً وملفات PDF دفعة واحدة.'), ('القراءة', 'تُقرأ الأسماء والأرقام الوظيفية والتواريخ وأوقات الحضور والانصراف والساعات خلال ثوانٍ.'), ('المراجعة', 'أي إدخال غير واضح أو غير معتاد، مثل وردية 12 ساعة، يُميَّز ليؤكده شخص.'), ('الإنجاز', 'تنتقل الساعات المعتمدة إلى الرواتب وجداول دوام العملاء والفواتير.')],
-  proof=[('+400', 'جدول دوام بخط اليد قرأها الذكاء الاصطناعي بدلاً من إدخالها يدوياً'), ('650 موظفاً', 'تُحتسب رواتبهم في أقل من ساعتين'), ('نقرة واحدة', 'لإعداد ملف نظام حماية الأجور للبنك')],
-  proof_s='نتائج من UEC، أحد عملائنا في توريد العمالة والمقاولات في الإمارات.',
+  lead='ارفع ملف جداول الدوام الشهري الممسوح ضوئياً كاملاً، من صفحة واحدة إلى مئات الصفحات. يقرأ الذكاء الاصطناعي الخط صفحةً صفحة في الخلفية، ويطابق كل صفحة مع المجموع المكتوب عليها، ويعبّئ كشف العميل وساعات الرواتب. ولا يراجع فريقك إلا ما يُميَّز للمراجعة.',
+  cta1='شاهد عرضاً على واتساب', cta2='احجز عرضاً توضيحياً', offer='يُستخدم يومياً لدى UEC، شركة توريد عمالة ومقاولات في الإمارات',
+  flow_h='كيف يعمل', flow=[('الرفع', 'ارفع ملف الشهر الممسوح ضوئياً في ملف PDF واحد، أو يصوّر المشرفون الجداول بالهاتف. تتم القراءة في الخلفية، فلا ينتظر أحد أمام الشاشة.'), ('القراءة', 'نماذج مكتوبة بخط اليد وبعضها بلغتين، وصفحات ممسوحة باتجاه خاطئ، والأيام في أعمدة أو سطر لكل تاريخ. يقرأ إجمالي ساعات كل يوم، والعمل الإضافي حيث يوجد له عمود خاص في الجدول.'), ('المراجعة', 'إذا لم تطابق الساعات المقروءة المجموع المكتوب على الجدول، تُقرأ الصفحة مرة أخرى. والخانات التي لا يمكن قراءتها بثقة تُميَّز ليؤكدها شخص.'), ('الاعتماد والصرف', 'تنتقل الساعات إلى كشف العميل كمسودة، وبعد اعتماد العميل تنتقل إلى الرواتب وملف نظام حماية الأجور وقسائم الرواتب، وإلى QuickBooks Online.')],
+  proof=[('الشهر كاملاً', 'ملف PDF واحد، من صفحة واحدة إلى مئات الصفحات'), ('تدقيق ذاتي', 'مقابل المجموع المكتوب على كل جدول'), ('نقرة واحدة', 'لإعداد ملف نظام حماية الأجور للبنك')],
+  proof_s='قراءة جداول الدوام بالذكاء الاصطناعي تُستخدم يومياً لدى UEC، أحد عملائنا في توريد العمالة والمقاولات في الإمارات. الشاشات في هذه الصفحة نموذجية ببيانات عمال افتراضيين.',
+  smart_h='مصمَّم للأوراق الحقيقية', smart_s='ما تتولاه القراءة بالذكاء الاصطناعي بدلاً من فريقك.',
+  smart=[('ملف الشهر كاملاً', 'امسح جداول الشهر ضوئياً في ملف PDF واحد. تُقرأ كل صفحة في الخلفية وترى متى تنتهي القراءة.'),
+         ('جداول من الواقع', 'خط اليد، ونماذج بعضها بلغتين، وصفحات ممسوحة باتجاه خاطئ، وكلا التنسيقين: الأيام في أعمدة أو سطر لكل تاريخ.'),
+         ('يدقّق عمله بنفسه', 'عندما لا يطابق مجموع الساعات المقروءة المجموع المكتوب على الجدول، يعيد قراءة الصفحة ويعتمد القراءة المطابقة.'),
+         ('يميّز ولا يخمّن', 'الخانات التي لا يمكن قراءتها بثقة تُميَّز ليؤكدها شخص، وكذلك الصفحات التي تخص شهراً آخر.'),
+         ('العمل الإضافي يُحتسب مرة واحدة', 'تُقرأ نماذج العمل الإضافي وطلباته كعمل إضافي، ولا تُحتسب مرتين مع جدول الدوام.'),
+         ('الشخص الصحيح والسعر الصحيح', 'يُطابَق الأشخاص بالرقم الوظيفي أو الاسم مع اقتراح الأسماء القريبة، ولا تتم أي مطابقة دون تأكيد. ويُضاف العمال الجدد تلقائياً، ولا يُخمَّن سعر الفوترة الخاص بهم أبداً.')],
   any_h='ليس جداول الدوام فقط', any_s='يقرأ الذكاء الاصطناعي نفسه أغلب المستندات المكتوبة بخط اليد أو الممسوحة ضوئياً أو المصوّرة، ويحوّلها إلى سجلات في بوابتك.',
   any=['كشوف الحضور', 'بطاقات العمل والتقارير اليومية', 'إشعارات التسليم', 'الفواتير والإيصالات', 'نماذج الطلبات والموارد البشرية', 'قوائم الفحص'],
   hr_h='ووراءه نظام متكامل للموارد البشرية والرواتب', hr_s='مصمَّم للشركات في الإمارات التي تعمل فرقها في المواقع، بالعربية والإنجليزية.',
-  hr=[('تسجيل الحضور بالهاتف', 'يسجّل الموظفون حضورهم في الموقع من هواتفهم مع تحديد المكان.'), ('الرواتب وحماية الأجور', 'البدلات والعمل الإضافي والخصومات، ثم ملف SIF لنظام حماية الأجور بنقرة واحدة.'), ('قسائم رواتب بلغتين', 'قسائم بالعربية والإنجليزية تُعتمد برمز PIN قبل إصدارها.'), ('فوترة العملاء', 'تتحول الساعات تلقائياً إلى جداول دوام وفواتير للعملاء.')],
-  note='<b>بوضوح:</b> الخط غير الواضح جداً قد يُقرأ بشكل خاطئ، لذلك لا يخمّن النظام بصمت: الإدخالات غير الواضحة تُميَّز ليراجعها شخص. تُعالج المستندات عبر خدمة ذكاء اصطناعي آمنة وتبقى السجلات في بوابتك الخاصة، وهذا منصوص عليه في اتفاقيتك.',
-  form_h='احجز عرضاً توضيحياً لمدة 20 دقيقة', form_s='أرسل لنا أحد جداول الدوام الحقيقية على واتساب وسنريك النتيجة، أو احجز مكالمة أدناه.',
+  hr=[('تسجيل الحضور بالهاتف', 'يسجّل الموظفون حضورهم في الموقع من هواتفهم مع تحديد المكان.'), ('الرواتب وحماية الأجور', 'البدلات والعمل الإضافي والخصومات، ثم ملف SIF لنظام حماية الأجور بنقرة واحدة.'), ('قسائم رواتب بلغتين', 'قسائم بالعربية والإنجليزية تُعتمد برمز PIN قبل إصدارها.'), ('فوترة العملاء', 'تتحول الساعات المعتمدة إلى جداول دوام وفواتير للعملاء، ويمكن إرسالها إلى QuickBooks Online.')],
+  pack_alt='شاشة نموذجية: ملف جداول دوام شهري قرأه الذكاء الاصطناعي، مع الصفحات المطابقة والمُعاد قراءتها والمميَّزة للمراجعة',
+  note='<b>بوضوح:</b> الخط غير الواضح جداً قد يُقرأ بشكل خاطئ، لذلك لا يخمّن النظام بصمت: الإدخالات غير الواضحة تُميَّز ليراجعها شخص. تعمل القراءة بالذكاء الاصطناعي على حسابك الخاص في Claude API (تدفع لشركة Anthropic مباشرة وتحدد سقف الإنفاق بنفسك)، أو نُضيف تكلفة استخدام الذكاء الاصطناعي إلى فاتورة شهرية منّا. وتبقى السجلات في بوابتك الخاصة، وهذا منصوص عليه في اتفاقيتك.',
+  form_h='احجز عرضاً توضيحياً لمدة 20 دقيقة', form_s='أرسل لنا صفحة حقيقية واحدة من جداول الدوام على واتساب وسنريك النتيجة، أو احجز مكالمة أدناه.',
   f=dict(name='الاسم', company='الشركة', phone='واتساب / الهاتف', email='البريد الإلكتروني (اختياري)', need='عدد الموظفين', needs=['أقل من 50', '50 – 200', '200 – 500', 'أكثر من 500'], msg='ما الأوراق التي تستغرق معظم وقت فريقك؟ (اختياري)', send='احجز العرض', ok='شكراً لك. سنتواصل معك قريباً لترتيب العرض.'),
-  wa_text='مرحباً جلوبال لينك، أرغب في عرض توضيحي لقراءة جداول الدوام المكتوبة بخط اليد بالذكاء الاصطناعي.'),
+  wa_text='مرحباً جلوبال لينك، أرغب في عرض توضيحي لقراءة ملف جداول الدوام الشهري بالذكاء الاصطناعي.'),
 }
 
 def ai(lang):
@@ -238,6 +254,7 @@ def ai(lang):
     proof = ''.join(f'<div><b>{a}</b><span>{b}</span></div>' for a, b in t['proof'])
     anyl = ''.join(f'<li>{x}</li>' for x in t['any'])
     hr = ''.join(f'<div class="card"><h3>{a}</h3><p>{b}</p></div>' for a, b in t['hr'])
+    smart = ''.join(f'<div class="card"><h3>{a}</h3><p>{b}</p></div>' for a, b in t['smart'])
     f = t['f']; opts = ''.join(f'<option>{o}</option>' for o in f['needs'])
     html = head(t['title'], t['desc'], lang, alt, 'ai-payroll') + topbar(lang, alt, t['wa'], t['lang']) + f"""
 <section class="hero"><div class="w"><div><span class="tag">{t['tag']}</span><h1>{t['h1']}</h1><p class="lead">{t['lead']}</p>
@@ -245,10 +262,11 @@ def ai(lang):
 <div class="shot"><img class="lap" src="img/ts-filled.jpg" alt=""><img class="ph" src="img/ts-camera.jpg" alt=""></div></div></section>
 <section><div class="w"><h2>{t['flow_h']}</h2><div class="flow" style="margin-top:26px">{flow}</div>
 <div class="band" style="margin-top:34px">{proof}</div><p class="sub" style="margin:14px 0 0;font-size:14px">{t['proof_s']}</p></div></section>
-<section class="alt"><div class="w split"><div><h2>{t['any_h']}</h2><p class="sub">{t['any_s']}</p><ul class="ck">{anyl}</ul></div><img src="img/ts-camera.jpg" alt="" style="max-width:320px;margin:auto;border-radius:28px;border:8px solid #0d1017"></div></section>
-<section><div class="w"><h2>{t['hr_h']}</h2><p class="sub">{t['hr_s']}</p><div class="g4">{hr}</div>
-<div class="split" style="margin-top:34px"><img src="img/uec-pay.jpg" alt="" style="border-radius:14px;border:1px solid var(--ln)"><div class="note">{t['note']}</div></div></div></section>
-<section class="alt" id="demo"><div class="w split"><div><h2>{t['form_h']}</h2><p class="sub">{t['form_s']}</p><a class="btn wa" data-wa href="#">{t['cta1']}</a></div>
+<section class="alt"><div class="w"><h2>{t['smart_h']}</h2><p class="sub">{t['smart_s']}</p><div class="g3">{smart}</div></div></section>
+<section><div class="w split"><div><h2>{t['any_h']}</h2><p class="sub">{t['any_s']}</p><ul class="ck">{anyl}</ul></div><img src="img/ts-camera.jpg" alt="" style="max-width:320px;margin:auto;border-radius:28px;border:8px solid #0d1017"></div></section>
+<section class="alt"><div class="w"><h2>{t['hr_h']}</h2><p class="sub">{t['hr_s']}</p><div class="g4">{hr}</div>
+<div class="split" style="margin-top:34px"><img src="img/ai-pack.jpg" alt="{t['pack_alt']}" style="border-radius:14px;border:1px solid var(--ln)"><div class="note">{t['note']}</div></div></div></section>
+<section id="demo"><div class="w split"><div><h2>{t['form_h']}</h2><p class="sub">{t['form_s']}</p><a class="btn wa" data-wa href="#">{t['cta1']}</a></div>
 <form id="lead" novalidate><div class="row2"><label>{f['name']}<input name="name" required autocomplete="name"></label><label>{f['company']}<input name="company" autocomplete="organization"></label></div>
 <div class="row2"><label>{f['phone']}<input name="phone" required type="tel" autocomplete="tel" inputmode="tel"></label><label>{f['email']}<input name="email" type="email" autocomplete="email"></label></div>
 <label>{f['need']}<select name="need">{opts}</select></label><label>{f['msg']}<textarea name="message"></textarea></label>

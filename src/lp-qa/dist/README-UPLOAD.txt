@@ -1,7 +1,21 @@
-Global Link - ALL landing pages in one bundle v1.7 (built 17 Dec 2026, NOT uploaded)
+Global Link - ALL landing pages in one bundle v1.8 (built 17 Dec 2026, NOT uploaded)
 
 This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-5 v1.0). 72 pages
-(36 English + 36 Arabic) + one shared img/ folder (83 images).
+(36 English + 36 Arabic) + one shared img/ folder (84 images).
+
+WHAT CHANGED IN v1.8 (17 Dec, afternoon)
+- ai-payroll + ai-payroll-ar: what the AI reading does since portal v2.16.0 - whole monthly scanned packs read page
+  by page in the background, handwritten / partly bilingual / rotated sheets, both layouts, self-check against the
+  total written on the sheet (page read again if it does not match), cells it cannot read flagged for a person,
+  overtime forms counted once, people matched by ID or name (never silently; new workers added, rate never guessed),
+  client sheet (draft) -> client approval -> payroll -> WPS file + payslips, and QuickBooks Online. New section
+  "Built for real paperwork" (6 cards). Cost line: "runs on your own Claude API account, or we bill AI usage monthly"
+  (no per-page price). The UEC headcount / timesheet-volume figures (650 staff, 400+) were REMOVED (17 Dec rule: no
+  real client figures); UEC is named only as "in daily use at UEC". The real (blurred) UEC payroll screen on this page
+  was replaced by a SAMPLE screen img/ai-pack.jpg (invented company and workers).
+- Client name fix: Al Ain Civic Center -> Al Ain Community Center (Arabic مركز العين المجتمعي) on retail,
+  retail-ar, websites, websites-ar + the real AACC home-page screenshot (img/aacc-web.jpg). These 4 pages are the
+  same as the ones patched by hand on the live site on 17 Dec. The other 66 pages are the same as v1.7.
 
 WHAT CHANGED IN v1.7 (17 Dec)
 - Arabic wording on the 12 set-5 pages reviewed (English unchanged): 22 fixes, e.g. recruitment headline
@@ -73,8 +87,8 @@ Full list with titles and URLs: pages.csv (opens in Excel). Test results: QA-REP
 
 CONTENT NOTES (unchanged from the set READMEs)
 - No prices except "from AED 2,500" for one-page websites on websites.html.
-- Client names only where approved: UEC (ai-payroll, contracting, manpower), CKA Connect (nurseries), Al Ain Civic
-  Center (retail), LumiTech (it-companies), Eastwinds (marine; contracting screen with names blurred). All other
+- Client names only where approved: UEC (ai-payroll, contracting, manpower), CKA Connect (nurseries), Al Ain Community
+  Center (retail, websites), LumiTech (it-companies), Eastwinds (marine; contracting screen with names blurred). All other
   screens are SAMPLE screens with invented companies and people, labelled under the screen.
 - Legal name is not shown anywhere (footer "Global Link"), so the coming rebrand needs no change here.
 - Claims to confirm before upload: see the "Waiting for Abrar" notes for items 7, 13, 20b, 20e and 20ag.

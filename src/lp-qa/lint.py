@@ -8,7 +8,7 @@ import os, re, sys, csv, html, collections
 D = sys.argv[1]; OUT = sys.argv[2] if len(sys.argv) > 2 else '.'
 GA = 'G-LHDRMET5RN'; WA = '971505242292'
 BANNED = [r'falaj', r'\bRs\.?\s?\d', r'\bINR\b', r'urdu', r'darsgah', r'mr\.? cleaner', r'kandoora', r'abaya',
-          r'global link international', r'technology solutions', r'lorem', r'TODO', r'\{\w+\}', r'\$\d', r'USD']
+          r'global link international', r'technology solutions', r'lorem', r'TODO', r'\{\w+\}', r'\$\d', r'USD', r'civic center']
 probs = []; rows = []; titles = collections.defaultdict(list); descs = collections.defaultdict(list)
 def P(f, m): probs.append(f'{f}: {m}')
 def visible(t):
