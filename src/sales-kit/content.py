@@ -4,7 +4,7 @@ All copy in one place (EN + AR). Drafts only: nothing here has been sent to anyo
 No prospect data in this file (the repo is public). No prices except "One-page website from AED 2,500".
 Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Muhammad Abrar · Global Link."""
 
-VERSION = "v1.2 · 16 Dec 2026"
+VERSION = "v1.3 · 18 Dec 2026"
 SIGN_EN = "Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae"
 SIGN_AR = "محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
 EMAIL_SIGN = "Kind regards,\nMuhammad Abrar\nGlobal Link International, Abu Dhabi\n+971 50 524 2292 · global-link.ae"
@@ -59,7 +59,7 @@ SEG = [
          d5_en="A quick offer: send me a photo of one client-site timesheet (names hidden is fine) and I'll send back, the same day, what our AI reads from it and how it fills the client sheet, the invoice hours and the payroll hours in one step. No cost and no commitment.",
          d5_ar="عرض سريع: أرسلوا لي صورة لكشف دوام واحد من موقع أحد العملاء (لا مانع من إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه وكيف يملأ كشف العميل وساعات الفاتورة وساعات الرواتب في خطوة واحدة. دون أي تكلفة أو التزام.",
          mail_subj="One timesheet in, client sheet + invoice + payroll hours out",
-         demo="Client-site timesheet photo → AI reading → client sheet and invoice hours → payroll and WPS file. This is the UEC case: 650 staff processed in under 2 hours.",
+         demo="Client-site timesheet photo → AI reading → client sheet and invoice hours → payroll and WPS file. This is the flow in daily use at UEC — name UEC only as 'in daily use' and quote no UEC figures (headcount, payroll time); show the sample screens.",
          tpl="SYS-HR + AI-DOC (+ SYS-CPORTAL)"),
     dict(key="it", set="Set 1 (item 6)", en="IT companies (customers and partners)", ar="شركات تقنية المعلومات (عملاء وشركاء)",
          topic_en="an AMC and service portal for your team, and a referral partnership",

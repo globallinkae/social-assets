@@ -9,7 +9,7 @@ VIDEOS = {
    dict(type='hook', tag='HR &amp; payroll · UAE', text='Payroll still takes a whole week?', hl=['whole', 'week?'], vo='Does payroll still take your team a whole week?'),
    dict(type='screen', dev='phone', img='uec-phone.jpg', focus=[.04, .31, .92, .26], pill='Check in at the site', vo='Staff check in on their phones, right at the site.', capHl=['phones,']),
    dict(type='screen', img='uec-pay.jpg', focus=[.755, .42, .14, .055], pill='WPS file in 1 click', vo='Hours go straight into payroll, and the WPS file is one click.', capHl=['WPS', 'one', 'click.']),
-   dict(type='stat', num='&lt; 2 hrs', label='to run payroll for 650 staff', was='was <s>about a week</s>', vo='Today, payroll for six hundred and fifty staff runs in under two hours.', cap='Payroll for 650 staff: under 2 hours', capHl=['2', 'hours,']),
+   dict(type='stat', num='1 click', label='from approved hours to the WPS file', was='was <s>about a week of typing</s>', vo='Approved hours go to payroll and the WPS file in one click.', cap='Approved hours to WPS file: 1 click', capHl=['one', 'click.']),
    END_TT('Business systems trusted across the UAE and Saudi Arabia')]),
  's1-payroll-ig': dict(music='piano', seed=21, voice='af_heart', ac='#5EEAD4', bg='radial-gradient(1200px 1400px at 50% 40%,#0F3B44 0%,#071318 72%)',
    blobs=[(500, 0, 700, '#14B8A6'), (-250, 1100, 650, '#5B2EE0')], scenes=[

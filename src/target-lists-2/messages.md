@@ -1,4 +1,4 @@
-# Global Link · first-message drafts, set 2 (v1.1, 14 Dec 2026 — Arabic review; v1.0 10 Dec 2026)
+# Global Link · first-message drafts, set 2 (v1.2, 18 Dec 2026 — UEC figure removed; v1.1 14 Dec 2026 — Arabic review; v1.0 10 Dec 2026)
 
 Drafts only. **Nothing has been sent.** Abrar sends every message himself after checking the company.
 
@@ -58,7 +58,7 @@ Global Link International, Abu Dhabi
 ### WhatsApp (EN)
 Good morning {company} team,
 
-This is Muhammad Abrar from Global Link International in Abu Dhabi. We help cleaning and FM companies turn site timesheets into payroll fast: our system reads photos of handwritten timesheets with AI, checks the hours, and produces payroll and the WPS file. One client processes 650 staff in under 2 hours.
+This is Muhammad Abrar from Global Link International in Abu Dhabi. We help cleaning and FM companies turn site timesheets into payroll fast: our system reads photos of handwritten timesheets with AI, checks the hours, and produces payroll and the WPS file. It is in daily use at a UAE manpower company.
 
 Could I show you a 20-minute demo at a time that suits you? If this is not relevant, just let me know and I won't message again.
 
@@ -67,7 +67,7 @@ Muhammad Abrar · Global Link · global-link.ae
 ### WhatsApp (AR)
 صباح الخير فريق {company}،
 
-معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نساعد شركات التنظيف وإدارة المرافق على تحويل كشوف الدوام في المواقع إلى رواتب بسرعة: يقرأ نظامنا صور كشوف الدوام المكتوبة بخط اليد بالذكاء الاصطناعي، ويتحقق من الساعات، ثم يُعدّ الرواتب وملف نظام حماية الأجور. أحد عملائنا يُنجز رواتب 650 موظفاً في أقل من ساعتين.
+معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نساعد شركات التنظيف وإدارة المرافق على تحويل كشوف الدوام في المواقع إلى رواتب بسرعة: يقرأ نظامنا صور كشوف الدوام المكتوبة بخط اليد بالذكاء الاصطناعي، ويتحقق من الساعات، ثم يُعدّ الرواتب وملف نظام حماية الأجور. ويُستخدم يومياً لدى شركة توريد عمالة في الإمارات.
 
 هل يناسبكم عرض توضيحي لمدة 20 دقيقة في الوقت الذي تختارونه؟ وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
 
@@ -86,7 +86,7 @@ Cleaning and FM teams lose days every month typing site timesheets. Our system f
 - payroll, payslips and the WPS file are produced in one step
 - staff documents, visas and site assignments are tracked in one place
 
-One client processes 650 staff in under 2 hours. Could I show you a 20-minute demo with one of your own timesheets?
+The system is in daily use at a UAE manpower company. Could I show you a 20-minute demo with one of your own timesheets?
 
 Kind regards,
 Muhammad Abrar

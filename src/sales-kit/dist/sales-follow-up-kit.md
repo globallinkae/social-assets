@@ -1,4 +1,4 @@
-# Global Link · sales follow-up kit (v1.2 · 16 Dec 2026)
+# Global Link · sales follow-up kit (v1.3 · 18 Dec 2026)
 
 Drafts only. **Nothing has been sent.** Abrar sends every message himself. Sources: GitHub `src/sales-kit/` (content.py).
 
@@ -233,7 +233,7 @@ Global Link International, Abu Dhabi
 
 ### A · Manpower supply companies · شركات توريد العمالة
 
-*What to show in the demo:* Client-site timesheet photo → AI reading → client sheet and invoice hours → payroll and WPS file. This is the UEC case: 650 staff processed in under 2 hours.  
+*What to show in the demo:* Client-site timesheet photo → AI reading → client sheet and invoice hours → payroll and WPS file. This is the flow in daily use at UEC — name UEC only as 'in daily use' and quote no UEC figures (headcount, payroll time); show the sample screens.  
 *Proposal template:* SYS-HR + AI-DOC (+ SYS-CPORTAL)
 
 **Day 2 · WhatsApp · EN**
@@ -3106,7 +3106,7 @@ Before the call:
 |---|---|---|
 | Nurseries | Parent app (photos, daily report, fee statement) → morning attendance and pick-up → fees and reminders → staff payroll with the WPS file. Use the CKA Connect screens (names hidden). | SYS-NURSERY (+ SYS-APP, CARE) |
 | Contracting companies | Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Use the UEC payroll and phone screens (names hidden). | SYS-HR + AI-DOC (+ SYS-APP) |
-| Manpower supply companies | Client-site timesheet photo → AI reading → client sheet and invoice hours → payroll and WPS file. This is the UEC case: 650 staff processed in under 2 hours. | SYS-HR + AI-DOC (+ SYS-CPORTAL) |
+| Manpower supply companies | Client-site timesheet photo → AI reading → client sheet and invoice hours → payroll and WPS file. This is the flow in daily use at UEC — name UEC only as 'in daily use' and quote no UEC figures (headcount, payroll time); show the sample screens. | SYS-HR + AI-DOC (+ SYS-CPORTAL) |
 | IT companies (customers and partners) | AMC contracts → service tickets with client portal → invoicing and VAT reports. Then the partner model (who sells, who builds, who supports, referral fee). Use the IT desk sample screens. | SYS-OPS (+ SYS-CPORTAL) · partner terms per claude/referral-partners.md |
 | Clinics & medical centres | Staff rota and attendance → licence / visa / Emirates ID expiry reminders → payroll with WPS → sample clinic website (Meadowcare demo) with appointment requests. | SYS-HR + SYS-BOOK + WEB-BUSINESS |
 | Cleaning & facility management | Weekly site timesheet photo → AI reading with flags → payroll and WPS file → site/team schedule and job sheets (cleaning ops sample). | SYS-HR + AI-DOC (+ SYS-OPS) |

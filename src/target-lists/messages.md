@@ -1,4 +1,4 @@
-# Global Link · first-message drafts by segment (v1.1, 14 Dec 2026 — Arabic review; v1.0 9 Dec 2026)
+# Global Link · first-message drafts by segment (v1.2, 18 Dec 2026 — UEC figure removed; v1.1 14 Dec 2026 — Arabic review; v1.0 9 Dec 2026)
 
 Drafts only. **Nothing has been sent.** Abrar sends every message himself after checking the company.
 
@@ -60,7 +60,7 @@ Global Link International, Abu Dhabi
 ### WhatsApp (EN)
 Good morning {company} team,
 
-This is Muhammad Abrar from Global Link International in Abu Dhabi. We build HR and payroll systems for UAE contractors: site attendance by phone, AI that reads handwritten timesheets, payroll with the WPS file, document expiries and bilingual payslips. At a UAE manpower company it runs payroll for 650 staff in under 2 hours.
+This is Muhammad Abrar from Global Link International in Abu Dhabi. We build HR and payroll systems for UAE contractors: site attendance by phone, AI that reads handwritten timesheets, payroll with the WPS file, document expiries and bilingual payslips. It is in daily use at a UAE manpower company, where it reads whole monthly timesheet packs and checks each page against the total written on it.
 
 Could I show you a 20-minute demo? You can also send us one of your timesheets (names hidden) and we'll show you what the AI reads. If this is not relevant, just tell me and I won't message again.
 
@@ -69,7 +69,7 @@ Muhammad Abrar · Global Link · global-link.ae
 ### WhatsApp (AR)
 صباح الخير فريق {company}،
 
-معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نبني أنظمة موارد بشرية ورواتب لشركات المقاولات في الإمارات: تسجيل حضور المواقع بالهاتف، وقراءة كشوف الدوام المكتوبة بخط اليد بالذكاء الاصطناعي، ورواتب مع ملف نظام حماية الأجور، وتنبيهات انتهاء الوثائق، وقسائم رواتب باللغتين. لدى شركة توريد عمالة في الإمارات يُنجز النظام رواتب 650 موظفاً في أقل من ساعتين.
+معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نبني أنظمة موارد بشرية ورواتب لشركات المقاولات في الإمارات: تسجيل حضور المواقع بالهاتف، وقراءة كشوف الدوام المكتوبة بخط اليد بالذكاء الاصطناعي، ورواتب مع ملف نظام حماية الأجور، وتنبيهات انتهاء الوثائق، وقسائم رواتب باللغتين. ويُستخدم النظام يومياً لدى شركة توريد عمالة في الإمارات، حيث يقرأ كشوف الدوام الشهرية كاملةً ويطابق كل صفحة مع المجموع المكتوب عليها.
 
 هل يناسبكم عرض توضيحي لمدة 20 دقيقة؟ ويمكنكم أيضاً إرسال أحد كشوف الدوام (مع إخفاء الأسماء) لنريكم ما يقرؤه الذكاء الاصطناعي. وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
 
@@ -88,7 +88,7 @@ Most contractors we speak to still type handwritten site timesheets into Excel e
 - payroll, the WPS SIF file and bilingual payslips with PIN approval
 - employee files with visa, Emirates ID and passport expiry alerts
 
-At a UAE manpower company the same system runs payroll for 650 staff in under 2 hours. It runs on your own hosting, in English and Arabic.
+The same system is in daily use at a UAE manpower company. It runs on your own hosting, in English and Arabic.
 
 Could we book a 20-minute demo? If you prefer, send one timesheet (names hidden) and we will return what the AI reads.
 
@@ -104,7 +104,7 @@ Global Link International, Abu Dhabi
 ### WhatsApp (EN)
 Good morning {company} team,
 
-This is Muhammad Abrar from Global Link International in Abu Dhabi. We build systems for UAE manpower suppliers: AI reads the handwritten timesheets from client sites and fills the client sheet, the invoice and the payroll hours in one step, with the WPS file at the end. At a UAE manpower company it runs payroll for 650 staff in under 2 hours.
+This is Muhammad Abrar from Global Link International in Abu Dhabi. We build systems for UAE manpower suppliers: AI reads the handwritten timesheets from client sites and fills the client sheet, the invoice and the payroll hours in one step, with the WPS file at the end. It is in daily use at a UAE manpower company, where it reads whole monthly timesheet packs and checks each page against the total written on it.
 
 Would a 20-minute demo be useful? Or send us one client timesheet (names hidden) and we'll show you the result. If this is not relevant, just tell me and I won't message again.
 
@@ -113,7 +113,7 @@ Muhammad Abrar · Global Link · global-link.ae
 ### WhatsApp (AR)
 صباح الخير فريق {company}،
 
-معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نبني أنظمة لشركات توريد العمالة في الإمارات: يقرأ الذكاء الاصطناعي كشوف الدوام المكتوبة بخط اليد من مواقع العملاء، ويعبّئ كشف العميل والفاتورة وساعات الرواتب في خطوة واحدة، مع ملف نظام حماية الأجور في النهاية. لدى شركة توريد عمالة في الإمارات يُنجز النظام رواتب 650 موظفاً في أقل من ساعتين.
+معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نبني أنظمة لشركات توريد العمالة في الإمارات: يقرأ الذكاء الاصطناعي كشوف الدوام المكتوبة بخط اليد من مواقع العملاء، ويعبّئ كشف العميل والفاتورة وساعات الرواتب في خطوة واحدة، مع ملف نظام حماية الأجور في النهاية. ويُستخدم النظام يومياً لدى شركة توريد عمالة في الإمارات، حيث يقرأ كشوف الدوام الشهرية كاملةً ويطابق كل صفحة مع المجموع المكتوب عليها.
 
 هل يفيدكم عرض توضيحي لمدة 20 دقيقة؟ أو أرسلوا لنا كشف دوام واحداً من أحد العملاء (مع إخفاء الأسماء) لنريكم النتيجة. وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
 
@@ -132,7 +132,7 @@ For manpower suppliers the monthly cycle is the same every time: collect sheets 
 - payroll, WPS SIF file and bilingual payslips
 - worker files with visa and document expiry alerts, bench and utilisation
 
-At a UAE manpower company it runs payroll for 650 staff in under 2 hours. English and Arabic, on your own hosting.
+It is in daily use at a UAE manpower company. English and Arabic, on your own hosting.
 
 Could we book a 20-minute demo next week?
 
@@ -187,5 +187,5 @@ Global Link International, Abu Dhabi
 ## Checks before Abrar sends
 - Open the company's website and confirm phone/email (most nursery and IT rows came from directories — see `source_url`).
 - Arabic text above was written and checked by Claude (simple formal MSA). 
-- The "650 staff in under 2 hours" line is the same proof used in the month-1 ads; keep it only if Abrar is still happy with it.
+- v1.2 (18 Dec): the UEC headcount / payroll-time figure was removed (rule 17 Dec: no real client figures); the proof is now "in daily use at a UAE manpower company" (no client named in cold messages).
 - Referral fee amount is not stated on purpose (10% was only a suggestion in claude/referral-partners.md).

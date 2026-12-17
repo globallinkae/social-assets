@@ -6,7 +6,7 @@ Reads src/target-lists*/messages.md (drafts only - no prospect data) and checks:
  - sign-off: WhatsApp ends with the short sign-off, email with name + legal name + phone + website
  - prices: no AED amount except 2,500, no Rs; no Al Falaj; no new legal name; Arabic brand spelling (جلوبال لينك)
  - cold messages: no client names (UEC, CKA, Eastwinds, LumiTech, Al Ain Community Center, Creative Kids)
- - the "650 staff in under 2 hours" proof: EN and AR of the same segment agree (both or neither)
+ - no UEC figure ("650 staff in under 2 hours") in any WhatsApp message (rule 17 Dec: no real client figures; 20ao)
  - opt-out line present in EN and AR WhatsApp ("won't message again" / «لن أراسلكم مجدداً»)
  - Arabic: Urdu/Persian letters, Latin words outside an allow-list, Latin , ? ; after an Arabic letter,
    glossary (one term per idea across all sets): «ملف نظام حماية الأجور», «كشوف الدوام» (not جداول الدوام)
@@ -82,7 +82,7 @@ def run(texts):
                         if bad in t: problems.append(f"{w}: glossary - {why}")
                 rows.append(dict(set=setname, segment=title, kind=k, chars=len(t), placeholders=' '.join(sorted(ph))))
             en, arb = b.get('WhatsApp (EN)', ''), b.get('WhatsApp (AR)', '')
-            if ('650' in en) != ('650' in arb): problems.append(f"{w0}: '650 staff' proof in only one language")
+            if re.search(r'\b650\b|ساعتين', en + arb): problems.append(f"{w0}: UEC figure (650 staff / under 2 hours) - no real client figures (17 Dec)")
             if set(re.findall(r'\{([^{}]+)\}', en)) != set(re.findall(r'\{([^{}]+)\}', arb)):
                 problems.append(f"{w0}: EN / AR WhatsApp placeholders differ")
             if en.count('\n\n') != arb.count('\n\n'): warns.append(f"{w0}: EN / AR WhatsApp paragraph count differs")

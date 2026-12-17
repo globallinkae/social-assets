@@ -14,6 +14,7 @@ ALLOW = {'PDF', 'SIF', 'PIN', 'WPS', 'SSL', 'UEC', 'Al', 'Ain', 'Center', 'Claud
 URDU = re.compile('[ٹپچڈڑژکگںھہۃیے]')
 BANNED = [(r'فلج|Falaj', 'Al Falaj'), (r'غلوبال|جلوبل لينك|قلوبال|جلوبال لنك', 'Arabic brand spelling is جلوبال لينك'),
           (r'Technology Solutions|تكنولوجي سوليوشنز', 'new legal name not applied yet'), (r'\bRs\b|روبية', 'Rs'),
+          (r'\b650\b', 'no UEC figures (650 staff) - rule 17 Dec'),
           (r'Civic Center|المركز المدني', 'client name is Al Ain Community Center / مركز العين المجتمعي (17 Dec)')]
 GLOSSARY = [
  ('ملف حماية الأجور', 'ملف نظام حماية الأجور (20u)'), ('قيد الاستخدام اليومي', 'يُستخدم يومياً (20z)'),

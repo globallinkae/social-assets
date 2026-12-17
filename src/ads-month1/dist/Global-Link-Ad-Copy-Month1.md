@@ -102,7 +102,7 @@ Final URL (AR): https://global-link.ae/lp/ai-payroll-ar.html?utm_source=google&u
 
 ### Descriptions (EN, ≤90)
 - Upload photos of handwritten timesheets. AI fills timesheets, client sheets and payroll. (88)
-- Payroll for 650 staff in under 2 hours at a UAE manpower client. Book your demo today. (86)
+- Every page is checked against the total written on the sheet. In daily use in the UAE. (86)
 - Unclear entries are flagged for a person to check. Approved hours go straight to payroll. (89)
 - Phone check-in, WPS SIF file, bilingual payslips with PIN approval. English and Arabic. (87)
 
@@ -125,7 +125,7 @@ Final URL (AR): https://global-link.ae/lp/ai-payroll-ar.html?utm_source=google&u
 
 ### Descriptions (AR)
 - ارفع صور جداول الدوام المكتوبة بخط اليد، فيعبّئ الذكاء الاصطناعي الدوام والرواتب. (81)
-- رواتب 650 موظفاً في أقل من ساعتين لدى عميل في توريد العمالة. احجز عرضك اليوم. (77)
+- تُطابَق كل صفحة مع المجموع المكتوب عليها. يُستخدم يومياً في الإمارات. (69)
 - الإدخالات غير الواضحة تُميَّز ليراجعها شخص، والساعات المعتمدة تذهب مباشرة إلى الرواتب. (86)
 - تسجيل الحضور بالهاتف، وملف SIF لنظام حماية الأجور، وقسائم بلغتين تُعتمد برمز PIN. (81)
 
@@ -203,7 +203,7 @@ Still typing handwritten timesheets every week?
 
 Snap the sheet. AI reads the handwriting and fills the timesheet, the client sheet and the payroll hours. Anything unclear is flagged for your team to check.
 
-In daily use at a UAE manpower company: payroll for 650 staff in under 2 hours.
+In daily use at a UAE manpower company: whole monthly timesheet packs, every page checked against the total written on the sheet.
 
 Send us one of your sheets on WhatsApp and see the result.
 
@@ -222,7 +222,7 @@ Send us one of your sheets on WhatsApp and see the result.
 
 صوّروا الجدول، فيقرأ الذكاء الاصطناعي الخط ويعبّئ جدول الدوام وكشف العميل وساعات الرواتب. وأي إدخال غير واضح يُميَّز ليراجعه فريقكم.
 
-يُستخدم يومياً لدى شركة توريد عمالة في الإمارات: رواتب 650 موظفاً في أقل من ساعتين.
+يُستخدم يومياً لدى شركة توريد عمالة في الإمارات: جداول الدوام الشهرية كاملةً، وكل صفحة تُطابَق مع المجموع المكتوب عليها.
 
 أرسلوا لنا أحد جداولكم على واتساب وشاهدوا النتيجة.
 

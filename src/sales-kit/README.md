@@ -3,7 +3,7 @@
 Internal sales kit for Global Link: follow-up sequences, objection answers, demo-call script, discovery questions and a quote-to-close checklist, in English and Arabic. **Drafts only — nothing has been sent to anyone.** No prospect data and no prices in this folder (only "one-page website from AED 2,500").
 
 - `content.py` — all copy (EN + AR): ground rules, status flow, sequence A (no reply; day 2/5/10 × 28 segments), sequence B (after demo; day 0/2/5/10), sequence C (inbound website enquiries), 10 objection answers, 12 discovery questions, 20-minute demo script + what to show per segment, quote-to-close checklist, review notes.
-- `build.py` — builds `dist/`: `Global-Link-Sales-Follow-up-Kit-v1.2.pdf` (20 A4 pages), `sales-follow-up-kit.md` (every message written out), `Global-Link-Follow-up-Messages-v1.2.xlsx` (Messages sheet, 270 rows, filterable + Objections / Discovery / Demo script / Close checklist / Check before use), `follow-up-messages.csv`.
+- `build.py` — builds `dist/`: `Global-Link-Sales-Follow-up-Kit-v1.3.pdf` (20 A4 pages), `sales-follow-up-kit.md` (every message written out), `Global-Link-Follow-up-Messages-v1.3.xlsx` (Messages sheet, 270 rows, filterable + Objections / Discovery / Demo script / Close checklist / Check before use), `follow-up-messages.csv`.
 - `render.js` — Playwright A4 PDF with page numbers; fails on broken images or script errors.
 
 Rebuild: `pip install openpyxl && python3 build.py` (fonts from ../website-demos/fonts, logo from ../sales-flyers/img).
@@ -21,3 +21,6 @@ Day-0 messages live in ../target-lists, -2, -3, -4 and -5 (messages.md). Proposa
 - Sequence A extended from 22 to **28 segments**: + set 5 (engineering & design consultancies, law firms, catering companies & central kitchens, recruitment agencies, furniture & joinery workshops, veterinary clinics) — topic, day-5 offer (two sample screens from the set-5 landing pages, EN + AR, email subject), demo path and proposal template per segment, matching the new first messages in ../target-lists-5/messages.md.
 - Law firms = practice management only (no legal advice, no court-system link); catering = no certification promised; recruitment = candidate consent recorded. Review note added.
 - qa.py: 0 problems, 0 warnings. PDF 20 A4 pages, render 0 errors / broken images. v1.1 PDF / xlsx removed from dist/.
+
+## v1.3 (18 Dec 2026, item 20ao)
+- Manpower demo path no longer quotes the UEC figure (650 staff in under 2 hours) — rule 17 Dec: no real client figures; UEC only as "in daily use". qa.py now flags the figure.

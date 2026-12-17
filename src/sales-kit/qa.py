@@ -28,6 +28,7 @@ def check_text(where, t, lang, cold=False, wa=False):
         if '2,500' not in m.group(0): problems.append(f"{where}: price {m.group(0)}")
     if re.search(r'\bRs\.?\s?\d', t): problems.append(f"{where}: Rs price")
     if 'Falaj' in t or 'فلج' in t: problems.append(f"{where}: Al Falaj")
+    if re.search(r'\b650\b', t): problems.append(f"{where}: UEC figure 650 - no real client figures (17 Dec)")
     if 'Technology Solutions' in t or 'S.P.C' in t: problems.append(f"{where}: new legal name")
     if 'غلوبال' in t or 'جلوبل ' in t or 'قلوبال' in t: problems.append(f"{where}: Arabic brand spelling")
     if cold:
