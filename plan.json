@@ -1068,32 +1068,35 @@
   {
    "date": "2026-12-19",
    "channel": "instagram",
-   "status": "todo",
+   "status": "scheduled",
    "asset": "batch3/i09-marine-site.jpg",
    "kind": "image",
    "title": "Clients judge your fleet by your website.",
    "text": "Clients judge your fleet by your website. Vessel pages, services and enquiries in English and Arabic — a site as serious as the work you do.\n\nglobal-link.ae\n\n#marine #offshore #website #UAE #GlobalLink",
-   "batch": "batch3"
+   "batch": "batch3",
+   "buffer_id": "6b237605b22d0a9fb24ce955"
   },
   {
    "date": "2026-12-19",
    "channel": "linkedin",
-   "status": "todo",
+   "status": "scheduled",
    "asset": "batch3/l09-b2b-website.jpg",
    "kind": "image",
    "title": "Your next client will read your website before they read your proposal.",
    "text": "Your next client will read your website before they read your proposal. For marine, engineering and industrial firms, a clear bilingual site with real projects and services shortens every sales cycle.\n\nglobal-link.ae\n\n#B2B #marine #engineering #website #UAE",
-   "batch": "batch3"
+   "batch": "batch3",
+   "buffer_id": "6b2376064de1011d29fd5ccd"
   },
   {
    "date": "2026-12-19",
    "channel": "tiktok",
-   "status": "todo",
+   "status": "scheduled",
    "asset": "batch3/r09-marine-web.mp4",
    "kind": "video",
    "title": "World-class vessels. Your website?",
    "text": "Company websites for marine, engineering and industrial firms — vessels, services, enquiries. global-link.ae #marine #shipbuilding #offshore #website #UAE",
-   "batch": "batch3"
+   "batch": "batch3",
+   "buffer_id": "6b237606df101201b0d6de7a"
   },
   {
    "date": "2026-12-20",
