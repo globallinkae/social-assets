@@ -1,7 +1,12 @@
-Global Link - ALL landing pages in one bundle v1.10 (built 17 Dec 2026, NOT uploaded)
+Global Link - ALL landing pages in one bundle v1.11 (built 18 Dec 2026, NOT uploaded)
 
 This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-6 v1.0). 74 pages
-(37 English + 37 Arabic) + one shared img/ folder (89 images).
+(37 English + 37 Arabic) + one shared img/ folder (90 images).
+
+WHAT CHANGED IN v1.11 (18 Dec)
+- private-offices (EN + AR): the third screen was a blurred REAL client quality-portal screen (qms-compliance);
+  now a SAMPLE "Access log & audit" screen with invented data (img/office-audit.jpg), caption "Access log and
+  audit view (sample)" / «سجل الاطلاع وعرض التدقيق (نموذج)». The other 72 pages are the same as v1.10.
 
 WHAT CHANGED IN v1.10 (17 Dec, night)
 - nurseries, contracting, manpower (EN + AR): the blurred REAL client screens (CKA dashboard / staff phone / class

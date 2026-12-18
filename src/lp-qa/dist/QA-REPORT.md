@@ -1,4 +1,4 @@
-# Global Link landing pages — QA report (17 Dec 2026, bundle v1.10)
+# Global Link landing pages — QA report (18 Dec 2026, bundle v1.11)
 
 Pages tested: **74** (37 English + 37 Arabic), served over http as /lp/, Chromium (Playwright).
 
@@ -15,6 +15,10 @@ Pages tested: **74** (37 English + 37 Arabic), served over http as /lp/, Chromiu
 - Form, filled, contact.php OK: POST to /contact.php with type, page, source, channel, campaign (UTM test values passed through), thank-you message shown.
 - Form, filled, contact.php failing (HTTP 500): WhatsApp opens with the name and details filled in.
 - Static: lang/dir (Arabic = rtl), title, meta description 50–200 characters, canonical, hreflang EN↔AR pair (self + other), the other-language page exists, all local links and images exist, form type value, GA4 id + generate_lead, one WhatsApp number only, no banned words (Al Falaj, Rs/INR, Urdu, Darsgah, Mr Cleaner, "Civic Center", national-dress words, legal name, lorem/TODO/{placeholders}, $/USD), no AED amount except 2,500, no long English text on Arabic pages (brand names allowed), no duplicate titles/descriptions, no unused images.
+
+## v1.11 (18 Dec)
+
+private-offices EN + AR: real (blurred) quality-portal screen replaced by a SAMPLE access-log & audit screen (invented data). Other 72 pages unchanged.
 
 ## v1.10 (17 Dec, night)
 

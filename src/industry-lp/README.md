@@ -18,3 +18,6 @@ hse, mp-pay, mp-ph, mp-payslip-ph. Captions say (sample) / (نموذج). Contrac
 ai-payroll wording (whole month, self-checked, 1 click) — no client figures; UEC named only as "in daily use".
 Old real-screen files stay in img/ (unused by this set; marine page in set 2 still uses the Eastwinds screens on purpose).
 Bundle: src/lp-qa → global-link-landing-pages-all-v1.10.zip.
+
+## 20ap (18 Dec 2026)
+- private-offices EN + AR: shot 3 was the blurred REAL quality-portal screen (qms-compliance.jpg); now a SAMPLE "Access log & audit" screen with invented data (`shots_v3.py` → img/office-audit.jpg), caption "Access log and audit view (sample)" / «سجل الاطلاع وعرض التدقيق (نموذج)». qms-compliance.jpg stays only on the marine page (set 2), where Eastwinds is the named proof. All-pages bundle → v1.11.

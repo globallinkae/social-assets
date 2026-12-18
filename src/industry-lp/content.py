@@ -305,7 +305,7 @@ P['retail'] = dict(
 
 P['private-offices'] = dict(
  hero=('office.jpg', 'office-ph.jpg'), og='office.jpg',
- shots=[('office.jpg', 0), ('office-ph.jpg', 1), ('qms-compliance.jpg', 2)],
+ shots=[('office.jpg', 0), ('office-ph.jpg', 1), ('office-audit.jpg', 2)],
  proof=[('Private', 'Access by role, every action logged'), ('EN + AR', 'Every screen and report'), ('One place', 'Companies, properties, documents, approvals')],
  proof_ar=[('خصوصية', 'صلاحيات حسب الدور وتسجيل كل إجراء'), ('عربي + إنجليزي', 'كل شاشة وتقرير'), ('مكان واحد', 'الشركات والعقارات والمستندات والموافقات')],
  needs_en=['Property & leases', 'Documents & renewals', 'Approvals & payments', 'Several companies', 'Not sure yet'], needs_ar=['العقارات والعقود', 'المستندات والتجديدات', 'الموافقات والمدفوعات', 'عدة شركات', 'لست متأكداً بعد'],
@@ -321,7 +321,7 @@ P['private-offices'] = dict(
   mods=[('Properties & leases', 'Units, tenants, leases, rent cheques and maintenance.'), ('Renewals & alerts', 'Licences, visas, insurance and contracts flagged at 60, 30 and 7 days.'),
         ('Approvals with PIN', 'Payments and requests approved on the phone, with a full record.'), ('Document vault', 'Every document stored once, found in seconds, access by role.'),
         ('Companies & staff', 'Several companies, their staff, vehicles and assets in one view.'), ('Reports', 'Income, expenses and cheques due, in English and Arabic.')],
-  caps=['Renewals and approvals, next 60 days (sample)', 'Approve on the phone with a PIN (sample)', 'Compliance and audit view'],
+  caps=['Renewals and approvals, next 60 days (sample)', 'Approve on the phone with a PIN (sample)', 'Access log and audit view (sample)'],
   faq=[('Who can see what?', 'Access is set by role, down to each company, property or folder, and every view and change is logged.')],
   wa_text='Hello Global Link, I would like a confidential demo of the private office system.'),
  ar=dict(
@@ -336,7 +336,7 @@ P['private-offices'] = dict(
   mods=[('العقارات والعقود', 'الوحدات والمستأجرون والعقود وشيكات الإيجار والصيانة.'), ('التجديدات والتنبيهات', 'تنبيه للرخص والتأشيرات والتأمين والعقود قبل 60 و30 و7 أيام.'),
         ('الموافقات برمز PIN', 'اعتماد المدفوعات والطلبات من الهاتف مع سجل كامل.'), ('خزنة المستندات', 'كل مستند محفوظ مرة واحدة، يُعثر عليه في ثوانٍ، وبصلاحيات حسب الدور.'),
         ('الشركات والموظفون', 'عدة شركات وموظفوها ومركباتها وأصولها في عرض واحد.'), ('التقارير', 'الإيرادات والمصروفات والشيكات المستحقة بالعربية والإنجليزية.')],
-  caps=['التجديدات والموافقات خلال 60 يوماً (نموذج)', 'الاعتماد من الهاتف برمز PIN (نموذج)', 'عرض الامتثال والتدقيق'],
+  caps=['التجديدات والموافقات خلال 60 يوماً (نموذج)', 'الاعتماد من الهاتف برمز PIN (نموذج)', 'سجل الاطلاع وعرض التدقيق (نموذج)'],
   faq=[('من يرى ماذا؟', 'تُحدَّد الصلاحيات حسب الدور، حتى مستوى كل شركة أو عقار أو مجلد، ويُسجَّل كل اطلاع وتعديل.')],
   wa_text='مرحباً جلوبال لينك، أرغب في عرض توضيحي سري لنظام المكتب الخاص.'))
 

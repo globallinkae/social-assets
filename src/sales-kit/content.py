@@ -4,7 +4,7 @@ All copy in one place (EN + AR). Drafts only: nothing here has been sent to anyo
 No prospect data in this file (the repo is public). No prices except "One-page website from AED 2,500".
 Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Muhammad Abrar · Global Link."""
 
-VERSION = "v1.3 · 18 Dec 2026"
+VERSION = "v1.4 · 18 Dec 2026"
 SIGN_EN = "Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae"
 SIGN_AR = "محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
 EMAIL_SIGN = "Kind regards,\nMuhammad Abrar\nGlobal Link International, Abu Dhabi\n+971 50 524 2292 · global-link.ae"
@@ -43,7 +43,7 @@ SEG = [
          d5_en="I made a short screen video that shows a nursery morning in our system: children checked in, the parent app updated with a photo, and the fee reminder going out on its own. Shall I send it here? It takes under a minute to watch.",
          d5_ar="أعددتُ فيديو قصيراً يعرض صباحاً في الحضانة على نظامنا: تسجيل حضور الأطفال، وتحديث تطبيق أولياء الأمور بصورة، وإرسال تذكير الرسوم تلقائياً. هل أرسله لكم هنا؟ مدته أقل من دقيقة.",
          mail_subj="A one-minute look at a nursery morning in our system",
-         demo="Parent app (photos, daily report, fee statement) → morning attendance and pick-up → fees and reminders → staff payroll with the WPS file. Use the CKA Connect screens (names hidden).",
+         demo="Parent app (photos, daily report, fee statement) → morning attendance and pick-up → fees and reminders → staff payroll with the WPS file. Show the SAMPLE nursery screens (nurseries landing page: dashboard, parent app, class tablet, staff policies); CKA Connect may be named as built by Global Link, but show no real CKA screen and quote no CKA figures.",
          tpl="SYS-NURSERY (+ SYS-APP, CARE)"),
     dict(key="contracting", set="Set 1 (item 6)", en="Contracting companies", ar="شركات المقاولات",
          topic_en="site attendance, AI timesheet reading and WPS payroll",
@@ -51,7 +51,7 @@ SEG = [
          d5_en="A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, exactly what our AI reads from it — hours, overtime and anything it flags. No cost and no commitment.",
          d5_ar="عرض سريع: أرسلوا لي صورة لكشف دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه بالضبط: الساعات والعمل الإضافي وأي ملاحظات. دون أي تكلفة أو التزام.",
          mail_subj="Send us one site timesheet — we'll show you what the AI reads",
-         demo="Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Use the UEC payroll and phone screens (names hidden).",
+         demo="Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Show the SAMPLE screens (contracting / manpower landing pages, AI timesheet-pack drafts); name UEC only as 'in daily use' — no real UEC screen, no UEC figures.",
          tpl="SYS-HR + AI-DOC (+ SYS-APP)"),
     dict(key="manpower", set="Set 1 (item 6)", en="Manpower supply companies", ar="شركات توريد العمالة",
          topic_en="AI timesheet reading, client sheets, invoices and WPS payroll",
@@ -366,8 +366,8 @@ OBJ = [
          a_ar="الدعم جزء من الخطة منذ اليوم الأول: إصلاح الأخطاء مجاني بعد التشغيل، وتغطي خطة الرعاية الشهرية الاستضافة والنسخ الاحتياطي اليومي والتحديثات الأمنية والدعم. وتتعاملون مع الفريق نفسه الذي بنى نظامكم، ويمكنكم رؤيته يعمل يومياً لدى عملائنا.",
          next_en="Use the free-fix period and care plan exactly as written in the proposal template."),
     dict(q_en="\"Can we see it working at a real company?\"", q_ar="«هل يمكننا رؤيته يعمل لدى شركة حقيقية؟»",
-         a_en="Yes. In the demo I show the live systems we run for our clients (with names hidden), and where a client has agreed, I can arrange a short reference call with them.",
-         a_ar="نعم. في العرض التوضيحي أُريكم الأنظمة التي نشغّلها لعملائنا فعلياً (مع إخفاء الأسماء)، وحيث يوافق العميل، يمكنني ترتيب مكالمة قصيرة معه للاستفسار.",
+         a_en="Yes. In the demo I show the same systems our clients use every day, filled with sample data so no client's real information is on screen, and where a client has agreed, I can arrange a short reference call with them.",
+         a_ar="نعم. في العرض التوضيحي أُريكم الأنظمة نفسها التي يستخدمها عملاؤنا يومياً، ببيانات نموذجية حتى لا تظهر أي معلومات حقيقية لعملائنا، وحيث يوافق العميل، يمكنني ترتيب مكالمة قصيرة معه للاستفسار.",
          next_en="Only offer reference calls from clients who have agreed (Abrar to confirm which)."),
 ]
 
@@ -405,7 +405,7 @@ SCRIPT = [
 ]
 SCRIPT_PREP = [
     "Read the company's website and the notes column in the target list (5 minutes).",
-    "Pick the segment's demo path below and open the screens before the call (names hidden on client screens).",
+    "Pick the segment's demo path below and open the screens before the call (sample screens with invented data only — never a live client screen).",
     "Have the matching flyer (item 12) and the proposal template code ready.",
     "Phone on silent, camera on for online calls, a clean browser with no other client tabs.",
 ]

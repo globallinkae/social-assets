@@ -1,4 +1,4 @@
-# Global Link · sales follow-up kit (v1.3 · 18 Dec 2026)
+# Global Link · sales follow-up kit (v1.4 · 18 Dec 2026)
 
 Drafts only. **Nothing has been sent.** Abrar sends every message himself. Sources: GitHub `src/sales-kit/` (content.py).
 
@@ -39,7 +39,7 @@ Day 0 — the first message from the segment's messages.md (src/target-lists, -2
 
 ### A · Nurseries · الحضانات
 
-*What to show in the demo:* Parent app (photos, daily report, fee statement) → morning attendance and pick-up → fees and reminders → staff payroll with the WPS file. Use the CKA Connect screens (names hidden).  
+*What to show in the demo:* Parent app (photos, daily report, fee statement) → morning attendance and pick-up → fees and reminders → staff payroll with the WPS file. Show the SAMPLE nursery screens (nurseries landing page: dashboard, parent app, class tablet, staff policies); CKA Connect may be named as built by Global Link, but show no real CKA screen and quote no CKA figures.  
 *Proposal template:* SYS-NURSERY (+ SYS-APP, CARE)
 
 **Day 2 · WhatsApp · EN**
@@ -136,7 +136,7 @@ Global Link International, Abu Dhabi
 
 ### A · Contracting companies · شركات المقاولات
 
-*What to show in the demo:* Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Use the UEC payroll and phone screens (names hidden).  
+*What to show in the demo:* Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Show the SAMPLE screens (contracting / manpower landing pages, AI timesheet-pack drafts); name UEC only as 'in daily use' — no real UEC screen, no UEC figures.  
 *Proposal template:* SYS-HR + AI-DOC (+ SYS-APP)
 
 **Day 2 · WhatsApp · EN**
@@ -3038,9 +3038,9 @@ Support is part of the plan from day one: bug fixes are free after go-live, and 
 
 ### "Can we see it working at a real company?" · «هل يمكننا رؤيته يعمل لدى شركة حقيقية؟»
 
-Yes. In the demo I show the live systems we run for our clients (with names hidden), and where a client has agreed, I can arrange a short reference call with them.
+Yes. In the demo I show the same systems our clients use every day, filled with sample data so no client's real information is on screen, and where a client has agreed, I can arrange a short reference call with them.
 
-نعم. في العرض التوضيحي أُريكم الأنظمة التي نشغّلها لعملائنا فعلياً (مع إخفاء الأسماء)، وحيث يوافق العميل، يمكنني ترتيب مكالمة قصيرة معه للاستفسار.
+نعم. في العرض التوضيحي أُريكم الأنظمة نفسها التي يستخدمها عملاؤنا يومياً، ببيانات نموذجية حتى لا تظهر أي معلومات حقيقية لعملائنا، وحيث يوافق العميل، يمكنني ترتيب مكالمة قصيرة معه للاستفسار.
 
 → Only offer reference calls from clients who have agreed (Abrar to confirm which).
 
@@ -3088,7 +3088,7 @@ Yes. In the demo I show the live systems we run for our clients (with names hidd
 Before the call:
 
 - Read the company's website and the notes column in the target list (5 minutes).
-- Pick the segment's demo path below and open the screens before the call (names hidden on client screens).
+- Pick the segment's demo path below and open the screens before the call (sample screens with invented data only — never a live client screen).
 - Have the matching flyer (item 12) and the proposal template code ready.
 - Phone on silent, camera on for online calls, a clean browser with no other client tabs.
 
@@ -3104,8 +3104,8 @@ Before the call:
 
 | Segment | Demo path | Proposal template |
 |---|---|---|
-| Nurseries | Parent app (photos, daily report, fee statement) → morning attendance and pick-up → fees and reminders → staff payroll with the WPS file. Use the CKA Connect screens (names hidden). | SYS-NURSERY (+ SYS-APP, CARE) |
-| Contracting companies | Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Use the UEC payroll and phone screens (names hidden). | SYS-HR + AI-DOC (+ SYS-APP) |
+| Nurseries | Parent app (photos, daily report, fee statement) → morning attendance and pick-up → fees and reminders → staff payroll with the WPS file. Show the SAMPLE nursery screens (nurseries landing page: dashboard, parent app, class tablet, staff policies); CKA Connect may be named as built by Global Link, but show no real CKA screen and quote no CKA figures. | SYS-NURSERY (+ SYS-APP, CARE) |
+| Contracting companies | Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Show the SAMPLE screens (contracting / manpower landing pages, AI timesheet-pack drafts); name UEC only as 'in daily use' — no real UEC screen, no UEC figures. | SYS-HR + AI-DOC (+ SYS-APP) |
 | Manpower supply companies | Client-site timesheet photo → AI reading → client sheet and invoice hours → payroll and WPS file. This is the flow in daily use at UEC — name UEC only as 'in daily use' and quote no UEC figures (headcount, payroll time); show the sample screens. | SYS-HR + AI-DOC (+ SYS-CPORTAL) |
 | IT companies (customers and partners) | AMC contracts → service tickets with client portal → invoicing and VAT reports. Then the partner model (who sells, who builds, who supports, referral fee). Use the IT desk sample screens. | SYS-OPS (+ SYS-CPORTAL) · partner terms per claude/referral-partners.md |
 | Clinics & medical centres | Staff rota and attendance → licence / visa / Emirates ID expiry reminders → payroll with WPS → sample clinic website (Meadowcare demo) with appointment requests. | SYS-HR + SYS-BOOK + WEB-BUSINESS |

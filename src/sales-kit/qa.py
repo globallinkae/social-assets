@@ -56,6 +56,8 @@ for s in SEG:
         if not s.get(k): problems.append(f"segment {s.get('key')}: missing {k}")
     for code in re.findall(r'\b[A-Z]{2,}(?:-[A-Z0-9]+)+\b', s['tpl']):
         if code not in TPL: problems.append(f"segment {s['key']}: unknown proposal template {code}")
+    if re.search(r'names hidden|real (UEC|CKA)|(UEC|CKA Connect|CKA|Eastwinds) (payroll |phone )*screens', s['demo']) and 'no real' not in s['demo']:
+        problems.append(f"segment {s['key']}: demo path uses real client screens - sample screens only (17 Dec)")
     src = D + '/../../' + s['src'] + '/messages.md'
     if not os.path.exists(src): problems.append(f"segment {s['key']}: {s['src']}/messages.md missing")
     w = f"A/{s['key']}"

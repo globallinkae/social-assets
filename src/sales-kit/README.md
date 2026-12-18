@@ -3,7 +3,7 @@
 Internal sales kit for Global Link: follow-up sequences, objection answers, demo-call script, discovery questions and a quote-to-close checklist, in English and Arabic. **Drafts only — nothing has been sent to anyone.** No prospect data and no prices in this folder (only "one-page website from AED 2,500").
 
 - `content.py` — all copy (EN + AR): ground rules, status flow, sequence A (no reply; day 2/5/10 × 28 segments), sequence B (after demo; day 0/2/5/10), sequence C (inbound website enquiries), 10 objection answers, 12 discovery questions, 20-minute demo script + what to show per segment, quote-to-close checklist, review notes.
-- `build.py` — builds `dist/`: `Global-Link-Sales-Follow-up-Kit-v1.3.pdf` (20 A4 pages), `sales-follow-up-kit.md` (every message written out), `Global-Link-Follow-up-Messages-v1.3.xlsx` (Messages sheet, 270 rows, filterable + Objections / Discovery / Demo script / Close checklist / Check before use), `follow-up-messages.csv`.
+- `build.py` — builds `dist/`: `Global-Link-Sales-Follow-up-Kit-v1.4.pdf` (20 A4 pages), `sales-follow-up-kit.md` (every message written out), `Global-Link-Follow-up-Messages-v1.4.xlsx` (Messages sheet, 270 rows, filterable + Objections / Discovery / Demo script / Close checklist / Check before use), `follow-up-messages.csv`.
 - `render.js` — Playwright A4 PDF with page numbers; fails on broken images or script errors.
 
 Rebuild: `pip install openpyxl && python3 build.py` (fonts from ../website-demos/fonts, logo from ../sales-flyers/img).
@@ -24,3 +24,9 @@ Day-0 messages live in ../target-lists, -2, -3, -4 and -5 (messages.md). Proposa
 
 ## v1.3 (18 Dec 2026, item 20ao)
 - Manpower demo path no longer quotes the UEC figure (650 staff in under 2 hours) — rule 17 Dec: no real client figures; UEC only as "in daily use". qa.py now flags the figure.
+
+## v1.4 (18 Dec 2026, item 20ap)
+- Demo paths for nurseries and contracting no longer say "use the CKA Connect / UEC screens (names hidden)" → show the SAMPLE screens (landing pages 20am, AI timesheet-pack drafts P3); CKA Connect / UEC may be named, no real client screen and no client figures (rule 17 Dec).
+- Objection "Can we see it working at a real company?" (EN + AR): the demo shows the same systems with sample data, no client's real information on screen; reference calls only where a client agreed.
+- Demo-call prep line: sample screens with invented data only, never a live client screen.
+- qa.py flags a demo path that points to real client screens ("names hidden", "UEC … screens", "CKA … screens"). 0 problems, 0 warnings. v1.3 PDF / xlsx removed from dist/.
