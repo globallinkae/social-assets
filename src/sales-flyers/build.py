@@ -181,7 +181,7 @@ def overview(lang):
 <div class="body" style="padding-top:7mm"><div class="why">{why}</div>
 <div><h2>{o['how_h']}</h2><div class="steps">{how}</div></div>
 <div><h2>{o['clients_h']}</h2><div class="cl">{cl}</div><div class="small">{o['clients_note']}</div></div>
-<div><h2>{o['work_h']}</h2><div class="work"><div><img src="img/cka-dashboard.jpg" alt=""></div><div><img src="img/uec-pay.jpg" alt=""></div><div><img src="img/aacc-web.jpg" alt=""></div></div><div class="small">{o['work_note']}</div></div>
+<div><h2>{o['work_h']}</h2><div class="work"><div><img src="img/nursery-sample.jpg" alt=""></div><div><img src="img/mp-pay-sample.jpg" alt=""></div><div><img src="img/aacc-web.jpg" alt=""></div></div><div class="small">{o['work_note']}</div></div>
 <div><h2>{o['ind_h']}</h2><div class="ind">{ind}</div></div></div>
 {cta(lang, o['cta_h'], o['cta_p'], wa_url(wa_t))}</section>'''
     return p1 + p2

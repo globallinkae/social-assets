@@ -55,3 +55,13 @@ Only flyers 03 (AI document reading) and 04 (HR, payroll & WPS) changed; same fi
 
 ## Priority P5 (17 Dec 2026) — client name fix
 The client is **Al Ain Community Center** (not "Al Ain Civic Center"). Flyer 02 (business website: screen note EN + AR) and the services overview EN + AR ("Trusted by" chip, "Our work" note) now use the right name, and img/aacc-web.jpg is the center's current home page (same screenshot as the live landing pages). The Arabic pages keep the Latin name, as before. Other flyers unchanged. qa/qa_ar.py and ../print-qa/qa.py now flag the old name. print-qa: 0 problems (6 known ppi warnings).
+
+## Item 20ar (18 Dec 2026) — sample screens only on flyers 05 / 06 / 08 and the services overview
+Rule 17 Dec: screens use sample data only; approved clients may still be named.
+- **Flyer 05 (nursery):** the blurred REAL CKA dashboard + staff phone → the SAMPLE nursery dashboard + phone from the 20am landing pages (`img/nursery-sample*.jpg`, invented "Sample Nursery"). Note: "Sample screens with an invented nursery and invented names." / «شاشات نموذجية لحضانة افتراضية وبأسماء افتراضية.» CKA Connect stays named in the proof box.
+- **Flyer 06 (ISO 9001):** the blurred REAL Eastwinds QMS screens → two new SAMPLE screens from `shots_qms.py` (invented "Sample Engineering Services"): `img/qms-sample.jpg` (corrective actions / NCRs, EN) and `img/qms-sample-ar.jpg` (internal audit plan, Arabic, RTL). Note: "Sample screens with an invented company and invented data." Eastwinds stays named in the proof box.
+- **Flyer 08 (social):** the r02 reel frame showed a real nursery dashboard (a staff first name and an enrolment figure) → a frame of the AI timesheet-pack reel (P3, sample screens only), `img/reel-ai-pack.jpg`.
+- **Services overview EN + AR:** "Our work" shows the sample nursery dashboard and the sample payroll screen (`img/mp-pay-sample.jpg`) instead of the blurred CKA / UEC screens; note "Nursery platform and payroll portal (sample screens with invented data) · Al Ain Community Center website."; trust note "Screens in our material use sample data; client records are never shown." / «الشاشات في موادنا ببيانات نموذجية، ولا نعرض سجلات العملاء أبداً.»
+- The real-screen files (cka-*, uec-*, qms-compliance, qms-ar-dashboard, dsr-laptop, reel-r02) were removed from `img/` so no rebuild can pick them up again.
+- Rebuilt and replaced: flyers 05, 06, 08 and the overview EN + AR (flyers 01–04 and 07 unchanged).
+- Checks: render.js 0 problems; qa/qa_ar.py 270 pairs 0 problems (3 known length warnings), selftest 9/9; ../print-qa/qa.py 10 PDFs 0 problems (6 known ppi warnings); flyer 05 AR, 06 EN, 08 EN and overview EN p2 reviewed visually.
