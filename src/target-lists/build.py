@@ -1,6 +1,6 @@
 """Build dist/ from data/*.csv + messages.md.
 Outputs: dist/target-clients-all.csv (with draft WhatsApp EN per row) and
-dist/Global-Link-Target-Clients-v1.1.xlsx (one sheet per segment + Messages + About).
+dist/Global-Link-Target-Clients-v1.2.xlsx (one sheet per segment + Messages + About).
 """
 import csv, re, pathlib
 from openpyxl import Workbook
@@ -54,19 +54,19 @@ for row in wm.iter_rows(min_row=2):
 
 wa_ = wb.create_sheet("About", 0)
 for line in [
-    "Global Link · Target client lists v1.1 (9 Dec 2026; message drafts v1.1 14 Dec) — DRAFT, NOT CONTACTED",
+    "Global Link · Target client lists v1.1 (9 Dec 2026; message drafts v1.2 18 Dec) — DRAFT, NOT CONTACTED",
     "80 UAE companies: 20 nurseries, 20 contractors, 20 manpower suppliers, 20 IT/security integrators. Abu Dhabi + Al Ain first, then Dubai/Sharjah.",
     "Public business information only (company name, website, published phone/email, area). No named individuals.",
     "Contractor and manpower contacts were checked on the companies' own websites. Most nursery and IT contacts come from directories (see source_url) — confirm on the company site before contacting.",
     "Blank = not found (never guessed). Rows marked 'check' in notes had conflicting sources.",
     "Excluded on purpose: existing clients (CKA, UEC, Eastwinds), Al Falaj, very large chains/groups, web/software agencies (competitors).",
-    "Message drafts v1.1 (14 Dec: Arabic review, greeting note): Messages sheet and messages.md (EN + AR WhatsApp, EN email per segment). After 12:00 change 'Good morning' to 'Good afternoon' / مساء الخير. Abrar sends every message himself; honour any 'stop' reply.",
+    "Message drafts v1.2 (18 Dec: UEC figure removed from the proof line — in daily use at a UAE manpower company; v1.1 14 Dec: Arabic review, greeting note): Messages sheet and messages.md (EN + AR WhatsApp, EN email per segment). After 12:00 change 'Good morning' to 'Good afternoon' / مساء الخير. Abrar sends every message himself; honour any 'stop' reply.",
     "Status column has a drop-down: Not contacted / Contacted / Replied / Demo booked / Proposal / Won / Not interested / Do not contact.",
 ]:
     wa_.append([line])
 wa_["A1"].font = Font(bold=True, size=13); wa_.column_dimensions["A"].width = 140
 
-wb.save(DIST / "Global-Link-Target-Clients-v1.1.xlsx")
+wb.save(DIST / "Global-Link-Target-Clients-v1.2.xlsx")
 keys = ["segment", "company", "area", "emirate", "website", "phone", "email", "branches", "source_url", "notes", "status", "draft_whatsapp_en"]
 with open(DIST / "target-clients-all.csv", "w", newline="", encoding="utf-8-sig") as f:
     w = csv.DictWriter(f, fieldnames=keys); w.writeheader(); w.writerows(rows_all)
