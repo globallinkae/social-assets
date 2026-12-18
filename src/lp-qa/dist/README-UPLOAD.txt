@@ -1,7 +1,15 @@
-Global Link - ALL landing pages in one bundle v1.11 (built 18 Dec 2026, NOT uploaded)
+Global Link - ALL landing pages in one bundle v1.12 (built 18 Dec 2026, NOT uploaded)
 
 This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-6 v1.0). 74 pages
 (37 English + 37 Arabic) + one shared img/ folder (90 images).
+
+WHAT CHANGED IN v1.12 (18 Dec, afternoon)
+- marine (EN + AR): the hero laptop + phone and screens 1-2 were blurred REAL Eastwinds screens (daily supervision
+  report, NCR phone, quality-portal compliance); now SAMPLE screens with an invented consultancy, vessels and yards
+  (img/marine-dsr, marine-dsr-ph, marine-ncr-ph, marine-qms). Captions 1-2 now end (sample) / (نموذج); the note under
+  the proof band says the portal is in daily use at Eastwinds and the screens are samples. Screen 3 (Eastwinds public
+  website) and the Eastwinds proof band are unchanged. Old files dsr-laptop / dsr-phone / qms-ncr-phone are no longer
+  in the bundle. The other 72 pages are the same as v1.11.
 
 WHAT CHANGED IN v1.11 (18 Dec)
 - private-offices (EN + AR): the third screen was a blurred REAL client quality-portal screen (qms-compliance);

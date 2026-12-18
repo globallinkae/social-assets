@@ -4,7 +4,7 @@ import json, os, zipfile, subprocess, collections
 D = os.path.dirname(os.path.abspath(__file__)); O = D + '/out'
 res = json.load(open(O + '/check-results.json')); lint = subprocess.run(['python3', D + '/lint.py', O + '/lp', O], capture_output=True, text=True).stdout.strip().splitlines()
 bad = [r for r in res if r['problems']]
-L = ['# Global Link landing pages — QA report (18 Dec 2026, bundle v1.11)', '',
+L = ['# Global Link landing pages — QA report (18 Dec 2026, bundle v1.12)', '',
  f'Pages tested: **{len(res)}** ({len(res)//2} English + {len(res)//2} Arabic), served over http as /lp/, Chromium (Playwright).', '',
  '## Result', '', f'- Layout + form test: **{len(bad)} pages with problems**.', f'- Static checks: **{lint[-1]}**.', '',
  '## What was tested on every page', '',
@@ -14,6 +14,7 @@ L = ['# Global Link landing pages — QA report (18 Dec 2026, bundle v1.11)', ''
  '- Form, filled, contact.php OK: POST to /contact.php with type, page, source, channel, campaign (UTM test values passed through), thank-you message shown.',
  '- Form, filled, contact.php failing (HTTP 500): WhatsApp opens with the name and details filled in.',
  '- Static: lang/dir (Arabic = rtl), title, meta description 50–200 characters, canonical, hreflang EN↔AR pair (self + other), the other-language page exists, all local links and images exist, form type value, GA4 id + generate_lead, one WhatsApp number only, no banned words (Al Falaj, Rs/INR, Urdu, Darsgah, Mr Cleaner, "Civic Center", national-dress words, legal name, lorem/TODO/{placeholders}, $/USD), no AED amount except 2,500, no long English text on Arabic pages (brand names allowed), no duplicate titles/descriptions, no unused images.', '',
+ '## v1.12 (18 Dec, afternoon)', '', 'marine EN + AR: real (blurred) Eastwinds screens (daily report laptop + phone, NCR phone, quality compliance) replaced by SAMPLE screens (invented consultancy, vessels, yards). Eastwinds still named; its public website shot unchanged. Other 72 pages unchanged.', '',
  '## v1.11 (18 Dec)', '', 'private-offices EN + AR: real (blurred) quality-portal screen replaced by a SAMPLE access-log & audit screen (invented data). Other 72 pages unchanged.', '',
  '## v1.10 (17 Dec, night)', '', 'nurseries / contracting / manpower EN + AR: real client screens replaced by SAMPLE screens (invented data); UEC figures removed from the proof bands. Other 68 pages unchanged.', '',
  '## v1.9 (17 Dec, later)', '',
@@ -42,7 +43,7 @@ L = ['# Global Link landing pages — QA report (18 Dec 2026, bundle v1.11)', ''
  '## Per page', '', '| Page | WhatsApp links | form type | problems |', '|---|---|---|---|']
 for r in res: L.append(f"| {r['page']} | {r.get('wa','')} | {r.get('type','')} | {'; '.join(r['problems']) or 'none'} |")
 open(O + '/QA-REPORT.md', 'w').write('\n'.join(L) + '\n')
-os.makedirs(D + '/dist', exist_ok=True); z = D + '/dist/global-link-landing-pages-all-v1.11.zip'
+os.makedirs(D + '/dist', exist_ok=True); z = D + '/dist/global-link-landing-pages-all-v1.12.zip'
 with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as zf:
     for f in ['README-UPLOAD.txt', 'pages.csv', 'QA-REPORT.md']: zf.write(O + '/' + f, f)
     for dp, _, fs in os.walk(O + '/lp'):

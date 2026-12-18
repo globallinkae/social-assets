@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Merge ALL Global Link landing pages (month-1 + industry sets 1-6) into ONE upload bundle:
-out/lp/ (74 pages + img/), dist/global-link-landing-pages-all-v1.11.zip with README-UPLOAD.txt + pages.csv + QA-REPORT.md.
+out/lp/ (74 pages + img/), dist/global-link-landing-pages-all-v1.12.zip with README-UPLOAD.txt + pages.csv + QA-REPORT.md.
 Run the set builders first (src/ads-month1/lp.py, src/industry-lp*/build.py), then: python3 bundle.py && python3 lint.py out/lp out && node check.js out/lp"""
 import os, re, shutil, zipfile, hashlib, csv, html
 D = os.path.dirname(os.path.abspath(__file__)); S = os.path.abspath(D + '/..'); OUT = D + '/out/lp'; DIST = D + '/dist'
@@ -33,9 +33,16 @@ for r in rows:
 by = {}
 for r in rows:
     if r['lang'] == 'English': by.setdefault(r['set'], []).append(r['page'][:-5])
-lines = ['Global Link - ALL landing pages in one bundle v1.11 (built 18 Dec 2026, NOT uploaded)', '',
+lines = ['Global Link - ALL landing pages in one bundle v1.12 (built 18 Dec 2026, NOT uploaded)', '',
  f'This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-6 v1.0). {len(rows)} pages',
  f'({len(rows)//2} English + {len(rows)//2} Arabic) + one shared img/ folder ({len(os.listdir(OUT + "/img"))} images).', '',
+ 'WHAT CHANGED IN v1.12 (18 Dec, afternoon)',
+ '- marine (EN + AR): the hero laptop + phone and screens 1-2 were blurred REAL Eastwinds screens (daily supervision',
+ '  report, NCR phone, quality-portal compliance); now SAMPLE screens with an invented consultancy, vessels and yards',
+ '  (img/marine-dsr, marine-dsr-ph, marine-ncr-ph, marine-qms). Captions 1-2 now end (sample) / (نموذج); the note under',
+ '  the proof band says the portal is in daily use at Eastwinds and the screens are samples. Screen 3 (Eastwinds public',
+ '  website) and the Eastwinds proof band are unchanged. Old files dsr-laptop / dsr-phone / qms-ncr-phone are no longer',
+ '  in the bundle. The other 72 pages are the same as v1.11.', '',
  'WHAT CHANGED IN v1.11 (18 Dec)',
  '- private-offices (EN + AR): the third screen was a blurred REAL client quality-portal screen (qms-compliance);',
  '  now a SAMPLE "Access log & audit" screen with invented data (img/office-audit.jpg), caption "Access log and',

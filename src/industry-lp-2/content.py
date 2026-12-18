@@ -240,11 +240,11 @@ P['schools-training'] = dict(
 
 # ---------------------------------------------------------------- marine
 P['marine'] = dict(
- hero=('dsr-laptop.jpg', 'dsr-phone.jpg'), og='dsr-laptop.jpg',
- shots=[('qms-ncr-phone.jpg', 0), ('qms-compliance.jpg', 1), ('ew-web.jpg', 2)],
+ hero=('marine-dsr.jpg', 'marine-dsr-ph.jpg'), og='marine-dsr.jpg',
+ shots=[('marine-ncr-ph.jpg', 0), ('marine-qms.jpg', 1), ('ew-web.jpg', 2)],
  proof=[('Eastwinds', 'Integrated management portal and website built by Global Link'), ('ISO 9001', 'Controlled forms, NCRs and corrective actions in one portal'), ('EN + AR', 'Every screen and PDF report')],
  proof_ar=[('Eastwinds', 'بوابة إدارة متكاملة وموقع إلكتروني من تطوير جلوبال لينك'), ('ISO 9001', 'نماذج مضبوطة وحالات عدم المطابقة والإجراءات التصحيحية في بوابة واحدة'), ('عربي + إنجليزي', 'كل شاشة وكل تقرير PDF')],
- proof_s_en='Screens from Eastwinds Marine Consultancy, an Abu Dhabi client (names hidden).', proof_s_ar='شاشات من Eastwinds Marine Consultancy، أحد عملائنا في أبوظبي (الأسماء مخفية).',
+ proof_s_en='The portal is in daily use at Eastwinds Marine Consultancy, an Abu Dhabi client. Screens on this page are samples with invented data; the website shot is Eastwinds\' public site.', proof_s_ar='البوابة تُستخدم يومياً لدى Eastwinds Marine Consultancy، أحد عملائنا في أبوظبي. الشاشات في هذه الصفحة نموذجية ببيانات افتراضية، وصورة الموقع من موقع Eastwinds العام.',
  needs_en=['Ship supervision & surveys', 'Marine services & repairs', 'Quality / ISO portal', 'Company website', 'Not sure yet'],
  needs_ar=['الإشراف على السفن والمعاينات', 'الخدمات البحرية والإصلاحات', 'بوابة الجودة / ISO', 'موقع الشركة', 'لست متأكداً بعد'],
  en=dict(
@@ -259,7 +259,7 @@ P['marine'] = dict(
   mods=[('Daily supervision reports', 'Weather, manpower, progress and inspections written on the phone, released as PDF.'), ('NCRs & yard replies', 'Nonconformities to the shipyard with severity, reply, correction and close-out.'),
         ('Inspections', 'Inspection and test records per discipline, attended and signed.'), ('ISO 9001 quality', 'Controlled forms, revisions, peer review, risks and corrective actions.'),
         ('Projects & billing', 'New-build and repair projects, timesheets and client invoices with VAT.'), ('Company website', 'A bilingual website for your services, vessels and projects.')],
-  caps=['NCR to the shipyard on the phone', 'Quality and compliance at a glance', 'Eastwinds Marine Consultancy website by Global Link'],
+  caps=['NCR to the shipyard on the phone (sample)', 'Quality and compliance at a glance (sample)', 'Eastwinds Marine Consultancy website by Global Link'],
   faq=[('Can it follow our own report formats?', 'Yes. Your existing forms and numbering are set up in the portal, and the PDFs keep your layout and logo.')],
   wa_text='Hello Global Link, I would like a demo of the system for marine and shipyard supervision companies.'),
  ar=dict(
@@ -274,7 +274,7 @@ P['marine'] = dict(
   mods=[('تقارير الإشراف اليومية', 'الطقس والعمالة والتقدم والفحوصات تُكتب على الهاتف وتصدر PDF.'), ('عدم المطابقة وردود الحوض', 'حالات عدم المطابقة للحوض مع الخطورة والرد والتصحيح والإغلاق.'),
         ('الفحوصات', 'سجلات الفحص والاختبار لكل تخصص، مع الحضور والتوقيع.'), ('الجودة ISO 9001', 'نماذج مضبوطة وإصدارات ومراجعة الزملاء والمخاطر والإجراءات التصحيحية.'),
         ('المشاريع والفوترة', 'مشاريع البناء الجديد والإصلاح، وجداول الدوام وفواتير العملاء مع ضريبة القيمة المضافة.'), ('موقع الشركة', 'موقع ثنائي اللغة لخدماتك وسفنك ومشاريعك.')],
-  caps=['حالة عدم مطابقة للحوض على الهاتف', 'الجودة والامتثال بنظرة واحدة', 'موقع Eastwinds Marine Consultancy من تطوير جلوبال لينك'],
+  caps=['حالة عدم مطابقة للحوض على الهاتف (نموذج)', 'الجودة والامتثال بنظرة واحدة (نموذج)', 'موقع Eastwinds Marine Consultancy من تطوير جلوبال لينك'],
   faq=[('هل يمكن اتباع نماذج تقاريرنا الحالية؟', 'نعم. تُجهَّز نماذجك وترقيمك الحالي في البوابة، وتحافظ ملفات PDF على تنسيقك وشعارك.')],
   wa_text='مرحباً جلوبال لينك، أرغب في عرض توضيحي للنظام الخاص بشركات الخدمات البحرية والإشراف على السفن.'))
 

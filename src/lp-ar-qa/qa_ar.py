@@ -84,7 +84,7 @@ def selftest(mods):
     mm['industry-lp-2'].P['logistics']['ar']['lead'] += ' مع غلوبال لينك'                               # banned spelling
     mm['industry-lp-3'].P['laundry']['ar']['tag'] = 'مغاسل, وتنظيف'                                     # punctuation
     mm['industry-lp-4'].P['pest-control']['ar']['caps'][0] = 'شاشة (تجريبي)'                             # glossary
-    mm['industry-lp'].P['contracting']['proof_ar'][0] = ('651 موظفاً', 'x')                              # numbers
+    mm['industry-lp-2'].P['marine']['proof_ar'][1] = ('ISO 9002', 'x')                                    # numbers (20as: contracting lost its figure in 20am)
     mm['industry-lp-2'].P['gyms']['ar']['mods'] = mm['industry-lp-2'].P['gyms']['ar']['mods'][:5]         # structure
     mm['industry-lp-3'].P['events']['ar']['tag'] = 'فعاليات ومعارض کبيرة'                                # Persian kaf
     p, _, _ = check(mm); kinds = {x['kind'] for x in p}
