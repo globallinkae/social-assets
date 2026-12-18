@@ -1,7 +1,7 @@
 # Gig + portfolio image content for the Fiverr / Upwork refresh (phase 2 item 17).
 # Each gig has 3 images: hero (1), screens (2), what-you-get (3). Image 1 is also rendered 4:3 for the Upwork catalog thumbnail.
-# Screens: real client screens only where names are already hidden (UEC, CKA, Eastwinds); everything else is a SAMPLE screen
-# (invented company / people) and the image says so in the corner note. No phone numbers, emails, URLs or QR codes
+# Screens: SAMPLE screens only (invented company / people, sample data) since v1.3 (18 Dec 2026, item 20at: 17 Dec rule
+# "screens use sample data only"); the image says so in the corner note. No phone numbers, emails, URLs or QR codes
 # on any image (Fiverr and Upwork do not allow contact details in gig images).
 
 AR_CHIP = 'English · العربية'
@@ -10,9 +10,9 @@ GIGS = [
  dict(code='g1-hr', name='HR, payroll & attendance portal', bg='globallink-0016',
   tag='HR · Payroll · Attendance', h1='HR, payroll and attendance <em>in one portal</em>',
   bullets=['Payslips in Arabic and English, WPS file', 'GPS check-in from the staff phone', 'Document expiry reminders'],
-  laptop='uec-pay', phone='uec-phone', note='Real system · names hidden',
+  laptop='s-pay', phone='s-pay-phone', note='Sample screens · invented data',
   s_title='Office on the desktop, <em>staff on the phone</em>',
-  screens=[('uec-pay', 'Payroll run'), ('uec-payslip', 'Payslip · Arabic + English'), ('uec-phone', 'Staff app')],
+  screens=[('s-pay', 'Payroll run'), ('s-payslip-phone', 'Payslip · Arabic + English'), ('s-pay-phone', 'Staff app')],
   get=['Employees and documents', 'Leave, loans and letters', 'Attendance app with GPS', 'Payroll and WPS bank file', 'Timesheets and client billing', 'Reports in Excel and PDF'],
   photo='globallink-0002'),
  dict(code='g2-ops', name='Operations portal', bg='construction-0037',
@@ -26,9 +26,9 @@ GIGS = [
  dict(code='g3-qms', name='ISO 9001 quality portal', bg='globallink-0026',
   tag='ISO 9001 · Quality management', h1='ISO 9001 quality portal <em>your auditor accepts</em>',
   bullets=['NCRs, corrective actions and audits', 'Document control with approvals', 'Every record numbered, PDF with QR'],
-  laptop='qms-compliance', phone='qms-ncr-phone', note='Real system · names hidden',
+  laptop='s-qms', phone='s-ncr-phone', note='Sample screens · invented data',
   s_title='Every form in your manual <em>becomes a screen</em>',
-  screens=[('qms-ar-dashboard', 'Arabic dashboard'), ('dsr-laptop', 'Daily site reports'), ('dsr-phone', 'Report from site')],
+  screens=[('s-qms-ar', 'Arabic dashboard'), ('s-dsr', 'Daily site reports'), ('s-dsr-phone', 'Report from site')],
   get=['Document registry', 'NCR and corrective actions', 'Internal audits and checklists', 'Risks, objectives and KPIs', 'Management review', 'ISO 14001 module (option)'],
   photo='globallink-0005'),
  dict(code='g4-web', name='Bilingual business website', bg='globallink-0014',
@@ -42,9 +42,9 @@ GIGS = [
  dict(code='g6-nur', name='Nursery / school portal + parent app', bg='globallink-0002',
   tag='Nursery · School', h1='Nursery portal with <em>a parent app</em>',
   bullets=['Daily reports and photos to parents', 'Attendance, fees and receipts', 'Staff app with check-in'],
-  laptop='cka-dashboard', phone='cka-staff-phone', note='Real system · names hidden',
-  s_title='The office, the classroom <em>and the parents, connected</em>', s_note='Real system (names hidden) + sample website',
-  screens=[('cka-dashboard', 'Office dashboard'), ('demo/little-lanterns-nursery', 'Nursery website (sample)'), ('cka-staff-phone', 'Staff app')],
+  laptop='s-nursery', phone='s-nursery-phone', note='Sample screens · invented data',
+  s_title='The office, the classroom <em>and the parents, connected</em>', s_note='Sample screens + sample website',
+  screens=[('s-nursery', 'Office dashboard'), ('demo/little-lanterns-nursery', 'Nursery website (sample)'), ('s-nursery-phone', 'Parent app')],
   get=['Children, classes and registers', 'Attendance and check-in', 'Fees, invoices and receipts', 'Parent app: reports, photos, messages', 'Staff app and HR', 'English + Arabic'],
   photo='nursery-0005'),
  dict(code='g8-soc', name='Bilingual social media month', bg='globallink-0014',
@@ -52,7 +52,7 @@ GIGS = [
   bullets=['Posts and reels planned for the month', 'Designed in your brand, captions EN + AR', 'LinkedIn, Instagram, TikTok, Facebook'],
   posts=['soc-p10-websites', 'soc-p19-ai', 'soc-p01-payroll'], note='Our own posts · sample month',
   s_title='Planned, designed and written <em>for your brand</em>',
-  screens=[('soc-p13-iso-qms', 'Product post'), ('soc-p04-systems', 'Arabic post'), ('soc-p07-nursery', 'Client story')], s_kind='post',
+  screens=[('soc-p18-operations', 'Product post'), ('soc-p14-websites', 'Arabic post'), ('soc-p07-nursery', 'Client story')], s_kind='post',
   get=['Content calendar', 'Post designs, English + Arabic', 'Short reels', 'Captions and hashtags', 'Scheduling after your approval', 'Monthly results report'],
   photo='globallink-0005'),
  dict(code='g9-ai', name='AI document reading', bg='globallink-0016', new=True,
@@ -80,5 +80,5 @@ PORTFOLIO = [
   laptop='gallery', phone='ph-it', note='Demo sites · fictional companies'),
  dict(code='pf4-lp', bg='globallink-0026', tag='Portfolio · landing pages', h1='Industry landing pages <em>that bring leads</em>',
   bullets=['English + Arabic pages per industry', 'Enquiry form and WhatsApp on every page', 'Lead tracking ready for ads'],
-  laptop='lp-marine', phone='ph-lp-restaurants-ar', note='Real and sample screens · names hidden'),
+  laptop='lp-marine', phone='ph-lp-restaurants-ar', note='Sample screens · invented data'),
 ]

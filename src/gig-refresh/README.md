@@ -1,4 +1,4 @@
-# Fiverr / Upwork refresh v1.1 (phase 2 item 17; v1.1 = item 20o privacy pass)
+# Fiverr / Upwork refresh v1.3 (phase 2 item 17; v1.1 = item 20o privacy pass; v1.3 = item 20at sample screens only)
 
 **DRAFTS ONLY.** Nothing has been changed on the live Fiverr, Upwork or Hsoub profiles. Abrar reviews first.
 
@@ -14,7 +14,7 @@ G5 (proposals) and G7 (accounting, Upwork only) keep their current images in med
 
 ## Rules applied
 - No phone numbers, emails, website addresses or QR codes on any image (Fiverr/Upwork ban off-platform contact). Social post images were cropped above their footer for that reason.
-- Real client screens only where names are hidden (UEC payroll/payslip/staff app, CKA dashboard/staff app, Eastwinds QMS/DSR); each image says "Real system · names hidden". Everything else is a sample screen or a demo site for a fictional company, and the image says so.
+- Since v1.3 (18 Dec): SAMPLE screens only (invented companies, people and data) — 17 Dec rule "screens use sample data only". Each image says so in its corner note. Client websites (LumiTech) are public sites, shown as such.
 - Approved names only (LumiTech appears as "Client website · LumiTech"). Library photos without national dress.
 
 ## Rebuild
@@ -29,3 +29,12 @@ Real client screens now come from ../screen-privacy/safe/: the UEC payroll lapto
 
 ## v1.2 (14 Dec 2026, item 20q)
 g3-qms-2 "Arabic dashboard" now shows the real Eastwinds Arabic QMS dashboard (the old screen came from a different client system). Rebuilt g3-qms-2 + contact-sheet.pdf; render.js 34 pages, 0 problems.
+
+## v1.3 (18 Dec 2026, item 20at) — sample screens only
+17 Dec rule: screens use sample data only, no real figures. The blurred REAL client screens are gone from every image:
+- g1-hr (1, 2, 1-thumb): UEC payroll laptop / payslip / staff phone → sample "Sample Manpower Services" payroll run, bilingual payslip phone and staff "My pay" phone (from src/industry-lp + src/sales-flyers, 20am).
+- g3-qms (1, 2, 1-thumb): Eastwinds QMS compliance / NCR phone / Arabic dashboard / DSR laptop + phone → sample ISO 9001 corrective-actions screen, sample Arabic internal-audit screen (src/sales-flyers shots_qms.py, 20ar) and sample marine DSR laptop / DSR phone / NCR phone (src/industry-lp-2 shots_marine.py, 20as).
+- g6-nur (1, 2, 1-thumb): CKA dashboard / staff phone → sample nursery "Today at a glance" dashboard and parent-app phone (20am); caption "Staff app" → "Parent app"; corner note "Sample screens + sample website".
+- g8-soc (1, 2, 1-thumb): social cards now cropped from the January drafts v1.6 (sample screens); p04 (Eastwinds Arabic QMS) and p13 (Eastwinds compliance) replaced by p14 (Arabic websites post) and p18 (operations portal post).
+- pf4-lp: marine landing page re-shot from all-pages bundle v1.12 (sample screens) with new `shots-lp.js`.
+Removed from img/: uec-pay, uec-payslip, uec-phone, cka-dashboard, cka-staff-phone, qms-compliance, qms-ncr-phone, qms-ar-dashboard, dsr-laptop, dsr-phone, soc-p04-systems, soc-p13-iso-qms. Text (gig-texts.md) unchanged. render.js: 34 pages, 0 problems; all 13 rebuilt images reviewed visually.
