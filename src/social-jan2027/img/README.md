@@ -1,5 +1,5 @@
-Copies of shared screens with the large, readable first names blurred for the social posts (item 20n, 13 Dec 2026):
-- cka-dashboard.jpg — "Good afternoon, <name>" (from ../sales-flyers/img)
-- cka-staff-phone.jpg — "Hello, <name>"
-- uec-phone.jpg — header name and "Hello <name>"
-build.py looks in this folder first. Small text on the laptop/tablet screens (unreadable at post size) is unchanged.
+Screens made for these posts (sample data only, invented companies and people):
+- site-checkin-ph.jpg, payslip-doc.jpg — made by ../shots_v16.py (item 20an, 18 Dec 2026)
+
+build.py looks in this folder first, then ../sales-flyers/img, ../industry-lp/img, ../industry-lp-2/img, ../website-demos/img.
+Since v1.7 (item 20au, 18 Dec 2026) no post uses a real client screen; the old blurred copies (cka-dashboard, cka-staff-phone, uec-phone) were removed.

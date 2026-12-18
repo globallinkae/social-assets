@@ -129,7 +129,7 @@ https://global-link.ae
 ## P04 · Arabic · Systems · Arabic
 Image: `images/p04-systems.jpg`  
 LinkedIn: Thu 07 Jan 2027 09:00 · Instagram: Wed 06 Jan 2027 09:00  
-Alt text: Arabic dashboard of a business system on a laptop, Arabic headline "Business systems in Arabic and English on every screen" and four feature chips.
+Alt text: Sample Arabic internal-audit screen of a business system on a laptop (invented data), Arabic headline "Business systems in Arabic and English on every screen" and four feature chips.
 
 **Instagram**
 
@@ -444,7 +444,7 @@ How did your site score? https://global-link.ae
 ## P12 · Client story · Marine / ISO
 Image: `images/p12-marine-iso.jpg`  
 LinkedIn: Tue 19 Jan 2027 09:00 · Instagram: Mon 18 Jan 2027 09:00  
-Alt text: Shipyard photo with a laptop showing a daily supervision report and a phone showing a non-conformity report, for Eastwinds Marine Consultancy.
+Alt text: Shipyard photo with sample screens (invented data): daily supervision reports on a laptop and a surveyor's daily report on a phone, like the portal built for Eastwinds Marine Consultancy.
 
 **Instagram**
 
@@ -481,7 +481,7 @@ https://global-link.ae
 ## P13 · Product screen · ISO / QMS
 Image: `images/p13-iso-qms.jpg`  
 LinkedIn: Wed 20 Jan 2027 09:00 · Instagram: Tue 19 Jan 2027 09:00  
-Alt text: ISO compliance dashboard on a laptop and a non-conformity report on a phone, headline "ISO 9001, without the binders".
+Alt text: Sample screens (invented data): ISO 9001 corrective actions on a laptop and a non-conformity report on a phone, headline "ISO 9001, without the binders".
 
 **Instagram**
 

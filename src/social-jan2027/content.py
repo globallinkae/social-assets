@@ -85,11 +85,11 @@ dict(id='p03', pillar='Product screen', theme='AI', lang='en', layout='showcase'
 dict(id='p04', pillar='Arabic', theme='Systems', lang='ar', layout='showcase',
   photo=None, tag='عربي · English', h='أنظمة أعمال <em>بالعربية والإنجليزية</em> في كل شاشة',
   sub='من لوحة الإدارة إلى تطبيق الهاتف: بدّل اللغة بضغطة واحدة مع بقاء البيانات نفسها.',
-  dev=[('laptop', 'qms-ar-dashboard.jpg')],
+  dev=[('laptop', 'qms-sample-ar.jpg')],
   chips=['ملفات PDF موثّقة برمز QR', 'اعتمادات برمز PIN', 'سجل تدقيق لكل تعديل', 'تطبيق على الهاتف'],
-  note='',
+  note='شاشة نموذجية · بيانات افتراضية',
   foot='واتساب ' + WA + ' · global-link.ae',
-  alt='Arabic dashboard of a business system on a laptop, Arabic headline "Business systems in Arabic and English on every screen" and four feature chips.',
+  alt='Sample Arabic internal-audit screen of a business system on a laptop (invented data), Arabic headline "Business systems in Arabic and English on every screen" and four feature chips.',
   ig=("نظامك بالعربية والإنجليزية في كل شاشة\n\n"
       "في كل نظام من جلوبال لينك: لوحة الإدارة والتقارير وتطبيق الموظفين على الهاتف — كلها باللغتين، وتنتقل بينهما بضغطة واحدة.\n\n"
       "• ملفات PDF موثّقة برمز QR\n• اعتمادات برمز PIN\n• سجل تدقيق لكل تعديل\n• النظام وبياناته ملك لشركتك\n\n"
@@ -127,7 +127,7 @@ dict(id='p05', pillar='Behind the build', theme='Process', lang='en', layout='st
 
 # ---------------- WEEK 2 ----------------
 dict(id='p06', pillar='Tip', theme='Payroll', lang='en', layout='list',
-  photo='globallink-0026.jpg', dev=[('doc', 'payslip-doc.jpg')],
+  photo='globallink-0026.jpg', dev=[('doc', 'payslip-doc.jpg')], note='Sample payslip · invented worker',
   tag='WPS checklist', h='Before you release salaries: <em>a 5-point check</em>',
   items=['Every ID and IBAN matches the bank file', 'Leave, overtime and deductions are approved',
          'New joiners and leavers are included', 'Totals match last month — or the difference is explained',
@@ -254,10 +254,10 @@ dict(id='p11', pillar='Tip', theme='Websites', lang='en', layout='list',
 dict(id='p12', pillar='Client story', theme='Marine / ISO', lang='en', layout='showcase',
   photo='marine-0013.jpg', tag='Client story · Eastwinds', h='A marine consultancy, <em>run from one portal</em>',
   sub='Integrated management portal and bilingual website built by Global Link for Eastwinds Marine Consultancy, Abu Dhabi.',
-  dev=[('laptop', 'dsr-laptop.jpg'), ('phone', 'qms-ncr-phone.jpg')],
+  dev=[('laptop', 'marine-dsr.jpg'), ('phone', 'marine-dsr-ph.jpg')],
   chips=['Daily supervision reports', 'NCRs from the phone', 'ISO compliance dashboard'],
-  note='Names hidden', foot='See how it works · ' + SITE,
-  alt='Shipyard photo with a laptop showing a daily supervision report and a phone showing a non-conformity report, for Eastwinds Marine Consultancy.',
+  note='Sample screens · invented data', foot='See how it works · ' + SITE,
+  alt='Shipyard photo with sample screens (invented data): daily supervision reports on a laptop and a surveyor\'s daily report on a phone, like the portal built for Eastwinds Marine Consultancy.',
   ig=("From the shipyard to the audit file — in one portal. ⚓\n\n"
       "Eastwinds Marine Consultancy in Abu Dhabi runs daily supervision reports, non-conformity reports and ISO compliance on the integrated management portal Global Link built for them — "
       "plus a bilingual website with vessel specification sheets.\n\n"
@@ -274,10 +274,10 @@ dict(id='p12', pillar='Client story', theme='Marine / ISO', lang='en', layout='s
 dict(id='p13', pillar='Product screen', theme='ISO / QMS', lang='en', layout='showcase',
   photo=None, tag='ISO 9001 quality portal', h='ISO 9001, <em>without the binders</em>',
   sub='Documents, audits, NCRs, corrective actions and objectives — live on one dashboard, ready for your auditor.',
-  dev=[('laptop', 'qms-compliance.jpg'), ('phone', 'qms-ncr-phone.jpg')],
+  dev=[('laptop', 'qms-sample.jpg'), ('phone', 'marine-ncr-ph.jpg')],
   chips=['Document control with versions', 'Audits and NCRs tracked to closure', 'Management review in one click'],
-  note='Names hidden', foot='Book a free 20-minute demo · ' + SITE,
-  alt='ISO compliance dashboard on a laptop and a non-conformity report on a phone, headline "ISO 9001, without the binders".',
+  note='Sample screens · invented data', foot='Book a free 20-minute demo · ' + SITE,
+  alt='Sample screens (invented data): ISO 9001 corrective actions on a laptop and a non-conformity report on a phone, headline "ISO 9001, without the binders".',
   ig=("Audit week shouldn't mean a week of hunting for files. 📂\n\n"
       "Global Link's ISO 9001 quality portal keeps documents, audits, non-conformities, corrective actions and quality objectives in one place — "
       "with versions, owners and due dates. When the auditor asks, it's one click.\n\n"
@@ -329,7 +329,7 @@ dict(id='p15', pillar='Industries', theme='Brand', lang='en', layout='mosaic',
 
 # ---------------- WEEK 4 ----------------
 dict(id='p16', pillar='Tip', theme='Controls', lang='en', layout='list',
-  photo='globallink-0014.jpg', dev=[('doc', 'payslip-doc.jpg')],
+  photo='globallink-0014.jpg', dev=[('doc', 'payslip-doc.jpg')], note='Sample payslip · invented worker',
   tag='Finance tip', h='Why every salary release should <em>need a pin</em>',
   items=['One person prepares, another approves', 'Every approval is recorded in the audit trail',
          'Nothing changes after approval without a new one', 'Every PDF carries a QR code anyone can verify'],

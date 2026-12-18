@@ -110,8 +110,12 @@ for p in POSTS:
         if lat: W(pid, 'Image', 'Latin words on the Arabic image: ' + ', '.join(sorted(set(lat))))
     if len(p['alt']) > 250: W(pid, 'Alt', f'alt text {len(p["alt"])} chars (keep under ~250)')
     shots = [d[1] for d in p.get('dev', [])]
-    sample = any(s.startswith(('ts-', 'cleaning', 'demo-')) for s in shots)
-    if sample and not p.get('note'): P(pid, 'Image', 'sample/demo screens without a label')
+    sample = any(s.startswith(('ts-', 'cleaning', 'demo-', 'qms-sample', 'marine-', 's-', 'site-checkin', 'payslip-doc', 'mp-', 'nursery')) for s in shots)
+    if sample and not p.get('note') and not re.search(r'sample|نموذج', p.get('sub', ''), re.I): P(pid, 'Image', 'sample/demo screens without a label')
+    # 17 Dec rule: screens use sample data only — real (blurred) client screens are no longer allowed (item 20au)
+    real = [s for s in shots if re.match(r'(uec-|cka-|dsr-laptop|dsr-phone|qms-ncr-phone|qms-compliance|qms-ar-dashboard)', s)]
+    if real: P(pid, 'Image', 'real client screen: ' + ', '.join(real))
+    if p.get('note') == 'Names hidden': P(pid, 'Image', 'note "Names hidden" belongs to real screens — use a sample note')
 
 # ---- dist files
 def fname(p): return f"{p['id']}-{p['theme'].lower().replace(' / ', '-').replace(' ', '-')}.jpg"
