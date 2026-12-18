@@ -8,7 +8,7 @@ D = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.abspath(os.environ.get('OUT', D + '/lp')); IMG = os.path.abspath(os.environ.get('IMG', D + '/../../prof/img'))
 os.makedirs(OUT + '/img', exist_ok=True)
 for f, w in ([] if not os.path.isdir(IMG) else [('logo.png', 0), ('aacc-web.jpg', 1400), ('ew-phone.jpg', 600), ('lt-phone.jpg', 600), ('lt-web.jpg', 1400), ('ew-web.jpg', 1400),
-             ('uec-pay.jpg', 1400), ('uec-phone.jpg', 600), ('ts-camera.jpg', 600), ('ts-filled.jpg', 1400)]):
+             ('ts-camera.jpg', 600), ('ts-filled.jpg', 1400)]):
     if w == 0: shutil.copy(f"{IMG}/{f}", f"{OUT}/img/{f}"); continue
     im = Image.open(f"{IMG}/{f}").convert('RGB'); im.thumbnail((w, w * 3)); im.save(f"{OUT}/img/{f}", quality=80, optimize=True, progressive=True)
 

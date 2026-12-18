@@ -41,3 +41,15 @@ r10-daily-pdf-ig rebuilt: img/ew-invoice.jpg now blurs the real project line, su
 
 ## Priority P3 (17 Dec 2026): AI timesheet-pack reel
 `ai-pack-tt` / `ai-pack-ig` (specs_b5.py) — AI reading of a paper timesheet pack, SAMPLE screens from src/social-ai-pack/shots.py (paper-stack.png, pack-upload, pack-review, pack-flow, pack-phone in img/). engine.html has a new scene type `photo` (image without a device frame, slow zoom; existing scenes unchanged). videos/ai-pack-tt.mp4 21.2 s, ai-pack-ig.mp4 18.7 s, contact sheet videos/contact-sheet-ai-pack.jpg. Drafts only — plan.json, media/ and Buffer untouched.
+
+## Item 20av (19 Dec 2026) · sample screens only in r02 / r06 / r13 / r14
+17 Dec rule: screens use sample data only (no real client screens, even blurred). Rebuilt with SAMPLE screens (invented
+companies / people / figures, each labelled "Sample screen · invented data"):
+- r02 nursery staff (tt + ig): new `img/nursery-staff-ph.jpg` (staff app: clocked in, rota, leave, payslip — `shots_b6.py`) + `nursery.jpg` dashboard. r02-ig dashboard line now "Classes, staff and daily reports, on one dashboard."
+- r14 tablet sign-in (tt + ig): `nursery-tab.jpg` class tablet + `nursery.jpg` + `nursery-policy-ph.jpg` (staff app). r14-ig hook tag "CKA Connect" → "Nursery systems" (a sample screen must not look like CKA's own); policy line now "Staff read and sign nursery policies right in the app."
+- r06 payslips (tt + ig): `mp-ph.jpg` worker app, `mp-payslip-ph.jpg` (phone payslip), `mp-pay.jpg` (WPS button), `hr-overview.jpg`.
+- r13 year end (tt + ig): `hr-overview.jpg`, `mp-pay.jpg`, `qms-sample.jpg`, `mp-payslip-ph.jpg` (clean-profit was already a sample).
+- Copy, voices, music, seeds unchanged except the lines named above.
+- `qa_real.py` lists the videos that still show a real client screen and img/ files no spec uses. Left (next run): **r05 audit docs** (qms-release-log, qms-compliance), **r07 quiz** (quiz-ask, quiz-phone), **r10 daily PDF** (dsr-laptop, dsr-phone, ew-invoice) — need sample QMS release-log / quiz / DSR + invoice screens (src/industry-lp-2/shots_marine.py and src/sales-flyers/shots_qms.py can be reused).
+- Real-screen files no build uses any more were removed from the repo (still in git history): industry-lp/img cka-* ×4, uec-* ×4, dsr-laptop, qms-compliance; ads-month1/lp/img uec-pay, uec-phone; social-v2/img cka-* ×4, uec-* ×6, qms-ar-risk, qms-chat-phone, qms-ncr-phone, ops-dashboard-aed. src/screen-privacy/safe/ (blurred masters) is kept; privacy.py rebuilds from git history.
+- Still a real (blurred) screen: `img/qms-ar-dashboard.jpg`, read by src/live-plan-fix/build.py (20r drafts) — check those drafts next.

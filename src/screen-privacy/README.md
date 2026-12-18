@@ -24,3 +24,5 @@
 - **Older reels in media/batch3/** (used by the live social plan) were made from the unblurred screens; they are not changed by this work.
 
 - **Done (item 20q, 14 Dec):** flyer 06 ISO 9001 (EN + AR pages), Fiverr / Upwork g3-qms-2 + contact sheet, January 2027 social post p04 (v1.3) rebuilt with the new qms-ar-dashboard; social-v2 draft video r10-daily-pdf-ig rebuilt with the blurred invoice. qms-chat-phone and uec-attendance are not used by any current build; their img copies are now the blurred masters anyway.
+
+- **Item 20av (19 Dec):** since the 17 Dec rule (sample data only) no build reads the blurred img/ copies of cka-* / uec-* / dsr-laptop / qms-compliance in industry-lp, ads-month1/lp or social-v2 (r02 / r06 / r13 / r14 videos now use sample screens), so those copies were removed from the repo. privacy.py still rebuilds safe/ from git history (commit b79a768). Still using real (blurred) screens: social-v2 r05 / r07 / r10 drafts and live-plan-fix (qms-ar-dashboard) — see src/social-v2/qa_real.py.

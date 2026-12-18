@@ -7,7 +7,7 @@ D = os.path.dirname(os.path.abspath(__file__)); S = os.path.abspath(D + '/..'); 
 SETS = [('Month-1 ad pages', S + '/ads-month1/lp'), ('Industry set 1', S + '/industry-lp/out/lp'), ('Industry set 2', S + '/industry-lp-2/out/lp'),
         ('Industry set 3', S + '/industry-lp-3/out/lp'), ('Industry set 4', S + '/industry-lp-4/out/lp'),
         ('Industry set 5', S + '/industry-lp-5/out/lp'), ('Industry set 6', S + '/industry-lp-6/out/lp')]
-SKIP = {'README-UPLOAD.txt', 'lt-phone.jpg', 'uec-pay.jpg', 'uec-phone.jpg'}   # not used by any page (uec-* real screens dropped from ai-payroll in v1.8)
+SKIP = {'README-UPLOAD.txt', 'lt-phone.jpg', 'uec-pay.jpg', 'uec-phone.jpg'}   # not used by any page (uec-* real screens dropped from ai-payroll in v1.8; the files left the repo 19 Dec, item 20av)
 if os.path.exists(D + '/out'): shutil.rmtree(D + '/out')
 os.makedirs(OUT + '/img'); os.makedirs(DIST, exist_ok=True)
 rows = []; seen = {}
