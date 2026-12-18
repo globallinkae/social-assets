@@ -5,7 +5,7 @@ import soundfile as sf, numpy as np
 from specs import VIDEOS
 from music import compose
 D = os.path.dirname(os.path.abspath(__file__)); os.makedirs(D + '/out', exist_ok=True); os.makedirs(D + '/tmp', exist_ok=True)
-TTS = '/tmp/claude-0/-home-claude/2d74f7b3-642a-5c39-a7ec-8eada70396a8/scratchpad/tts/'
+TTS = os.environ.get('TTS', D + '/tts/')
 from kokoro_onnx import Kokoro
 K = Kokoro(TTS + 'kokoro-v1.0.onnx', TTS + 'voices-v1.0.bin')
 for name in sys.argv[1:]:

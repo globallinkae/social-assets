@@ -56,7 +56,7 @@ body{font-family:"Inter Display",Inter,sans-serif;color:#fff}
 #cap .w{opacity:.35}#cap .w.on{opacity:1}#cap .w.hot{color:var(--ac)}
 </style></head><body>
 <div id="st"><div id="bg"></div><div id="scene"></div>
-<div id="bar"><i></i></div><div id="top"><img src="../prof/img/logo.png"><span>Global Link</span></div>
+<div id="bar"><i></i></div><div id="top"><img src="img/logo.png"><span>Global Link</span></div>
 <div id="cap"><div class="box"></div></div></div>
 <script>
 const S=window.SPEC||JSON.parse(decodeURIComponent(location.hash.slice(1)||'%7B%7D'));
@@ -68,10 +68,10 @@ function init(spec){
  const sc=document.getElementById('scene');let t=0;
  spec.scenes.forEach((s,i)=>{s.t0=t;t+=s.dur;const d=document.createElement('div');d.className='sc '+s.type;d.id='s'+i;
   if(s.type==='hook'){d.innerHTML=(s.tag?`<div class="tag">${s.tag}</div>`:'')+`<div class="big">${s.text.split(' ').map(w=>`<span class="${(s.hl||[]).includes(w)?'hl':''}">${w}</span>`).join(' ')}</div>`;}
-  if(s.type==='screen'){const dev=s.dev||'laptop';d.innerHTML=`<div class="stage"><div class="${dev}">${dev==='laptop'?'<div class="lid">':''}<div class="scr"><img src="../prof/img/${s.img}"><div class="ring"></div></div>${dev==='laptop'?'</div><div class="base"></div>':''}</div></div>`+(s.pill?`<div class="pill">${s.pill}</div>`:'');}
+  if(s.type==='screen'){const dev=s.dev||'laptop';d.innerHTML=`<div class="stage"><div class="${dev}">${dev==='laptop'?'<div class="lid">':''}<div class="scr"><img src="img/${s.img}"><div class="ring"></div></div>${dev==='laptop'?'</div><div class="base"></div>':''}</div></div>`+(s.pill?`<div class="pill">${s.pill}</div>`:'');}
   if(s.type==='stat'){d.innerHTML=`<div class="num">${s.num}</div><div class="lbl">${s.label}</div>`+(s.was?`<div class="was">${s.was}</div>`:'');}
   if(s.type==='list'){d.innerHTML=`<div class="t">${s.title}</div>`+s.items.map(x=>`<div class="it"><i>✓</i><span>${x}</span></div>`).join('');}
-  if(s.type==='end'){d.innerHTML=`<img src="../prof/img/logo.png"><div class="n">${s.name}</div><div class="l">${s.line}</div><div class="cta">${s.cta.map((c,k)=>`<span class="${k===0&&s.wa?'wa':''}">${c}</span>`).join('')}</div>`;}
+  if(s.type==='end'){d.innerHTML=`<img src="img/logo.png"><div class="n">${s.name}</div><div class="l">${s.line}</div><div class="cta">${s.cta.map((c,k)=>`<span class="${k===0&&s.wa?'wa':''}">${c}</span>`).join('')}</div>`;}
   sc.appendChild(d);});
  spec.total=t;
  // prepare screen image geometry after load
