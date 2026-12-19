@@ -36,15 +36,15 @@ md += ['', '## Enquiry log', '', 'File: `Global-Link-Enquiry-Log-v1.0.xlsx` (One
        '| Status | Meaning |', '|---|---|'] + [f'| {a} | {b} |' for a, b in STATUSES]
 md += ['', '## Client messages (WhatsApp + email, EN + AR)', '',
        'Same text for WhatsApp and email. For email, start with "Dear {name}," and end with the email signature. Reply in the language the client wrote in.', '',
-       'Placeholders: `{name}` `{need}` `{your_name}` `{size_question}` `{slot_1}` `{slot_2}` `{day}` `{date}` `{time}` `{teams_link}`. Write slots like "Tuesday 23 December, 11:30".', '',
+       'Placeholders: `{name}` `{need}` `{PRIVATE_BOOKING_LINK}` `{size_question}` `{slot_1}` `{slot_2}` `{day}` `{date}` `{time}` `{teams_link}`. Write slots like "Tuesday 23 December, 11:30".', '',
        '**`{size_question}` by need**', '', '| Need | EN | AR |', '|---|---|---|'] + [f'| {a} | {b} | {c} |' for a, b, c in SIZE_Q] + ['']
 for m in MESSAGES:
     md += [f'### {m["code"]} · {m["en"]} · {m["ar"]}', '', f'*When:* {m["when"]}', '', f'**EN** · Subject: {m["subj_en"]}', '', '```', m['en_text'], '```', '',
            f'**AR** · الموضوع: {m["subj_ar"]}', '', '```', m['ar_text'], '```', '']
-md += ['## Messages to Abrar (direct WhatsApp chat only, EN)', '']
+md += ['## Messages to Abrar (direct WhatsApp chat only, EN)', '', 'Booked demos need no message: the meeting appears in Abrar\'s Outlook calendar and his phone notifies him. Message him only for these:', '']
 for c, n, t in ABRAR_MSGS:
     md += [f'### {c} · {n}', '', '```', t, '```', '']
-md += ['## Appendix A · Calendar and Teams setup checklist (for Abrar)', '',
+md += ['## Appendix A · Calendar and Teams setup checklist (for Abrar)', '', f'**{SETUP_NOTE}**', '',
        'Account settings — done by Abrar, or by Claude in his browser only with his OK.', '']
 for g, items in SETUP:
     md += [f'**{g}**', ''] + [f'- [ ] {x}' for x in items] + ['']
@@ -172,9 +172,9 @@ h = [f"<!doctype html><html lang=en><head><meta charset=utf-8><title>Global Link
 h.append(f"""<div class=cover><div class=b><img src=img/logo.png>Global Link</div>
 <div><div style="font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#F5B82E;font-weight:800">Internal · standard operating procedure · {V}</div>
 <h1>From enquiry to<br><em>online demo</em></h1><div style="font-size:13px;opacity:.85;max-width:150mm">{E(PURPOSE)}</div>
-<div class=flow><div><b>1</b>Enquiry arrives at info@, form or WhatsApp</div><div><b>2</b>Reply within 2 working hours and confirm the need</div>
-<div><b>3</b>Offer 2 slots, send the Teams invitation from Abrar's calendar</div><div><b>4</b>Update Abrar and log it</div></div>
-<div class=hours><div><b>Mon–Thu · 10:00–15:00</b>Online demos on Microsoft Teams</div><div><b>Friday</b>No meetings</div><div><b>Sat–Sun</b>WhatsApp and phone calls only (by Abrar)</div></div></div>
+<div class=flow><div><b>1</b>Enquiry arrives at info@, form or WhatsApp</div><div><b>2</b>Reply within 2 working hours and confirm (the form has the details)</div>
+<div><b>3</b>Send the private Bookings link (or offer 2 slots and send the Teams invitation)</div><div><b>4</b>The meeting lands in Abrar's calendar; log it</div></div>
+<div class=hours><div><b>Mon–Thu · 10:00–15:00</b>Online demos on Microsoft Teams</div><div><b>Friday</b>No meetings</div><div><b>Sat–Sun</b>WhatsApp replies only (calls are Abrar's own)</div></div></div>
 <div class=cnote>Procedure in English · client messages in English and Arabic · internal draft, {DATE} · Global Link International LLC, Abu Dhabi.</div></div>""")
 
 h.append("<h2>Where enquiries arrive and targets</h2><table><tr><th>Channel</th><th>Where</th><th>Note</th></tr>" +
@@ -202,13 +202,13 @@ h.append("<div class=sec><h2>Client messages · WhatsApp and email · EN + AR</h
 h.append("<table><tr><th>Need</th><th><code>{size_question}</code> · EN</th><th style='text-align:right'>AR</th></tr>" +
          ''.join(f"<tr><td class=s>{E(a)}</td><td>{E(b)}</td><td class=ar>{E(c)}</td></tr>" for a, b, c in SIZE_Q) + "</table>")
 for i, m in enumerate(MESSAGES):
-    if i in (2, 5): h.append("<div class=sec></div>")
+    if i in (): h.append("<div class=sec></div>")
     h.append(f"<div class=mhd><b><i>{m['code']}</i>{E(m['en'])}</b><span>{E(m['ar'])}</span></div><div class=when>{E(m['when'])}</div>")
     h.append(f"<div class=pair><div class=msg><div class=k>EN · subject: {E(m['subj_en'])}</div>{EB(m['en_text'])}</div><div class='msg ar'><div class=k>عربي · الموضوع: {E(m['subj_ar'])}</div>{EB(m['ar_text'])}</div></div>")
 h.append("</div>")
-h.append("<div class=sec><h2>Messages to Abrar · direct WhatsApp chat only</h2><p class=lead>Never in a group. Only these fields.</p><div class=pair style='grid-template-columns:1fr 1fr'>" +
+h.append("<div class=sec><h2>Messages to Abrar · direct WhatsApp chat only</h2><p class=lead>Booked demos need no message: the meeting lands in Abrar's Outlook calendar and his phone notifies him. Message him only for office visits, urgent or unusual enquiries. Never in a group; only these fields.</p><div class=pair style='grid-template-columns:1fr 1fr'>" +
          ''.join(f"<div class=u><b>{c} · {E(n)}</b><br>{EB(t)}</div>" for c, n, t in ABRAR_MSGS) + "</div>")
-h.append("<h2 style='margin-top:16px'>Appendix A · Calendar and Teams setup (for Abrar)</h2><p class=lead>Account settings: done by Abrar, or by Claude in his browser only with his OK. Tick each line once.</p><div class=chk>")
+h.append(f"<h2 style='margin-top:16px'>Appendix A · Calendar and Teams setup (for Abrar)</h2><div class=warn><b>{E(SETUP_NOTE)}</b></div><p class=lead>Account settings: done by Abrar, or by Claude in his browser only with his OK. Tick each line once.</p><div class=chk>")
 for g, items in SETUP:
     h.append(f"<div><h3>{E(g)}</h3><ul>" + ''.join(f'<li>{E(x)}</li>' for x in items) + "</ul></div>")
 h.append("</div></div>")

@@ -6,50 +6,49 @@ Sources: GitHub `src/enquiry-sop/` (content.py, build.py). PDF + enquiry log: On
 
 ## Purpose
 
-Every enquiry gets a fast, friendly reply and, where it fits, a free 20-minute online demo on Microsoft Teams with Muhammad Abrar, booked by the Global Link team in a free slot of his calendar. Clients never book themselves. This procedure is for the Global Link support team member who looks after info@global-link.ae and Abrar's meetings.
+Every enquiry gets a fast, friendly reply and, where it fits, a free 20-minute online demo on Microsoft Teams with Muhammad Abrar, in a free slot of his calendar. The enquiry form already asks the qualifying questions, so the Global Link support team confirms and schedules. Route A: a private Microsoft Bookings link that only shows Abrar's free slots. Route B (fallback): offer 2 slots and send the Teams invitation from his shared calendar. Clients never see a public booking page.
 
 ## Where enquiries arrive
 
 | Channel | Where | Note |
 |---|---|---|
-| Email | info@global-link.ae | All forms (website contact page and landing pages) send here. Direct emails too. |
-| Website / landing-page form | arrives in info@ as an email | Fields: name, company, phone, email, service, message; from landing pages v2.0 also "Preferred time" and "Meeting type". |
-| WhatsApp | Global Link business WhatsApp | Reply in WhatsApp; ask for an email address so the Teams invitation can be sent. |
-| Phone call | Global Link number | Note the details straight into the log, then follow the same steps. |
-| Referral / Abrar forwards | from Abrar | Abrar forwards a contact; treat it as a new enquiry (source "Referral"). |
+| Website / landing-page form | arrives in info@ as one email | Already answers: name, company, industry, number of children or staff, what they need, online demo or office visit, preferred day/time (Mon–Thu 10:00–15:00), mobile/WhatsApp, email. No need to ask again. |
+| Email | info@global-link.ae | Direct emails. Ask the short qualifying questions (T1c). |
+| WhatsApp | Global Link business WhatsApp | Reply in WhatsApp (T1c); ask for an email address so the Teams invitation can be sent. |
+| Referral / Abrar forwards | from Abrar | Treat it as a new enquiry (source "Referral"). |
+| Phone calls | Abrar's mobile | Handled by Abrar himself. If he asks you to book a demo after a call, follow the same steps. |
 
 ## Targets
 
-- **First reply:** within 2 working hours of the enquiry arriving (your working hours)
-- **Teams invitation:** the same day the client picks a time
-- **Update Abrar:** as soon as the call is booked (one WhatsApp message to Abrar only)
+- **First reply:** within 2 working hours of the enquiry arriving (Monday–Thursday working hours)
+- **Meeting in the calendar:** Route A: as soon as the client picks a time in Bookings (automatic). Route B: the same day the client picks a time.
+- **Abrar informed:** automatic: the meeting appears in his Outlook calendar and his phone notifies him. Message him only for office visits, urgent or unusual enquiries.
 - **Log:** every real enquiry, the same day (spam, job seekers and suppliers are not logged)
-- **Unanswered enquiry:** one follow-up after 2 working days, then close as "Lost — no reply" after 7 days
+- **Unanswered enquiry:** one follow-up (T8) after 2 working days, then "Lost — no reply" after 7 days
 
 ## Step by step
 
 | # | Step | What to do |
 |---|---|---|
-| 1 | Read | Open the enquiry. Check: is it a real client enquiry (not a job seeker, supplier or spam)? Which service? Which language did they write in? Is it an existing client with a support problem (then tell Abrar at once, do not book a demo)? |
-| 2 | Log it | Add a row in the enquiry log: date, source, name, company, need, status "New". Give it the next reference (ENQ-YYMMDD-NN). |
-| 3 | Reply and confirm the need | Send template T1 (or T5 at the weekend) in the client's language — Arabic if they wrote in Arabic. Ask the 2–3 qualifying questions. Status → "Replied". |
-| 4 | Qualify | From their answer, fill in the log: company, industry, emirate, size (children / staff), what they need first, online or office, who will join. You do not need every answer before offering times. |
-| 5 | Offer 2 slots | Check Abrar's calendar (rules below). Offer 2 free slots on 2 different days, Monday–Thursday, 10:00–15:00. Put both as "Tentative · hold" in the calendar so nobody else takes them. |
-| 6 | Send the Teams invitation | When they pick one: open the hold in Abrar's calendar, turn it into a Teams meeting from Abrar's calendar, add the client's email, paste the T2 text, send. Delete the other hold. Send T2 on WhatsApp too. Status → "Call booked". |
-| 7 | Update Abrar | Send the "Update Abrar" message (U1) in your direct WhatsApp chat with Abrar. Nothing in groups. |
-| 8 | Remind | The working day before the call (by 16:00), send T3. On the call day, check at 09:30 that the meeting is still in the calendar and not moved. |
-| 9 | After the call | If they did not join after 10 minutes: send T4 and offer 2 new slots. If the demo happened: status → "Demo done"; Abrar sends the recap and the proposal himself; you set the next-step date he gives you. |
+| 1 | Read | Open the enquiry. Form enquiries already carry the answers. Check: real client (not a job seeker, supplier or spam)? Which service? Online demo or office visit? Which language? An existing client with a problem → tell Abrar at once, no demo. |
+| 2 | Log it | Add a row in the enquiry log with the form details. Status "New". Next reference ENQ-YYMMDD-NN. |
+| 3 | Reply and confirm | In the client's language (Arabic if they wrote in Arabic). Form enquiry → T1 (Route A, Bookings link) or T1b (Route B, 2 slots near their preferred time). WhatsApp / email without the form → T1c (short qualifying questions + link or slots). Saturday/Sunday → T5 only. Status → "Replied". |
+| 4A | Route A · Bookings (first choice) | The private link shows only Abrar's free slots Mon–Thu 10:00–15:00. When the client picks one, Bookings creates the Teams link, sends their confirmation and reminders, and puts the meeting in Abrar's calendar. You get a notification: check the entry, status → "Call booked". |
+| 4B | Route B · manual (fallback) | Check Abrar's calendar (rules below). Offer 2 free slots on 2 different days and hold them as "Tentative · hold — {company}". When they pick one: turn the hold into a Teams meeting from Abrar's calendar, add the client's email, paste the T2 text, send; delete the other hold; send T2 on WhatsApp too. Status → "Call booked". |
+| 5 | Office visit asked | Never confirm a visit yourself. Send T7, ask Abrar (U1), wait for his answer. |
+| 6 | Remind | Route A: Bookings sends reminders. Route B: send T3 the working day before (by 16:00). On the call day, check at 09:30 that the meeting is still there. |
+| 7 | After the call | Nobody joined after 10 minutes → T4. Demo happened → status "Demo done"; Abrar sends the recap and the proposal himself; set the next-step date he gives you. |
 
 ## Calendar rules
 
 - Online meetings only Monday to Thursday, 10:00–15:00 (UAE time). The last slot starts at 14:30.
 - Use the slot grid: 10:00 · 10:45 · 11:30 · 12:15 · 13:00 · 13:45 · 14:30. Each booking is a 30-minute block (20-minute demo + questions), so 15 minutes stay free between calls.
 - Never book over, or move, anything already in Abrar's calendar. Office and physical meetings for other projects are always entered first and always win. A "Private", "Tentative" or "Busy" entry counts as taken.
-- Leave 1 hour free before and after any meeting that is outside Abrar's office (travel time).
-- Maximum 4 online demos a day. If a day already has 4, offer the next day.
-- Friday: no meetings at all. Saturday and Sunday: no online meetings — Abrar handles WhatsApp and phone calls himself; you may book their online demo for Monday–Thursday.
+- Leave 1 hour free before and after any meeting that is outside Abrar's office (travel time). For Route A, outside meetings are entered in the calendar with the travel time included, so Bookings hides those slots too.
+- Maximum 4 online demos a day. Check each morning: if a day already has 4, block the rest of that day's window ("Busy — demo limit") so Bookings stops offering it.
+- Friday: no meetings at all. Saturday and Sunday: no online meetings; you answer WhatsApp only (T5) and book the demo for Monday–Thursday. Phone calls to Abrar's mobile are his own.
 - Offer slots from the next working day (not the same day unless Abrar says so), and on 2 different days.
-- Hold the 2 offered slots as "Tentative · hold — {company}". Remove holds that were not chosen, and any hold without a reply after 2 working days.
+- Route B only: hold the 2 offered slots as "Tentative · hold — {company}". Remove holds that were not chosen, and any hold without a reply after 2 working days.
 - Time zone is always UAE time (GST, UTC+4). For a client abroad, write both times in the message.
 - If Abrar adds, moves or cancels a meeting himself, his change wins. If a booked demo has to move, send T6 at once with 2 new slots.
 
@@ -70,7 +69,7 @@ Every enquiry gets a fast, friendly reply and, where it fits, a free 20-minute o
 ## Office visits
 
 - Never confirm an office visit yourself.
-- Reply with T7, then ask Abrar in your direct chat (U3). Wait for his answer before replying with a date.
+- Reply with T7, then ask Abrar in your direct chat (U1). Wait for his answer before replying with a date.
 - Visits are mainly for signing, onboarding or a serious buyer who asks. An online demo first is normally the better offer.
 
 ## When to pass it to Abrar
@@ -79,23 +78,24 @@ Every enquiry gets a fast, friendly reply and, where it fits, a free 20-minute o
 |---|---|
 | Price questions | Say Abrar will go through options and prices in the call. The only price you may give: one-page websites from AED 2,500. |
 | Discounts, contracts, payment, invoices | Never answer; tell Abrar. |
-| An existing client with a problem | Tell Abrar at once (U2 with "SUPPORT" in the first line). Do not book a demo. |
+| An existing client with a problem | Tell Abrar at once (U2, first line "SUPPORT"). Do not book a demo. |
 | Big company or government body | Reply normally, then tell Abrar the same day before offering times — he may want a longer meeting. |
-| Office visit asked | Ask Abrar first (U3). |
+| Office visit asked | Ask Abrar first (U1). |
 | Complaint, press, partner or reseller offers | Thank them, say Abrar will contact them, and tell Abrar. |
 | Job seekers, suppliers, spam | No demo. Job seekers: polite standard reply only if needed. Do not log spam. |
 
 ## Daily routine
 
-- **Start of day:** Check info@, WhatsApp and missed calls. Reply to everything new (T1 / T5). Check today's and tomorrow's demos are still in the calendar.
-- **Midday:** Check info@ and WhatsApp again. Turn chosen slots into Teams invitations. Remove expired holds.
-- **Before you finish:** Send T3 reminders for the next working day. Follow up enquiries with no reply after 2 working days. Update every status in the log.
-- **Every Thursday:** Send Abrar the next week's demo list (U4): day, time, company, need.
+- **Start of day:** Check info@, WhatsApp and Bookings notifications. Reply to everything new. Check today's and tomorrow's demos are still in the calendar and no day has more than 4.
+- **Midday:** Check info@ and WhatsApp again. Route B: turn chosen slots into Teams invitations; remove expired holds.
+- **Before you finish:** Route B: send T3 reminders for the next working day. Send T8 to enquiries with no reply after 2 working days. Update every status in the log.
+- **Saturday / Sunday:** WhatsApp only: reply with T5, log the enquiry, and on Monday send T1 / T1b / T1c.
 
 ## Privacy
 
 - Client details live only in three places: the info@global-link.ae mailbox, the enquiry log and Abrar's calendar.
-- No client data in WhatsApp groups. The "Update Abrar" message goes only in your direct chat with Abrar, with the fields in U1 and nothing more.
+- No client data in WhatsApp groups. Messages to Abrar (U1, U2) go only in your direct chat with him, with those fields and nothing more.
+- The private Bookings link is sent only to confirmed enquiries. Never post it on the website, social media, flyers or first-contact messages.
 - If a client sends files on WhatsApp (staff lists, IDs, salary sheets, invoices), do not forward them: ask them to email info@ instead, and delete them from your phone.
 - Do not keep client files or screenshots on a personal laptop or phone. Do not save client details in your personal contacts.
 - Never mention one client's name or details to another client. In demos, only sample data is shown.
@@ -119,7 +119,7 @@ File: `Global-Link-Enquiry-Log-v1.0.xlsx` (OneDrive, shared only with Abrar; mov
 
 Same text for WhatsApp and email. For email, start with "Dear {name}," and end with the email signature. Reply in the language the client wrote in.
 
-Placeholders: `{name}` `{need}` `{your_name}` `{size_question}` `{slot_1}` `{slot_2}` `{day}` `{date}` `{time}` `{teams_link}`. Write slots like "Tuesday 23 December, 11:30".
+Placeholders: `{name}` `{need}` `{PRIVATE_BOOKING_LINK}` `{size_question}` `{slot_1}` `{slot_2}` `{day}` `{date}` `{time}` `{teams_link}`. Write slots like "Tuesday 23 December, 11:30".
 
 **`{size_question}` by need**
 
@@ -130,29 +130,97 @@ Placeholders: `{name}` `{need}` `{your_name}` `{size_question}` `{slot_1}` `{slo
 | Website | Do you have a website today? If yes, please share the link. | هل لديكم موقع إلكتروني حالياً؟ إن وُجد، يُرجى مشاركة الرابط. |
 | Not clear yet | Which part of your work would you like to make easier first? | ما الجزء من عملكم الذي تودّون تسهيله أولاً؟ |
 
-### T1 · First reply · confirm the need · offer 2 times · الرد الأول · تأكيد الطلب · اقتراح موعدين
+### T1 · Form enquiry · confirm + private booking link (Route A) · طلب عبر النموذج · تأكيد + رابط الحجز الخاص
 
-*When:* Within 2 working hours of a new enquiry (Monday–Thursday, and Friday if you work).
+*When:* First reply to a form enquiry, Monday–Thursday, within 2 working hours.
+
+**EN** · Subject: Your Global Link enquiry — choose a time for your online demo
+
+```
+Hello {name},
+
+Thank you for your enquiry about {need} — we have all your details.
+
+Please choose a time for your free 20-minute online demo with Muhammad Abrar on Microsoft Teams here:
+{PRIVATE_BOOKING_LINK}
+
+It shows the free times, Monday to Thursday, 10:00–15:00 (UAE time). You will receive the Teams link and a reminder automatically. If none of the times suits you, just reply and we will find one.
+
+Global Link support team · info@global-link.ae · global-link.ae
+```
+
+**AR** · الموضوع: استفساركم لدى جلوبال لينك — اختاروا موعد العرض التوضيحي
+
+```
+مرحباً {name}،
+
+شكراً لاستفساركم بخصوص {need}، وقد وصلتنا جميع بياناتكم.
+
+يُرجى اختيار موعد العرض التوضيحي المجاني عبر الإنترنت (20 دقيقة) مع الأستاذ محمد أبرار على Microsoft Teams من هنا:
+{PRIVATE_BOOKING_LINK}
+
+يعرض الرابط المواعيد المتاحة من الإثنين إلى الخميس، من 10:00 إلى 15:00 (بتوقيت الإمارات). وستصلكم دعوة Teams وتذكير تلقائياً. وإن لم يناسبكم أي موعد، يكفي الرد على هذه الرسالة وسنحدد موعداً مناسباً.
+
+فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae
+```
+
+### T1b · Form enquiry · confirm + 2 times (Route B) · طلب عبر النموذج · تأكيد + اقتراح موعدين
+
+*When:* First reply to a form enquiry when Bookings is not used. Choose 2 slots close to the preferred time in the form.
+
+**EN** · Subject: Your Global Link enquiry — free 20-minute online demo
+
+```
+Hello {name},
+
+Thank you for your enquiry about {need} — we have all your details.
+
+We would be glad to show you a free 20-minute online demo on Microsoft Teams with Muhammad Abrar. Two times we can offer (UAE time):
+• {slot_1}
+• {slot_2}
+
+Just reply with the one that suits you and we will send the Teams invitation.
+
+Global Link support team · info@global-link.ae · global-link.ae
+```
+
+**AR** · الموضوع: استفساركم لدى جلوبال لينك — عرض توضيحي مجاني لمدة 20 دقيقة
+
+```
+مرحباً {name}،
+
+شكراً لاستفساركم بخصوص {need}، وقد وصلتنا جميع بياناتكم.
+
+يسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams مع الأستاذ محمد أبرار. يمكننا أن نقترح أحد الموعدين التاليين (بتوقيت الإمارات):
+• {slot_1}
+• {slot_2}
+
+يكفي الرد بالموعد المناسب لكم وسنرسل لكم دعوة Teams.
+
+فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae
+```
+
+### T1c · WhatsApp / email enquiry (no form) · short questions · استفسار عبر واتساب أو البريد (دون النموذج) · أسئلة قصيرة
+
+*When:* First reply when the enquiry did not come through the form. Add the Bookings link (Route A) or 2 slots (Route B) at the end.
 
 **EN** · Subject: Your enquiry to Global Link — free 20-minute online demo
 
 ```
 Hello {name},
 
-Thank you for contacting Global Link about {need}. I'm {your_name} from the Global Link team.
+Thank you for contacting Global Link about {need}.
 
-So we can prepare the right demo for you, could you tell me:
+So we can prepare the right demo for you, could you tell us:
 1. Your company name and what it does
 2. {size_question}
 3. What you would most like the system to do first
+4. Your email, for the Teams invitation
 
-We'd be glad to show you a free 20-minute online demo on Microsoft Teams with Muhammad Abrar. Two times we can offer (UAE time):
-• {slot_1}
-• {slot_2}
+We would be glad to show you a free 20-minute online demo on Microsoft Teams with Muhammad Abrar. Choose a time here: {PRIVATE_BOOKING_LINK}
+(or: two times we can offer, UAE time: {slot_1} · {slot_2})
 
-Just reply with the one that suits you and I'll send the Teams invitation. If neither works, tell me a day from Monday to Thursday that suits you.
-
-{your_name} · Global Link team · info@global-link.ae · global-link.ae
+Global Link support team · info@global-link.ae · global-link.ae
 ```
 
 **AR** · الموضوع: استفساركم لدى جلوبال لينك — عرض توضيحي مجاني عبر الإنترنت لمدة 20 دقيقة
@@ -160,25 +228,23 @@ Just reply with the one that suits you and I'll send the Teams invitation. If ne
 ```
 مرحباً {name}،
 
-شكراً لتواصلكم مع جلوبال لينك بخصوص {need}. معكم {your_name} من فريق جلوبال لينك.
+شكراً لتواصلكم مع جلوبال لينك بخصوص {need}.
 
 حتى نجهّز لكم العرض المناسب، هل يمكنكم إخبارنا:
 1. اسم شركتكم وطبيعة نشاطها
 2. {size_question}
 3. ما أكثر ما تودّون أن يقوم به النظام أولاً
+4. بريدكم الإلكتروني لإرسال دعوة Teams
 
-يسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams مع الأستاذ محمد أبرار. يمكننا أن نقترح أحد الموعدين التاليين (بتوقيت الإمارات):
-• {slot_1}
-• {slot_2}
+يسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams مع الأستاذ محمد أبرار. اختاروا الموعد المناسب من هنا: {PRIVATE_BOOKING_LINK}
+(أو: يمكننا أن نقترح أحد الموعدين بتوقيت الإمارات: {slot_1} · {slot_2})
 
-يكفي الرد بالموعد المناسب لكم وسأرسل لكم دعوة Teams. وإن لم يناسبكم أيٌّ منهما، أخبرونا بيوم يناسبكم من الإثنين إلى الخميس.
-
-{your_name} · فريق جلوبال لينك · info@global-link.ae · global-link.ae
+فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae
 ```
 
 ### T2 · Meeting confirmation with the Teams link · تأكيد الموعد مع رابط Teams
 
-*When:* When the client picks a time: in the body of the Outlook/Teams invitation, and the same text on WhatsApp.
+*When:* Route B: when the client picks a time, in the body of the Outlook/Teams invitation and the same text on WhatsApp. Route A: Bookings sends its own confirmation; this text can be its custom message.
 
 **EN** · Subject: Confirmed: Global Link online demo · {day} {date} at {time}
 
@@ -194,7 +260,7 @@ The invitation is also in your email. You don't need to install anything: the li
 
 If the time no longer suits you, just reply and we'll find another.
 
-{your_name} · Global Link team · info@global-link.ae · global-link.ae
+Global Link support team · info@global-link.ae · global-link.ae
 ```
 
 **AR** · الموضوع: تأكيد: العرض التوضيحي من جلوبال لينك · {day} {date} الساعة {time}
@@ -211,12 +277,12 @@ If the time no longer suits you, just reply and we'll find another.
 
 وإن لم يعد الموعد مناسباً، يكفي الرد على هذه الرسالة وسنحدد موعداً آخر.
 
-{your_name} · فريق جلوبال لينك · info@global-link.ae · global-link.ae
+فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae
 ```
 
 ### T3 · Reminder the day before · تذكير قبل يوم من الموعد
 
-*When:* The working day before the call, by 16:00. For a Monday call, send it on Thursday.
+*When:* Route B only (Bookings reminds automatically): the working day before the call, by 16:00. For a Monday call, send it on Thursday.
 
 **EN** · Subject: Reminder: Global Link online demo {day} at {time}
 
@@ -228,7 +294,7 @@ A quick reminder of your 20-minute online demo with Global Link on {day} {date} 
 
 See you then. If anything changes, just reply here.
 
-{your_name} · Global Link team · info@global-link.ae · global-link.ae
+Global Link support team · info@global-link.ae · global-link.ae
 ```
 
 **AR** · الموضوع: تذكير: العرض التوضيحي من جلوبال لينك يوم {day} الساعة {time}
@@ -241,12 +307,12 @@ See you then. If anything changes, just reply here.
 
 نتطلع للقائكم. وإن تغيّر أي شيء، يكفي الرد هنا.
 
-{your_name} · فريق جلوبال لينك · info@global-link.ae · global-link.ae
+فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae
 ```
 
 ### T4 · No-show · shall we pick another time? · عدم الحضور · هل نحدد موعداً آخر؟
 
-*When:* 10 minutes after the start time if nobody joined. Offer 2 new slots (hold them in the calendar).
+*When:* 10 minutes after the start time if nobody joined. Route A: replace the two slot lines with the Bookings link.
 
 **EN** · Subject: Shall we pick another time?
 
@@ -261,7 +327,7 @@ Shall we pick another time? We can offer (UAE time):
 
 Just reply with the one that suits you.
 
-{your_name} · Global Link team · info@global-link.ae · global-link.ae
+Global Link support team · info@global-link.ae · global-link.ae
 ```
 
 **AR** · الموضوع: هل نحدد موعداً آخر؟
@@ -277,25 +343,21 @@ Just reply with the one that suits you.
 
 يكفي الرد بالموعد المناسب لكم.
 
-{your_name} · فريق جلوبال لينك · info@global-link.ae · global-link.ae
+فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae
 ```
 
-### T5 · Saturday / Sunday reply · الرد يومي السبت والأحد
+### T5 · Saturday / Sunday WhatsApp reply · الرد عبر واتساب يومي السبت والأحد
 
-*When:* Enquiries on Saturday or Sunday. Then send U2 to Abrar straight away so he can call or WhatsApp them that day.
+*When:* Enquiries on Saturday or Sunday (WhatsApp only). No promise of a call: calls are Abrar's own. On Monday, send T1 / T1b / T1c.
 
 **EN** · Subject: Thank you for contacting Global Link
 
 ```
 Hello {name},
 
-Thank you for contacting Global Link. Muhammad Abrar will call you or message you on WhatsApp today.
+Thank you for contacting Global Link. Our online meetings run Monday to Thursday — we will confirm a time with you.
 
-Our online demos run Monday to Thursday. If you'd like one, we can offer (UAE time):
-• {slot_1}
-• {slot_2}
-
-{your_name} · Global Link team · info@global-link.ae · global-link.ae
+Global Link support team · info@global-link.ae · global-link.ae
 ```
 
 **AR** · الموضوع: شكراً لتواصلكم مع جلوبال لينك
@@ -303,13 +365,9 @@ Our online demos run Monday to Thursday. If you'd like one, we can offer (UAE ti
 ```
 مرحباً {name}،
 
-شكراً لتواصلكم مع جلوبال لينك. سيتصل بكم الأستاذ محمد أبرار أو يراسلكم عبر واتساب اليوم.
+شكراً لتواصلكم مع جلوبال لينك. تُعقد اجتماعاتنا عبر الإنترنت من الإثنين إلى الخميس، وسنؤكد معكم الموعد المناسب.
 
-تُعقد عروضنا التوضيحية عبر الإنترنت من الإثنين إلى الخميس. وإن رغبتم في عرض، يمكننا أن نقترح (بتوقيت الإمارات):
-• {slot_1}
-• {slot_2}
-
-{your_name} · فريق جلوبال لينك · info@global-link.ae · global-link.ae
+فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae
 ```
 
 ### T6 · We need to move the call · نحتاج إلى تغيير الموعد
@@ -325,9 +383,9 @@ We're sorry — we need to move our online demo on {day} at {time}. Could one of
 • {slot_1}
 • {slot_2}
 
-Once you choose, I'll update the Teams invitation. Thank you for your understanding.
+Once you choose, we'll update the Teams invitation. Thank you for your understanding.
 
-{your_name} · Global Link team · info@global-link.ae · global-link.ae
+Global Link support team · info@global-link.ae · global-link.ae
 ```
 
 **AR** · الموضوع: موعد جديد للعرض التوضيحي
@@ -339,25 +397,25 @@ Once you choose, I'll update the Teams invitation. Thank you for your understand
 • {slot_1}
 • {slot_2}
 
-بعد اختياركم سأقوم بتحديث دعوة Teams. شكراً لتفهّمكم.
+بعد اختياركم سنقوم بتحديث دعوة Teams. شكراً لتفهّمكم.
 
-{your_name} · فريق جلوبال لينك · info@global-link.ae · global-link.ae
+فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae
 ```
 
 ### T7 · Office visit asked · طلب زيارة إلى المكتب
 
-*When:* When the client asks for a visit. Then ask Abrar (U3). Never confirm a visit yourself.
+*When:* When the client asks for a visit (also when the form says "office visit"). Then ask Abrar (U1). Never confirm a visit yourself.
 
 **EN** · Subject: Your visit request
 
 ```
 Hello {name},
 
-Thank you. I'll check Muhammad Abrar's schedule for a visit and come back to you today with a time.
+Thank you. We'll check Muhammad Abrar's schedule for a visit and come back to you with a time.
 
 Many clients find a 20-minute online demo first is quicker — if that suits you, we can offer {slot_1} or {slot_2} (UAE time).
 
-{your_name} · Global Link team · info@global-link.ae · global-link.ae
+Global Link support team · info@global-link.ae · global-link.ae
 ```
 
 **AR** · الموضوع: طلب الزيارة
@@ -365,11 +423,11 @@ Many clients find a 20-minute online demo first is quicker — if that suits you
 ```
 مرحباً {name}،
 
-شكراً لكم. سأراجع جدول الأستاذ محمد أبرار بخصوص الزيارة وأعود إليكم اليوم بموعد.
+شكراً لكم. سنراجع جدول الأستاذ محمد أبرار بخصوص الزيارة ونعود إليكم بموعد.
 
 ويجد كثير من عملائنا أن البدء بعرض توضيحي عبر الإنترنت مدته 20 دقيقة أسرع، فإن كان ذلك مناسباً لكم يمكننا أن نقترح {slot_1} أو {slot_2} (بتوقيت الإمارات).
 
-{your_name} · فريق جلوبال لينك · info@global-link.ae · global-link.ae
+فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae
 ```
 
 ### T8 · Follow-up · no reply after 2 working days · متابعة · لا رد بعد يومي عمل
@@ -383,7 +441,7 @@ Hello {name},
 
 Just following up on your enquiry about {need}. Would a free 20-minute online demo on Microsoft Teams be useful? Reply with a day from Monday to Thursday that suits you and our team will send the invitation.
 
-{your_name} · Global Link team · info@global-link.ae · global-link.ae
+Global Link support team · info@global-link.ae · global-link.ae
 ```
 
 **AR** · الموضوع: استفساركم لدى جلوبال لينك
@@ -393,36 +451,14 @@ Just following up on your enquiry about {need}. Would a free 20-minute online de
 
 نتابع معكم استفساركم بخصوص {need}. هل يفيدكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم من الإثنين إلى الخميس وسيرسل لكم فريقنا الدعوة.
 
-{your_name} · فريق جلوبال لينك · info@global-link.ae · global-link.ae
+فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae
 ```
 
 ## Messages to Abrar (direct WhatsApp chat only, EN)
 
-### U1 · Call booked
+Booked demos need no message: the meeting appears in Abrar's Outlook calendar and his phone notifies him. Message him only for these:
 
-```
-NEW ENQUIRY · CALL BOOKED
-Ref: {ref}
-Name: {name} ({role})
-Company: {company} · {industry} · {emirate}
-Need: {need} · size: {size}
-Source: {source} · language: {EN/AR}
-Demo: {day} {date} {time} · Teams link: {teams_link}
-Notes: {notes}
-```
-
-### U2 · New enquiry, no time yet / weekend call / support
-
-```
-NEW ENQUIRY · {NO TIME YET / PLEASE CALL TODAY / SUPPORT}
-Ref: {ref}
-Name: {name} · phone: {phone}
-Company: {company} · {industry}
-Need: {need}
-Notes: {notes}
-```
-
-### U3 · Visit request — please decide
+### U1 · Visit request — please decide
 
 ```
 VISIT REQUEST · PLEASE DECIDE
@@ -433,56 +469,60 @@ They asked for: {their_days_or_times}
 Online demo offered as well: {yes/no}
 ```
 
-### U4 · Next week's demos (Thursday)
+### U2 · Urgent or unusual enquiry / existing client
 
 ```
-DEMOS NEXT WEEK
-Mon {date}: {time} {company} — {need}
-Tue {date}: …
-Wed {date}: …
-Thu {date}: …
-Open enquiries waiting for a reply: {count}
+{URGENT / UNUSUAL / SUPPORT}
+Ref: {ref}
+Name: {name} · mobile: {mobile}
+Company: {company} · {industry}
+Need: {need}
+Why I'm flagging it: {reason}
 ```
 
 ## Appendix A · Calendar and Teams setup checklist (for Abrar)
+
+**ON HOLD until Abrar arranges it after Tuesday 22 Dec (he talks to the support team member first). Document only — nothing has been changed in any account.**
 
 Account settings — done by Abrar, or by Claude in his browser only with his OK.
 
 **Share the calendar (Abrar)**
 
-- [ ] Outlook on the web or new Outlook → Calendar → right-click "Calendar" → Sharing and permissions.
-- [ ] Add the support team member's Global Link email → permission "Can edit" (or "Delegate" if you want her to receive and answer meeting requests for you).
-- [ ] Delegate option: choose that meeting requests go to both of you, so you still see every invitation.
-- [ ] Private appointments stay private: mark personal entries "Private" — she sees only "Busy".
+- [ ] Outlook → Calendar → right-click "Calendar" → Sharing and permissions.
+- [ ] Add the support team member's Global Link email → "Can edit", or "Delegate" if she should receive and answer meeting requests for you (choose: requests go to both of you).
+- [ ] Mark personal entries "Private" — she sees only "Busy".
 
 **Working hours (Abrar)**
 
-- [ ] Settings → Calendar → View (or "Work hours and location") → set the online-meeting window Monday–Thursday 10:00–15:00, time zone (UTC+04:00) Abu Dhabi, Muscat.
-- [ ] If your office hours for other projects are wider, keep your normal hours there and instead add a recurring "Online demo window" Mon–Thu 10:00–15:00 shown as Free; the SOP rules still apply.
+- [ ] Settings → Calendar → Work hours and location → Monday–Thursday 10:00–15:00, time zone (UTC+04:00) Abu Dhabi, Muscat.
+- [ ] If your hours for other projects are wider, keep them and rely on the Bookings availability (below) for the demo window instead.
 
 **Teams on every meeting (Abrar)**
 
-- [ ] Settings → Calendar → Events and invitations → turn on "Add online meeting to all meetings" → provider Microsoft Teams.
-- [ ] Teams → Settings → Meetings: let people outside the company join without waiting in the lobby only if you prefer; the default lobby is fine (you admit them).
+- [ ] Settings → Calendar → Events and invitations → turn on "Add online meeting to all meetings" → Microsoft Teams.
+
+**Private Microsoft Bookings page (Route A)**
+
+- [ ] Bookings → new shared booking page "Global Link online demo" → visibility: private / not listed (not on the website, not indexed).
+- [ ] One service: "Global Link online demo", 20 minutes, online meeting = Teams, buffer 15 minutes after.
+- [ ] Availability: Monday–Thursday 10:00–15:00 (UAE time); staff = Abrar, "events on Office 365 calendar affect availability" ON, so office meetings block slots.
+- [ ] Add the support team member as Administrator. Confirmation and reminder emails ON (custom text: T2 / T3).
+- [ ] Copy the page link → this is {PRIVATE_BOOKING_LINK}, used only in staff messages to confirmed enquiries.
 
 **Categories (once)**
 
-- [ ] Create the category "GL online demo" (purple) and "Tentative · hold" (grey) so demo blocks stand out from other projects.
-
-**Optional · Microsoft Bookings (staff only)**
-
-- [ ] Only if useful later: a Bookings page set to "Private" (not listed, not on any website), service "Online demo · 20 min", staff Abrar, buffer 15 min, availability Mon–Thu 10:00–15:00, used by the support team member to book. Not needed for this SOP.
+- [ ] Create "GL online demo" (purple) and "Tentative · hold" (grey) so demo blocks stand out from other projects.
 
 **Website enquiries (to check)**
 
-- [ ] Check in cPanel → File Manager that contact.php (global-link.ae and /lp) sends to info@global-link.ae (look for the "to" address). Report only — no change without Abrar.
-- [ ] Check the support team member can open info@global-link.ae (shared mailbox or delegate) and the business WhatsApp.
+- [ ] cPanel → File Manager: check that contact.php (global-link.ae and /lp) sends to info@global-link.ae. Report only — no change without Abrar.
+- [ ] The support team member can open info@global-link.ae (shared mailbox or delegate) and the business WhatsApp.
 
 ## For Abrar to check before use
 
-- Name of the support team member and the email she will use, for the signature ({your_name}).
+- The support team member is unnamed in every message ("Global Link support team"). Give her name and email when ready.
+- Route A (private Bookings link) is written as the first choice; it needs the setup in Appendix A, on hold until after Tuesday 22 Dec. Until then Route B (manual) applies.
 - Is a 1-hour travel gap before and after outside meetings right? Is the 4-demos-a-day limit right?
-- May she book same-day demos when you are free, or always from the next working day?
-- Does she work on Fridays? (The SOP says reply on Friday but offer Monday–Thursday slots.)
-- Which WhatsApp number does she use to reply — the Global Link business number?
-- Who checks that contact.php sends to info@ (appendix A)?
+- Slots from the next working day, never the same day unless you say so — right?
+- Which WhatsApp number does she use — the Global Link business number?
+- Who checks that contact.php sends to info@ (Appendix A)?
