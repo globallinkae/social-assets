@@ -1,28 +1,32 @@
-# Global Link · P6 Online demo kit (v1.0, 19 Dec 2026) — all copy, EN + AR.
-# Online meetings first (Microsoft Bookings + Microsoft Teams). No prices, no client figures, sample data only.
-V = 'v1.0'
-BOOKING = '{BOOKING_URL}'   # one constant: filled in once the real Microsoft Bookings link exists
+# Global Link · P6 Online demo kit (v1.1, 19 Dec 2026) — all copy, EN + AR.
+# Online meetings first: the Global Link support team schedules every demo (private Bookings link or Teams invitation from Abrar's calendar); clients never see a public booking page. No prices, no client figures, sample data only.
+V = 'v1.1'
+import os, importlib.util
+_spec = importlib.util.spec_from_file_location('sop_content', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'enquiry-sop', 'content.py'))
+_sop = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_sop)  # P8 SOP: staff messages, LINK = {PRIVATE_BOOKING_LINK}
+LINK = _sop.LINK   # private Bookings link: only in staff messages to confirmed enquiries, never on the website, flyers or first-contact messages
+CTA_EN = 'Request a free 20-minute online demo (Microsoft Teams) — our team will confirm a time with you, Monday to Thursday.'
 SIG_EN = 'Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae'
 SIG_AR = 'محمد أبرار · جلوبال لينك · \u200e+971 50 524 2292\u200e · global-link.ae'
 MAIL_SIG_EN = 'Kind regards,\nMuhammad Abrar\nGlobal Link International, Abu Dhabi\n+971 50 524 2292 · global-link.ae'
 MAIL_SIG_AR = 'مع أطيب التحيات،\nمحمد أبرار\nجلوبال لينك إنترناشيونال، أبوظبي\n\u200e+971 50 524 2292\u200e · global-link.ae'
 
 RULES = [
-    'Every first meeting is a free 20-minute online demo on Microsoft Teams, booked through Microsoft Bookings. Visits only for signing, onboarding, or a serious buyer who asks.',
+    'Every first meeting is a free 20-minute online demo on Microsoft Teams, Monday–Thursday 10:00–15:00, scheduled by the Global Link support team (private Bookings link or Teams invitation from Abrar\'s calendar — see the enquiry-to-meeting SOP). No public booking page. Visits only for signing, onboarding, or a serious buyer who asks; Abrar decides them.',
     'Show sample data only: demo sites, sample screens and invented companies. Never open a live client system, a client file or your inbox while sharing the screen.',
     'Approved client names may be said (UEC, CKA Connect, Eastwinds, LumiTech, Al Ain Community Center, Mr Cleaner, Digital Darsgah, Private office). No client figures, staff names or records.',
     'No prices on the call except "one-page websites from AED 2,500". Systems and the nursery platform get a written proposal within 24 hours.',
-    'Speak in the language the client chose when booking. If they switch to Arabic, continue in Arabic.',
+    'Speak in the language the client used in their enquiry. If they switch to Arabic, continue in Arabic.',
     'Every call ends with one agreed next step and a date: a trial start or a proposal within 24 hours.',
 ]
 
 CHECKLIST = [
     ('30 minutes before', [
-        'Read the booking answers (company, industry, number of children or staff, what they need) and the company website.',
+        'Read the enquiry form answers (company, industry, number of children or staff, what they need, online or office) in info@ / the enquiry log, and the company website.',
         'Pick the script (nursery, AI reading + payroll, or website) and the 3–4 screens you will show.',
         'Open the demo tabs in a separate browser profile used only for demos (no client bookmarks, no saved passwords showing).',
         'Sample logins ready and tested (demo nursery / sample portal / demo websites). No real client login anywhere on screen.',
-        'Intro deck open (5 screens, EN or AR to match the booking).',
+        'Intro deck open (5 screens, EN or AR to match the enquiry language).',
     ]),
     ('10 minutes before', [
         'Teams: camera on and framed at eye level, light in front of you, plain background or Teams background blur.',
@@ -40,7 +44,7 @@ CHECKLIST = [
     ]),
     ('Right after', [
         'Send the same-day thank-you + recap (WhatsApp and email) within 2 hours.',
-        'Update the target-list row: status, date, next step.',
+        'Tell the support team the outcome so the enquiry log shows "Demo done" and the next-step date; update the target-list row if it came from a list.',
         'Proposal within 24 hours, or the trial set-up started.',
     ]),
 ]
@@ -174,81 +178,26 @@ SCRIPTS = [
        note='Websites are a side service for the next six months: keep the call short and do not discount to win it.'),
 ]
 
-SCRIPT_OPEN_EN = '"Thank you for booking. We have 20 minutes. I will ask a few questions about how you work, show you only the parts that matter to you, and at the end we decide together whether a trial or a proposal makes sense. Everything you will see uses sample data, so no client\'s real information is on screen. Before we start, let me show you who we are in one minute."'
-SCRIPT_OPEN_AR = '«شكراً لحجزكم هذا الموعد. أمامنا 20 دقيقة: سأطرح بعض الأسئلة عن طريقة عملكم، ثم أعرض الأجزاء التي تهمّكم فقط، وفي النهاية نقرر معاً إن كانت التجربة أو العرض المكتوب مناسباً لكم. كل ما ستشاهدونه ببيانات نموذجية، فلا تظهر أي معلومات حقيقية لعملائنا. وقبل أن نبدأ، دعوني أعرّفكم بنا في دقيقة واحدة.»'
+SCRIPT_OPEN_EN = '"Thank you for making time today. We have 20 minutes. I will ask a few questions about how you work, show you only the parts that matter to you, and at the end we decide together whether a trial or a proposal makes sense. Everything you will see uses sample data, so no client\'s real information is on screen. Before we start, let me show you who we are in one minute."'
+SCRIPT_OPEN_AR = '«شكراً لتخصيص هذا الوقت لنا. أمامنا 20 دقيقة: سأطرح بعض الأسئلة عن طريقة عملكم، ثم أعرض الأجزاء التي تهمّكم فقط، وفي النهاية نقرر معاً إن كانت التجربة أو العرض المكتوب مناسباً لكم. كل ما ستشاهدونه ببيانات نموذجية، فلا تظهر أي معلومات حقيقية لعملائنا. وقبل أن نبدأ، دعوني أعرّفكم بنا في دقيقة واحدة.»'
 
 # ---------------------------------------------------------------- messages
-# placeholders: {name} {company} {service} {date} {time} {day} {goal} {what} {next_step} {proposal_date} {BOOKING_URL}
+# placeholders: {name} {company} {service} {need} {date} {time} {day} {slot_1} {slot_2} {teams_link} {goal} {what} {next_step} {proposal_date} {PRIVATE_BOOKING_LINK}
+def _staff(code, key):
+    m = next(x for x in _sop.MESSAGES if x['code'] == code)
+    mail = lambda t, a, b: t.replace(a, b, 1)
+    return dict(key=key, en=m['en'] + ' · support team', ar=m['ar'], when=m['when'], by='staff',
+                wa_en=m['en_text'], wa_ar=m['ar_text'],
+                mail_subj_en=m['subj_en'], mail_subj_ar=m['subj_ar'],
+                mail_en=mail(m['en_text'], 'Hello {name},', 'Dear {name},'),
+                mail_ar=mail(m['ar_text'], 'مرحباً {name}،', 'السادة {name} المحترمون،'))
+
+# Before the call: sent by the Global Link support team (texts live in src/enquiry-sop/content.py).
+# After the call: sent by Abrar himself.
 MESSAGES = [
-  dict(key='confirm', en='Booking confirmation', ar='تأكيد الحجز',
-       when='Sent automatically by Microsoft Bookings (email, with the Teams link and calendar file). The WhatsApp version is sent by hand right after the booking arrives.',
-       wa_en=f"""Hello {{name}}, thank you for booking a free 20-minute online demo with Global Link.
-
-📅 {{day}} {{date}} at {{time}} (UAE time)
-💻 Microsoft Teams: the link is in your confirmation email. You can join from a browser, no app needed.
-
-To make the 20 minutes useful, reply with one line on what you would like to see. Need another time? Reschedule here: {BOOKING}
-
-{SIG_EN}""",
-       wa_ar=f"""مرحباً {{name}}، شكراً لحجزكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة مع جلوبال لينك.
-
-📅 {{day}} {{date}} الساعة {{time}} (بتوقيت الإمارات)
-💻 Microsoft Teams: رابط الاجتماع في رسالة التأكيد على بريدكم الإلكتروني، ويمكنكم الدخول من المتصفح دون تنزيل أي تطبيق.
-
-ولتكون الدقائق العشرون مفيدة، أرسلوا لنا سطراً واحداً عمّا تودّون مشاهدته. وإن احتجتم إلى موعد آخر، يمكنكم تغييره من هنا: {BOOKING}
-
-{SIG_AR}""",
-       mail_subj_en='Confirmed: your 20-minute Global Link demo on {date} at {time}',
-       mail_subj_ar='تأكيد: عرضكم التوضيحي مع جلوبال لينك يوم {date} الساعة {time}',
-       mail_en=f"""Dear {{name}},
-
-Thank you for booking a free 20-minute online demo of our {{service}}.
-
-Date: {{day}} {{date}}, {{time}} (UAE time)
-Where: Microsoft Teams (join link below; a browser is enough, no app needed)
-
-In the call we will ask a few questions about how {{company}} works today, show you only the parts that matter to you using sample data, and agree together whether a trial or a written proposal makes sense.
-
-If the time no longer suits you, you can reschedule or cancel here: {BOOKING}
-
-{MAIL_SIG_EN}""",
-       mail_ar=f"""السادة {{name}} المحترمون،
-
-شكراً لحجزكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة لـ{{service}}.
-
-التاريخ: {{day}} {{date}}، الساعة {{time}} (بتوقيت الإمارات)
-المكان: Microsoft Teams (رابط الاجتماع أدناه، ويكفي المتصفح دون تنزيل أي تطبيق)
-
-خلال الاجتماع سنطرح بعض الأسئلة عن طريقة العمل الحالية في {{company}}، ونعرض الأجزاء التي تهمّكم فقط باستخدام بيانات نموذجية، ثم نتفق معاً إن كانت التجربة أو العرض المكتوب مناسباً لكم.
-
-وإن لم يعد الموعد مناسباً، يمكنكم تغييره أو إلغاؤه من هنا: {BOOKING}
-
-{MAIL_SIG_AR}"""),
-  dict(key='noshow', en='No-show: shall we pick another time?', ar='لم يحضر: هل نختار موعداً آخر؟',
-       when='10–15 minutes after the start time if nobody joined. One message only; no second chase that day.',
-       wa_en=f"""Hello {{name}}, I'm on the Teams call for our 20-minute demo and wanted to check you're OK. No problem at all if the day got busy. Shall we pick another time? You can choose one that suits you here: {BOOKING}
-
-{SIG_EN}""",
-       wa_ar=f"""مرحباً {{name}}، أنا الآن في اجتماع Teams الخاص بعرضنا التوضيحي ومدته 20 دقيقة، وأردت الاطمئنان عليكم. لا مشكلة أبداً إن كان اليوم مزدحماً. هل نختار موعداً آخر؟ يمكنكم اختيار الوقت المناسب لكم من هنا: {BOOKING}
-
-{SIG_AR}""",
-       mail_subj_en='Shall we pick another time for your Global Link demo?',
-       mail_subj_ar='هل نختار موعداً آخر لعرضكم التوضيحي مع جلوبال لينك؟',
-       mail_en=f"""Dear {{name}},
-
-I was on the Teams call for our 20-minute demo today at {{time}} and understand that days get busy. Would you like to pick another time? You can choose any slot that suits you here: {BOOKING}
-
-If it's easier, reply with a day and I'll send a new invitation.
-
-{MAIL_SIG_EN}""",
-       mail_ar=f"""السادة {{name}} المحترمون،
-
-كنت في اجتماع Teams الخاص بعرضنا التوضيحي اليوم الساعة {{time}}، وأتفهّم أن الأيام قد تكون مزدحمة. هل تودّون اختيار موعد آخر؟ يمكنكم اختيار أي وقت يناسبكم من هنا: {BOOKING}
-
-وإن كان أسهل لكم، أرسلوا لي اليوم المناسب وسأرسل دعوة جديدة.
-
-{MAIL_SIG_AR}"""),
-  dict(key='thanks', en='Same-day thank-you + recap + next step', ar='شكر في اليوم نفسه + ملخص + الخطوة التالية',
+  _staff('T1', 'enquiry-link'), _staff('T1b', 'enquiry-slots'), _staff('T2', 'confirm'), _staff('T3', 'reminder'),
+  _staff('T4', 'noshow'), _staff('T5', 'weekend'),
+  dict(key='thanks', by='abrar', en='Same-day thank-you + recap + next step', ar='شكر في اليوم نفسه + ملخص + الخطوة التالية',
        when='Within 2 hours of the call, WhatsApp and email. Use their own words for the goal.',
        wa_en=f"""Hello {{name}}, thank you for your time today. A short recap:
 • Your main goal: {{goal}}
@@ -274,7 +223,7 @@ Your main goal: {{goal}}
 What we showed: {{what}}
 Next step: {{next_step}} by {{proposal_date}}.
 
-If anyone else at {{company}} should see the demo, they can book their own 20 minutes here: {BOOKING}
+If anyone else at {{company}} should see the demo, just reply and our team will arrange a time with them (Monday to Thursday).
 
 {MAIL_SIG_EN}""",
        mail_ar=f"""السادة {{name}} المحترمون،
@@ -285,15 +234,15 @@ If anyone else at {{company}} should see the demo, they can book their own 20 mi
 ما عرضناه: {{what}}
 الخطوة التالية: {{next_step}} في موعد أقصاه {{proposal_date}}.
 
-وإن رغب أي شخص آخر في {{company}} في مشاهدة العرض، يمكنه حجز 20 دقيقة خاصة به من هنا: {BOOKING}
+وإن رغب أي شخص آخر في {{company}} في مشاهدة العرض، يكفي الرد وسيرتّب فريقنا معه موعداً مناسباً (من الإثنين إلى الخميس).
 
 {MAIL_SIG_AR}"""),
-  dict(key='fu2', en='Proposal follow-up · day 2', ar='متابعة العرض · اليوم الثاني',
+  dict(key='fu2', by='abrar', en='Proposal follow-up · day 2', ar='متابعة العرض · اليوم الثاني',
        when='Two working days after the proposal was sent. Offer a short walk-through with whoever decides.',
-       wa_en=f"""Hello {{name}}, did you get a chance to look at the proposal? If it helps, I can walk you and whoever else decides through it in 15 minutes on Teams. Pick a time here: {BOOKING}
+       wa_en=f"""Hello {{name}}, did you get a chance to look at the proposal? If it helps, I can walk you and whoever else decides through it in 15 minutes on Teams. Reply with a day from Monday to Thursday that suits you and our team will send the invitation.
 
 {SIG_EN}""",
-       wa_ar=f"""مرحباً {{name}}، هل سنحت لكم الفرصة للاطلاع على العرض؟ إن كان ذلك مفيداً، يمكنني شرحه في 15 دقيقة عبر Teams لكم ولمن سيشارك في القرار. اختاروا الوقت المناسب من هنا: {BOOKING}
+       wa_ar=f"""مرحباً {{name}}، هل سنحت لكم الفرصة للاطلاع على العرض؟ إن كان ذلك مفيداً، يمكنني شرحه في 15 دقيقة عبر Teams لكم ولمن سيشارك في القرار. أخبروني بيوم يناسبكم من الإثنين إلى الخميس وسيرسل لكم فريقنا الدعوة.
 
 {SIG_AR}""",
        mail_subj_en='Your Global Link proposal: a 15-minute walk-through?',
@@ -302,17 +251,17 @@ If anyone else at {{company}} should see the demo, they can book their own 20 mi
 
 I hope the proposal for {{service}} reached you well. If it would help, I can go through it in 15 minutes on Teams with you and anyone else who will be part of the decision, and answer questions on scope, timeline and payment stages.
 
-You can pick a time here: {BOOKING}
+Reply with a day from Monday to Thursday that suits you and our team will send the Teams invitation.
 
 {MAIL_SIG_EN}""",
        mail_ar=f"""السادة {{name}} المحترمون،
 
 أرجو أن يكون العرض الخاص بـ{{service}} قد وصلكم. وإن كان ذلك مفيداً، يمكنني مراجعته معكم في 15 دقيقة عبر Teams، بحضور كل من سيشارك في القرار، والإجابة عن الأسئلة المتعلقة بنطاق العمل والجدول الزمني ومراحل الدفع.
 
-يمكنكم اختيار الوقت المناسب من هنا: {BOOKING}
+أخبرونا بيوم يناسبكم من الإثنين إلى الخميس وسيرسل لكم فريقنا دعوة Teams.
 
 {MAIL_SIG_AR}"""),
-  dict(key='fu5', en='Proposal follow-up · day 5', ar='متابعة العرض · اليوم الخامس',
+  dict(key='fu5', by='abrar', en='Proposal follow-up · day 5', ar='متابعة العرض · اليوم الخامس',
        when='Five working days after the proposal. Answer the likely concern before they raise it; give a real reason to decide.',
        wa_en=f"""Hello {{name}}, one question companies often ask at this stage is {{concern}}. Short answer: {{answer}}
 
@@ -392,7 +341,7 @@ INTRO = {
 
 REVIEW = [
     'Arabic written and checked by Claude (formal MSA). Abrar to read it once before first use.',
-    f'{BOOKING} appears in the booking confirmation, no-show, thank-you and day-2 messages. Fill it in one pass once the Microsoft Bookings page exists (P8).',
+    'v1.1 (22:06 / 22:09 / 22:12 changes): no public booking link anywhere. Before the call the support team sends the messages (enquiry reply, confirmation, reminder, no-show, weekend reply) from the P8 SOP; after the call Abrar sends the recap and follow-ups. {PRIVATE_BOOKING_LINK} appears only in the support team\'s enquiry reply (Route A) and works once the Bookings page is set up (on hold until after Tue 22 Dec); until then they use the 2-slot reply (Route B).',
     'Nursery close: the trial with the nursery\'s own name and logo needs Stage 1 (Go Ahead). Until then, close on the written proposal.',
     'Nursery data-safety answer: confirm hosting (AWS UAE or current) and the backup schedule before putting them in a proposal.',
     'AI reading: the public demo is not uploaded (Go Ahead + Claude API key). Show sample results or run it locally.',

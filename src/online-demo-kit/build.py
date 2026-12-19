@@ -27,8 +27,8 @@ FACES = ''.join([ff('Man', 'manrope-latin-400-normal', 400), ff('Man', 'manrope-
 
 # ================================================================ markdown
 md = [f'# Global Link · Online demo kit ({V} · 19 Dec 2026)', '',
-      'Drafts only. **Nothing has been sent and nothing is live.** Abrar runs every call and sends every message himself.',
-      f'Every call to action: **"Book a free 20-minute online demo (Microsoft Teams)"** → `{BOOKING}` (placeholder until the Microsoft Bookings page exists).', '',
+      'Drafts only. **Nothing has been sent and nothing is live.** Abrar runs every call. Before the call the Global Link support team sends the scheduling messages (P8 SOP); after the call Abrar sends the recap and follow-ups himself.',
+      f'Every call to action: **"{CTA_EN}"** No public booking page; `{LINK}` only in the support team\'s reply to a confirmed enquiry.', '',
       'Sources: GitHub `src/online-demo-kit/` (content.py, build.py). PDF + intro screens: OneDrive "Global Link/Work 2026-12 phase 2/P6 Online demo kit/".', '',
       '## Ground rules', ''] + [f'- {r}' for r in RULES] + ['', '## Pre-demo checklist (one page)', '']
 for g, items in CHECKLIST:
@@ -44,9 +44,13 @@ for s in SCRIPTS:
         md += [f'- **{qe}** · {qa}  \n  {ae}  \n  {aa}']
     md += ['', '**Close (trial or proposal within 24 hours)**', '', f'EN: {s["close_en"]}', '', f'AR: {s["close_ar"]}', '', f'> Note: {s["note"]}', '']
 md += ['## Messages (WhatsApp + email, EN + AR)', '',
-       'Placeholders: `{name}` `{company}` `{service}` `{day}` `{date}` `{time}` `{goal}` `{what}` `{next_step}` `{proposal_date}` `{concern}` `{answer}` `{valid_until}` `' + BOOKING + '`', '']
+       'Placeholders: `{name}` `{company}` `{service}` `{day}` `{date}` `{time}` `{goal}` `{what}` `{next_step}` `{proposal_date}` `{concern}` `{answer}` `{valid_until}` `{need}` `{slot_1}` `{slot_2}` `{teams_link}` `' + LINK + '`', '']
 for m in MESSAGES:
-    md += [f'### {m["en"]} · {m["ar"]}', '', f'*When:* {m["when"]}', '',
+    if m['by'] == 'staff':
+        md += [f'### {m["en"]} · {m["ar"]}', '', f'*When:* {m["when"]}', '', '*WhatsApp and email (email: "Dear {name}," / «السادة {name} المحترمون،»)*', '',
+               f'**EN** · Subject: {m["mail_subj_en"]}', '', '```', m['wa_en'], '```', '', f'**AR** · الموضوع: {m["mail_subj_ar"]}', '', '```', m['wa_ar'], '```', '']
+        continue
+    md += [f'### {m["en"]} · {m["ar"]} · Abrar', '', f'*When:* {m["when"]}', '',
            '**WhatsApp · EN**', '', '```', m['wa_en'], '```', '', '**WhatsApp · AR**', '', '```', m['wa_ar'], '```', '',
            f'**Email · EN** · Subject: {m["mail_subj_en"]}', '', '```', m['mail_en'], '```', '',
            f'**Email · AR** · الموضوع: {m["mail_subj_ar"]}', '', '```', m['mail_ar'], '```', '']
@@ -110,9 +114,9 @@ h.append(f"""<div class=cover><div><div class=b><img src=img/logo.png>Global Lin
 <h1>Online demo kit<br><em>20 minutes on Microsoft Teams</em></h1><div class=arh>دليل العرض التوضيحي عبر الإنترنت · 20 دقيقة على Teams</div>
 <ul><li><b>Scripts</b>Nursery &amp; school platform · AI document reading &amp; payroll · Business website</li>
 <li><b>Checklist</b>One page: Teams, screen share, demo tabs, sample logins, notifications off</li>
-<li><b>Messages</b>Booking confirmation · no-show · same-day recap · proposal day 2 and day 5 (WhatsApp + email, EN + AR)</li>
+<li><b>Messages</b>Support team: enquiry reply · confirmation · reminder · no-show · weekend. Abrar: same-day recap · proposal day 2 and day 5 (EN + AR)</li>
 <li><b>Intro screens</b>Who we are · what we offer · trusted by · how a project works · next step</li></ul>
-<div class=cta>Every call to action: Book a free 20-minute online demo (Microsoft Teams) → <code style="background:#fff">{E(BOOKING)}</code></div></div>
+<div class=cta>Every call to action: {E(CTA_EN)}</div></div>
 <div class=cnote>Drafts only. Nothing is live and nothing has been sent. Sample data only on every screen. Global Link International LLC · Abu Dhabi.</div></div>""")
 
 h.append("<h2>Ground rules <span class=a>القواعد الأساسية</span></h2><ul class=rules>" + ''.join(f'<li>{E(r)}</li>' for r in RULES) + "</ul>")
@@ -143,10 +147,14 @@ for s in SCRIPTS:
         h.append(f"<div class=obj><div class=q>{E(qe)}<span>{E(qa)}</span></div><div>{E(ae)}</div><div class=ar>{E(aa)}</div></div>")
     h.append(f"<h3>Close · trial or proposal within 24 hours</h3><div class=close>{E(s['close_en'])}<div class=ar>{E(s['close_ar'])}</div></div><div class=note>{E(s['note'])}</div></div>")
 
-h.append(f"<div class=sec><h2>Messages <span class=a>الرسائل</span></h2><p class=lead>WhatsApp and email, English and Arabic. Placeholders in braces; <code>{E(BOOKING)}</code> is filled in once the Bookings page exists.</p>")
+h.append(f"<div class=sec><h2>Messages <span class=a>الرسائل</span></h2><p class=lead>Before the call the <b>Global Link support team</b> sends the scheduling messages (same text on WhatsApp and email; full procedure in the P8 enquiry-to-meeting SOP). After the call <b>Abrar</b> sends the recap and follow-ups. Placeholders in braces; <code>{E(LINK)}</code> only in the support team's reply to a confirmed enquiry — never on the website, flyers or first messages.</p>")
 for i, m in enumerate(MESSAGES):
-    if i in (2, 4): h.append("<div class=sec></div>")
-    h.append(f"<div class=mhd><b>{E(m['en'])}</b><span>{E(m['ar'])}</span></div><div class=when>{E(m['when'])}</div>")
+    if i == 6: h.append("<div class=sec><h2>After the call · sent by Abrar <span class=a>بعد الاجتماع</span></h2></div>")
+    who = 'Support team' if m['by'] == 'staff' else 'Abrar'
+    h.append(f"<div class=mhd><b>{E(m['en'].replace(' · support team', ''))} <span style='font-family:Man;font-size:9px;color:#5B2EE0;font-weight:800'>· {who}</span></b><span>{E(m['ar'])}</span></div><div class=when>{E(m['when'])}</div>")
+    if m['by'] == 'staff':
+        h.append(f"<div class=pair><div class=msg><div class=k>WhatsApp + email · EN · {E(m['mail_subj_en'])}</div>{E(m['wa_en'])}</div><div class='msg ar'><div class=k>واتساب + بريد · {E(m['mail_subj_ar'])}</div>{E(m['wa_ar'])}</div></div>")
+        continue
     h.append(f"<div class=pair><div class=msg><div class=k>WhatsApp · EN</div>{E(m['wa_en'])}</div><div class='msg ar'><div class=k>WhatsApp · AR</div>{E(m['wa_ar'])}</div></div>")
     h.append(f"<div class=pair><div class=msg><div class=k>Email · EN · {E(m['mail_subj_en'])}</div>{E(m['mail_en'])}</div><div class='msg ar'><div class=k>Email · AR · {E(m['mail_subj_ar'])}</div>{E(m['mail_ar'])}</div></div>")
 h.append("</div>")
