@@ -22,3 +22,4 @@ original batch-3 card CSS. Every sample screen carries "Sample screen · invente
 
 Rebuild: `python3 shots.py && python3 build.py` (needs Playwright, OpenCV, Pillow).
 Still open: reels r05-audit-docs and r08-arabic-day-ar have no clean version yet.
+- 19 Dec (item 20av part 2): l08-arabic-day now uses the Arabic SAMPLE QMS screen (social-v2/img/qms-sample-ar.jpg) instead of the blurred real one; out/l08-arabic-day.jpg re-rendered. Only l08 was re-rendered (the IG swaps need the original media/batch3 images, which were replaced on 14 Dec).

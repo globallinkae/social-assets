@@ -53,3 +53,19 @@ companies / people / figures, each labelled "Sample screen · invented data"):
 - `qa_real.py` lists the videos that still show a real client screen and img/ files no spec uses. Left (next run): **r05 audit docs** (qms-release-log, qms-compliance), **r07 quiz** (quiz-ask, quiz-phone), **r10 daily PDF** (dsr-laptop, dsr-phone, ew-invoice) — need sample QMS release-log / quiz / DSR + invoice screens (src/industry-lp-2/shots_marine.py and src/sales-flyers/shots_qms.py can be reused).
 - Real-screen files no build uses any more were removed from the repo (still in git history): industry-lp/img cka-* ×4, uec-* ×4, dsr-laptop, qms-compliance; ads-month1/lp/img uec-pay, uec-phone; social-v2/img cka-* ×4, uec-* ×6, qms-ar-risk, qms-chat-phone, qms-ncr-phone, ops-dashboard-aed. src/screen-privacy/safe/ (blurred masters) is kept; privacy.py rebuilds from git history.
 - Still a real (blurred) screen: `img/qms-ar-dashboard.jpg`, read by src/live-plan-fix/build.py (20r drafts) — check those drafts next.
+
+## Item 20av part 2 (19 Dec 2026) · sample screens only in r05 / r07 / r10
+Same rule (17 Dec: screens use sample data only). `shots_b7.py` renders new SAMPLE screens (invented companies, school,
+roles and figures; figures add up; each labelled "Sample screen · invented data"):
+- r05 audit docs (tt + ig): `qms-release-sample.jpg` (report release log: author / peer reviewer / released by, one report at rev 3)
+  + `qms-objectives-sample.jpg` (quality objectives, training and drills by area). Replace qms-release-log / qms-compliance.
+- r07 quiz (tt + ig): `quiz-phone-sample.jpg` (Sample Academy, Grade 8 science quiz, "Check answer", textbook page)
+  + `quiz-ask-sample.jpg` (lesson with textbook pages + "ask the teacher" thread; answer links back to the textbook page). Replace quiz-phone / quiz-ask.
+- r10 daily PDF (tt + ig): `marine-dsr-ph.jpg` + `marine-dsr.jpg` (copied from src/industry-lp-2, item 20as), `qms-release-sample.jpg`
+  for "reviewed and released" (tt), `invoice-sample.jpg` (invoice lines taken from released daily reports, AED, VAT 5 %; ig).
+  Replace dsr-phone / dsr-laptop / ew-invoice.
+- Copy, voices, music, seeds unchanged; only images and focus boxes changed in specs_b3.py.
+- `qa_real.py`: now 0 videos with real client screens (files named `*-sample.*` count as invented data).
+- Real client screen files removed from the repo (still in git history): img/dsr-laptop, dsr-phone, ew-invoice, qms-compliance,
+  qms-release-log, quiz-ask, quiz-phone, qms-ar-dashboard. src/live-plan-fix/build.py: the l08 Arabic-day card now uses the Arabic
+  SAMPLE QMS screen (img/qms-sample-ar.jpg from src/sales-flyers); out/l08-arabic-day.jpg re-rendered (draft; the live l08 was posted 18 Dec).

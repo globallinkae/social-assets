@@ -7,7 +7,7 @@ D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, D)
 from specs_b3 import VIDEOS
 from specs_b4 import VIDEOS as V4; VIDEOS.update(V4)
 from specs_b5 import VIDEOS as V5; VIDEOS.update(V5)
-REAL = re.compile(r'^(uec-|cka-|dsr-|qms-(?!sample)|ew-invoice|quiz-|ops-dashboard|po-licences)')
+REAL = re.compile(r'^(?!.*-sample\.)(uec-|cka-|dsr-|qms-|ew-invoice|quiz-|ops-dashboard|po-licences)')  # *-sample.* = invented data
 bad = {}; used = set()
 for n, v in sorted(VIDEOS.items()):
     for s in v['scenes']:
@@ -16,7 +16,7 @@ for n, v in sorted(VIDEOS.items()):
         used.add(i)
         if REAL.match(i): bad.setdefault(n, []).append(i)
 for n, l in bad.items(): print(f'REAL  {n}: {", ".join(dict.fromkeys(l))}')
-other = {'logo.png', 'clean-payroll.jpg', 'clean-profit.jpg', 'po-entities.jpg', 'qms-ar-dashboard.jpg'}  # also read by src/live-plan-fix
+other = {'logo.png', 'clean-payroll.jpg', 'clean-profit.jpg', 'po-entities.jpg', 'qms-sample-ar.jpg'}  # also read by src/live-plan-fix
 unused = sorted(f for f in os.listdir(D + '/img') if f not in used and f not in other)
 if unused: print('UNUSED img/:', ', '.join(unused))
 print(f'{len(VIDEOS)} videos, {len(bad)} with real client screens')

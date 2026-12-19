@@ -75,7 +75,7 @@ LI = [  # same text as tools/batch3.py; only the screen changes
     ('l04-profit-per-job', 'Service companies', 'Revenue tells you you were busy. Profit per job tells you whether it was worth it.',
      'Bookings, crew cost and invoices tied to each job show which work really pays.', 'Per job', 'profit, every day', V2 + '/clean-profit.jpg', 'demo.global-link.ae'),
     ('l08-arabic-day', 'يوم اللغة العربية', 'نبني أنظمة الأعمال بالعربية من اليوم الأول.',
-     'كل شاشة وكل تقرير من اليمين إلى اليسار، مع الإنجليزية — لأن هذه هي طريقة العمل في الإمارات.', '١٨', 'ديسمبر', V2 + '/qms-ar-dashboard.jpg', 'demo.global-link.ae'),
+     'كل شاشة وكل تقرير من اليمين إلى اليسار، مع الإنجليزية — لأن هذه هي طريقة العمل في الإمارات.', '١٨', 'ديسمبر', V2 + '/qms-sample-ar.jpg', 'demo.global-link.ae'),
     ('l11-renewals', 'Private offices', 'The costliest renewal is the one nobody noticed.',
      'Licences, leases and documents for every entity, with reminders before they expire.', '30 days', 'early warning', V2 + '/po-entities.jpg', 'global-link.ae'),
 ]

@@ -30,16 +30,16 @@ VIDEOS = {
  'r05-audit-docs-tt': dict(music='piano', seed=105, shift=1, voice='bm_daniel', ac='#22D3EE', ink='#03222A', bg=BLUE,
    blobs=[(500, 50, 700, '#2563EB'), (-200, 1150, 600, '#22D3EE')], scenes=[
    dict(type='hook', tag='ISO 9001 · Quality', text='The auditor asks for revision 3.', hl=['revision', '3.'], vo='The auditor asks for revision three.', cap='The auditor asks for revision 3.', capHl=['revision', '3.']),
-   dict(type='screen', img='qms-release-log.jpg', focus=[0, .15, .46, .44], pill='Every release, logged', vo='Every report is numbered, reviewed and released, with a full trail.', capHl=['numbered,', 'reviewed', 'released,']),
-   dict(type='screen', img='qms-compliance.jpg', focus=[.5, .33, .47, .32], pill='Objectives, live', vo='Objectives and compliance update on their own.', capHl=['update']),
+   dict(type='screen', img='qms-release-sample.jpg', focus=[.18, .30, .58, .30], pill='Every release, logged', vo='Every report is numbered, reviewed and released, with a full trail.', capHl=['numbered,', 'reviewed', 'released,']),
+   dict(type='screen', img='qms-objectives-sample.jpg', focus=[.18, .30, .80, .30], pill='Objectives, live', vo='Objectives and compliance update on their own.', capHl=['update']),
    dict(type='list', title='Audit day, ready', items=['Document control', 'Internal audits', 'NCRs &amp; corrective actions'], vo='Document control, internal audits and corrective actions, in one quality portal.', cap='Document control · internal audits · corrective actions'),
    END_TT('ISO 9001 quality systems across the UAE and Saudi Arabia')]),
  'r05-audit-docs-ig': dict(music='pop', seed=115, shift=3, voice='af_nicole', ac='#A3E635', ink='#142300', bg=GREEN,
    blobs=[(500, 50, 650, '#15803D'), (-250, 1150, 650, '#A3E635')], scenes=[
    dict(type='hook', tag='Inside a quality portal', text='Audit day, without the panic.', hl=['without', 'panic.'], vo='Audit day, without the panic.'),
-   dict(type='screen', img='qms-compliance.jpg', focus=[0, .15, 1, .15], noring=True, pill='Compliance at a glance', vo='Open NCRs and actions, at a glance.', capHl=['glance.']),
-   dict(type='screen', img='qms-compliance.jpg', focus=[0, .74, .5, .26], pill='Status by area', vo='Training and drills, tracked by area.', capHl=['tracked']),
-   dict(type='screen', img='qms-release-log.jpg', focus=[0, .15, .32, .44], noring=True, pill='Numbered records', vo='Every record, peer reviewed before release.', capHl=['peer', 'reviewed']),
+   dict(type='screen', img='qms-objectives-sample.jpg', focus=[.18, .09, .80, .11], noring=True, pill='Compliance at a glance', vo='Open NCRs and actions, at a glance.', capHl=['glance.']),
+   dict(type='screen', img='qms-objectives-sample.jpg', focus=[.18, .455, .80, .10], pill='Status by area', vo='Training and drills, tracked by area.', capHl=['tracked']),
+   dict(type='screen', img='qms-release-sample.jpg', focus=[.18, .30, .32, .30], noring=True, pill='Numbered records', vo='Every record, peer reviewed before release.', capHl=['peer', 'reviewed']),
    END_IG('Quality systems for ISO 9001 and ISO 14001')]),
  # ---- r06 payslips (TT 16 Dec) ----
  'r06-payslips-tt': dict(music='electro', seed=106, shift=-3, voice='am_puck', ac='#F5B82E', bg=NAVY,
@@ -65,15 +65,15 @@ VIDEOS.update({
  'r07-quiz-tt': dict(music='pop', seed=107, shift=-1, voice='af_jessica', ac='#60A5FA', ink='#04142A', bg=SKY,
    blobs=[(550, 60, 700, '#2563EB'), (-200, 1150, 600, '#F472B6')], scenes=[
    dict(type='hook', tag='Schools · Learning apps', text='Thirty students. One teacher.', hl=['One', 'teacher.'], vo='Thirty students, and one teacher.'),
-   dict(type='screen', dev='phone', img='quiz-phone.jpg', focus=[0, .2, 1, .45], pill='Quizzes that mark themselves', vo='Students practise on their phones, and quizzes mark themselves.', capHl=['mark', 'themselves.']),
-   dict(type='screen', img='quiz-ask.jpg', focus=[.12, .3, .75, .25], pill='Ask the teacher', vo='Stuck? They ask the teacher, right from the lesson.', capHl=['ask', 'teacher,']),
+   dict(type='screen', dev='phone', img='quiz-phone-sample.jpg', focus=[0, .16, 1, .46], pill='Quizzes that mark themselves', vo='Students practise on their phones, and quizzes mark themselves.', capHl=['mark', 'themselves.']),
+   dict(type='screen', img='quiz-ask-sample.jpg', focus=[.62, .10, .355, .345], pill='Ask the teacher', vo='Stuck? They ask the teacher, right from the lesson.', capHl=['ask', 'teacher,']),
    dict(type='stat', num='Next morning', label='teachers see the weak topics', vo='And teachers see the weak topics the next morning.', capHl=['weak', 'topics']),
    END_TT("Your school's own learning app")]),
  'r07-quiz-ig': dict(music='marimba', seed=117, shift=3, voice='am_eric', ac='#FDE047', ink='#2A2200', bg=ROSE,
    blobs=[(450, 0, 650, '#DB2777'), (-250, 1150, 650, '#F59E0B')], scenes=[
    dict(type='hook', tag="Your school's own app", text='Homework that marks itself.', hl=['marks', 'itself.'], vo='Homework that marks itself.'),
-   dict(type='screen', img='quiz-ask.jpg', focus=[.12, .45, .85, .4], noring=True, pill='Answers from the book', vo='Every answer links back to the textbook page.', capHl=['textbook']),
-   dict(type='screen', dev='phone', img='quiz-phone.jpg', focus=[0, .6, 1, .14], pill='Check answer', vo='One tap to check, with instant feedback.', capHl=['instant']),
+   dict(type='screen', img='quiz-ask-sample.jpg', focus=[.62, .19, .355, .155], noring=True, pill='Answers from the book', vo='Every answer links back to the textbook page.', capHl=['textbook']),
+   dict(type='screen', dev='phone', img='quiz-phone-sample.jpg', focus=[0, .62, 1, .10], pill='Check answer', vo='One tap to check, with instant feedback.', capHl=['instant']),
    dict(type='list', title='Built for schools', items=['Practice &amp; quizzes', 'Ask the teacher', 'Weak topics, by class'], vo='Practice, questions to the teacher, and weak topics by class.', cap='Practice · ask the teacher · weak topics by class'),
    END_IG('Learning apps for schools and training centres', "Let's build yours. Link in bio.")]),
  # ---- r09 marine website (TT 19 Dec) ----
@@ -95,15 +95,15 @@ VIDEOS.update({
  'r10-daily-pdf-tt': dict(music='pop', seed=110, shift=4, voice='am_liam', ac='#F97316', ink='#2A1000', bg=NAVY,
    blobs=[(600, 100, 700, '#4338CA'), (-200, 1200, 600, '#F97316')], scenes=[
    dict(type='hook', tag='Projects · Site reporting', text='Daily reports typed at 9 pm?', hl=['9', 'pm?'], vo='Daily reports, retyped at nine p.m.?', cap='Daily reports, retyped at 9 pm?', capHl=['9', 'pm?']),
-   dict(type='screen', dev='phone', img='dsr-phone.jpg', focus=[0, .08, 1, .17], pill='Filed from site', vo='The supervisor files it once, from the site.', capHl=['once,']),
-   dict(type='screen', img='dsr-laptop.jpg', focus=[0, .08, 1, .1], pill='Written · reviewed · released', vo='It is reviewed and released, with a full audit trail.', capHl=['reviewed', 'released,']),
+   dict(type='screen', dev='phone', img='marine-dsr-ph.jpg', focus=[0, .16, 1, .20], pill='Filed from site', vo='The supervisor files it once, from the site.', capHl=['once,']),
+   dict(type='screen', img='qms-release-sample.jpg', focus=[.64, .30, .34, .30], pill='Written · reviewed · released', vo='It is reviewed and released, with a full audit trail.', capHl=['reviewed', 'released,']),
    dict(type='list', title='One report, every output', items=['Clean PDF for the client', 'QR code to verify', 'Invoices the same way'], vo='A clean PDF, a QR code the client can verify, and invoices the same way.', cap='Clean PDF · QR to verify · invoices the same way'),
    END_TT('Project and quality systems for marine and construction')]),
  'r10-daily-pdf-ig': dict(music='lofi', seed=120, shift=1, voice='bf_lily', ac='#34D399', ink='#022A1A', bg=GREEN,
    blobs=[(500, 50, 650, '#047857'), (-250, 1150, 650, '#6366F1')], scenes=[
    dict(type='hook', tag='Inside a project portal', text='A daily report your client can verify.', hl=['verify.'], vo='A daily report your client can verify.'),
-   dict(type='screen', img='dsr-laptop.jpg', focus=[0, .2, .48, .55], noring=True, pill='Manpower · progress · issues', vo='Manpower, progress, inspections and issues, in one report.', capHl=['one', 'report.']),
-   dict(type='screen', img='ew-invoice.jpg', focus=[.05, .7, .9, .3], pill='Invoices from the same data', vo='And the invoice comes from the same project data.', capHl=['same']),
+   dict(type='screen', img='marine-dsr.jpg', focus=[.18, .22, .80, .38], noring=True, pill='Manpower · progress · issues', vo='Manpower, progress, inspections and issues, in one report.', capHl=['one', 'report.']),
+   dict(type='screen', img='invoice-sample.jpg', focus=[.18, .33, .80, .32], pill='Invoices from the same data', vo='And the invoice comes from the same project data.', capHl=['same']),
    dict(type='stat', num='Zero', label='retyping, from site to client PDF', vo='No retyping, from site to client.', capHl=['No', 'retyping,']),
    END_IG('Project reporting systems across the UAE and Saudi Arabia')]),
  # ---- r12 LED website (TT 22 Dec) ----
