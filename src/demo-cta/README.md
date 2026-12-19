@@ -1,3 +1,5 @@
+> **SUPERSEDED 19 Dec 22:06 (Abrar): no public booking link. CTA = "Request a free 20-minute online demo (Microsoft Teams) — our team will confirm a time with you, Monday to Thursday"; `{BOOKING_URL}` is retired. Landing pages v2.0 and flyers v1.3 below were built with the old wording — DO NOT USE; they will be redone (P7 rework, claude/priority-queue-19dec.md).**
+
 # P7 · every call to action → "Book a free 20-minute online demo (Microsoft Teams)"
 
 Abrar 19 Dec: sales by online meetings first; booking through Microsoft Bookings + Teams. The real link does not exist yet, so every file uses the placeholder `{BOOKING_URL}`.
