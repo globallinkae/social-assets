@@ -1,6 +1,6 @@
-# Social drafts January 2027 · QA report
+# Social drafts · QA report · src/social-jan2027
 
-Run 2026-12-18 17:59 UTC · src/social-qa/qa.py over src/social-jan2027 (content.py + dist/).
+Run 2026-12-19 09:03 UTC · src/social-qa/qa.py over src/social-jan2027 (content.py + dist/).
 
 **0 problems · 1 warnings** · 20 posts · 40 calendar rows · 20 images
 

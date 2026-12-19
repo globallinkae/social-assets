@@ -8,9 +8,10 @@ import os, re, sys, csv, json, datetime, unicodedata, importlib.util
 from collections import Counter
 
 D = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.normpath(D + '/../social-jan2027')
+SRC = os.path.normpath(D + '/../' + (sys.argv[sys.argv.index('--src') + 1] if '--src' in sys.argv else 'social-jan2027'))
+DAILY = '--daily' in sys.argv   # sets that post every day (e.g. social-bridge-dec) — weekends allowed
 DIST_SRC = SRC + '/dist'
-OUTD = D + '/dist'; os.makedirs(OUTD, exist_ok=True)
+OUTD = D + '/dist' + ('' if SRC.endswith('social-jan2027') else '/' + os.path.basename(SRC)); os.makedirs(OUTD, exist_ok=True)
 spec = importlib.util.spec_from_file_location('content', SRC + '/content.py'); C = importlib.util.module_from_spec(spec); spec.loader.exec_module(C)
 POSTS = C.POSTS
 
@@ -36,7 +37,7 @@ AR_GLOSSARY = [  # (pattern, decided wording)
 CLIENTS_OK = ['UEC', 'CKA', 'Creative Kids Academy', 'Eastwinds', 'LumiTech', 'Al Ain Community Center']
 PEOPLE_OK = ['Rizwan Ulhaq', 'Marwa Balasmeh']
 NOT_PEOPLE = ['Nursery Director', 'Managing Director', 'Eastwinds Marine']   # quotes approved in the facts bank (LinkedIn only)
-UAE_HOLIDAYS_2027 = {datetime.date(2027, 1, 1)}  # New Year; Ramadan starts ~8 Feb 2027 (outside January)
+UAE_HOLIDAYS_2027 = {datetime.date(2027, 1, 1)}  # 1 Jan in the bridge set is the greeting post (warning only)  # New Year; Ramadan starts ~8 Feb 2027 (outside January)
 
 def emojis(s):
     n = 0
@@ -135,7 +136,7 @@ byid = {p['id']: p for p in POSTS}
 seen = Counter()
 for r in cal:
     d = datetime.date.fromisoformat(r['date'])
-    if d.weekday() > 4: P(r['post'], 'Calendar', f'{d} is a weekend')
+    if d.weekday() > 4 and not DAILY: P(r['post'], 'Calendar', f'{d} is a weekend')
     if d in UAE_HOLIDAYS_2027: W(r['post'], 'Calendar', f'{d} public holiday')
     if r['time'] != '09:00': P(r['post'], 'Calendar', 'time ' + r['time'])
     seen[(r['post'], r['channel'])] += 1
@@ -155,7 +156,7 @@ for p in POSTS:
     if (p['li'] + '\n\n' + p['li_tags']) not in md: P(p['id'], 'captions.md', 'LinkedIn text differs from content.py (rebuild)')
 try:
     from openpyxl import load_workbook
-    ws = load_workbook(DIST_SRC + '/Global-Link-Social-January-2027.xlsx')['Calendar']
+    import glob; ws = load_workbook(sorted(glob.glob(DIST_SRC + '/Global-Link-Social-*.xlsx'))[0])['Calendar']
     xl = {(r[4], r[3]): (r[9], r[10]) for r in ws.iter_rows(min_row=2, values_only=True)}
     for p in POSTS:
         if xl.get((p['id'], 'Instagram')) != (p['ig'], p['ig_tags']): P(p['id'], 'xlsx', 'Instagram row differs from content.py (rebuild)')
@@ -167,7 +168,7 @@ stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UT
 print(f'{len(problems)} problems, {len(warns)} warnings')
 for x in problems: print('P', *x)
 for x in warns: print('W', *x)
-L = [f'# Social drafts January 2027 · QA report', '', f'Run {stamp} · src/social-qa/qa.py over src/social-jan2027 (content.py + dist/).', '',
+L = [f'# Social drafts · QA report · src/{os.path.basename(SRC)}', '', f'Run {stamp} · src/social-qa/qa.py over src/{os.path.basename(SRC)} (content.py + dist/).', '',
      f'**{len(problems)} problems · {len(warns)} warnings** · {len(POSTS)} posts · {len(cal)} calendar rows · {len(POSTS)} images', '',
      '## Problems', ''] + ([f'- {a} · {b} · {c}' for a, b, c in problems] or ['- none']) + ['', '## Warnings (review, not blocking)', ''] + \
     ([f'- {a} · {b} · {c}' for a, b, c in warns] or ['- none']) + ['', '## Per caption', '', '| Post | Channel | Lang | Chars | Hashtags | Emoji | First line |', '|---|---|---|---|---|---|---|'] + \
