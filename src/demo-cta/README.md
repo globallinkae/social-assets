@@ -1,0 +1,19 @@
+# P7 · every call to action → "Book a free 20-minute online demo (Microsoft Teams)"
+
+Abrar 19 Dec: sales by online meetings first; booking through Microsoft Bookings + Teams. The real link does not exist yet, so every file uses the placeholder `{BOOKING_URL}`.
+
+## Part 1 (19 Dec, done)
+- `p7_messages.py` (run once, idempotent): target-list first-message drafts sets 1–5 (`src/target-lists*/messages.md`) — every demo / call ask now reads "a 20-minute online demo on Microsoft Teams" + a line "Book a time that suits you: {BOOKING_URL}" (AR: «احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}»); "next week, online or at your office/nursery/…" removed. Sales follow-up kit → **v1.5** (`src/sales-kit`): sequence A day 2 (all 27 segments, EN + AR), day-5 email closing line, sequence B day 2, objection "Just send me the details", status "Demo booked", demo-call prep line.
+- `signature.py` → `dist/email-signature-{en,ar}.{html,txt}` + `email-signature-preview.html` (EN, AR, bilingual; legal name stays Global Link International LLC).
+- QA: `src/sales-kit/qa.py` 0 problems / 0 warnings (allows {BOOKING_URL}, "Microsoft", "Teams"); `src/target-msg-qa/qa.py` 0 / 0, selftest OK.
+- Not rebuilt: the target-list xlsx files in OneDrive (their per-row WhatsApp drafts still say "at a time that suits you"); they hold prospect data, so they are rebuilt outside this public repo. Until then, use messages.md.
+
+## Part 2 (next runs)
+- Landing pages bundle → v2.0 (button + WhatsApp text "Book a free 20-minute online demo (Microsoft Teams)", enquiry form stays second).
+- Flyers: CTA band text; QR to {BOOKING_URL} once the link exists (keep the WhatsApp QR until then).
+
+## Files carrying {BOOKING_URL} (fill in one pass)
+- src/online-demo-kit/content.py (constant BOOKING) → its dist PDF / md / csv
+- src/sales-kit/content.py → dist v1.5 PDF / xlsx / md / csv
+- src/target-lists, -2, -3, -4, -5 / messages.md
+- src/demo-cta/signature.py (constant B) → dist/email-signature-*

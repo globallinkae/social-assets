@@ -1,85 +1,85 @@
 ﻿set,segment,kind,chars,placeholders
-Set 1,1. Nurseries,WhatsApp (EN),526,company
-Set 1,1. Nurseries,WhatsApp (AR),509,company
-Set 1,1. Nurseries,Email (EN),765,company hook
-Set 1,2. Contracting companies,WhatsApp (EN),673,company
-Set 1,2. Contracting companies,WhatsApp (AR),675,company
-Set 1,2. Contracting companies,Email (EN),939,company hook
-Set 1,3. Manpower supply companies,WhatsApp (EN),671,company
-Set 1,3. Manpower supply companies,WhatsApp (AR),650,company
-Set 1,3. Manpower supply companies,Email (EN),874,company hook
-Set 1,4. IT companies (customers and partners),WhatsApp (EN),571,company
-Set 1,4. IT companies (customers and partners),WhatsApp (AR),538,company
-Set 1,4. IT companies (customers and partners),Email (EN),829,company hook
-Set 2,1. Clinics & medical centres,WhatsApp (EN),506,company
-Set 2,1. Clinics & medical centres,WhatsApp (AR),499,company
-Set 2,1. Clinics & medical centres,Email (EN),741,company hook
-Set 2,2. Cleaning & facility management,WhatsApp (EN),510,company
-Set 2,2. Cleaning & facility management,WhatsApp (AR),510,company
-Set 2,2. Cleaning & facility management,Email (EN),776,company hook
-Set 2,3. Real-estate brokers & property managers,WhatsApp (EN),462,company
-Set 2,3. Real-estate brokers & property managers,WhatsApp (AR),429,company
-Set 2,3. Real-estate brokers & property managers,Email (EN),679,company hook
-Set 2,4. Schools & training centres,WhatsApp (EN),489,company
-Set 2,4. Schools & training centres,WhatsApp (AR),454,company
-Set 2,4. Schools & training centres,Email (EN),693,company hook
-Set 2,5. Restaurants & cafés (groups with 2–10 outlets),WhatsApp (EN),492,company
-Set 2,5. Restaurants & cafés (groups with 2–10 outlets),WhatsApp (AR),480,company
-Set 2,5. Restaurants & cafés (groups with 2–10 outlets),Email (EN),706,company hook
-Set 2,6. Trading companies,WhatsApp (EN),488,company
-Set 2,6. Trading companies,WhatsApp (AR),466,company
-Set 2,6. Trading companies,Email (EN),651,company hook
-Set 3,1. Auto garages & car service workshops,WhatsApp (EN),520,company
-Set 3,1. Auto garages & car service workshops,WhatsApp (AR),508,company
-Set 3,1. Auto garages & car service workshops,Email (EN),786,company hook
-Set 3,2. Interior fit-out companies,WhatsApp (EN),502,company
-Set 3,2. Interior fit-out companies,WhatsApp (AR),492,company
-Set 3,2. Interior fit-out companies,Email (EN),755,company hook
-Set 3,3. Events & exhibition companies,WhatsApp (EN),517,company
-Set 3,3. Events & exhibition companies,WhatsApp (AR),513,company
-Set 3,3. Events & exhibition companies,Email (EN),729,company hook
-Set 3,4. Security services companies,WhatsApp (EN),509,company
-Set 3,4. Security services companies,WhatsApp (AR),498,company
-Set 3,4. Security services companies,Email (EN),771,company hook
-Set 3,5. Laundry & dry cleaning,WhatsApp (EN),511,company
-Set 3,5. Laundry & dry cleaning,WhatsApp (AR),471,company
-Set 3,5. Laundry & dry cleaning,Email (EN),730,company hook
-Set 3,6. Car rental companies,WhatsApp (EN),509,company
-Set 3,6. Car rental companies,WhatsApp (AR),484,company
-Set 3,6. Car rental companies,Email (EN),736,company hook
-Set 4,1. AC & MEP maintenance companies,WhatsApp (EN),588,company
-Set 4,1. AC & MEP maintenance companies,WhatsApp (AR),547,company
-Set 4,1. AC & MEP maintenance companies,Email (EN),832,company hook
-Set 4,2. Pest control companies,WhatsApp (EN),569,company
-Set 4,2. Pest control companies,WhatsApp (AR),523,company
-Set 4,2. Pest control companies,Email (EN),804,company hook
-Set 4,3. Travel agencies,WhatsApp (EN),523,company
-Set 4,3. Travel agencies,WhatsApp (AR),494,company
-Set 4,3. Travel agencies,Email (EN),701,company hook
-Set 4,4. Pharmacies (independent groups),WhatsApp (EN),548,company
-Set 4,4. Pharmacies (independent groups),WhatsApp (AR),512,company
-Set 4,4. Pharmacies (independent groups),Email (EN),820,company hook
-Set 4,5. Printing & signage companies,WhatsApp (EN),505,company
-Set 4,5. Printing & signage companies,WhatsApp (AR),494,company
-Set 4,5. Printing & signage companies,Email (EN),743,company hook
-Set 4,6. Accounting & audit firms,WhatsApp (EN),536,company
-Set 4,6. Accounting & audit firms,WhatsApp (AR),521,company
-Set 4,6. Accounting & audit firms,Email (EN),748,company hook
-Set 5,1. Engineering & design consultancies,WhatsApp (EN),567,company
-Set 5,1. Engineering & design consultancies,WhatsApp (AR),538,company
-Set 5,1. Engineering & design consultancies,Email (EN),829,company hook
-Set 5,2. Law firms,WhatsApp (EN),556,company
-Set 5,2. Law firms,WhatsApp (AR),507,company
-Set 5,2. Law firms,Email (EN),944,company hook
-Set 5,3. Catering companies & central kitchens,WhatsApp (EN),583,company
-Set 5,3. Catering companies & central kitchens,WhatsApp (AR),551,company
-Set 5,3. Catering companies & central kitchens,Email (EN),949,company hook
-Set 5,4. Recruitment agencies,WhatsApp (EN),580,company
-Set 5,4. Recruitment agencies,WhatsApp (AR),529,company
-Set 5,4. Recruitment agencies,Email (EN),868,company hook
-Set 5,5. Furniture & joinery workshops,WhatsApp (EN),551,company
-Set 5,5. Furniture & joinery workshops,WhatsApp (AR),483,company
-Set 5,5. Furniture & joinery workshops,Email (EN),928,company hook
-Set 5,6. Veterinary clinics,WhatsApp (EN),571,company
-Set 5,6. Veterinary clinics,WhatsApp (AR),518,company
-Set 5,6. Veterinary clinics,Email (EN),829,company hook
+Set 1,1. Nurseries,WhatsApp (EN),569,BOOKING_URL company
+Set 1,1. Nurseries,WhatsApp (AR),566,BOOKING_URL company
+Set 1,1. Nurseries,Email (EN),796,BOOKING_URL company hook
+Set 1,2. Contracting companies,WhatsApp (EN),741,BOOKING_URL company
+Set 1,2. Contracting companies,WhatsApp (AR),755,BOOKING_URL company
+Set 1,2. Contracting companies,Email (EN),1007,BOOKING_URL company hook
+Set 1,3. Manpower supply companies,WhatsApp (EN),739,BOOKING_URL company
+Set 1,3. Manpower supply companies,WhatsApp (AR),730,BOOKING_URL company
+Set 1,3. Manpower supply companies,Email (EN),932,BOOKING_URL company hook
+Set 1,4. IT companies (customers and partners),WhatsApp (EN),639,BOOKING_URL company
+Set 1,4. IT companies (customers and partners),WhatsApp (AR),618,BOOKING_URL company
+Set 1,4. IT companies (customers and partners),Email (EN),887,BOOKING_URL company hook
+Set 2,1. Clinics & medical centres,WhatsApp (EN),549,BOOKING_URL company
+Set 2,1. Clinics & medical centres,WhatsApp (AR),556,BOOKING_URL company
+Set 2,1. Clinics & medical centres,Email (EN),773,BOOKING_URL company hook
+Set 2,2. Cleaning & facility management,WhatsApp (EN),553,BOOKING_URL company
+Set 2,2. Cleaning & facility management,WhatsApp (AR),567,BOOKING_URL company
+Set 2,2. Cleaning & facility management,Email (EN),844,BOOKING_URL company hook
+Set 2,3. Real-estate brokers & property managers,WhatsApp (EN),505,BOOKING_URL company
+Set 2,3. Real-estate brokers & property managers,WhatsApp (AR),486,BOOKING_URL company
+Set 2,3. Real-estate brokers & property managers,Email (EN),711,BOOKING_URL company hook
+Set 2,4. Schools & training centres,WhatsApp (EN),532,BOOKING_URL company
+Set 2,4. Schools & training centres,WhatsApp (AR),511,BOOKING_URL company
+Set 2,4. Schools & training centres,Email (EN),751,BOOKING_URL company hook
+Set 2,5. Restaurants & cafés (groups with 2–10 outlets),WhatsApp (EN),535,BOOKING_URL company
+Set 2,5. Restaurants & cafés (groups with 2–10 outlets),WhatsApp (AR),537,BOOKING_URL company
+Set 2,5. Restaurants & cafés (groups with 2–10 outlets),Email (EN),730,BOOKING_URL company hook
+Set 2,6. Trading companies,WhatsApp (EN),531,BOOKING_URL company
+Set 2,6. Trading companies,WhatsApp (AR),523,BOOKING_URL company
+Set 2,6. Trading companies,Email (EN),683,BOOKING_URL company hook
+Set 3,1. Auto garages & car service workshops,WhatsApp (EN),563,BOOKING_URL company
+Set 3,1. Auto garages & car service workshops,WhatsApp (AR),565,BOOKING_URL company
+Set 3,1. Auto garages & car service workshops,Email (EN),816,BOOKING_URL company hook
+Set 3,2. Interior fit-out companies,WhatsApp (EN),545,BOOKING_URL company
+Set 3,2. Interior fit-out companies,WhatsApp (AR),549,BOOKING_URL company
+Set 3,2. Interior fit-out companies,Email (EN),787,BOOKING_URL company hook
+Set 3,3. Events & exhibition companies,WhatsApp (EN),560,BOOKING_URL company
+Set 3,3. Events & exhibition companies,WhatsApp (AR),570,BOOKING_URL company
+Set 3,3. Events & exhibition companies,Email (EN),761,BOOKING_URL company hook
+Set 3,4. Security services companies,WhatsApp (EN),552,BOOKING_URL company
+Set 3,4. Security services companies,WhatsApp (AR),555,BOOKING_URL company
+Set 3,4. Security services companies,Email (EN),803,BOOKING_URL company hook
+Set 3,5. Laundry & dry cleaning,WhatsApp (EN),554,BOOKING_URL company
+Set 3,5. Laundry & dry cleaning,WhatsApp (AR),528,BOOKING_URL company
+Set 3,5. Laundry & dry cleaning,Email (EN),764,BOOKING_URL company hook
+Set 3,6. Car rental companies,WhatsApp (EN),552,BOOKING_URL company
+Set 3,6. Car rental companies,WhatsApp (AR),541,BOOKING_URL company
+Set 3,6. Car rental companies,Email (EN),768,BOOKING_URL company hook
+Set 4,1. AC & MEP maintenance companies,WhatsApp (EN),631,BOOKING_URL company
+Set 4,1. AC & MEP maintenance companies,WhatsApp (AR),604,BOOKING_URL company
+Set 4,1. AC & MEP maintenance companies,Email (EN),864,BOOKING_URL company hook
+Set 4,2. Pest control companies,WhatsApp (EN),612,BOOKING_URL company
+Set 4,2. Pest control companies,WhatsApp (AR),580,BOOKING_URL company
+Set 4,2. Pest control companies,Email (EN),836,BOOKING_URL company hook
+Set 4,3. Travel agencies,WhatsApp (EN),566,BOOKING_URL company
+Set 4,3. Travel agencies,WhatsApp (AR),551,BOOKING_URL company
+Set 4,3. Travel agencies,Email (EN),733,BOOKING_URL company hook
+Set 4,4. Pharmacies (independent groups),WhatsApp (EN),591,BOOKING_URL company
+Set 4,4. Pharmacies (independent groups),WhatsApp (AR),569,BOOKING_URL company
+Set 4,4. Pharmacies (independent groups),Email (EN),852,BOOKING_URL company hook
+Set 4,5. Printing & signage companies,WhatsApp (EN),548,BOOKING_URL company
+Set 4,5. Printing & signage companies,WhatsApp (AR),551,BOOKING_URL company
+Set 4,5. Printing & signage companies,Email (EN),775,BOOKING_URL company hook
+Set 4,6. Accounting & audit firms,WhatsApp (EN),579,BOOKING_URL company
+Set 4,6. Accounting & audit firms,WhatsApp (AR),578,BOOKING_URL company
+Set 4,6. Accounting & audit firms,Email (EN),780,BOOKING_URL company hook
+Set 5,1. Engineering & design consultancies,WhatsApp (EN),610,BOOKING_URL company
+Set 5,1. Engineering & design consultancies,WhatsApp (AR),595,BOOKING_URL company
+Set 5,1. Engineering & design consultancies,Email (EN),861,BOOKING_URL company hook
+Set 5,2. Law firms,WhatsApp (EN),599,BOOKING_URL company
+Set 5,2. Law firms,WhatsApp (AR),564,BOOKING_URL company
+Set 5,2. Law firms,Email (EN),976,BOOKING_URL company hook
+Set 5,3. Catering companies & central kitchens,WhatsApp (EN),626,BOOKING_URL company
+Set 5,3. Catering companies & central kitchens,WhatsApp (AR),608,BOOKING_URL company
+Set 5,3. Catering companies & central kitchens,Email (EN),980,BOOKING_URL company hook
+Set 5,4. Recruitment agencies,WhatsApp (EN),623,BOOKING_URL company
+Set 5,4. Recruitment agencies,WhatsApp (AR),586,BOOKING_URL company
+Set 5,4. Recruitment agencies,Email (EN),900,BOOKING_URL company hook
+Set 5,5. Furniture & joinery workshops,WhatsApp (EN),594,BOOKING_URL company
+Set 5,5. Furniture & joinery workshops,WhatsApp (AR),540,BOOKING_URL company
+Set 5,5. Furniture & joinery workshops,Email (EN),958,BOOKING_URL company hook
+Set 5,6. Veterinary clinics,WhatsApp (EN),614,BOOKING_URL company
+Set 5,6. Veterinary clinics,WhatsApp (AR),575,BOOKING_URL company
+Set 5,6. Veterinary clinics,Email (EN),861,BOOKING_URL company hook

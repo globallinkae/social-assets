@@ -1,6 +1,6 @@
 # Global Link · first-message drafts, set 3 (v1.1, 14 Dec 2026 — Arabic review; v1.0 12 Dec 2026)
 
-Drafts only. **Nothing has been sent.** Abrar sends every message himself after checking the company.
+Drafts only. **Nothing has been sent.** Abrar sends every message himself after checking the company. Since 19 Dec every draft offers a 20-minute online demo on Microsoft Teams with the booking link {BOOKING_URL} (fill in once the Microsoft Bookings page exists).
 
 How to use
 - `{company}` = company name from the list; `{hook}` = one short line you write from the `notes` column (optional; delete it if not used).
@@ -18,7 +18,9 @@ Good morning {company} team,
 
 This is Muhammad Abrar from Global Link International in Abu Dhabi. We build bilingual (English and Arabic) workshop systems for garages: digital job cards with photos, customer approval of extra work on WhatsApp, parts used per job, technician hours, VAT invoices and service reminders that bring customers back.
 
-Could I show you a 20-minute demo at a time that suits you? If this is not relevant, just let me know and I won't message again.
+Could I show you a 20-minute online demo on Microsoft Teams?
+Book a time that suits you: {BOOKING_URL}
+If this is not relevant, just let me know and I won't message again.
 
 Muhammad Abrar · Global Link · global-link.ae
 
@@ -27,7 +29,9 @@ Muhammad Abrar · Global Link · global-link.ae
 
 معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لورش ومراكز صيانة السيارات أنظمة باللغتين العربية والإنجليزية: بطاقات عمل رقمية مع الصور، وموافقة العميل على الأعمال الإضافية عبر واتساب، وقطع الغيار المستخدمة لكل سيارة، وساعات عمل الفنيين، وفواتير ضريبية، وتذكيرات بمواعيد الصيانة تعيد العملاء إليكم.
 
-هل يناسبكم عرض توضيحي لمدة 20 دقيقة في الوقت الذي تختارونه؟ وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+هل يناسبكم عرض توضيحي عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
+احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}
+وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
 
 محمد أبرار · جلوبال لينك · global-link.ae
 
@@ -45,7 +49,8 @@ We build bilingual (English and Arabic) systems that keep a busy workshop organi
 - VAT invoices, payment status and automatic service reminders
 - a modern website with online booking, in English and Arabic
 
-Could I show you a 20-minute demo next week, online or at your workshop?
+Could I show you a 20-minute online demo on Microsoft Teams?
+Book a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -61,7 +66,9 @@ Good morning {company} team,
 
 This is Muhammad Abrar from Global Link International in Abu Dhabi. We build bilingual (English and Arabic) project systems for fit-out companies: BOQ and variations, a daily site diary with photos, snagging and handover lists, purchasing, and progress billing with retention — all in one place.
 
-Could I show you a 20-minute demo at a time that suits you? If this is not relevant, just let me know and I won't message again.
+Could I show you a 20-minute online demo on Microsoft Teams?
+Book a time that suits you: {BOOKING_URL}
+If this is not relevant, just let me know and I won't message again.
 
 Muhammad Abrar · Global Link · global-link.ae
 
@@ -70,7 +77,9 @@ Muhammad Abrar · Global Link · global-link.ae
 
 معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لشركات التصميم الداخلي والتشطيبات أنظمة مشاريع باللغتين العربية والإنجليزية: جداول الكميات والتعديلات، ويوميات الموقع مع الصور، وقوائم الملاحظات والتسليم، والمشتريات، والفواتير المرحلية مع متابعة المبالغ المحتجزة — كل ذلك في مكان واحد.
 
-هل يناسبكم عرض توضيحي لمدة 20 دقيقة في الوقت الذي تختارونه؟ وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+هل يناسبكم عرض توضيحي عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
+احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}
+وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
 
 محمد أبرار · جلوبال لينك · global-link.ae
 
@@ -88,7 +97,8 @@ Fit-out projects lose money in the gaps between site, office and client. Our sys
 - purchase requests and supplier orders linked to each project
 - progress billing with retention tracked to the last dirham
 
-Could I show you a 20-minute demo next week, online or at your office?
+Could I show you a 20-minute online demo on Microsoft Teams?
+Book a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -104,7 +114,9 @@ Good morning {company} team,
 
 This is Muhammad Abrar from Global Link International in Abu Dhabi. We build bilingual (English and Arabic) systems for event companies: quotes and budgets per event, run sheets, a phone app for crew and freelancers, supplier bookings, equipment out and back, and invoicing — so nothing is lost between events.
 
-Could I show you a 20-minute demo at a time that suits you? If this is not relevant, just let me know and I won't message again.
+Could I show you a 20-minute online demo on Microsoft Teams?
+Book a time that suits you: {BOOKING_URL}
+If this is not relevant, just let me know and I won't message again.
 
 Muhammad Abrar · Global Link · global-link.ae
 
@@ -113,7 +125,9 @@ Muhammad Abrar · Global Link · global-link.ae
 
 معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لشركات تنظيم الفعاليات والمعارض أنظمة باللغتين العربية والإنجليزية: عروض الأسعار والميزانية لكل فعالية، وجداول التشغيل، وتطبيقاً على الهاتف لطاقم العمل والمستقلين، وحجوزات الموردين، وتتبّع خروج المعدات وعودتها، والفواتير — حتى لا يضيع شيء بين فعالية وأخرى.
 
-هل يناسبكم عرض توضيحي لمدة 20 دقيقة في الوقت الذي تختارونه؟ وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+هل يناسبكم عرض توضيحي عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
+احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}
+وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
 
 محمد أبرار · جلوبال لينك · global-link.ae
 
@@ -131,7 +145,8 @@ Busy seasons are where event margins disappear. Our system keeps every event und
 - supplier bookings and equipment out / back, so nothing goes missing
 - invoices and payment status per client
 
-Could I show you a 20-minute demo next week, online or at your office?
+Could I show you a 20-minute online demo on Microsoft Teams?
+Book a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -147,7 +162,9 @@ Good morning {company} team,
 
 This is Muhammad Abrar from Global Link International in Abu Dhabi. We build bilingual (English and Arabic) systems for security companies: guard rosters by site, phone check-in at the post, patrol checkpoints, incident reports with photos, alerts before licences expire, and payroll with the WPS file.
 
-Could I show you a 20-minute demo at a time that suits you? If this is not relevant, just let me know and I won't message again.
+Could I show you a 20-minute online demo on Microsoft Teams?
+Book a time that suits you: {BOOKING_URL}
+If this is not relevant, just let me know and I won't message again.
 
 Muhammad Abrar · Global Link · global-link.ae
 
@@ -156,7 +173,9 @@ Muhammad Abrar · Global Link · global-link.ae
 
 معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لشركات الخدمات الأمنية أنظمة باللغتين العربية والإنجليزية: جداول مناوبات الحراس لكل موقع، وتسجيل الحضور بالهاتف من نقطة الحراسة، ونقاط تفتيش الدوريات، وتقارير الحوادث مع الصور، وتنبيهات قبل انتهاء التراخيص، والرواتب مع ملف نظام حماية الأجور.
 
-هل يناسبكم عرض توضيحي لمدة 20 دقيقة في الوقت الذي تختارونه؟ وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+هل يناسبكم عرض توضيحي عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
+احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}
+وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
 
 محمد أبرار · جلوبال لينك · global-link.ae
 
@@ -174,7 +193,8 @@ Running guards across many sites means a lot of checking. Our system does it for
 - reminders before guard licences, visas and Emirates IDs expire
 - payroll from the actual hours, with payslips and the WPS file
 
-Could I show you a 20-minute demo next week, online or at your office?
+Could I show you a 20-minute online demo on Microsoft Teams?
+Book a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -190,7 +210,9 @@ Good morning {company} team,
 
 This is Muhammad Abrar from Global Link International in Abu Dhabi. We build bilingual (English and Arabic) systems for laundries: item tagging, pickup and delivery runs, a WhatsApp message to the customer when the order is ready, prices per piece or per kilo, monthly plans and corporate linen accounts.
 
-Could I show you a 20-minute demo at a time that suits you? If this is not relevant, just let me know and I won't message again.
+Could I show you a 20-minute online demo on Microsoft Teams?
+Book a time that suits you: {BOOKING_URL}
+If this is not relevant, just let me know and I won't message again.
 
 Muhammad Abrar · Global Link · global-link.ae
 
@@ -199,7 +221,9 @@ Muhammad Abrar · Global Link · global-link.ae
 
 معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم للمغاسل ومحلات التنظيف الجاف أنظمة باللغتين العربية والإنجليزية: ترقيم القطع، ومسارات الاستلام والتوصيل، ورسالة واتساب للعميل عندما يجهز طلبه، وأسعاراً بالقطعة أو بالكيلو، واشتراكات شهرية، وحسابات البياضات للشركات.
 
-هل يناسبكم عرض توضيحي لمدة 20 دقيقة في الوقت الذي تختارونه؟ وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+هل يناسبكم عرض توضيحي عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
+احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}
+وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
 
 محمد أبرار · جلوبال لينك · global-link.ae
 
@@ -217,7 +241,8 @@ Our system keeps every order and every item accounted for:
 - price lists per piece or per kilo, monthly plans and corporate linen accounts
 - daily sales, unpaid orders and branch reports
 
-Could I show you a 20-minute demo next week, online or at your shop?
+Could I show you a 20-minute online demo on Microsoft Teams?
+Book a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -233,7 +258,9 @@ Good morning {company} team,
 
 This is Muhammad Abrar from Global Link International in Abu Dhabi. We build bilingual (English and Arabic) systems for rental companies: digital contracts, check-out and return photos, traffic fines and Salik matched to the right contract, fleet maintenance reminders, deposits, and a booking website.
 
-Could I show you a 20-minute demo at a time that suits you? If this is not relevant, just let me know and I won't message again.
+Could I show you a 20-minute online demo on Microsoft Teams?
+Book a time that suits you: {BOOKING_URL}
+If this is not relevant, just let me know and I won't message again.
 
 Muhammad Abrar · Global Link · global-link.ae
 
@@ -242,7 +269,9 @@ Muhammad Abrar · Global Link · global-link.ae
 
 معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لشركات تأجير السيارات أنظمة باللغتين العربية والإنجليزية: عقود رقمية، وصور السيارة عند التسليم والإرجاع، ومطابقة المخالفات المرورية وسالك مع العقد الصحيح، وتذكيرات صيانة الأسطول، ومتابعة مبالغ التأمين، وموقعاً إلكترونياً للحجز.
 
-هل يناسبكم عرض توضيحي لمدة 20 دقيقة في الوقت الذي تختارونه؟ وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+هل يناسبكم عرض توضيحي عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
+احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}
+وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
 
 محمد أبرار · جلوبال لينك · global-link.ae
 
@@ -260,7 +289,8 @@ Fines and Salik charges that never reach the customer are pure loss. Our system 
 - deposits, payments and monthly / corporate leases in one place
 - a booking website in English and Arabic
 
-Could I show you a 20-minute demo next week, online or at your office?
+Could I show you a 20-minute online demo on Microsoft Teams?
+Book a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar

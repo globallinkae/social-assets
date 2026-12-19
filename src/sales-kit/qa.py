@@ -14,10 +14,10 @@ D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, D)
 from content import *
 
 ALLOWED_PH = {'company', 'name', 'service', 'date', 'valid_until', 'goal', 'what', 'concern', 'answer', 'links', 'point1', 'point2', 'point3',
-              'subj', 'date+2', 'decision-maker'}
+              'subj', 'date+2', 'decision-maker', 'BOOKING_URL'}
 CLIENTS = ['UEC', 'CKA', 'Eastwinds', 'LumiTech', 'Community Center', 'Creative Kids']
 URDU = re.compile('[ٹڈڑںھہےکیگپچژ]')  # ٹ ڈ ڑ ں ھ ہ ے ک ی گ پ چ ژ
-AR_LATIN_OK = {'Excel', 'HTTPS', 'WhatsApp', 'global', 'link', 'ae', 'AED', 'VAT', 'WPS', 'API', 'PDF'}
+AR_LATIN_OK = {'Excel', 'HTTPS', 'WhatsApp', 'global', 'link', 'ae', 'AED', 'VAT', 'WPS', 'API', 'PDF', 'Microsoft', 'Teams'}
 problems, warns, stats = [], [], {}
 
 def ph(t): return set(re.findall(r'\{([^{}]+)\}', t))

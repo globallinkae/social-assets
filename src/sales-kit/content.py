@@ -4,7 +4,7 @@ All copy in one place (EN + AR). Drafts only: nothing here has been sent to anyo
 No prospect data in this file (the repo is public). No prices except "One-page website from AED 2,500".
 Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Muhammad Abrar · Global Link."""
 
-VERSION = "v1.4 · 18 Dec 2026"
+VERSION = "v1.5 · 19 Dec 2026"
 SIGN_EN = "Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae"
 SIGN_AR = "محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
 EMAIL_SIGN = "Kind regards,\nMuhammad Abrar\nGlobal Link International, Abu Dhabi\n+971 50 524 2292 · global-link.ae"
@@ -26,7 +26,7 @@ STATUS_FLOW = [
     ("Not contacted", "Row researched, nothing sent yet."),
     ("Contacted", "Day-0 message sent. Start sequence A."),
     ("Replied", "Any reply that is not a no. Answer within 1 working hour; aim for a demo date."),
-    ("Demo booked", "Date and time agreed. Send the calendar invite and the confirmation message."),
+    ("Demo booked", "Booked through Microsoft Bookings (the Teams link and reminders go out automatically). Send the WhatsApp confirmation from the online demo kit."),
     ("Proposal", "Proposal sent after the demo. Start sequence B."),
     ("Won", "Signed and first payment received. Kick-off within 2 working days."),
     ("Not interested", "No reply after day 10, or \"not now\". Check again after 3 months."),
@@ -281,11 +281,11 @@ SEQ_A = dict(
     title_en="Sequence A · first message had no reply", title_ar="المتابعة (أ) · لم يصل رد على الرسالة الأولى",
     when="Start when the day-0 message (first-message drafts in the target-list kits) gets no reply. Stop at the first reply of any kind.",
     d0_en="Day 0 — the first message from the segment's messages.md (src/target-lists, -2, -3, -4 or -5). Status → Contacted.",
-    d2_en="Good morning {company} team,\n\nJust following up on my message about {topic}. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.\n\n" + SIGN_EN,
-    d2_ar="صباح الخير فريق {company}،\n\nأتابع معكم رسالتي السابقة بخصوص {topic}. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.\n\n" + SIGN_AR,
+    d2_en="Good morning {company} team,\n\nJust following up on my message about {topic}. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}\n\n" + SIGN_EN,
+    d2_ar="صباح الخير فريق {company}،\n\nأتابع معكم رسالتي السابقة بخصوص {topic}. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}\n\n" + SIGN_AR,
     d5_en_wrap="Hello {company} team,\n\n{d5}\n\n" + SIGN_EN,
     d5_ar_wrap="مرحباً فريق {company}،\n\n{d5}\n\n" + SIGN_AR,
-    d5_mail="Subject: {subj}\n\nDear {company} team,\n\n{d5}\n\nIf it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.\n\n" + EMAIL_SIGN,
+    d5_mail="Subject: {subj}\n\nDear {company} team,\n\n{d5}\n\nIf it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}\n\n" + EMAIL_SIGN,
     d10_en="Hello {company} team,\n\nI don't want to fill your inbox, so this is my last message about {topic}. If the timing is better later in the year, just reply \"later\" and I'll check back in a few months. If it's not for you, no reply is needed.\n\nThank you for your time.\n" + SIGN_EN,
     d10_ar="مرحباً فريق {company}،\n\nلا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص {topic}. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.\n\nشكراً لوقتكم.\n" + SIGN_AR,
     d10_mail="Subject: Closing the loop — {company}\n\nDear {company} team,\n\nI've written a couple of times about {topic} and don't want to fill your inbox, so this is my last note. If the timing is better later in the year, just reply \"later\" and I'll get back in touch in a few months. If it's not a fit, no reply is needed.\n\nThank you for your time.\n\n" + EMAIL_SIGN,
@@ -298,8 +298,8 @@ SEQ_B = [
          ar="مرحباً {name}،\n\nشكراً لوقتكم اليوم. وتلخيصاً لما اتفقنا عليه:\n• هدفكم الرئيسي: {goal}\n• ما عرضناه: {what}\n• الخطوة التالية: سأرسل لكم العرض الخاص بـ{service} في موعد أقصاه {date}.\n\nإن فاتني أي شيء، يكفي الرد هنا.\n" + SIGN_AR,
          mail="Subject: Your Global Link proposal — {service}\n\nDear {name},\n\nThank you for your time today. As promised, the proposal for {service} is attached. It covers the scope we discussed, the timeline, the payment stages and what is included after go-live.\n\nThree points from our conversation:\n1. {point1}\n2. {point2}\n3. {point3}\n\nThe proposal is valid until {valid_until}. I'm happy to walk your team through it on a short call.\n\n" + EMAIL_SIGN),
     dict(day="Day 2", goal="Make it easy to ask questions; offer a short call with whoever decides.",
-         en="Hello {name},\n\nDid you get a chance to look at the proposal? If it helps, I can go through it in 15 minutes with you and whoever else will decide — online or at your office.\n" + SIGN_EN,
-         ar="مرحباً {name}،\n\nهل سنحت لكم الفرصة للاطلاع على العرض؟ إن كان ذلك مفيداً، يمكنني شرحه في 15 دقيقة لكم ولمن سيشارك في القرار، عبر الإنترنت أو في مكتبكم.\n" + SIGN_AR,
+         en="Hello {name},\n\nDid you get a chance to look at the proposal? If it helps, I can go through it in 15 minutes on Microsoft Teams with you and whoever else will decide. Pick a time here: {BOOKING_URL}\n" + SIGN_EN,
+         ar="مرحباً {name}،\n\nهل سنحت لكم الفرصة للاطلاع على العرض؟ إن كان ذلك مفيداً، يمكنني شرحه في 15 دقيقة عبر Microsoft Teams لكم ولمن سيشارك في القرار. اختاروا الوقت المناسب من هنا: {BOOKING_URL}\n" + SIGN_AR,
          mail=""),
     dict(day="Day 5", goal="Answer the likely concern before they raise it; offer proof (a screen, a reference call where the client agreed).",
          en="Hello {name},\n\nOne thing companies usually ask at this stage is {concern}. Short answer: {answer}\n\nIf it would help, I can also arrange a short call with one of our clients who uses the system every day.\n" + SIGN_EN,
@@ -350,8 +350,8 @@ OBJ = [
          a_ar="هذا جيد، فأنتم تعرفون ما ينجح وما لا ينجح. كثير من عملائنا يحتفظون ببرنامج المحاسبة لديهم ويستخدموننا للجزء الذي لا يغطيه جيداً، مثل كشوف دوام المواقع أو رواتب نظام حماية الأجور أو تطبيق لأولياء الأمور أو العملاء. ويمكننا أيضاً الربط مع ما لديكم. ما الجزء من نظامكم الحالي الذي تضطرون فيه إلى حلول جانبية أكثر من غيره؟",
          next_en="Position as an add-on module or an API connection (API-LINK), not a replacement."),
     dict(q_en="\"Just send me the details.\"", q_ar="«أرسل لي التفاصيل فقط.»",
-         a_en="Of course — I'll send a one-page flyer now. Since every company works a little differently, the most useful next step is a 20-minute look at your own process; then the proposal fits you instead of being general. Would Tuesday or Wednesday suit you?",
-         a_ar="بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. هل يناسبكم يوم الثلاثاء أو الأربعاء؟",
+         a_en="Of course — I'll send a one-page flyer now. Since every company works a little differently, the most useful next step is a 20-minute look at your own process; then the proposal fits you instead of being general. You can book a 20-minute online slot on Microsoft Teams that suits you: {BOOKING_URL}",
+         a_ar="بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. يمكنكم حجز موعد مدته 20 دقيقة عبر Microsoft Teams في الوقت الذي يناسبكم: {BOOKING_URL}",
          next_en="Send the matching service flyer (item 12) and offer two concrete times."),
     dict(q_en="\"Not now — maybe next quarter.\"", q_ar="«ليس الآن، ربما في الربع القادم.»",
          a_en="Understood. Systems like this usually take a few weeks to set up, so if you'd like it running by then, it helps to see the demo now and plan calmly. If not, I'll note it and get back to you in the month you prefer — which month suits you?",
@@ -407,7 +407,7 @@ SCRIPT_PREP = [
     "Read the company's website and the notes column in the target list (5 minutes).",
     "Pick the segment's demo path below and open the screens before the call (sample screens with invented data only — never a live client screen).",
     "Have the matching flyer (item 12) and the proposal template code ready.",
-    "Phone on silent, camera on for online calls, a clean browser with no other client tabs.",
+    "Microsoft Teams ready: camera and screen share tested, phone on silent, notifications off, a clean browser with no other client tabs (full checklist in the online demo kit).",
 ]
 
 # ---------------------------------------------------------------- quote-to-close checklist

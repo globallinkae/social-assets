@@ -17,7 +17,7 @@ HERE = pathlib.Path(__file__).parent; SRC = HERE.parent
 SETS = [('Set 1', 'target-lists'), ('Set 2', 'target-lists-2'), ('Set 3', 'target-lists-3'), ('Set 4', 'target-lists-4'), ('Set 5', 'target-lists-5')]
 CLIENTS = ['UEC', 'CKA', 'Eastwinds', 'LumiTech', 'Community Center', 'Creative Kids']
 URDU = re.compile('[ٹڈڑںھہےکیگپچژ]')
-AR_LATIN_OK = {'WhatsApp', 'AED', 'VAT', 'WPS', 'Excel'}
+AR_LATIN_OK = {'WhatsApp', 'AED', 'VAT', 'WPS', 'Excel', 'Microsoft', 'Teams'}
 GLOSSARY_BAD = {'ملف حماية الأجور': 'use «ملف نظام حماية الأجور»', 'جداول الدوام': 'use «كشوف الدوام»',
                 'جدول دوام': 'use «كشف دوام»', 'أنظمة تشغيل': '«أنظمة تشغيل» reads as "operating systems"'}
 KINDS = ['WhatsApp (EN)', 'WhatsApp (AR)', 'Email (EN)']
@@ -48,7 +48,7 @@ def run(texts):
             for k, t in b.items():
                 w = f"{w0} / {k}"; ar = k.endswith('(AR)'); wa = k.startswith('WhatsApp')
                 ph = set(re.findall(r'\{([^{}]+)\}', t))
-                for p in ph - {'company', 'hook'}: problems.append(f"{w}: unknown placeholder {{{p}}}")
+                for p in ph - {'company', 'hook', 'BOOKING_URL'}: problems.append(f"{w}: unknown placeholder {{{p}}}")
                 if wa and 'hook' in ph: problems.append(f"{w}: {{hook}} in a WhatsApp message")
                 if 'company' not in ph: problems.append(f"{w}: no {{company}}")
                 for m in re.finditer(r'AED\s?[\d,]+|[\d,]+\s?درهم', t):

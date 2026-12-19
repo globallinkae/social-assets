@@ -1,4 +1,4 @@
-# Global Link · sales follow-up kit (v1.4 · 18 Dec 2026)
+# Global Link · sales follow-up kit (v1.5 · 19 Dec 2026)
 
 Drafts only. **Nothing has been sent.** Abrar sends every message himself. Sources: GitHub `src/sales-kit/` (content.py).
 
@@ -23,7 +23,7 @@ Placeholders: `{company}` `{name}` `{service}` `{date}` `{valid_until}` `{goal}`
 | Not contacted | Row researched, nothing sent yet. |
 | Contacted | Day-0 message sent. Start sequence A. |
 | Replied | Any reply that is not a no. Answer within 1 working hour; aim for a demo date. |
-| Demo booked | Date and time agreed. Send the calendar invite and the confirmation message. |
+| Demo booked | Booked through Microsoft Bookings (the Teams link and reminders go out automatically). Send the WhatsApp confirmation from the online demo kit. |
 | Proposal | Proposal sent after the demo. Start sequence B. |
 | Won | Signed and first payment received. Kick-off within 2 working days. |
 | Not interested | No reply after day 10, or "not now". Check again after 3 months. |
@@ -47,7 +47,7 @@ Day 0 — the first message from the segment's messages.md (src/target-lists, -2
 ```
 Good morning {company} team,
 
-Just following up on my message about the nursery system (attendance, parent app, fees and payroll). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the nursery system (attendance, parent app, fees and payroll). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -57,7 +57,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام إدارة الحضانة (الحضور وتطبيق أولياء الأمور والرسوم والرواتب). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام إدارة الحضانة (الحضور وتطبيق أولياء الأمور والرسوم والرواتب). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -89,7 +89,7 @@ Dear {company} team,
 
 I made a short screen video that shows a nursery morning in our system: children checked in, the parent app updated with a photo, and the fee reminder going out on its own. Shall I send it here? It takes under a minute to watch.
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -144,7 +144,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about site attendance, AI timesheet reading and WPS payroll. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about site attendance, AI timesheet reading and WPS payroll. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -154,7 +154,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص حضور المواقع وقراءة كشوف الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص حضور المواقع وقراءة كشوف الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -186,7 +186,7 @@ Dear {company} team,
 
 A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, exactly what our AI reads from it — hours, overtime and anything it flags. No cost and no commitment.
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -241,7 +241,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about AI timesheet reading, client sheets, invoices and WPS payroll. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about AI timesheet reading, client sheets, invoices and WPS payroll. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -251,7 +251,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص قراءة كشوف الدوام بالذكاء الاصطناعي وكشوف العملاء والفواتير ورواتب نظام حماية الأجور. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص قراءة كشوف الدوام بالذكاء الاصطناعي وكشوف العملاء والفواتير ورواتب نظام حماية الأجور. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -283,7 +283,7 @@ Dear {company} team,
 
 A quick offer: send me a photo of one client-site timesheet (names hidden is fine) and I'll send back, the same day, what our AI reads from it and how it fills the client sheet, the invoice hours and the payroll hours in one step. No cost and no commitment.
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -338,7 +338,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about an AMC and service portal for your team, and a referral partnership. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about an AMC and service portal for your team, and a referral partnership. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -348,7 +348,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص بوابة لعقود الصيانة وطلبات الخدمة لفريقكم، وشراكة إحالة. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص بوابة لعقود الصيانة وطلبات الخدمة لفريقكم، وشراكة إحالة. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -380,7 +380,7 @@ Dear {company} team,
 
 One practical idea: many of your clients ask for HR, payroll or a bilingual portal, which is outside what most IT companies build. We can be your software partner for those requests — you keep the client relationship, we build and support the system, and we pay a referral fee for every signed project. Would a 20-minute call to compare notes be useful?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -435,7 +435,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about staff rotas, licence reminders, WPS payroll and the clinic website. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about staff rotas, licence reminders, WPS payroll and the clinic website. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -445,7 +445,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص جداول المناوبات وتنبيهات التراخيص ورواتب نظام حماية الأجور وموقع العيادة. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص جداول المناوبات وتنبيهات التراخيص ورواتب نظام حماية الأجور وموقع العيادة. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -477,7 +477,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you two screens — a sample clinic website with online appointment requests in English and Arabic, and the staff screen that warns 60 days before a licence, visa or Emirates ID expires. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -532,7 +532,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about AI timesheet reading and WPS payroll for site staff. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about AI timesheet reading and WPS payroll for site staff. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -542,7 +542,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص قراءة كشوف الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور لموظفي المواقع. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص قراءة كشوف الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور لموظفي المواقع. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -574,7 +574,7 @@ Dear {company} team,
 
 A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per person, overtime and the lines it flags for checking. No cost and no commitment.
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -629,7 +629,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about a listings website and a portal for leads, tenancies and rent reminders. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about a listings website and a portal for leads, tenancies and rent reminders. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -639,7 +639,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص موقع لعرض العقارات وبوابة للعملاء المحتملين وعقود الإيجار وتذكيرات الإيجار. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص موقع لعرض العقارات وبوابة للعملاء المحتملين وعقود الإيجار وتذكيرات الإيجار. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -671,7 +671,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you a few screens of a sample property website (listings, filters and enquiry form in English and Arabic) and the portal screen that lists every cheque and rent due date with automatic reminders. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -726,7 +726,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about registrations, attendance, fees, certificates and the student app. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about registrations, attendance, fees, certificates and the student app. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -736,7 +736,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص التسجيل والحضور والرسوم والشهادات وتطبيق الطلاب. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص التسجيل والحضور والرسوم والشهادات وتطبيق الطلاب. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -768,7 +768,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you a short walk-through in screens — a student registers, attends the course, pays the fee with a reminder, and receives the certificate — all in one bilingual system. Shall I share it here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -823,7 +823,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about staff rotas across outlets, WPS payroll and AI reading of supplier invoices. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about staff rotas across outlets, WPS payroll and AI reading of supplier invoices. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -833,7 +833,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص جداول الموظفين في الفروع ورواتب نظام حماية الأجور وقراءة فواتير الموردين بالذكاء الاصطناعي. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص جداول الموظفين في الفروع ورواتب نظام حماية الأجور وقراءة فواتير الموردين بالذكاء الاصطناعي. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -865,7 +865,7 @@ Dear {company} team,
 
 A quick offer: send me a photo of one supplier invoice (you can cover the prices) and I'll send back, the same day, what our AI reads from it — supplier, items, quantities and totals — ready for your accounts without typing. No cost and no commitment.
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -920,7 +920,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about quotations, delivery notes, invoices and stock in one system, with AI reading of supplier documents. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about quotations, delivery notes, invoices and stock in one system, with AI reading of supplier documents. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -930,7 +930,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص عروض الأسعار وإشعارات التسليم والفواتير والمخزون في نظام واحد، مع قراءة مستندات الموردين بالذكاء الاصطناعي. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص عروض الأسعار وإشعارات التسليم والفواتير والمخزون في نظام واحد، مع قراءة مستندات الموردين بالذكاء الاصطناعي. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -962,7 +962,7 @@ Dear {company} team,
 
 Two things that may help: first, send me a photo of one supplier invoice or purchase order and I'll show you, the same day, what our AI reads from it. Second, with UAE e-invoicing being phased in, we offer a short e-invoicing readiness check of your current invoicing. Would either be useful?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -1017,7 +1017,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the workshop system (job cards with photos, WhatsApp approvals, parts, technician hours and VAT invoices). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the workshop system (job cards with photos, WhatsApp approvals, parts, technician hours and VAT invoices). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -1027,7 +1027,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام الورشة (بطاقات العمل مع الصور، وموافقات العملاء عبر واتساب، وقطع الغيار، وساعات الفنيين، والفواتير الضريبية). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام الورشة (بطاقات العمل مع الصور، وموافقات العملاء عبر واتساب، وقطع الغيار، وساعات الفنيين، والفواتير الضريبية). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1059,7 +1059,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you three sample screens — a job card with the check-in photos, the WhatsApp message a customer receives to approve extra work, and the profit per car after parts and technician hours. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -1114,7 +1114,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the project system (BOQ and variations, site diary, snagging and handover, purchasing and progress billing). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the project system (BOQ and variations, site diary, snagging and handover, purchasing and progress billing). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -1124,7 +1124,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام إدارة المشاريع (جداول الكميات والأوامر التغييرية، ويومية الموقع، وقوائم الملاحظات والتسليم، والمشتريات، والفوترة المرحلية). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام إدارة المشاريع (جداول الكميات والأوامر التغييرية، ويومية الموقع، وقوائم الملاحظات والتسليم، والمشتريات، والفوترة المرحلية). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1156,7 +1156,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — the daily site diary with photos, and the snag list that turns into the handover report for the client. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -1211,7 +1211,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the events system (quotes and budgets, run sheets, crew app, suppliers and equipment). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the events system (quotes and budgets, run sheets, crew app, suppliers and equipment). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -1221,7 +1221,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام إدارة الفعاليات (عروض الأسعار والميزانيات، وجداول التشغيل، وتطبيق الطاقم، والموردين، والمعدات). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام إدارة الفعاليات (عروض الأسعار والميزانيات، وجداول التشغيل، وتطبيق الطاقم، والموردين، والمعدات). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1253,7 +1253,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — one event's budget against actual cost, and the run sheet your crew and freelancers see on their phones. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -1308,7 +1308,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about guard rosters, phone check-in at the post, patrol checkpoints and WPS payroll. Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about guard rosters, phone check-in at the post, patrol checkpoints and WPS payroll. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -1318,7 +1318,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص جداول مناوبات الحراس، وتسجيل الحضور بالهاتف في موقع الحراسة، ونقاط تفتيش الدوريات، ورواتب نظام حماية الأجور. هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص جداول مناوبات الحراس، وتسجيل الحضور بالهاتف في موقع الحراسة، ونقاط تفتيش الدوريات، ورواتب نظام حماية الأجور. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1350,7 +1350,7 @@ Dear {company} team,
 
 A quick offer: send me a photo of one handwritten guard attendance sheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per guard per site, overtime and the lines it flags for checking. No cost and no commitment.
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -1405,7 +1405,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the laundry system (item tagging, pickup and delivery, WhatsApp ready messages and corporate accounts). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the laundry system (item tagging, pickup and delivery, WhatsApp ready messages and corporate accounts). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -1415,7 +1415,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام المغسلة (ترقيم القطع، والاستلام والتوصيل، ورسائل واتساب عند جاهزية الطلب، وحسابات الشركات). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام المغسلة (ترقيم القطع، والاستلام والتوصيل، ورسائل واتساب عند جاهزية الطلب، وحسابات الشركات). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1447,7 +1447,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — an order with tagged items and the WhatsApp message the customer receives when it is ready, and a monthly statement for a corporate linen account. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -1502,7 +1502,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the rental system (digital contracts, check-out and return photos, fines and Salik matching, and fleet maintenance). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the rental system (digital contracts, check-out and return photos, fines and Salik matching, and fleet maintenance). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -1512,7 +1512,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام التأجير (العقود الرقمية، وصور التسليم والإرجاع، ومطابقة المخالفات وسالك، وصيانة الأسطول). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام التأجير (العقود الرقمية، وصور التسليم والإرجاع، ومطابقة المخالفات وسالك، وصيانة الأسطول). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1544,7 +1544,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — the check-out and return photos side by side for one contract, and the list of traffic fines and Salik charges matched to the right contract and customer. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -1599,7 +1599,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the maintenance system (work orders, AMC contracts with planned visits, the technician app and service reports). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the maintenance system (work orders, AMC contracts with planned visits, the technician app and service reports). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -1609,7 +1609,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام الصيانة (أوامر العمل، وعقود الصيانة السنوية مع الزيارات المجدولة، وتطبيق الفنيين، وتقارير الخدمة). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام الصيانة (أوامر العمل، وعقود الصيانة السنوية مع الزيارات المجدولة، وتطبيق الفنيين، وتقارير الخدمة). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1641,7 +1641,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — an AMC contract that creates its planned maintenance visits for the whole year automatically, and the service report with before/after photos and the customer's signature. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -1696,7 +1696,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the pest control system (scheduling, the technician app with bait-station checks, service reports and chemicals by batch). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the pest control system (scheduling, the technician app with bait-station checks, service reports and chemicals by batch). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -1706,7 +1706,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام مكافحة الآفات (جدولة الزيارات، وتطبيق الفنيين مع فحص محطات الطُّعوم، وتقارير الخدمة، وتتبع المواد الكيميائية حسب الدفعة). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام مكافحة الآفات (جدولة الزيارات، وتطبيق الفنيين مع فحص محطات الطُّعوم، وتقارير الخدمة، وتتبع المواد الكيميائية حسب الدفعة). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1738,7 +1738,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you a sample service report — the one your customer would receive by email after each visit, with bait-station checks, photos and the chemicals used by batch. Restaurants and food businesses find it handy for their inspections. Shall I share it here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -1793,7 +1793,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the travel agency system (enquiries and quotes, bookings, visa files, supplier cost and margin, and corporate accounts). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the travel agency system (enquiries and quotes, bookings, visa files, supplier cost and margin, and corporate accounts). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -1803,7 +1803,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام وكالة السفر (الاستفسارات وعروض الأسعار، والحجوزات، وملفات التأشيرات، وتكلفة الموردين والهامش، وحسابات الشركات). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام وكالة السفر (الاستفسارات وعروض الأسعار، والحجوزات، وملفات التأشيرات، وتكلفة الموردين والهامش، وحسابات الشركات). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1835,7 +1835,7 @@ Dear {company} team,
 
 A quick offer: send me one supplier invoice or booking confirmation (please cover the passenger names) and I'll send back, the same day, what our AI reads from it — supplier, reference, dates and cost — and how the margin for that booking is worked out. No cost and no commitment.
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -1890,7 +1890,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about a back-office system next to your licensed pharmacy system (stock by batch and expiry, purchasing, branch transfers and insurance claim tracking). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about a back-office system next to your licensed pharmacy system (stock by batch and expiry, purchasing, branch transfers and insurance claim tracking). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -1900,7 +1900,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام للعمليات المساندة يعمل إلى جانب نظام الصيدلية المرخّص لديكم (المخزون حسب الدفعة وتاريخ الانتهاء، والمشتريات، والتحويل بين الفروع، ومتابعة مطالبات التأمين). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام للعمليات المساندة يعمل إلى جانب نظام الصيدلية المرخّص لديكم (المخزون حسب الدفعة وتاريخ الانتهاء، والمشتريات، والتحويل بين الفروع، ومتابعة مطالبات التأمين). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1932,7 +1932,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — the items expiring in the next 90 days across all branches, and the suggested transfers that move slow stock to the branch that sells it. Dispensing and e-prescriptions stay in your licensed system. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -1987,7 +1987,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the print and signage system (quotes, online artwork approval, production board, installation app and job costing). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the print and signage system (quotes, online artwork approval, production board, installation app and job costing). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -1997,7 +1997,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام الطباعة واللافتات (عروض الأسعار، واعتماد التصاميم عبر الإنترنت، ولوحة الإنتاج، وتطبيق التركيب، وتكلفة كل عمل). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام الطباعة واللافتات (عروض الأسعار، واعتماد التصاميم عبر الإنترنت، ولوحة الإنتاج، وتطبيق التركيب، وتكلفة كل عمل). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2029,7 +2029,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — the page where your customer approves the artwork proof online (so nothing is printed before a written OK), and the cost and profit of one finished job. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -2084,7 +2084,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the practice system (clients and engagements, VAT and corporate tax deadlines, a client document portal, timesheets and sign-off). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the practice system (clients and engagements, VAT and corporate tax deadlines, a client document portal, timesheets and sign-off). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -2094,7 +2094,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام إدارة المكتب (العملاء والمهام، ومواعيد ضريبة القيمة المضافة وضريبة الشركات، وبوابة مستندات العملاء، وسجلات الوقت، والاعتماد). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام إدارة المكتب (العملاء والمهام، ومواعيد ضريبة القيمة المضافة وضريبة الشركات، وبوابة مستندات العملاء، وسجلات الوقت، والاعتماد). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2126,7 +2126,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — the deadline board that shows every client's VAT, corporate tax and payroll dates in one view, and the client portal where documents are uploaded and every access is logged. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -2181,7 +2181,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the project system (timesheets per project, a drawing register with revisions and transmittals, site inspections and fees by stage). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the project system (timesheets per project, a drawing register with revisions and transmittals, site inspections and fees by stage). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -2191,7 +2191,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام إدارة المشاريع (سجلات الوقت لكل مشروع، وسجل المخططات بإصداراتها ومذكرات الإرسال، والتفتيش الميداني، والأتعاب حسب المرحلة). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام إدارة المشاريع (سجلات الوقت لكل مشروع، وسجل المخططات بإصداراتها ومذكرات الإرسال، والتفتيش الميداني، والأتعاب حسب المرحلة). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2223,7 +2223,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — hours against the budget for every project and stage, and a site inspection report written on the phone with photos and actions. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -2278,7 +2278,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the practice management system (matters, a hearings and deadlines calendar, documents by matter, timesheets, billing and a client portal). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the practice management system (matters, a hearings and deadlines calendar, documents by matter, timesheets, billing and a client portal). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -2288,7 +2288,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام إدارة المكتب (القضايا، وتقويم الجلسات والمهل، ومستندات كل قضية، وسجلات الوقت، والفوترة، وبوابة الموكّلين). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام إدارة المكتب (القضايا، وتقويم الجلسات والمهل، ومستندات كل قضية، وسجلات الوقت، والفوترة، وبوابة الموكّلين). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2320,7 +2320,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — the matters list with every next hearing and deadline, and the phone screen where a lawyer records time and the outcome right after a hearing. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -2375,7 +2375,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the kitchen system (orders and headcounts, production sheets from recipes, stock by batch and expiry, and the driver app). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the kitchen system (orders and headcounts, production sheets from recipes, stock by batch and expiry, and the driver app). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -2385,7 +2385,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام المطبخ (الطلبات والأعداد، وكشوف الإنتاج من الوصفات، والمخزون حسب الدفعة وتاريخ الانتهاء، وتطبيق السائقين). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام المطبخ (الطلبات والأعداد، وكشوف الإنتاج من الوصفات، والمخزون حسب الدفعة وتاريخ الانتهاء، وتطبيق السائقين). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2417,7 +2417,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — tomorrow's production plan built from the confirmed orders and your recipes, and the driver app that records the delivery temperature and the client's signature. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -2472,7 +2472,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the recruitment system (job orders, AI reading of CVs, client shortlist links, interviews and placement fees). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the recruitment system (job orders, AI reading of CVs, client shortlist links, interviews and placement fees). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -2482,7 +2482,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام التوظيف (طلبات التوظيف، وقراءة السير الذاتية بالذكاء الاصطناعي، وروابط القوائم المختصرة للعملاء، والمقابلات، ورسوم التعيين). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام التوظيف (طلبات التوظيف، وقراءة السير الذاتية بالذكاء الاصطناعي، وروابط القوائم المختصرة للعملاء، والمقابلات، ورسوم التعيين). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2514,7 +2514,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — open jobs with their shortlists, and the shortlist your client opens on the phone to reply "interview" or "reject". Candidate consent is recorded in the system. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -2569,7 +2569,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the workshop system (quotes from drawings, a production board by workshop stage, cutting lists, the installation app and job costing). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the workshop system (quotes from drawings, a production board by workshop stage, cutting lists, the installation app and job costing). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -2579,7 +2579,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام الورشة (عروض الأسعار من المخططات، ولوحة الإنتاج حسب مرحلة الورشة، وقوائم القص، وتطبيق التركيب، وتكلفة كل عمل). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام الورشة (عروض الأسعار من المخططات، ولوحة الإنتاج حسب مرحلة الورشة، وقوائم القص، وتطبيق التركيب، وتكلفة كل عمل). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2611,7 +2611,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — the production board that shows every order by workshop stage, and the installation app where the client signs off on the phone with photos. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -2666,7 +2666,7 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the clinic system (appointments, pet records, WhatsApp vaccination reminders and medicine stock). Would a 20-minute demo this week or next suit you? I'm happy to fit around your schedule, online or at your office.
+Just following up on my message about the clinic system (appointments, pet records, WhatsApp vaccination reminders and medicine stock). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
 
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
@@ -2676,7 +2676,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام العيادة (المواعيد، وسجلات الحيوانات الأليفة، وتذكيرات التطعيم عبر واتساب، ومخزون الأدوية). هل يناسبكم عرض توضيحي مدته 20 دقيقة هذا الأسبوع أو الأسبوع القادم؟ نرتّب الموعد حسب وقتكم، عبر الإنترنت أو في مكتبكم.
+أتابع معكم رسالتي السابقة بخصوص نظام العيادة (المواعيد، وسجلات الحيوانات الأليفة، وتذكيرات التطعيم عبر واتساب، ومخزون الأدوية). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
 
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2708,7 +2708,7 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — today's appointments by vet and room, and what the owner sees on the phone: the pet's record and the next vaccination reminder. Shall I share them here?
 
-If it's easier, reply with a day and time that suits you and I'll send a calendar invite for a 20-minute demo.
+If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
 
 Kind regards,
 Muhammad Abrar
@@ -2820,7 +2820,7 @@ Global Link International, Abu Dhabi
 ```
 Hello {name},
 
-Did you get a chance to look at the proposal? If it helps, I can go through it in 15 minutes with you and whoever else will decide — online or at your office.
+Did you get a chance to look at the proposal? If it helps, I can go through it in 15 minutes on Microsoft Teams with you and whoever else will decide. Pick a time here: {BOOKING_URL}
 Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 
@@ -2829,7 +2829,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 مرحباً {name}،
 
-هل سنحت لكم الفرصة للاطلاع على العرض؟ إن كان ذلك مفيداً، يمكنني شرحه في 15 دقيقة لكم ولمن سيشارك في القرار، عبر الإنترنت أو في مكتبكم.
+هل سنحت لكم الفرصة للاطلاع على العرض؟ إن كان ذلك مفيداً، يمكنني شرحه في 15 دقيقة عبر Microsoft Teams لكم ولمن سيشارك في القرار. اختاروا الوقت المناسب من هنا: {BOOKING_URL}
 محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
@@ -3006,9 +3006,9 @@ That's good — then you know what works and what doesn't. Many clients keep the
 
 ### "Just send me the details." · «أرسل لي التفاصيل فقط.»
 
-Of course — I'll send a one-page flyer now. Since every company works a little differently, the most useful next step is a 20-minute look at your own process; then the proposal fits you instead of being general. Would Tuesday or Wednesday suit you?
+Of course — I'll send a one-page flyer now. Since every company works a little differently, the most useful next step is a 20-minute look at your own process; then the proposal fits you instead of being general. You can book a 20-minute online slot on Microsoft Teams that suits you: {BOOKING_URL}
 
-بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. هل يناسبكم يوم الثلاثاء أو الأربعاء؟
+بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. يمكنكم حجز موعد مدته 20 دقيقة عبر Microsoft Teams في الوقت الذي يناسبكم: {BOOKING_URL}
 
 → Send the matching service flyer (item 12) and offer two concrete times.
 
@@ -3090,7 +3090,7 @@ Before the call:
 - Read the company's website and the notes column in the target list (5 minutes).
 - Pick the segment's demo path below and open the screens before the call (sample screens with invented data only — never a live client screen).
 - Have the matching flyer (item 12) and the proposal template code ready.
-- Phone on silent, camera on for online calls, a clean browser with no other client tabs.
+- Microsoft Teams ready: camera and screen share tested, phone on silent, notifications off, a clean browser with no other client tabs (full checklist in the online demo kit).
 
 | Time | Step | What to do |
 |---|---|---|
