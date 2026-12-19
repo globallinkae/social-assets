@@ -1,0 +1,169 @@
+﻿Message,Channel,Language,Subject,Text
+Booking confirmation,WhatsApp,EN,,"Hello {name}, thank you for booking a free 20-minute online demo with Global Link.
+
+📅 {day} {date} at {time} (UAE time)
+💻 Microsoft Teams: the link is in your confirmation email. You can join from a browser, no app needed.
+
+To make the 20 minutes useful, reply with one line on what you would like to see. Need another time? Reschedule here: {BOOKING_URL}
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae"
+Booking confirmation,WhatsApp,AR,,"مرحباً {name}، شكراً لحجزكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة مع جلوبال لينك.
+
+📅 {day} {date} الساعة {time} (بتوقيت الإمارات)
+💻 Microsoft Teams: رابط الاجتماع في رسالة التأكيد على بريدكم الإلكتروني، ويمكنكم الدخول من المتصفح دون تنزيل أي تطبيق.
+
+ولتكون الدقائق العشرون مفيدة، أرسلوا لنا سطراً واحداً عمّا تودّون مشاهدته. وإن احتجتم إلى موعد آخر، يمكنكم تغييره من هنا: {BOOKING_URL}
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
+Booking confirmation,Email,EN,Confirmed: your 20-minute Global Link demo on {date} at {time},"Dear {name},
+
+Thank you for booking a free 20-minute online demo of our {service}.
+
+Date: {day} {date}, {time} (UAE time)
+Where: Microsoft Teams (join link below; a browser is enough, no app needed)
+
+In the call we will ask a few questions about how {company} works today, show you only the parts that matter to you using sample data, and agree together whether a trial or a written proposal makes sense.
+
+If the time no longer suits you, you can reschedule or cancel here: {BOOKING_URL}
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae"
+Booking confirmation,Email,AR,تأكيد: عرضكم التوضيحي مع جلوبال لينك يوم {date} الساعة {time},"السادة {name} المحترمون،
+
+شكراً لحجزكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة لـ{service}.
+
+التاريخ: {day} {date}، الساعة {time} (بتوقيت الإمارات)
+المكان: Microsoft Teams (رابط الاجتماع أدناه، ويكفي المتصفح دون تنزيل أي تطبيق)
+
+خلال الاجتماع سنطرح بعض الأسئلة عن طريقة العمل الحالية في {company}، ونعرض الأجزاء التي تهمّكم فقط باستخدام بيانات نموذجية، ثم نتفق معاً إن كانت التجربة أو العرض المكتوب مناسباً لكم.
+
+وإن لم يعد الموعد مناسباً، يمكنكم تغييره أو إلغاؤه من هنا: {BOOKING_URL}
+
+مع أطيب التحيات،
+محمد أبرار
+جلوبال لينك إنترناشيونال، أبوظبي
+‎+971 50 524 2292‎ · global-link.ae"
+No-show: shall we pick another time?,WhatsApp,EN,,"Hello {name}, I'm on the Teams call for our 20-minute demo and wanted to check you're OK. No problem at all if the day got busy. Shall we pick another time? You can choose one that suits you here: {BOOKING_URL}
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae"
+No-show: shall we pick another time?,WhatsApp,AR,,"مرحباً {name}، أنا الآن في اجتماع Teams الخاص بعرضنا التوضيحي ومدته 20 دقيقة، وأردت الاطمئنان عليكم. لا مشكلة أبداً إن كان اليوم مزدحماً. هل نختار موعداً آخر؟ يمكنكم اختيار الوقت المناسب لكم من هنا: {BOOKING_URL}
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
+No-show: shall we pick another time?,Email,EN,Shall we pick another time for your Global Link demo?,"Dear {name},
+
+I was on the Teams call for our 20-minute demo today at {time} and understand that days get busy. Would you like to pick another time? You can choose any slot that suits you here: {BOOKING_URL}
+
+If it's easier, reply with a day and I'll send a new invitation.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae"
+No-show: shall we pick another time?,Email,AR,هل نختار موعداً آخر لعرضكم التوضيحي مع جلوبال لينك؟,"السادة {name} المحترمون،
+
+كنت في اجتماع Teams الخاص بعرضنا التوضيحي اليوم الساعة {time}، وأتفهّم أن الأيام قد تكون مزدحمة. هل تودّون اختيار موعد آخر؟ يمكنكم اختيار أي وقت يناسبكم من هنا: {BOOKING_URL}
+
+وإن كان أسهل لكم، أرسلوا لي اليوم المناسب وسأرسل دعوة جديدة.
+
+مع أطيب التحيات،
+محمد أبرار
+جلوبال لينك إنترناشيونال، أبوظبي
+‎+971 50 524 2292‎ · global-link.ae"
+Same-day thank-you + recap + next step,WhatsApp,EN,,"Hello {name}, thank you for your time today. A short recap:
+• Your main goal: {goal}
+• What we showed: {what}
+• Next step: {next_step} by {proposal_date}.
+
+If I missed anything, just reply here.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae"
+Same-day thank-you + recap + next step,WhatsApp,AR,,"مرحباً {name}، شكراً لوقتكم اليوم. وهذا ملخص قصير:
+• هدفكم الرئيسي: {goal}
+• ما عرضناه: {what}
+• الخطوة التالية: {next_step} في موعد أقصاه {proposal_date}.
+
+إن فاتني أي شيء، يكفي الرد هنا.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
+Same-day thank-you + recap + next step,Email,EN,"Thank you, {name}: recap of today's demo and next step","Dear {name},
+
+Thank you for your time today. To recap what we agreed:
+
+Your main goal: {goal}
+What we showed: {what}
+Next step: {next_step} by {proposal_date}.
+
+If anyone else at {company} should see the demo, they can book their own 20 minutes here: {BOOKING_URL}
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae"
+Same-day thank-you + recap + next step,Email,AR,شكراً لكم: ملخص العرض التوضيحي اليوم والخطوة التالية,"السادة {name} المحترمون،
+
+شكراً لوقتكم اليوم. وتلخيصاً لما اتفقنا عليه:
+
+هدفكم الرئيسي: {goal}
+ما عرضناه: {what}
+الخطوة التالية: {next_step} في موعد أقصاه {proposal_date}.
+
+وإن رغب أي شخص آخر في {company} في مشاهدة العرض، يمكنه حجز 20 دقيقة خاصة به من هنا: {BOOKING_URL}
+
+مع أطيب التحيات،
+محمد أبرار
+جلوبال لينك إنترناشيونال، أبوظبي
+‎+971 50 524 2292‎ · global-link.ae"
+Proposal follow-up · day 2,WhatsApp,EN,,"Hello {name}, did you get a chance to look at the proposal? If it helps, I can walk you and whoever else decides through it in 15 minutes on Teams. Pick a time here: {BOOKING_URL}
+
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae"
+Proposal follow-up · day 2,WhatsApp,AR,,"مرحباً {name}، هل سنحت لكم الفرصة للاطلاع على العرض؟ إن كان ذلك مفيداً، يمكنني شرحه في 15 دقيقة عبر Teams لكم ولمن سيشارك في القرار. اختاروا الوقت المناسب من هنا: {BOOKING_URL}
+
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
+Proposal follow-up · day 2,Email,EN,Your Global Link proposal: a 15-minute walk-through?,"Dear {name},
+
+I hope the proposal for {service} reached you well. If it would help, I can go through it in 15 minutes on Teams with you and anyone else who will be part of the decision, and answer questions on scope, timeline and payment stages.
+
+You can pick a time here: {BOOKING_URL}
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae"
+Proposal follow-up · day 2,Email,AR,عرض جلوبال لينك: هل نراجعه معاً في 15 دقيقة؟,"السادة {name} المحترمون،
+
+أرجو أن يكون العرض الخاص بـ{service} قد وصلكم. وإن كان ذلك مفيداً، يمكنني مراجعته معكم في 15 دقيقة عبر Teams، بحضور كل من سيشارك في القرار، والإجابة عن الأسئلة المتعلقة بنطاق العمل والجدول الزمني ومراحل الدفع.
+
+يمكنكم اختيار الوقت المناسب من هنا: {BOOKING_URL}
+
+مع أطيب التحيات،
+محمد أبرار
+جلوبال لينك إنترناشيونال، أبوظبي
+‎+971 50 524 2292‎ · global-link.ae"
+Proposal follow-up · day 5,WhatsApp,EN,,"Hello {name}, one question companies often ask at this stage is {concern}. Short answer: {answer}
+
+The proposal is valid until {valid_until}. If you'd like to go ahead, reply ""yes"" and I'll send the agreement and a start date. If the timing isn't right, just tell me and I'll check back later.
+Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae"
+Proposal follow-up · day 5,WhatsApp,AR,,"مرحباً {name}، من الأسئلة التي تطرحها الشركات عادةً في هذه المرحلة: {concern}. والإجابة باختصار: {answer}
+
+العرض ساري حتى {valid_until}. وإن رغبتم في البدء، يكفي الرد بكلمة «نعم» وسأرسل لكم الاتفاقية وموعد البدء. وإن لم يكن التوقيت مناسباً، أخبروني وسأتواصل معكم لاحقاً.
+محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
+Proposal follow-up · day 5,Email,EN,"{company}: one common question, and a start date","Dear {name},
+
+One question companies often ask at this stage is {concern}. Short answer: {answer}
+
+The proposal for {service} is valid until {valid_until}. If you'd like to go ahead, reply to confirm and I'll send the service agreement and a start date. If the timing isn't right, just let me know and I'll check back later. No pressure.
+
+Kind regards,
+Muhammad Abrar
+Global Link International, Abu Dhabi
++971 50 524 2292 · global-link.ae"
+Proposal follow-up · day 5,Email,AR,{company}: سؤال شائع وموعد البدء,"السادة {name} المحترمون،
+
+من الأسئلة التي تطرحها الشركات عادةً في هذه المرحلة: {concern}. والإجابة باختصار: {answer}
+
+العرض الخاص بـ{service} ساري حتى {valid_until}. وإن رغبتم في البدء، يكفي الرد بالموافقة وسأرسل لكم اتفاقية الخدمة وموعد البدء. وإن لم يكن التوقيت مناسباً، أخبروني وسأتواصل معكم لاحقاً، دون أي ضغط.
+
+مع أطيب التحيات،
+محمد أبرار
+جلوبال لينك إنترناشيونال، أبوظبي
+‎+971 50 524 2292‎ · global-link.ae"
