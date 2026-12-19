@@ -7,18 +7,21 @@ legal name Global Link International LLC (rebrand not applied yet). Arabic brand
 WA = '971505242292'
 WA_SHOW = '+971 50 524 2292'
 SITE = 'global-link.ae'
+# P7 (19 Dec 2026): Microsoft Bookings link for the free 20-minute online demo (Teams). Placeholder until the page exists;
+# when it is a real https:// link, every QR code opens it instead of WhatsApp (python3 build.py again).
+BOOKING = '{BOOKING_URL}'
 LEGAL = {'en': 'Global Link International LLC · Abu Dhabi, United Arab Emirates',
          'ar': 'Global Link International LLC · أبوظبي، الإمارات العربية المتحدة'}
 
 COMMON = {
- 'en': dict(feats_h='What you get', see_h='See it working', cta_h='Book a free 20-minute demo',
-            cta_p='Tell us how your company works today. We show you the system with your kind of data, then give you one clear fixed quote.',
-            cta_web_h='Start your website this week', cta_web_p='Send us your logo, a few photos and your services. We write the text with you in English and Arabic.',
-            wa='WhatsApp', web='Website', scan='Scan to chat on WhatsApp', flyer='Service sheet', see_web_h='See it working'),
- 'ar': dict(feats_h='ماذا تحصل عليه', see_h='شاهد النظام وهو يعمل', see_web_h='شاهد أمثلة', cta_h='احجز عرضاً توضيحياً مجانياً لمدة 20 دقيقة',
-            cta_p='أخبرنا كيف تعمل شركتك اليوم. نعرض لك النظام ببيانات مشابهة لبياناتك، ثم نقدّم لك عرض سعر ثابتاً وواضحاً.',
-            cta_web_h='ابدأ موقعك هذا الأسبوع', cta_web_p='أرسل لنا شعارك وبعض الصور وخدماتك، ونكتب النصوص معك بالعربية والإنجليزية.',
-            wa='واتساب', web='الموقع', scan='امسح الرمز للتواصل عبر واتساب', flyer='نشرة الخدمة'),
+ 'en': dict(feats_h='What you get', see_h='See it working', cta_h='Book a free 20-minute online demo (Microsoft Teams)',
+            cta_p='On Microsoft Teams, at a time that suits you, no visit needed. We show you the system with your kind of data, then give you one clear fixed quote.',
+            cta_web_h='Book a free 20-minute online demo (Microsoft Teams)', cta_web_p='We show you sample sites on Microsoft Teams. Then send us your logo, a few photos and your services; we write the text with you in English and Arabic.',
+            wa='WhatsApp', web='Website', scan='Scan to book on WhatsApp', scan_book='Scan to book a free demo', flyer='Service sheet', see_web_h='See it working'),
+ 'ar': dict(feats_h='ماذا تحصل عليه', see_h='شاهد النظام وهو يعمل', see_web_h='شاهد أمثلة', cta_h='احجز عرضاً مجانياً لمدة 20 دقيقة عبر Microsoft Teams',
+            cta_p='على Microsoft Teams في الوقت الذي يناسبك. نعرض لك النظام ببيانات مشابهة لبياناتك، ثم نقدّم لك عرض سعر ثابتاً وواضحاً.',
+            cta_web_h='احجز عرضاً مجانياً لمدة 20 دقيقة عبر Microsoft Teams', cta_web_p='نعرض لك أمثلة من المواقع على Microsoft Teams، ثم ترسل لنا شعارك وبعض الصور وخدماتك، ونكتب النصوص معك بالعربية والإنجليزية.',
+            wa='واتساب', web='الموقع', scan='امسح للحجز عبر واتساب', scan_book='امسح لحجز عرض مجاني', flyer='نشرة الخدمة'),
 }
 
 # photo = library photo (hero); shots = [(file, 'wide'|'phone')]; web=True -> website CTA wording
@@ -249,7 +252,7 @@ OV = {
   work_h='Our work', work_note='Nursery platform and payroll portal (sample screens with invented data) · Al Ain Community Center website.',
   ind_h='Industries we serve',
   ind=['Contracting & construction', 'Manpower supply', 'Marine & engineering', 'Nurseries & schools', 'Clinics', 'Cleaning & facility services', 'Retail & malls', 'IT & security', 'Private offices', 'Trading', 'Real estate', 'Restaurants & cafés'],
-  cta_h='Book a free 20-minute demo', cta_p='Message us on WhatsApp or visit our website. We reply within working hours.'),
+  cta_h='Book a free 20-minute online demo (Microsoft Teams)', cta_p='On Microsoft Teams, at a time that suits you. Scan the code or message us on WhatsApp and we set the time with you. We reply within working hours.'),
  'ar': dict(
   title='نظرة عامة على خدمات جلوبال لينك', kicker='جلوبال لينك · نظرة عامة على الخدمات',
   h1='أنظمة أعمال ومواقع إلكترونية وذكاء اصطناعي <em>للشركات المتنامية في الإمارات.</em>',
@@ -274,7 +277,7 @@ OV = {
   work_h='من أعمالنا', work_note='منصة الحضانات وبوابة الرواتب (شاشات نموذجية ببيانات افتراضية) · موقع Al Ain Community Center.',
   ind_h='القطاعات التي نخدمها',
   ind=['المقاولات والبناء', 'توريد العمالة', 'القطاع البحري والهندسة', 'الحضانات والمدارس', 'العيادات', 'التنظيف وخدمات المرافق', 'التجزئة ومراكز التسوق', 'تقنية المعلومات والأنظمة الأمنية', 'المكاتب الخاصة', 'التجارة', 'العقارات', 'المطاعم والمقاهي'],
-  cta_h='احجز عرضاً توضيحياً مجانياً لمدة 20 دقيقة', cta_p='راسلنا على واتساب أو زر موقعنا. نرد خلال ساعات العمل.'),
+  cta_h='احجز عرضاً توضيحياً مجانياً لمدة 20 دقيقة عبر الإنترنت (Microsoft Teams)', cta_p='على Microsoft Teams في الوقت الذي يناسبك. امسح الرمز أو راسلنا على واتساب ونحدّد الموعد معك. نرد خلال ساعات العمل.'),
 }
 # short service lines for the overview (en, ar), in flyer order
 OV_SERV = {

@@ -8,12 +8,14 @@ Abrar 19 Dec: sales by online meetings first; booking through Microsoft Bookings
 - QA: `src/sales-kit/qa.py` 0 problems / 0 warnings (allows {BOOKING_URL}, "Microsoft", "Teams"); `src/target-msg-qa/qa.py` 0 / 0, selftest OK.
 - Not rebuilt: the target-list xlsx files in OneDrive (their per-row WhatsApp drafts still say "at a time that suits you"); they hold prospect data, so they are rebuilt outside this public repo. Until then, use messages.md.
 
-## Part 2 (next runs)
-- Landing pages bundle → v2.0 (button + WhatsApp text "Book a free 20-minute online demo (Microsoft Teams)", enquiry form stays second).
-- Flyers: CTA band text; QR to {BOOKING_URL} once the link exists (keep the WhatsApp QR until then).
+## Part 2 (19 Dec, done)
+- Landing pages bundle **v2.0** (`src/lp-qa/cta_v2.py`, run after bundle.py): 74 pages — main button "Book a free 20-minute online demo (Microsoft Teams)", enquiry form second, header "Book a free demo", form-section booking button, WhatsApp pre-filled text asks for the online demo, floating WhatsApp kept. While the link is the placeholder the buttons scroll to the form. QA: lint 0, check.js 0, check_book.js 0 (placeholder mode and test-link mode). dist/global-link-landing-pages-all-v2.0.zip.
+- Flyers **v1.3** (`src/sales-flyers`): CTA band → online demo on Teams; QR stays WhatsApp until the link exists (constant BOOKING switches it). render 0, print-qa 0 problems.
 
 ## Files carrying {BOOKING_URL} (fill in one pass)
 - src/online-demo-kit/content.py (constant BOOKING) → its dist PDF / md / csv
 - src/sales-kit/content.py → dist v1.5 PDF / xlsx / md / csv
 - src/target-lists, -2, -3, -4, -5 / messages.md
 - src/demo-cta/signature.py (constant B) → dist/email-signature-*
+- src/lp-qa/cta_v2.py (constant BOOKING / env BOOKING_URL) → all 74 landing pages (var B in the booking script at the end of <body>) → dist v2.0 zip
+- src/sales-flyers/content.py (constant BOOKING) → QR codes on the 8 flyers + overview (switch from WhatsApp when the link is https)

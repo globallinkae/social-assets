@@ -1,4 +1,4 @@
-# Global Link landing pages — QA report (18 Dec 2026, bundle v1.12)
+# Global Link landing pages — QA report (19 Dec 2026, bundle v2.0)
 
 Pages tested: **74** (37 English + 37 Arabic), served over http as /lp/, Chromium (Playwright).
 
@@ -15,6 +15,10 @@ Pages tested: **74** (37 English + 37 Arabic), served over http as /lp/, Chromiu
 - Form, filled, contact.php OK: POST to /contact.php with type, page, source, channel, campaign (UTM test values passed through), thank-you message shown.
 - Form, filled, contact.php failing (HTTP 500): WhatsApp opens with the name and details filled in.
 - Static: lang/dir (Arabic = rtl), title, meta description 50–200 characters, canonical, hreflang EN↔AR pair (self + other), the other-language page exists, all local links and images exist, form type value, GA4 id + generate_lead, one WhatsApp number only, no banned words (Al Falaj, Rs/INR, Urdu, Darsgah, Mr Cleaner, "Civic Center", national-dress words, legal name, lorem/TODO/{placeholders}, $/USD), no AED amount except 2,500, no long English text on Arabic pages (brand names allowed), no duplicate titles/descriptions, no unused images.
+
+## v2.0 (19 Dec, night) — online demo first
+
+All 74 pages: main button "Book a free 20-minute online demo (Microsoft Teams)" (AR «احجز عرضاً توضيحياً مجانياً لمدة 20 دقيقة عبر الإنترنت (Microsoft Teams)»), enquiry form second, header button "Book a free demo", form section heading + booking button, WhatsApp pre-filled text asks for the online demo; WhatsApp floating button kept. Booking link = placeholder {BOOKING_URL}, once per page (script var B); while it is the placeholder the buttons scroll to the form. Extra test `node check_book.js out/lp placeholder` (3 booking buttons, hero button fully visible at 1440 + 390, no overflow, fallback anchors exist, hero click scrolls to the form) and the same pages rebuilt with a test link (`BOOKING_URL=https://… cta_v2.py --dir`, `node check_book.js <dir> <link>`: every button opens the link in a new tab): **0 problems in both modes**.
 
 ## v1.12 (18 Dec, afternoon)
 
@@ -75,77 +79,77 @@ nurseries / contracting / manpower EN + AR: real client screens replaced by SAMP
 
 | Page | WhatsApp links | form type | problems |
 |---|---|---|---|
-| ac-mep-maintenance-ar.html | 3 | ac-mep-maintenance | none |
-| ac-mep-maintenance.html | 3 | ac-mep-maintenance | none |
-| accounting-firms-ar.html | 3 | accounting-firms | none |
-| accounting-firms.html | 3 | accounting-firms | none |
-| ai-payroll-ar.html | 4 | ai-payroll | none |
-| ai-payroll.html | 4 | ai-payroll | none |
-| auto-garages-ar.html | 3 | auto-garages | none |
-| auto-garages.html | 3 | auto-garages | none |
-| car-rental-ar.html | 3 | car-rental | none |
-| car-rental.html | 3 | car-rental | none |
-| catering-ar.html | 3 | catering | none |
-| catering.html | 3 | catering | none |
-| cleaning-ar.html | 3 | cleaning | none |
-| cleaning.html | 3 | cleaning | none |
-| clinics-ar.html | 3 | clinics | none |
-| clinics.html | 3 | clinics | none |
-| contracting-ar.html | 3 | contracting | none |
-| contracting.html | 3 | contracting | none |
-| engineering-consultancies-ar.html | 3 | engineering-consultancies | none |
-| engineering-consultancies.html | 3 | engineering-consultancies | none |
-| equipment-rental-ar.html | 3 | equipment-rental | none |
-| equipment-rental.html | 3 | equipment-rental | none |
-| events-ar.html | 3 | events | none |
-| events.html | 3 | events | none |
-| furniture-joinery-ar.html | 3 | furniture-joinery | none |
-| furniture-joinery.html | 3 | furniture-joinery | none |
-| gyms-ar.html | 3 | gyms | none |
-| gyms.html | 3 | gyms | none |
-| interior-fitout-ar.html | 3 | interior-fitout | none |
-| interior-fitout.html | 3 | interior-fitout | none |
-| it-companies-ar.html | 3 | it-companies | none |
-| it-companies.html | 3 | it-companies | none |
-| laundry-ar.html | 3 | laundry | none |
-| laundry.html | 3 | laundry | none |
-| law-firms-ar.html | 3 | law-firms | none |
-| law-firms.html | 3 | law-firms | none |
-| logistics-ar.html | 3 | logistics | none |
-| logistics.html | 3 | logistics | none |
-| manpower-ar.html | 3 | manpower | none |
-| manpower.html | 3 | manpower | none |
-| marine-ar.html | 3 | marine | none |
-| marine.html | 3 | marine | none |
-| nurseries-ar.html | 3 | nurseries | none |
-| nurseries.html | 3 | nurseries | none |
-| pest-control-ar.html | 3 | pest-control | none |
-| pest-control.html | 3 | pest-control | none |
-| pharmacies-ar.html | 3 | pharmacies | none |
-| pharmacies.html | 3 | pharmacies | none |
-| printing-signage-ar.html | 3 | printing-signage | none |
-| printing-signage.html | 3 | printing-signage | none |
-| private-offices-ar.html | 3 | private-offices | none |
-| private-offices.html | 3 | private-offices | none |
-| real-estate-ar.html | 3 | real-estate | none |
-| real-estate.html | 3 | real-estate | none |
-| recruitment-agencies-ar.html | 3 | recruitment-agencies | none |
-| recruitment-agencies.html | 3 | recruitment-agencies | none |
-| restaurants-ar.html | 3 | restaurants | none |
-| restaurants.html | 3 | restaurants | none |
-| retail-ar.html | 3 | retail | none |
-| retail.html | 3 | retail | none |
-| salons-spas-ar.html | 3 | salons-spas | none |
-| salons-spas.html | 3 | salons-spas | none |
-| schools-training-ar.html | 3 | schools-training | none |
-| schools-training.html | 3 | schools-training | none |
-| security-services-ar.html | 3 | security-services | none |
-| security-services.html | 3 | security-services | none |
-| trading-ar.html | 3 | trading | none |
-| trading.html | 3 | trading | none |
-| travel-agencies-ar.html | 3 | travel-agencies | none |
-| travel-agencies.html | 3 | travel-agencies | none |
-| veterinary-clinics-ar.html | 3 | veterinary-clinics | none |
-| veterinary-clinics.html | 3 | veterinary-clinics | none |
-| websites-ar.html | 3 | website | none |
-| websites.html | 3 | website | none |
+| ac-mep-maintenance-ar.html | 1 | ac-mep-maintenance | none |
+| ac-mep-maintenance.html | 1 | ac-mep-maintenance | none |
+| accounting-firms-ar.html | 1 | accounting-firms | none |
+| accounting-firms.html | 1 | accounting-firms | none |
+| ai-payroll-ar.html | 2 | ai-payroll | none |
+| ai-payroll.html | 2 | ai-payroll | none |
+| auto-garages-ar.html | 1 | auto-garages | none |
+| auto-garages.html | 1 | auto-garages | none |
+| car-rental-ar.html | 1 | car-rental | none |
+| car-rental.html | 1 | car-rental | none |
+| catering-ar.html | 1 | catering | none |
+| catering.html | 1 | catering | none |
+| cleaning-ar.html | 1 | cleaning | none |
+| cleaning.html | 1 | cleaning | none |
+| clinics-ar.html | 1 | clinics | none |
+| clinics.html | 1 | clinics | none |
+| contracting-ar.html | 1 | contracting | none |
+| contracting.html | 1 | contracting | none |
+| engineering-consultancies-ar.html | 1 | engineering-consultancies | none |
+| engineering-consultancies.html | 1 | engineering-consultancies | none |
+| equipment-rental-ar.html | 1 | equipment-rental | none |
+| equipment-rental.html | 1 | equipment-rental | none |
+| events-ar.html | 1 | events | none |
+| events.html | 1 | events | none |
+| furniture-joinery-ar.html | 1 | furniture-joinery | none |
+| furniture-joinery.html | 1 | furniture-joinery | none |
+| gyms-ar.html | 1 | gyms | none |
+| gyms.html | 1 | gyms | none |
+| interior-fitout-ar.html | 1 | interior-fitout | none |
+| interior-fitout.html | 1 | interior-fitout | none |
+| it-companies-ar.html | 1 | it-companies | none |
+| it-companies.html | 1 | it-companies | none |
+| laundry-ar.html | 1 | laundry | none |
+| laundry.html | 1 | laundry | none |
+| law-firms-ar.html | 1 | law-firms | none |
+| law-firms.html | 1 | law-firms | none |
+| logistics-ar.html | 1 | logistics | none |
+| logistics.html | 1 | logistics | none |
+| manpower-ar.html | 1 | manpower | none |
+| manpower.html | 1 | manpower | none |
+| marine-ar.html | 1 | marine | none |
+| marine.html | 1 | marine | none |
+| nurseries-ar.html | 1 | nurseries | none |
+| nurseries.html | 1 | nurseries | none |
+| pest-control-ar.html | 1 | pest-control | none |
+| pest-control.html | 1 | pest-control | none |
+| pharmacies-ar.html | 1 | pharmacies | none |
+| pharmacies.html | 1 | pharmacies | none |
+| printing-signage-ar.html | 1 | printing-signage | none |
+| printing-signage.html | 1 | printing-signage | none |
+| private-offices-ar.html | 1 | private-offices | none |
+| private-offices.html | 1 | private-offices | none |
+| real-estate-ar.html | 1 | real-estate | none |
+| real-estate.html | 1 | real-estate | none |
+| recruitment-agencies-ar.html | 1 | recruitment-agencies | none |
+| recruitment-agencies.html | 1 | recruitment-agencies | none |
+| restaurants-ar.html | 1 | restaurants | none |
+| restaurants.html | 1 | restaurants | none |
+| retail-ar.html | 1 | retail | none |
+| retail.html | 1 | retail | none |
+| salons-spas-ar.html | 1 | salons-spas | none |
+| salons-spas.html | 1 | salons-spas | none |
+| schools-training-ar.html | 1 | schools-training | none |
+| schools-training.html | 1 | schools-training | none |
+| security-services-ar.html | 1 | security-services | none |
+| security-services.html | 1 | security-services | none |
+| trading-ar.html | 1 | trading | none |
+| trading.html | 1 | trading | none |
+| travel-agencies-ar.html | 1 | travel-agencies | none |
+| travel-agencies.html | 1 | travel-agencies | none |
+| veterinary-clinics-ar.html | 1 | veterinary-clinics | none |
+| veterinary-clinics.html | 1 | veterinary-clinics | none |
+| websites-ar.html | 1 | website | none |
+| websites.html | 1 | website | none |

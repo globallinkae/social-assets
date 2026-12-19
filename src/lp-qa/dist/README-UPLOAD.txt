@@ -1,7 +1,22 @@
-Global Link - ALL landing pages in one bundle v1.12 (built 18 Dec 2026, NOT uploaded)
-
+Global Link - ALL landing pages in one bundle v2.0 (built 19 Dec 2026, NOT uploaded)
 This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-6 v1.0). 74 pages
 (37 English + 37 Arabic) + one shared img/ folder (90 images).
+
+WHAT CHANGED IN v2.0 (19 Dec, night) - sales by online demo first (Abrar, 19 Dec)
+- Every page (74): the main button is now "Book a free 20-minute online demo (Microsoft Teams)" /
+  «احجز عرضاً توضيحياً مجانياً لمدة 20 دقيقة عبر الإنترنت (Microsoft Teams)», with a line under it: on Microsoft
+  Teams, at a time that suits you, no visit needed. The enquiry form is the second button ("Send an enquiry";
+  websites keeps "Get a free quote"). The header button "WhatsApp us" became "Book a free demo".
+- Form section: heading "Book a free 20-minute online demo" + a booking button above the form; the form itself,
+  its checks and the WhatsApp fallback are unchanged.
+- WhatsApp stays (floating green button, and on ai-payroll the "send one timesheet page" button). Its pre-filled
+  message now asks to book a free 20-minute online demo (Microsoft Teams).
+- BOOKING LINK: still the placeholder {BOOKING_URL}. It sits ONCE per page, in the small script at the end of
+  <body> (var B=...). While it is the placeholder, the booking buttons simply scroll to the form, so the pages
+  work as they are. When the Microsoft Bookings page exists: rebuild with
+  BOOKING_URL=<link> python3 src/lp-qa/cta_v2.py (after bundle.py), or replace {BOOKING_URL} in the 74 files.
+  GA4: book_demo_click (every click) + generate_lead {method: booking} once the link is real.
+- Text, pictures and prices otherwise the same as v1.12.
 
 WHAT CHANGED IN v1.12 (18 Dec, afternoon)
 - marine (EN + AR): the hero laptop + phone and screens 1-2 were blurred REAL Eastwinds screens (daily supervision

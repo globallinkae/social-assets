@@ -65,3 +65,10 @@ Rule 17 Dec: screens use sample data only; approved clients may still be named.
 - The real-screen files (cka-*, uec-*, qms-compliance, qms-ar-dashboard, dsr-laptop, reel-r02) were removed from `img/` so no rebuild can pick them up again.
 - Rebuilt and replaced: flyers 05, 06, 08 and the overview EN + AR (flyers 01–04 and 07 unchanged).
 - Checks: render.js 0 problems; qa/qa_ar.py 270 pairs 0 problems (3 known length warnings), selftest 9/9; ../print-qa/qa.py 10 PDFs 0 problems (6 known ppi warnings); flyer 05 AR, 06 EN, 08 EN and overview EN p2 reviewed visually.
+
+## P7 part 2 (19 Dec 2026) — v1.3: online demo first
+Abrar 19 Dec: sales by online meetings first (Microsoft Bookings + Teams). CTA band on all 8 flyers (EN + AR) and the services overview:
+- Heading "Book a free 20-minute online demo (Microsoft Teams)" (AR flyers «احجز عرضاً مجانياً لمدة 20 دقيقة عبر Microsoft Teams»; AR overview «احجز عرضاً توضيحياً مجانياً لمدة 20 دقيقة عبر الإنترنت (Microsoft Teams)»); text "On Microsoft Teams, at a time that suits you …". Website flyers 01–02: "We show you sample sites on Microsoft Teams. Then send us your logo …" (was "Start your website this week").
+- QR codes: still WhatsApp (same pre-filled texts, so the flyer QR codes are identical; overview QR text now asks for a free online demo). Label "Scan to book on WhatsApp" / «امسح للحجز عبر واتساب».
+- `BOOKING = '{BOOKING_URL}'` in content.py: once it is the real Microsoft Bookings https link, `python3 build.py` puts that link in every QR code instead (label "Scan to book a free demo" / «امسح لحجز عرض مجاني»). Note: print-qa then reports "QR not wa.me" by design — check the QR by phone instead.
+- render.js 0 problems (flyer 04 AR back page fits after shortening the QR label); print-qa 0 problems, 9 warnings (same 145-ppi hero photos + brand words as before). Same file names. Not printed, not sent.
