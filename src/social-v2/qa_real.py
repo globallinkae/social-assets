@@ -7,6 +7,7 @@ D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, D)
 from specs_b3 import VIDEOS
 from specs_b4 import VIDEOS as V4; VIDEOS.update(V4)
 from specs_b5 import VIDEOS as V5; VIDEOS.update(V5)
+from specs_b6 import VIDEOS as V6; VIDEOS.update(V6)
 REAL = re.compile(r'^(?!.*-sample\.)(uec-|cka-|dsr-|qms-|ew-invoice|quiz-|ops-dashboard|po-licences)')  # *-sample.* = invented data
 bad = {}; used = set()
 for n, v in sorted(VIDEOS.items()):

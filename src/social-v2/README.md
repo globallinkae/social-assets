@@ -69,3 +69,11 @@ roles and figures; figures add up; each labelled "Sample screen · invented data
 - Real client screen files removed from the repo (still in git history): img/dsr-laptop, dsr-phone, ew-invoice, qms-compliance,
   qms-release-log, quiz-ask, quiz-phone, qms-ar-dashboard. src/live-plan-fix/build.py: the l08 Arabic-day card now uses the Arabic
   SAMPLE QMS screen (img/qms-sample-ar.jpg from src/sales-flyers); out/l08-arabic-day.jpg re-rendered (draft; the live l08 was posted 18 Dec).
+
+## Item 20az part 1 (19 Dec 2026) · TikTok drafts for 25–29 Dec (x01–x05)
+plan.json has no entries after 24 Dec; the Instagram + LinkedIn bridge posts are in src/social-bridge-dec (20ay). These are the TikTok
+videos for the same gap: `specs_b6.py` (x01 crane & equipment rental, x02 HR document expiry, x03 clinics, x04 auto garages,
+x05 AC & MEP maintenance). SAMPLE screens only, copied from src/industry-lp (clinic, clinic-ph), -3 (garage), -4 (acmep), -6
+(crane-ts, custody-ph, rental-inv). Own voice + own music (style/seed/key) per video; 17–21 s, 1080×1920 60 fps, ≈ −15 LUFS.
+Captions: `captions-tt-bridge.md`. Frames: `videos/contact-sheet-x01-x05.jpg`. DRAFTS — not in plan.json / Buffer.
+Next (part 2): x06–x10 for 30 Dec – 3 Jan (1 Jan greeting without offer).
