@@ -35,16 +35,17 @@ VIDEOS = {
  's3-website-tt': dict(music='electro', seed=51, voice='bm_george', ac='#22D3EE', ink='#03222A', bg='radial-gradient(1200px 1400px at 50% 40%,#0B2A4A 0%,#050B16 72%)',
    blobs=[(500, 50, 700, '#2563EB'), (-200, 1150, 600, '#22D3EE')], scenes=[
    dict(type='hook', tag='Global Link · Websites', text='Does your website look old on a phone?', hl=['old', 'phone?'], vo='Does your website look old on a phone?'),
-   dict(type='screen', img='aacc-web.jpg', focus=[.04, .07, .42, .52], noring=True, pill='Al Ain Community Center', vo='From shopping centres in Al Ain,'),
-   dict(type='screen', dev='phone', img='ew-phone.jpg', focus=[0, .08, 1, .4], noring=True, pill='English + Arabic', vo='to marine consultancies in Abu Dhabi, in English and Arabic.', capHl=['English', 'Arabic.']),
-   dict(type='list', title='Trusted by clients in', items=['United Arab Emirates', 'Saudi Arabia', 'United Kingdom &amp; USA'], vo='Websites and business systems for clients across the UAE, Saudi Arabia, the UK and the USA.', cap='Clients across the UAE, Saudi Arabia, the UK and the USA', capHl=['UAE,', 'Saudi', 'Arabia,', 'UK', 'USA']),
+   dict(type='screen', img='web-contracting.jpg', focus=[.03, .1, .52, .5], noring=True, pill='Demo site · Contracting', vo='We build modern websites for contractors,', capHl=['modern', 'websites']),
+   dict(type='screen', dev='phone', img='web-nursery-ph.jpg', focus=[.04, .12, .7, .3], noring=True, pill='Demo site · Nursery', vo='nurseries,'),
+   dict(type='screen', dev='phone', img='web-clinic-ar-ph.jpg', focus=[.26, .12, .7, .3], noring=True, pill='English + Arabic', vo='and clinics, in English and Arabic.', capHl=['English', 'Arabic.']),
+   dict(type='list', title='Built for UAE businesses', items=['Phone-first design', 'English &amp; Arabic', 'Enquiries on WhatsApp'], vo='Phone-first, in both languages, with enquiries straight to WhatsApp.', cap='Phone-first · English & Arabic · enquiries on WhatsApp'),
    END_TT('Websites and business systems across the UAE')]),
  's3-website-ig': dict(music='oud', seed=61, voice='af_sarah', ac='#FBBF24', ink='#2A1A00', bg='radial-gradient(1200px 1400px at 50% 40%,#3A2A12 0%,#120C05 72%)',
    blobs=[(500, 50, 650, '#B45309'), (-250, 1150, 650, '#7C3AED')], scenes=[
    dict(type='hook', tag='Global Link · Websites', text='Websites that make your business look established.', hl=['established.'], vo='Websites that make your business look established.'),
-   dict(type='screen', dev='phone', img='aacc-phone.jpg', focus=[0, .05, 1, .5], noring=True, pill='Al Ain Community Center', vo='Shopping centres,'),
-   dict(type='screen', img='ew-web.jpg', focus=[.05, .15, .5, .45], noring=True, pill='Eastwinds Marine', vo='marine consultancies,'),
-   dict(type='screen', dev='phone', img='lt-phone.jpg', focus=[0, .05, 1, .55], noring=True, pill='LumiTech LED', vo='and technology brands across the UAE.'),
+   dict(type='screen', dev='phone', img='web-salon-ph.jpg', focus=[.04, .12, .7, .3], noring=True, pill='Demo site · Salon &amp; spa', vo='Salons and spas,'),
+   dict(type='screen', img='web-marine.jpg', focus=[.03, .1, .52, .5], noring=True, pill='Demo site · Marine services', vo='marine services,'),
+   dict(type='screen', dev='phone', img='web-restaurant-ar-ph.jpg', focus=[.26, .2, .7, .3], noring=True, pill='Demo site · Arabic', vo='and restaurants, in English or Arabic.', capHl=['English', 'Arabic.']),
    dict(type='list', title='Every site includes', items=['English &amp; Arabic', 'Fast on any phone', 'Enquiries to your inbox'], vo='Both languages, fast on any phone, and enquiries straight to your inbox.', cap='Both languages · fast on phones · enquiries to your inbox'),
    END_IG('Websites and business systems across the UAE and the Gulf', 'Want yours next? Link in bio.')]),
 }
