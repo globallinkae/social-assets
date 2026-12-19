@@ -46,3 +46,51 @@ VIDEOS = {
    dict(type='screen', dev='phone', img='acmep-ph.jpg', focus=[0, .15, 1, .22], pill='Signed on site', vo='The technician adds photos, and the customer signs on the phone.', capHl=['signs']),
    END_TT('Maintenance systems for UAE service companies')]),
 }
+
+# ---- part 2 (item 20az, 19 Dec 2026): x06-x10 for 30 Dec 2026 - 3 Jan 2027 ----
+# SAMPLE screens copied from src/industry-lp-2 (logistics, realestate, school), -4 (pharmacy) and website DEMO pages
+# (fictional companies, ribbon on every page) from src/ads-month1/vid/img. 1 Jan = New Year greeting, no offer.
+from specs_b3 import GREEN, PURPLE
+END_NY = dict(type='end', name='Global Link', line='Happy New Year from all of us', cta=['global-link.ae', '@globallink.ae'], wa=False,
+              vo='Happy New Year, from all of us at Global Link.', cap='Happy New Year from all of us')
+VIDEOS.update({
+ # ---- x06 logistics (TT Wed 30 Dec) ----
+ 'x06-logistics-tt': dict(music='pop', seed=206, shift=2, voice='am_michael', ac='#FB923C', ink='#2A1200', bg=NAVY,
+   blobs=[(480, 30, 680, '#C2410C'), (-230, 1150, 640, '#2563EB')], scenes=[
+   dict(type='hook', tag='Logistics · UAE', text='Where is the truck right now?', hl=['truck', 'now?'], vo='Where is the truck, right now?', cap='Where is the truck right now?', capHl=['truck', 'now?']),
+   dict(type='screen', img='logistics.jpg', focus=[.18, .21, .8, .30], pill='Every job, every route', vo="Every job, driver and route for today, on one screen.", capHl=['one', 'screen.']),
+   dict(type='screen', img='logistics.jpg', focus=[.18, .29, .8, .055], pill='Delays show up first', vo='Late deliveries show up before the customer calls.', capHl=['before', 'calls.']),
+   dict(type='screen', dev='phone', img='logistics-ph.jpg', focus=[0, .15, 1, .22], pill='Proof of delivery', vo='Drivers capture photos and a signature, and the customer gets it on WhatsApp.', capHl=['signature,', 'WhatsApp.']),
+   END_TT('Logistics systems built for the UAE')]),
+ # ---- x07 property management (TT Thu 31 Dec) ----
+ 'x07-property-tt': dict(music='piano', seed=207, shift=-3, voice='bf_emma', ac='#34D399', ink='#022A1C', bg=GREEN,
+   blobs=[(500, 40, 680, '#047857'), (-220, 1150, 620, '#0EA5E9')], scenes=[
+   dict(type='hook', tag='Property management', text='Tenant requests lost in WhatsApp?', hl=['lost', 'WhatsApp?'], vo='Are tenant requests getting lost in WhatsApp?', cap='Tenant requests lost in WhatsApp?', capHl=['lost', 'WhatsApp?']),
+   dict(type='screen', dev='phone', img='realestate-ph.jpg', focus=[0, .15, 1, .24], pill='Raised from the tenant app', vo='Tenants raise a request from their phone, and track the technician.', capHl=['phone,', 'technician.']),
+   dict(type='screen', img='realestate.jpg', focus=[.18, .21, .8, .30], pill='Every building, one list', vo='Every request, unit and contractor, in one list.', capHl=['one', 'list.']),
+   dict(type='screen', img='realestate.jpg', focus=[.18, .43, .8, .07], pill='Cheques & statements', vo='Rent cheques, renewals and owner statements, all on time.', capHl=['on', 'time.']),
+   END_TT('Property systems for UAE landlords')]),
+ # ---- x08 New Year greeting (TT Fri 1 Jan) - no offer ----
+ 'x08-new-year-tt': dict(music='marimba', seed=208, shift=5, voice='af_heart', ac='#FCD34D', ink='#2A1E00', bg=PURPLE,
+   blobs=[(460, 20, 700, '#7C3AED'), (-240, 1150, 650, '#D97706')], scenes=[
+   dict(type='hook', tag='Happy New Year', text='Hello, 2027.', hl=['2027.'], vo='Hello, twenty twenty-seven.', cap='Hello, 2027.', capHl=['2027.']),
+   dict(type='stat', num='2027', label='A new year of building, together', vo='A new year of building, together.'),
+   dict(type='list', title='Thank you', items=['To our clients', 'To our partners', 'To our team'], vo='Thank you to our clients, our partners, and our team.', cap='Thank you · clients · partners · team'),
+   END_NY]),
+ # ---- x09 websites in English + Arabic (TT Sat 2 Jan, Arabic day) ----
+ 'x09-websites-ar-tt': dict(music='oud', seed=209, shift=0, voice='am_echo', ac='#2DD4BF', ink='#032A26', bg=TEAL,
+   blobs=[(500, 50, 700, '#0F766E'), (-200, 1150, 600, '#E11D48')], scenes=[
+   dict(type='hook', tag='Websites · English + Arabic', text='Is your website in Arabic too?', hl=['Arabic', 'too?'], vo='Is your website in Arabic too?', capHl=['Arabic', 'too?']),
+   dict(type='screen', dev='phone', img='web-clinic-ar-ph.jpg', focus=[0, .25, 1, .38], noring=True, pill='Arabic, right to left', vo='Every page in Arabic, written properly and laid out right to left.', capHl=['right', 'left.']),
+   dict(type='screen', dev='phone', img='web-restaurant-ar-ph.jpg', focus=[0, .40, 1, .40], noring=True, pill='WhatsApp on every page', vo='Bookings and WhatsApp, one tap away.', capHl=['one', 'tap']),
+   dict(type='screen', img='web-marine.jpg', focus=[0, 0, 1, 1], noring=True, pill='Demo website · fictional company', vo='And the same site in English, on every screen.', capHl=['English,']),
+   END_TT('Business websites in English &amp; Arabic')]),
+ # ---- x10 live demo (TT Sun 3 Jan) ----
+ 'x10-live-demo-tt': dict(music='electro', seed=210, shift=1, voice='bf_isabella', ac='#818CF8', ink='#0B0A2A', bg=BLUE,
+   blobs=[(500, 40, 700, '#4338CA'), (-220, 1150, 620, '#06B6D4')], scenes=[
+   dict(type='hook', tag='New year, new system?', text='See it working before you decide.', hl=['working', 'decide.'], vo='Thinking about a new system this year? See it working before you decide.', cap='See it working before you decide.', capHl=['working', 'decide.']),
+   dict(type='screen', img='school.jpg', focus=[.18, .26, .8, .36], pill='Sample: training institute', vo='A live demo with sample data from your own industry.', capHl=['your', 'own', 'industry.']),
+   dict(type='screen', img='pharmacy.jpg', focus=[.18, .26, .8, .36], pill='Sample: pharmacy group', vo='Click through it yourself, and ask anything.', capHl=['yourself,']),
+   dict(type='list', title='Your free live demo', items=['Sample data from your industry', 'English &amp; Arabic', 'Questions answered live'], vo='Book a free live demo, in English or Arabic.', cap='Book a free live demo · English or Arabic'),
+   END_TT('Business systems built in the UAE')]),
+})

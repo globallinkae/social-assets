@@ -76,4 +76,12 @@ videos for the same gap: `specs_b6.py` (x01 crane & equipment rental, x02 HR doc
 x05 AC & MEP maintenance). SAMPLE screens only, copied from src/industry-lp (clinic, clinic-ph), -3 (garage), -4 (acmep), -6
 (crane-ts, custody-ph, rental-inv). Own voice + own music (style/seed/key) per video; 17–21 s, 1080×1920 60 fps, ≈ −15 LUFS.
 Captions: `captions-tt-bridge.md`. Frames: `videos/contact-sheet-x01-x05.jpg`. DRAFTS — not in plan.json / Buffer.
-Next (part 2): x06–x10 for 30 Dec – 3 Jan (1 Jan greeting without offer).
+
+## Item 20az part 2 (19 Dec 2026) · TikTok drafts for 30 Dec – 3 Jan (x06–x10)
+Same engine and rules, appended to `specs_b6.py`: x06 logistics (Wed 30 Dec), x07 property management (Thu 31 Dec), x08 New Year
+2027 greeting (Fri 1 Jan — no offer, no WhatsApp CTA; end card shows only global-link.ae / @globallink.ae), x09 websites in English +
+Arabic (Sat 2 Jan — website DEMO pages of fictional companies, ribbon visible), x10 free live demo with sample data (Sun 3 Jan).
+SAMPLE screens copied into img/ from src/industry-lp-2 (logistics, realestate, school), -4 (pharmacy) and src/ads-month1/vid/img
+(web-clinic-ar-ph, web-restaurant-ar-ph, web-marine). Voices am_michael, bf_emma, af_heart, am_echo, bf_isabella; music pop / piano /
+marimba / oud / electro with seeds 206–210 and own keys. Captions: `captions-tt-bridge.md`. Frames: `videos/contact-sheet-x06-x10.jpg`.
+DRAFTS — not in plan.json / Buffer.
