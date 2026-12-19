@@ -1,12 +1,12 @@
-# Global Link · first-message drafts by segment (v1.2, 18 Dec 2026 — UEC figure removed; v1.1 14 Dec 2026 — Arabic review; v1.0 9 Dec 2026)
+# Global Link · first-message drafts by segment (v1.3, 20 Dec 2026 — online demo request, team sign-off; v1.2, 18 Dec 2026 — UEC figure removed; v1.1 14 Dec 2026 — Arabic review; v1.0 9 Dec 2026)
 
-Drafts only. **Nothing has been sent.** Abrar sends every message himself after checking the company. Since 19 Dec every draft offers a 20-minute online demo on Microsoft Teams with the booking link {BOOKING_URL} (fill in once the Microsoft Bookings page exists).
+Drafts only. **Nothing has been sent.** Abrar sends every message himself after checking the company. Since 20 Dec (v1.3) every draft offers a free 20-minute online demo on Microsoft Teams: the prospect replies with a day (Monday to Thursday) and the Global Link support team sends the Teams invitation (enquiry-to-meeting SOP). No booking link in first messages.
 
 How to use
 - `{company}` = company name from the list; `{hook}` = one short line you write from the `notes` column (optional, delete the brackets if not used).
 - WhatsApp: send only to the number the company publishes for enquiries (landline-only rows → email or call instead). One message, no follow-up spam; if they say no or ask to stop, mark the row "Do not contact".
 - Greeting: the drafts open with "Good morning" / «صباح الخير». If you send after 12:00, change it to "Good afternoon" / «مساء الخير» (same in the per-row draft in the xlsx).
-- Sign-off everywhere: Muhammad Abrar · Global Link International, Abu Dhabi · +971 50 524 2292 · global-link.ae
+- Sign-off everywhere: Global Link team · Global Link International, Abu Dhabi · +971 50 524 2292 · global-link.ae (20 Dec rule: never name Abrar in Global Link material).
 - Proof lines use only approved wording (no client names in cold messages; no Al Falaj).
 
 ---
@@ -16,31 +16,31 @@ How to use
 ### WhatsApp (EN)
 Good morning {company} team,
 
-This is Muhammad Abrar from Global Link International in Abu Dhabi. We build a nursery management system in English and Arabic: daily attendance and pick-up, a parent app with photos and updates, fees and invoices with reminders, and staff HR and payroll with the WPS file. It is in daily use at a nursery in Abu Dhabi.
+This is Global Link International in Abu Dhabi. We build a nursery management system in English and Arabic: daily attendance and pick-up, a parent app with photos and updates, fees and invoices with reminders, and staff HR and payroll with the WPS file. It is in daily use at a nursery in Abu Dhabi.
 
-Could I show you a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
-If this is not relevant, just let me know and I won't message again.
+Could we show you a free 20-minute online demo on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
+If this is not relevant, just let us know and we won't message again.
 
-Muhammad Abrar · Global Link · global-link.ae
+Global Link team · global-link.ae
 
 ### WhatsApp (AR)
 صباح الخير فريق {company}،
 
-معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم نظاماً لإدارة الحضانات باللغتين العربية والإنجليزية: تسجيل الحضور والاستلام يومياً، وتطبيق لأولياء الأمور بالصور والتحديثات، والرسوم والفواتير مع التذكيرات، وشؤون الموظفين والرواتب مع ملف نظام حماية الأجور. النظام قيد الاستخدام اليومي في حضانة بأبوظبي.
+معكم جلوبال لينك إنترناشيونال في أبوظبي. نقدّم نظاماً لإدارة الحضانات باللغتين العربية والإنجليزية: تسجيل الحضور والاستلام يومياً، وتطبيق لأولياء الأمور بالصور والتحديثات، والرسوم والفواتير مع التذكيرات، وشؤون الموظفين والرواتب مع ملف نظام حماية الأجور. النظام قيد الاستخدام اليومي في حضانة بأبوظبي.
 
-هل يناسبكم عرض توضيحي عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
-احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}
-وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+هل يناسبكم عرض توضيحي مجاني عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
+أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
+وإن لم يكن الموضوع مناسباً، يكفي أن تخبرونا ولن نراسلكم مجدداً.
 
-محمد أبرار · جلوبال لينك · global-link.ae
+فريق جلوبال لينك · global-link.ae
 
 ### Email (EN)
 Subject: Attendance, parent app, fees and payroll in one system — for {company}
 
 Dear {company} team,
 
-I'm Muhammad Abrar from Global Link International in Abu Dhabi. {hook}
+We are Global Link International in Abu Dhabi. {hook}
 
 We build a bilingual (English and Arabic) nursery system that brings the daily work into one place:
 - attendance, pick-up and daily reports for each child
@@ -50,11 +50,11 @@ We build a bilingual (English and Arabic) nursery system that brings the daily w
 
 It runs every day at a nursery in Abu Dhabi, and it can be set up for one branch or several.
 
-Could I show you a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
+Could we show you a free 20-minute online demo on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
 +971 50 524 2292 · global-link.ae
 
@@ -65,31 +65,31 @@ Global Link International, Abu Dhabi
 ### WhatsApp (EN)
 Good morning {company} team,
 
-This is Muhammad Abrar from Global Link International in Abu Dhabi. We build HR and payroll systems for UAE contractors: site attendance by phone, AI that reads handwritten timesheets, payroll with the WPS file, document expiries and bilingual payslips. It is in daily use at a UAE manpower company, where it reads whole monthly timesheet packs and checks each page against the total written on it.
+This is Global Link International in Abu Dhabi. We build HR and payroll systems for UAE contractors: site attendance by phone, AI that reads handwritten timesheets, payroll with the WPS file, document expiries and bilingual payslips. It is in daily use at a UAE manpower company, where it reads whole monthly timesheet packs and checks each page against the total written on it.
 
-Could I show you a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
-You can also send us one of your timesheets (names hidden) and we'll show you what the AI reads. If this is not relevant, just tell me and I won't message again.
+Could we show you a free 20-minute online demo on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
+You can also send us one of your timesheets (names hidden) and we'll show you what the AI reads. If this is not relevant, just tell us and we won't message again.
 
-Muhammad Abrar · Global Link · global-link.ae
+Global Link team · global-link.ae
 
 ### WhatsApp (AR)
 صباح الخير فريق {company}،
 
-معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نبني أنظمة موارد بشرية ورواتب لشركات المقاولات في الإمارات: تسجيل حضور المواقع بالهاتف، وقراءة كشوف الدوام المكتوبة بخط اليد بالذكاء الاصطناعي، ورواتب مع ملف نظام حماية الأجور، وتنبيهات انتهاء الوثائق، وقسائم رواتب باللغتين. ويُستخدم النظام يومياً لدى شركة توريد عمالة في الإمارات، حيث يقرأ كشوف الدوام الشهرية كاملةً ويطابق كل صفحة مع المجموع المكتوب عليها.
+معكم جلوبال لينك إنترناشيونال في أبوظبي. نبني أنظمة موارد بشرية ورواتب لشركات المقاولات في الإمارات: تسجيل حضور المواقع بالهاتف، وقراءة كشوف الدوام المكتوبة بخط اليد بالذكاء الاصطناعي، ورواتب مع ملف نظام حماية الأجور، وتنبيهات انتهاء الوثائق، وقسائم رواتب باللغتين. ويُستخدم النظام يومياً لدى شركة توريد عمالة في الإمارات، حيث يقرأ كشوف الدوام الشهرية كاملةً ويطابق كل صفحة مع المجموع المكتوب عليها.
 
-هل يناسبكم عرض توضيحي عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
-احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}
-ويمكنكم أيضاً إرسال أحد كشوف الدوام (مع إخفاء الأسماء) لنريكم ما يقرؤه الذكاء الاصطناعي. وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+هل يناسبكم عرض توضيحي مجاني عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
+أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
+ويمكنكم أيضاً إرسال أحد كشوف الدوام (مع إخفاء الأسماء) لنريكم ما يقرؤه الذكاء الاصطناعي. وإن لم يكن الموضوع مناسباً، يكفي أن تخبرونا ولن نراسلكم مجدداً.
 
-محمد أبرار · جلوبال لينك · global-link.ae
+فريق جلوبال لينك · global-link.ae
 
 ### Email (EN)
 Subject: Site timesheets to WPS payroll in hours, not days — {company}
 
 Dear {company} team,
 
-I'm Muhammad Abrar from Global Link International in Abu Dhabi. {hook}
+We are Global Link International in Abu Dhabi. {hook}
 
 Most contractors we speak to still type handwritten site timesheets into Excel every month. Our portal removes that step:
 - site staff check in by phone, or supervisors photograph the paper sheet
@@ -100,11 +100,11 @@ Most contractors we speak to still type handwritten site timesheets into Excel e
 The same system is in daily use at a UAE manpower company. It runs on your own hosting, in English and Arabic.
 
 Could we book a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 If you prefer, send one timesheet (names hidden) and we will return what the AI reads.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
 +971 50 524 2292 · global-link.ae
 
@@ -115,31 +115,31 @@ Global Link International, Abu Dhabi
 ### WhatsApp (EN)
 Good morning {company} team,
 
-This is Muhammad Abrar from Global Link International in Abu Dhabi. We build systems for UAE manpower suppliers: AI reads the handwritten timesheets from client sites and fills the client sheet, the invoice and the payroll hours in one step, with the WPS file at the end. It is in daily use at a UAE manpower company, where it reads whole monthly timesheet packs and checks each page against the total written on it.
+This is Global Link International in Abu Dhabi. We build systems for UAE manpower suppliers: AI reads the handwritten timesheets from client sites and fills the client sheet, the invoice and the payroll hours in one step, with the WPS file at the end. It is in daily use at a UAE manpower company, where it reads whole monthly timesheet packs and checks each page against the total written on it.
 
 Would a 20-minute online demo on Microsoft Teams be useful?
-Book a time that suits you: {BOOKING_URL}
-Or send us one client timesheet (names hidden) and we'll show you the result. If this is not relevant, just tell me and I won't message again.
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
+Or send us one client timesheet (names hidden) and we'll show you the result. If this is not relevant, just tell us and we won't message again.
 
-Muhammad Abrar · Global Link · global-link.ae
+Global Link team · global-link.ae
 
 ### WhatsApp (AR)
 صباح الخير فريق {company}،
 
-معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نبني أنظمة لشركات توريد العمالة في الإمارات: يقرأ الذكاء الاصطناعي كشوف الدوام المكتوبة بخط اليد من مواقع العملاء، ويعبّئ كشف العميل والفاتورة وساعات الرواتب في خطوة واحدة، مع ملف نظام حماية الأجور في النهاية. ويُستخدم النظام يومياً لدى شركة توريد عمالة في الإمارات، حيث يقرأ كشوف الدوام الشهرية كاملةً ويطابق كل صفحة مع المجموع المكتوب عليها.
+معكم جلوبال لينك إنترناشيونال في أبوظبي. نبني أنظمة لشركات توريد العمالة في الإمارات: يقرأ الذكاء الاصطناعي كشوف الدوام المكتوبة بخط اليد من مواقع العملاء، ويعبّئ كشف العميل والفاتورة وساعات الرواتب في خطوة واحدة، مع ملف نظام حماية الأجور في النهاية. ويُستخدم النظام يومياً لدى شركة توريد عمالة في الإمارات، حيث يقرأ كشوف الدوام الشهرية كاملةً ويطابق كل صفحة مع المجموع المكتوب عليها.
 
-هل يفيدكم عرض توضيحي عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
-احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}
-أو أرسلوا لنا كشف دوام واحداً من أحد العملاء (مع إخفاء الأسماء) لنريكم النتيجة. وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+هل يفيدكم عرض توضيحي مجاني عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
+أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
+أو أرسلوا لنا كشف دوام واحداً من أحد العملاء (مع إخفاء الأسماء) لنريكم النتيجة. وإن لم يكن الموضوع مناسباً، يكفي أن تخبرونا ولن نراسلكم مجدداً.
 
-محمد أبرار · جلوبال لينك · global-link.ae
+فريق جلوبال لينك · global-link.ae
 
 ### Email (EN)
 Subject: From client timesheets to invoices and WPS payroll in one step — {company}
 
 Dear {company} team,
 
-I'm Muhammad Abrar from Global Link International in Abu Dhabi. {hook}
+We are Global Link International in Abu Dhabi. {hook}
 
 For manpower suppliers the monthly cycle is the same every time: collect sheets from every client site, type the hours, build each client's sheet and invoice, then run payroll. Our portal does it in one flow:
 - AI reads handwritten timesheets (photo or scan); unclear entries are flagged
@@ -150,10 +150,10 @@ For manpower suppliers the monthly cycle is the same every time: collect sheets 
 It is in daily use at a UAE manpower company. English and Arabic, on your own hosting.
 
 Could we book a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
 +971 50 524 2292 · global-link.ae
 
@@ -164,43 +164,43 @@ Global Link International, Abu Dhabi
 ### WhatsApp (EN)
 Good morning {company} team,
 
-This is Muhammad Abrar from Global Link International in Abu Dhabi. We build bilingual business portals for UAE companies: AMC contracts and service tickets with a client portal, invoicing and VAT reports, and HR and payroll with the WPS file. We'd like to explore two things with you: a system for your own AMC and service work, and a partnership where you introduce our systems to your clients.
+This is Global Link International in Abu Dhabi. We build bilingual business portals for UAE companies: AMC contracts and service tickets with a client portal, invoicing and VAT reports, and HR and payroll with the WPS file. We'd like to explore two things with you: a system for your own AMC and service work, and a partnership where you introduce our systems to your clients.
 
-Could we have a 20-minute online call on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
-If this is not relevant, just tell me and I won't message again.
+Could we have a free 20-minute online call on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
+If this is not relevant, just tell us and we won't message again.
 
-Muhammad Abrar · Global Link · global-link.ae
+Global Link team · global-link.ae
 
 ### WhatsApp (AR)
 صباح الخير فريق {company}،
 
-معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نبني للشركات في الإمارات بوابات أعمال باللغتين العربية والإنجليزية: عقود الصيانة السنوية وتذاكر الخدمة مع بوابة للعملاء، والفواتير وتقارير ضريبة القيمة المضافة، وشؤون الموظفين والرواتب مع ملف نظام حماية الأجور. نودّ أن نبحث معكم أمرين: نظاماً لأعمال الصيانة والخدمة لديكم، وشراكة تعرّفون من خلالها عملاءكم بأنظمتنا.
+معكم جلوبال لينك إنترناشيونال في أبوظبي. نبني للشركات في الإمارات بوابات أعمال باللغتين العربية والإنجليزية: عقود الصيانة السنوية وتذاكر الخدمة مع بوابة للعملاء، والفواتير وتقارير ضريبة القيمة المضافة، وشؤون الموظفين والرواتب مع ملف نظام حماية الأجور. نودّ أن نبحث معكم أمرين: نظاماً لأعمال الصيانة والخدمة لديكم، وشراكة تعرّفون من خلالها عملاءكم بأنظمتنا.
 
-هل يناسبكم اتصال عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
-احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}
-وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+هل يناسبكم اتصال مجاني عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
+أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
+وإن لم يكن الموضوع مناسباً، يكفي أن تخبرونا ولن نراسلكم مجدداً.
 
-محمد أبرار · جلوبال لينك · global-link.ae
+فريق جلوبال لينك · global-link.ae
 
 ### Email (EN)
 Subject: AMC tickets, invoicing and a partnership — {company}
 
 Dear {company} team,
 
-I'm Muhammad Abrar from Global Link International in Abu Dhabi. {hook}
+We are Global Link International in Abu Dhabi. {hook}
 
 We build English and Arabic business portals that run on the client's own hosting. For IT and security integrators we see two fits:
 
 1. For your own team: AMC contracts with visit schedules, service tickets with photos and client sign-off, a client portal, invoicing and VAT reports, and HR and payroll with the WPS file.
 2. For your clients: many of the companies you support still run payroll and invoices on spreadsheets. We'd welcome a referral partnership, with a fee for every client you introduce.
 
-Could we have a 20-minute online call on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
-I can show a live demo.
+Could we have a free 20-minute online call on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
+We can show a live demo.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
 +971 50 524 2292 · global-link.ae
 

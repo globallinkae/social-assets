@@ -1,4 +1,4 @@
-# Global Link · sales follow-up kit (v1.5 · 19 Dec 2026)
+# Global Link · sales follow-up kit (v1.6 · 20 Dec 2026)
 
 Drafts only. **Nothing has been sent.** Abrar sends every message himself. Sources: GitHub `src/sales-kit/` (content.py).
 
@@ -23,7 +23,7 @@ Placeholders: `{company}` `{name}` `{service}` `{date}` `{valid_until}` `{goal}`
 | Not contacted | Row researched, nothing sent yet. |
 | Contacted | Day-0 message sent. Start sequence A. |
 | Replied | Any reply that is not a no. Answer within 1 working hour; aim for a demo date. |
-| Demo booked | Booked through Microsoft Bookings (the Teams link and reminders go out automatically). Send the WhatsApp confirmation from the online demo kit. |
+| Demo booked | The Global Link support team has scheduled the Teams call (private Bookings link or Teams invitation from Abrar's calendar, Monday to Thursday 10:00–15:00; see the enquiry-to-meeting SOP). Confirmation and reminder come from the SOP messages. |
 | Proposal | Proposal sent after the demo. Start sequence B. |
 | Won | Signed and first payment received. Kick-off within 2 working days. |
 | Not interested | No reply after day 10, or "not now". Check again after 3 months. |
@@ -47,9 +47,9 @@ Day 0 — the first message from the segment's messages.md (src/target-lists, -2
 ```
 Good morning {company} team,
 
-Just following up on my message about the nursery system (attendance, parent app, fees and payroll). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the nursery system (attendance, parent app, fees and payroll). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -57,9 +57,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام إدارة الحضانة (الحضور وتطبيق أولياء الأمور والرسوم والرواتب). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام إدارة الحضانة (الحضور وتطبيق أولياء الأمور والرسوم والرواتب). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -69,7 +69,7 @@ Hello {company} team,
 
 I made a short screen video that shows a nursery morning in our system: children checked in, the parent app updated with a photo, and the fee reminder going out on its own. Shall I send it here? It takes under a minute to watch.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -79,7 +79,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 أعددتُ فيديو قصيراً يعرض صباحاً في الحضانة على نظامنا: تسجيل حضور الأطفال، وتحديث تطبيق أولياء الأمور بصورة، وإرسال تذكير الرسوم تلقائياً. هل أرسله لكم هنا؟ مدته أقل من دقيقة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: A one-minute look at a nursery morning in our system
@@ -89,12 +89,13 @@ Dear {company} team,
 
 I made a short screen video that shows a nursery morning in our system: children checked in, the parent app updated with a photo, and the fee reminder going out on its own. Shall I send it here? It takes under a minute to watch.
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -105,7 +106,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the nursery system (attendance, parent app, fees and payroll). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -116,7 +117,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام إدارة الحضانة (الحضور وتطبيق أولياء الأمور والرسوم والرواتب). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -129,9 +130,10 @@ I've written a couple of times about the nursery system (attendance, parent app,
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Contracting companies · شركات المقاولات
@@ -144,9 +146,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about site attendance, AI timesheet reading and WPS payroll. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about site attendance, AI timesheet reading and WPS payroll. Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -154,9 +156,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص حضور المواقع وقراءة كشوف الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص حضور المواقع وقراءة كشوف الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور. هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -166,7 +168,7 @@ Hello {company} team,
 
 A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, exactly what our AI reads from it — hours, overtime and anything it flags. No cost and no commitment.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -176,7 +178,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 عرض سريع: أرسلوا لي صورة لكشف دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه بالضبط: الساعات والعمل الإضافي وأي ملاحظات. دون أي تكلفة أو التزام.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Send us one site timesheet — we'll show you what the AI reads
@@ -186,12 +188,13 @@ Dear {company} team,
 
 A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, exactly what our AI reads from it — hours, overtime and anything it flags. No cost and no commitment.
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -202,7 +205,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about site attendance, AI timesheet reading and WPS payroll. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -213,7 +216,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص حضور المواقع وقراءة كشوف الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -226,9 +229,10 @@ I've written a couple of times about site attendance, AI timesheet reading and W
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Manpower supply companies · شركات توريد العمالة
@@ -241,9 +245,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about AI timesheet reading, client sheets, invoices and WPS payroll. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about AI timesheet reading, client sheets, invoices and WPS payroll. Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -251,9 +255,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص قراءة كشوف الدوام بالذكاء الاصطناعي وكشوف العملاء والفواتير ورواتب نظام حماية الأجور. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص قراءة كشوف الدوام بالذكاء الاصطناعي وكشوف العملاء والفواتير ورواتب نظام حماية الأجور. هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -263,7 +267,7 @@ Hello {company} team,
 
 A quick offer: send me a photo of one client-site timesheet (names hidden is fine) and I'll send back, the same day, what our AI reads from it and how it fills the client sheet, the invoice hours and the payroll hours in one step. No cost and no commitment.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -273,7 +277,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 عرض سريع: أرسلوا لي صورة لكشف دوام واحد من موقع أحد العملاء (لا مانع من إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه وكيف يملأ كشف العميل وساعات الفاتورة وساعات الرواتب في خطوة واحدة. دون أي تكلفة أو التزام.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: One timesheet in, client sheet + invoice + payroll hours out
@@ -283,12 +287,13 @@ Dear {company} team,
 
 A quick offer: send me a photo of one client-site timesheet (names hidden is fine) and I'll send back, the same day, what our AI reads from it and how it fills the client sheet, the invoice hours and the payroll hours in one step. No cost and no commitment.
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -299,7 +304,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about AI timesheet reading, client sheets, invoices and WPS payroll. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -310,7 +315,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص قراءة كشوف الدوام بالذكاء الاصطناعي وكشوف العملاء والفواتير ورواتب نظام حماية الأجور. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -323,9 +328,10 @@ I've written a couple of times about AI timesheet reading, client sheets, invoic
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · IT companies (customers and partners) · شركات تقنية المعلومات (عملاء وشركاء)
@@ -338,9 +344,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about an AMC and service portal for your team, and a referral partnership. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about an AMC and service portal for your team, and a referral partnership. Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -348,9 +354,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص بوابة لعقود الصيانة وطلبات الخدمة لفريقكم، وشراكة إحالة. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص بوابة لعقود الصيانة وطلبات الخدمة لفريقكم، وشراكة إحالة. هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -360,7 +366,7 @@ Hello {company} team,
 
 One practical idea: many of your clients ask for HR, payroll or a bilingual portal, which is outside what most IT companies build. We can be your software partner for those requests — you keep the client relationship, we build and support the system, and we pay a referral fee for every signed project. Would a 20-minute call to compare notes be useful?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -370,7 +376,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 فكرة عملية: كثير من عملائكم يطلبون أنظمة للموارد البشرية والرواتب أو بوابات ثنائية اللغة، وهي خارج ما تبنيه معظم شركات تقنية المعلومات. يمكننا أن نكون شريككم البرمجي لهذه الطلبات: تبقى العلاقة مع العميل لديكم، ونحن نبني النظام وندعمه، وندفع عمولة إحالة عن كل مشروع يتم توقيعه. هل تفيدكم مكالمة لمدة 20 دقيقة لتبادل الأفكار؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: A software partner for the requests your clients bring you
@@ -380,12 +386,13 @@ Dear {company} team,
 
 One practical idea: many of your clients ask for HR, payroll or a bilingual portal, which is outside what most IT companies build. We can be your software partner for those requests — you keep the client relationship, we build and support the system, and we pay a referral fee for every signed project. Would a 20-minute call to compare notes be useful?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -396,7 +403,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about an AMC and service portal for your team, and a referral partnership. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -407,7 +414,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص بوابة لعقود الصيانة وطلبات الخدمة لفريقكم، وشراكة إحالة. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -420,9 +427,10 @@ I've written a couple of times about an AMC and service portal for your team, an
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Clinics & medical centres · العيادات والمراكز الطبية
@@ -435,9 +443,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about staff rotas, licence reminders, WPS payroll and the clinic website. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about staff rotas, licence reminders, WPS payroll and the clinic website. Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -445,9 +453,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص جداول المناوبات وتنبيهات التراخيص ورواتب نظام حماية الأجور وموقع العيادة. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص جداول المناوبات وتنبيهات التراخيص ورواتب نظام حماية الأجور وموقع العيادة. هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -457,7 +465,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you two screens — a sample clinic website with online appointment requests in English and Arabic, and the staff screen that warns 60 days before a licence, visa or Emirates ID expires. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -467,7 +475,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين، الأولى موقع نموذجي لعيادة مع طلب المواعيد عبر الإنترنت بالعربية والإنجليزية، والثانية شاشة الموظفين التي تنبّه قبل 60 يوماً من انتهاء الترخيص أو الإقامة أو الهوية الإماراتية. هل أشاركها معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Two screens for {company}: appointment website and licence reminders
@@ -477,12 +485,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you two screens — a sample clinic website with online appointment requests in English and Arabic, and the staff screen that warns 60 days before a licence, visa or Emirates ID expires. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -493,7 +502,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about staff rotas, licence reminders, WPS payroll and the clinic website. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -504,7 +513,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص جداول المناوبات وتنبيهات التراخيص ورواتب نظام حماية الأجور وموقع العيادة. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -517,9 +526,10 @@ I've written a couple of times about staff rotas, licence reminders, WPS payroll
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Cleaning & facility management · التنظيف وإدارة المرافق
@@ -532,9 +542,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about AI timesheet reading and WPS payroll for site staff. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about AI timesheet reading and WPS payroll for site staff. Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -542,9 +552,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص قراءة كشوف الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور لموظفي المواقع. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص قراءة كشوف الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور لموظفي المواقع. هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -554,7 +564,7 @@ Hello {company} team,
 
 A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per person, overtime and the lines it flags for checking. No cost and no commitment.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -564,7 +574,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 عرض سريع: أرسلوا لي صورة لكشف دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه: ساعات كل موظف والعمل الإضافي والأسطر التي تحتاج إلى مراجعة. دون أي تكلفة أو التزام.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Send us one site timesheet — we'll show you what the AI reads
@@ -574,12 +584,13 @@ Dear {company} team,
 
 A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per person, overtime and the lines it flags for checking. No cost and no commitment.
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -590,7 +601,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about AI timesheet reading and WPS payroll for site staff. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -601,7 +612,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص قراءة كشوف الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور لموظفي المواقع. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -614,9 +625,10 @@ I've written a couple of times about AI timesheet reading and WPS payroll for si
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Real-estate brokers & property managers · الوساطة العقارية وإدارة العقارات
@@ -629,9 +641,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about a listings website and a portal for leads, tenancies and rent reminders. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about a listings website and a portal for leads, tenancies and rent reminders. Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -639,9 +651,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص موقع لعرض العقارات وبوابة للعملاء المحتملين وعقود الإيجار وتذكيرات الإيجار. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص موقع لعرض العقارات وبوابة للعملاء المحتملين وعقود الإيجار وتذكيرات الإيجار. هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -651,7 +663,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you a few screens of a sample property website (listings, filters and enquiry form in English and Arabic) and the portal screen that lists every cheque and rent due date with automatic reminders. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -661,7 +673,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم بعض الشاشات من موقع عقاري نموذجي (قائمة العقارات والتصفية ونموذج الاستفسار بالعربية والإنجليزية)، وشاشة البوابة التي تعرض كل شيك وموعد استحقاق الإيجار مع تذكيرات تلقائية. هل أشاركها معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: A sample property website and rent-reminder screen for {company}
@@ -671,12 +683,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you a few screens of a sample property website (listings, filters and enquiry form in English and Arabic) and the portal screen that lists every cheque and rent due date with automatic reminders. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -687,7 +700,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about a listings website and a portal for leads, tenancies and rent reminders. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -698,7 +711,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص موقع لعرض العقارات وبوابة للعملاء المحتملين وعقود الإيجار وتذكيرات الإيجار. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -711,9 +724,10 @@ I've written a couple of times about a listings website and a portal for leads, 
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Schools & training centres · المدارس ومراكز التدريب
@@ -726,9 +740,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about registrations, attendance, fees, certificates and the student app. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about registrations, attendance, fees, certificates and the student app. Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -736,9 +750,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص التسجيل والحضور والرسوم والشهادات وتطبيق الطلاب. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص التسجيل والحضور والرسوم والشهادات وتطبيق الطلاب. هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -748,7 +762,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you a short walk-through in screens — a student registers, attends the course, pays the fee with a reminder, and receives the certificate — all in one bilingual system. Shall I share it here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -758,7 +772,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم جولة قصيرة بالشاشات: يسجّل الطالب، ويحضر الدورة، ويدفع الرسوم مع تذكير، ثم يستلم الشهادة، وكل ذلك في نظام واحد ثنائي اللغة. هل أشاركها معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Registration to certificate in one system — a short walk-through
@@ -768,12 +782,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you a short walk-through in screens — a student registers, attends the course, pays the fee with a reminder, and receives the certificate — all in one bilingual system. Shall I share it here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -784,7 +799,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about registrations, attendance, fees, certificates and the student app. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -795,7 +810,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص التسجيل والحضور والرسوم والشهادات وتطبيق الطلاب. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -808,9 +823,10 @@ I've written a couple of times about registrations, attendance, fees, certificat
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Restaurants & cafés · المطاعم والمقاهي
@@ -823,9 +839,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about staff rotas across outlets, WPS payroll and AI reading of supplier invoices. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about staff rotas across outlets, WPS payroll and AI reading of supplier invoices. Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -833,9 +849,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص جداول الموظفين في الفروع ورواتب نظام حماية الأجور وقراءة فواتير الموردين بالذكاء الاصطناعي. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص جداول الموظفين في الفروع ورواتب نظام حماية الأجور وقراءة فواتير الموردين بالذكاء الاصطناعي. هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -845,7 +861,7 @@ Hello {company} team,
 
 A quick offer: send me a photo of one supplier invoice (you can cover the prices) and I'll send back, the same day, what our AI reads from it — supplier, items, quantities and totals — ready for your accounts without typing. No cost and no commitment.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -855,7 +871,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 عرض سريع: أرسلوا لي صورة لفاتورة واحدة من أحد الموردين (يمكنكم إخفاء الأسعار)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منها: اسم المورد والأصناف والكميات والإجماليات، جاهزة لحساباتكم دون إدخال يدوي. دون أي تكلفة أو التزام.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Send us one supplier invoice — we'll show you what the AI reads
@@ -865,12 +881,13 @@ Dear {company} team,
 
 A quick offer: send me a photo of one supplier invoice (you can cover the prices) and I'll send back, the same day, what our AI reads from it — supplier, items, quantities and totals — ready for your accounts without typing. No cost and no commitment.
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -881,7 +898,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about staff rotas across outlets, WPS payroll and AI reading of supplier invoices. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -892,7 +909,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص جداول الموظفين في الفروع ورواتب نظام حماية الأجور وقراءة فواتير الموردين بالذكاء الاصطناعي. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -905,9 +922,10 @@ I've written a couple of times about staff rotas across outlets, WPS payroll and
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Trading companies · الشركات التجارية
@@ -920,9 +938,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about quotations, delivery notes, invoices and stock in one system, with AI reading of supplier documents. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about quotations, delivery notes, invoices and stock in one system, with AI reading of supplier documents. Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -930,9 +948,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص عروض الأسعار وإشعارات التسليم والفواتير والمخزون في نظام واحد، مع قراءة مستندات الموردين بالذكاء الاصطناعي. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص عروض الأسعار وإشعارات التسليم والفواتير والمخزون في نظام واحد، مع قراءة مستندات الموردين بالذكاء الاصطناعي. هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -942,7 +960,7 @@ Hello {company} team,
 
 Two things that may help: first, send me a photo of one supplier invoice or purchase order and I'll show you, the same day, what our AI reads from it. Second, with UAE e-invoicing being phased in, we offer a short e-invoicing readiness check of your current invoicing. Would either be useful?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -952,7 +970,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 أمران قد يفيدانكم: أولاً، أرسلوا لي صورة لفاتورة مورد أو أمر شراء، وسأريكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منها. ثانياً، مع التطبيق التدريجي للفوترة الإلكترونية في الإمارات، نقدّم فحصاً قصيراً لجاهزية نظام الفوترة الحالي لديكم. هل يفيدكم أيّ منهما؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Supplier invoice reading and an e-invoicing readiness check
@@ -962,12 +980,13 @@ Dear {company} team,
 
 Two things that may help: first, send me a photo of one supplier invoice or purchase order and I'll show you, the same day, what our AI reads from it. Second, with UAE e-invoicing being phased in, we offer a short e-invoicing readiness check of your current invoicing. Would either be useful?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -978,7 +997,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about quotations, delivery notes, invoices and stock in one system, with AI reading of supplier documents. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -989,7 +1008,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص عروض الأسعار وإشعارات التسليم والفواتير والمخزون في نظام واحد، مع قراءة مستندات الموردين بالذكاء الاصطناعي. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -1002,9 +1021,10 @@ I've written a couple of times about quotations, delivery notes, invoices and st
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Auto garages & service workshops · الكراجات ومراكز صيانة السيارات
@@ -1017,9 +1037,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the workshop system (job cards with photos, WhatsApp approvals, parts, technician hours and VAT invoices). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the workshop system (job cards with photos, WhatsApp approvals, parts, technician hours and VAT invoices). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -1027,9 +1047,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام الورشة (بطاقات العمل مع الصور، وموافقات العملاء عبر واتساب، وقطع الغيار، وساعات الفنيين، والفواتير الضريبية). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام الورشة (بطاقات العمل مع الصور، وموافقات العملاء عبر واتساب، وقطع الغيار، وساعات الفنيين، والفواتير الضريبية). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -1039,7 +1059,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you three sample screens — a job card with the check-in photos, the WhatsApp message a customer receives to approve extra work, and the profit per car after parts and technician hours. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -1049,7 +1069,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم ثلاث شاشات نموذجية: بطاقة عمل مع صور استلام السيارة، ورسالة واتساب التي تصل العميل للموافقة على الأعمال الإضافية، وربح كل سيارة بعد احتساب قطع الغيار وساعات الفنيين. هل أشاركها معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Three workshop screens for {company}: job card, WhatsApp approval, profit per car
@@ -1059,12 +1079,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you three sample screens — a job card with the check-in photos, the WhatsApp message a customer receives to approve extra work, and the profit per car after parts and technician hours. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -1075,7 +1096,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the workshop system (job cards with photos, WhatsApp approvals, parts, technician hours and VAT invoices). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -1086,7 +1107,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام الورشة (بطاقات العمل مع الصور، وموافقات العملاء عبر واتساب، وقطع الغيار، وساعات الفنيين، والفواتير الضريبية). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -1099,9 +1120,10 @@ I've written a couple of times about the workshop system (job cards with photos,
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Interior fit-out companies · شركات التصميم الداخلي والتشطيبات
@@ -1114,9 +1136,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the project system (BOQ and variations, site diary, snagging and handover, purchasing and progress billing). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the project system (BOQ and variations, site diary, snagging and handover, purchasing and progress billing). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -1124,9 +1146,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام إدارة المشاريع (جداول الكميات والأوامر التغييرية، ويومية الموقع، وقوائم الملاحظات والتسليم، والمشتريات، والفوترة المرحلية). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام إدارة المشاريع (جداول الكميات والأوامر التغييرية، ويومية الموقع، وقوائم الملاحظات والتسليم، والمشتريات، والفوترة المرحلية). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -1136,7 +1158,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you two sample screens — the daily site diary with photos, and the snag list that turns into the handover report for the client. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -1146,7 +1168,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: يومية الموقع مع الصور، وقائمة الملاحظات التي تتحول إلى تقرير التسليم للعميل. هل أشاركهما معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: From site diary to handover report — two screens for {company}
@@ -1156,12 +1178,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — the daily site diary with photos, and the snag list that turns into the handover report for the client. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -1172,7 +1195,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the project system (BOQ and variations, site diary, snagging and handover, purchasing and progress billing). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -1183,7 +1206,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام إدارة المشاريع (جداول الكميات والأوامر التغييرية، ويومية الموقع، وقوائم الملاحظات والتسليم، والمشتريات، والفوترة المرحلية). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -1196,9 +1219,10 @@ I've written a couple of times about the project system (BOQ and variations, sit
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Events & exhibition companies · شركات تنظيم الفعاليات والمعارض
@@ -1211,9 +1235,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the events system (quotes and budgets, run sheets, crew app, suppliers and equipment). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the events system (quotes and budgets, run sheets, crew app, suppliers and equipment). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -1221,9 +1245,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام إدارة الفعاليات (عروض الأسعار والميزانيات، وجداول التشغيل، وتطبيق الطاقم، والموردين، والمعدات). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام إدارة الفعاليات (عروض الأسعار والميزانيات، وجداول التشغيل، وتطبيق الطاقم، والموردين، والمعدات). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -1233,7 +1257,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you two sample screens — one event's budget against actual cost, and the run sheet your crew and freelancers see on their phones. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -1243,7 +1267,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: ميزانية فعالية واحدة مقارنةً بالتكلفة الفعلية، وجدول التشغيل الذي يراه الطاقم والمتعاونون على هواتفهم. هل أشاركهما معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Budget against actual and the crew run sheet — two screens for {company}
@@ -1253,12 +1277,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — one event's budget against actual cost, and the run sheet your crew and freelancers see on their phones. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -1269,7 +1294,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the events system (quotes and budgets, run sheets, crew app, suppliers and equipment). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -1280,7 +1305,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام إدارة الفعاليات (عروض الأسعار والميزانيات، وجداول التشغيل، وتطبيق الطاقم، والموردين، والمعدات). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -1293,9 +1318,10 @@ I've written a couple of times about the events system (quotes and budgets, run 
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Security services companies · شركات خدمات الأمن والحراسة
@@ -1308,9 +1334,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about guard rosters, phone check-in at the post, patrol checkpoints and WPS payroll. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about guard rosters, phone check-in at the post, patrol checkpoints and WPS payroll. Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -1318,9 +1344,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص جداول مناوبات الحراس، وتسجيل الحضور بالهاتف في موقع الحراسة، ونقاط تفتيش الدوريات، ورواتب نظام حماية الأجور. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص جداول مناوبات الحراس، وتسجيل الحضور بالهاتف في موقع الحراسة، ونقاط تفتيش الدوريات، ورواتب نظام حماية الأجور. هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -1330,7 +1356,7 @@ Hello {company} team,
 
 A quick offer: send me a photo of one handwritten guard attendance sheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per guard per site, overtime and the lines it flags for checking. No cost and no commitment.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -1340,7 +1366,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 عرض سريع: أرسلوا لي صورة لكشف حضور واحد للحراس مكتوب بخط اليد (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه: ساعات كل حارس في كل موقع، والعمل الإضافي، والأسطر التي تحتاج إلى مراجعة. دون أي تكلفة أو التزام.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Send us one guard attendance sheet — we'll show you what the AI reads
@@ -1350,12 +1376,13 @@ Dear {company} team,
 
 A quick offer: send me a photo of one handwritten guard attendance sheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per guard per site, overtime and the lines it flags for checking. No cost and no commitment.
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -1366,7 +1393,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about guard rosters, phone check-in at the post, patrol checkpoints and WPS payroll. If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -1377,7 +1404,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص جداول مناوبات الحراس، وتسجيل الحضور بالهاتف في موقع الحراسة، ونقاط تفتيش الدوريات، ورواتب نظام حماية الأجور. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -1390,9 +1417,10 @@ I've written a couple of times about guard rosters, phone check-in at the post, 
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Laundry & dry cleaning · المغاسل وخدمات التنظيف الجاف
@@ -1405,9 +1433,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the laundry system (item tagging, pickup and delivery, WhatsApp ready messages and corporate accounts). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the laundry system (item tagging, pickup and delivery, WhatsApp ready messages and corporate accounts). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -1415,9 +1443,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام المغسلة (ترقيم القطع، والاستلام والتوصيل، ورسائل واتساب عند جاهزية الطلب، وحسابات الشركات). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام المغسلة (ترقيم القطع، والاستلام والتوصيل، ورسائل واتساب عند جاهزية الطلب، وحسابات الشركات). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -1427,7 +1455,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you two sample screens — an order with tagged items and the WhatsApp message the customer receives when it is ready, and a monthly statement for a corporate linen account. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -1437,7 +1465,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: طلب بقطع مرقّمة مع رسالة واتساب التي تصل العميل عند جاهزيته، وكشف حساب شهري لعميل من الشركات (المفارش والبياضات). هل أشاركهما معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Order ready on WhatsApp and a corporate statement — two screens for {company}
@@ -1447,12 +1475,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — an order with tagged items and the WhatsApp message the customer receives when it is ready, and a monthly statement for a corporate linen account. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -1463,7 +1492,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the laundry system (item tagging, pickup and delivery, WhatsApp ready messages and corporate accounts). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -1474,7 +1503,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام المغسلة (ترقيم القطع، والاستلام والتوصيل، ورسائل واتساب عند جاهزية الطلب، وحسابات الشركات). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -1487,9 +1516,10 @@ I've written a couple of times about the laundry system (item tagging, pickup an
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Car rental companies · شركات تأجير السيارات
@@ -1502,9 +1532,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the rental system (digital contracts, check-out and return photos, fines and Salik matching, and fleet maintenance). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the rental system (digital contracts, check-out and return photos, fines and Salik matching, and fleet maintenance). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -1512,9 +1542,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام التأجير (العقود الرقمية، وصور التسليم والإرجاع، ومطابقة المخالفات وسالك، وصيانة الأسطول). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام التأجير (العقود الرقمية، وصور التسليم والإرجاع، ومطابقة المخالفات وسالك، وصيانة الأسطول). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -1524,7 +1554,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you two sample screens — the check-out and return photos side by side for one contract, and the list of traffic fines and Salik charges matched to the right contract and customer. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -1534,7 +1564,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: صور تسليم السيارة وإرجاعها جنباً إلى جنب لعقد واحد، وقائمة المخالفات المرورية ورسوم سالك مطابَقةً مع العقد والعميل الصحيحين. هل أشاركهما معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Fines and Salik matched to contracts — two screens for {company}
@@ -1544,12 +1574,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — the check-out and return photos side by side for one contract, and the list of traffic fines and Salik charges matched to the right contract and customer. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -1560,7 +1591,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the rental system (digital contracts, check-out and return photos, fines and Salik matching, and fleet maintenance). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -1571,7 +1602,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام التأجير (العقود الرقمية، وصور التسليم والإرجاع، ومطابقة المخالفات وسالك، وصيانة الأسطول). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -1584,9 +1615,10 @@ I've written a couple of times about the rental system (digital contracts, check
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · AC & MEP maintenance companies · شركات صيانة التكييف والأعمال الكهروميكانيكية
@@ -1599,9 +1631,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the maintenance system (work orders, AMC contracts with planned visits, the technician app and service reports). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the maintenance system (work orders, AMC contracts with planned visits, the technician app and service reports). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -1609,9 +1641,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام الصيانة (أوامر العمل، وعقود الصيانة السنوية مع الزيارات المجدولة، وتطبيق الفنيين، وتقارير الخدمة). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام الصيانة (أوامر العمل، وعقود الصيانة السنوية مع الزيارات المجدولة، وتطبيق الفنيين، وتقارير الخدمة). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -1621,7 +1653,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you two sample screens — an AMC contract that creates its planned maintenance visits for the whole year automatically, and the service report with before/after photos and the customer's signature. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -1631,7 +1663,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: عقد صيانة سنوي ينشئ زيارات الصيانة المجدولة للسنة كاملة تلقائياً، وتقرير الخدمة مع صور قبل العمل وبعده وتوقيع العميل. هل أشاركهما معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: AMC visits planned automatically — two screens for {company}
@@ -1641,12 +1673,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — an AMC contract that creates its planned maintenance visits for the whole year automatically, and the service report with before/after photos and the customer's signature. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -1657,7 +1690,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the maintenance system (work orders, AMC contracts with planned visits, the technician app and service reports). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -1668,7 +1701,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام الصيانة (أوامر العمل، وعقود الصيانة السنوية مع الزيارات المجدولة، وتطبيق الفنيين، وتقارير الخدمة). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -1681,9 +1714,10 @@ I've written a couple of times about the maintenance system (work orders, AMC co
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Pest control companies · شركات مكافحة الآفات
@@ -1696,9 +1730,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the pest control system (scheduling, the technician app with bait-station checks, service reports and chemicals by batch). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the pest control system (scheduling, the technician app with bait-station checks, service reports and chemicals by batch). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -1706,9 +1740,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام مكافحة الآفات (جدولة الزيارات، وتطبيق الفنيين مع فحص محطات الطُّعوم، وتقارير الخدمة، وتتبع المواد الكيميائية حسب الدفعة). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام مكافحة الآفات (جدولة الزيارات، وتطبيق الفنيين مع فحص محطات الطُّعوم، وتقارير الخدمة، وتتبع المواد الكيميائية حسب الدفعة). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -1718,7 +1752,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you a sample service report — the one your customer would receive by email after each visit, with bait-station checks, photos and the chemicals used by batch. Restaurants and food businesses find it handy for their inspections. Shall I share it here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -1728,7 +1762,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم تقرير خدمة نموذجياً، وهو التقرير الذي يصل عميلكم بالبريد الإلكتروني بعد كل زيارة، ويتضمن فحص محطات الطُّعوم والصور والمواد الكيميائية المستخدمة حسب الدفعة. وتجده المطاعم ومنشآت الأغذية مفيداً عند التفتيش. هل أشاركه معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: The service report your customers receive after every visit — a sample for {company}
@@ -1738,12 +1772,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you a sample service report — the one your customer would receive by email after each visit, with bait-station checks, photos and the chemicals used by batch. Restaurants and food businesses find it handy for their inspections. Shall I share it here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -1754,7 +1789,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the pest control system (scheduling, the technician app with bait-station checks, service reports and chemicals by batch). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -1765,7 +1800,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام مكافحة الآفات (جدولة الزيارات، وتطبيق الفنيين مع فحص محطات الطُّعوم، وتقارير الخدمة، وتتبع المواد الكيميائية حسب الدفعة). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -1778,9 +1813,10 @@ I've written a couple of times about the pest control system (scheduling, the te
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Travel agencies · وكالات السفر والسياحة
@@ -1793,9 +1829,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the travel agency system (enquiries and quotes, bookings, visa files, supplier cost and margin, and corporate accounts). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the travel agency system (enquiries and quotes, bookings, visa files, supplier cost and margin, and corporate accounts). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -1803,9 +1839,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام وكالة السفر (الاستفسارات وعروض الأسعار، والحجوزات، وملفات التأشيرات، وتكلفة الموردين والهامش، وحسابات الشركات). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام وكالة السفر (الاستفسارات وعروض الأسعار، والحجوزات، وملفات التأشيرات، وتكلفة الموردين والهامش، وحسابات الشركات). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -1815,7 +1851,7 @@ Hello {company} team,
 
 A quick offer: send me one supplier invoice or booking confirmation (please cover the passenger names) and I'll send back, the same day, what our AI reads from it — supplier, reference, dates and cost — and how the margin for that booking is worked out. No cost and no commitment.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -1825,7 +1861,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 عرض سريع: أرسلوا لي فاتورة مورد واحدة أو تأكيد حجز واحد (يرجى إخفاء أسماء المسافرين)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منها: المورد والمرجع والتواريخ والتكلفة، وكيف يُحتسب هامش الربح لهذا الحجز. دون أي تكلفة أو التزام.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Send us one supplier invoice — we'll show you the margin per booking
@@ -1835,12 +1871,13 @@ Dear {company} team,
 
 A quick offer: send me one supplier invoice or booking confirmation (please cover the passenger names) and I'll send back, the same day, what our AI reads from it — supplier, reference, dates and cost — and how the margin for that booking is worked out. No cost and no commitment.
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -1851,7 +1888,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the travel agency system (enquiries and quotes, bookings, visa files, supplier cost and margin, and corporate accounts). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -1862,7 +1899,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام وكالة السفر (الاستفسارات وعروض الأسعار، والحجوزات، وملفات التأشيرات، وتكلفة الموردين والهامش، وحسابات الشركات). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -1875,9 +1912,10 @@ I've written a couple of times about the travel agency system (enquiries and quo
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Pharmacies (independent groups) · الصيدليات (المجموعات المستقلة)
@@ -1890,9 +1928,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about a back-office system next to your licensed pharmacy system (stock by batch and expiry, purchasing, branch transfers and insurance claim tracking). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about a back-office system next to your licensed pharmacy system (stock by batch and expiry, purchasing, branch transfers and insurance claim tracking). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -1900,9 +1938,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام للعمليات المساندة يعمل إلى جانب نظام الصيدلية المرخّص لديكم (المخزون حسب الدفعة وتاريخ الانتهاء، والمشتريات، والتحويل بين الفروع، ومتابعة مطالبات التأمين). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام للعمليات المساندة يعمل إلى جانب نظام الصيدلية المرخّص لديكم (المخزون حسب الدفعة وتاريخ الانتهاء، والمشتريات، والتحويل بين الفروع، ومتابعة مطالبات التأمين). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -1912,7 +1950,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you two sample screens — the items expiring in the next 90 days across all branches, and the suggested transfers that move slow stock to the branch that sells it. Dispensing and e-prescriptions stay in your licensed system. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -1922,7 +1960,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الأصناف التي تنتهي صلاحيتها خلال الأيام التسعين القادمة في جميع الفروع، والتحويلات المقترحة التي تنقل المخزون بطيء الحركة إلى الفرع الذي يبيعه. ويبقى صرف الأدوية والوصفات الإلكترونية في نظامكم المرخّص. هل أشاركهما معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Expiry across branches and suggested transfers — two screens for {company}
@@ -1932,12 +1970,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — the items expiring in the next 90 days across all branches, and the suggested transfers that move slow stock to the branch that sells it. Dispensing and e-prescriptions stay in your licensed system. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -1948,7 +1987,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about a back-office system next to your licensed pharmacy system (stock by batch and expiry, purchasing, branch transfers and insurance claim tracking). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -1959,7 +1998,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام للعمليات المساندة يعمل إلى جانب نظام الصيدلية المرخّص لديكم (المخزون حسب الدفعة وتاريخ الانتهاء، والمشتريات، والتحويل بين الفروع، ومتابعة مطالبات التأمين). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -1972,9 +2011,10 @@ I've written a couple of times about a back-office system next to your licensed 
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Printing & signage companies · شركات الطباعة واللافتات
@@ -1987,9 +2027,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the print and signage system (quotes, online artwork approval, production board, installation app and job costing). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the print and signage system (quotes, online artwork approval, production board, installation app and job costing). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -1997,9 +2037,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام الطباعة واللافتات (عروض الأسعار، واعتماد التصاميم عبر الإنترنت، ولوحة الإنتاج، وتطبيق التركيب، وتكلفة كل عمل). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام الطباعة واللافتات (عروض الأسعار، واعتماد التصاميم عبر الإنترنت، ولوحة الإنتاج، وتطبيق التركيب، وتكلفة كل عمل). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -2009,7 +2049,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you two sample screens — the page where your customer approves the artwork proof online (so nothing is printed before a written OK), and the cost and profit of one finished job. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -2019,7 +2059,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الصفحة التي يعتمد منها عميلكم نموذج التصميم عبر الإنترنت (فلا يُطبع شيء قبل موافقة مكتوبة)، وتكلفة عمل منجز وربحه. هل أشاركهما معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Online artwork approval and job costing — two screens for {company}
@@ -2029,12 +2069,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — the page where your customer approves the artwork proof online (so nothing is printed before a written OK), and the cost and profit of one finished job. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -2045,7 +2086,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the print and signage system (quotes, online artwork approval, production board, installation app and job costing). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -2056,7 +2097,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام الطباعة واللافتات (عروض الأسعار، واعتماد التصاميم عبر الإنترنت، ولوحة الإنتاج، وتطبيق التركيب، وتكلفة كل عمل). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -2069,9 +2110,10 @@ I've written a couple of times about the print and signage system (quotes, onlin
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Accounting & audit firms · مكاتب المحاسبة والتدقيق
@@ -2084,9 +2126,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the practice system (clients and engagements, VAT and corporate tax deadlines, a client document portal, timesheets and sign-off). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the practice system (clients and engagements, VAT and corporate tax deadlines, a client document portal, timesheets and sign-off). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -2094,9 +2136,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام إدارة المكتب (العملاء والمهام، ومواعيد ضريبة القيمة المضافة وضريبة الشركات، وبوابة مستندات العملاء، وسجلات الوقت، والاعتماد). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام إدارة المكتب (العملاء والمهام، ومواعيد ضريبة القيمة المضافة وضريبة الشركات، وبوابة مستندات العملاء، وسجلات الوقت، والاعتماد). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -2106,7 +2148,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you two sample screens — the deadline board that shows every client's VAT, corporate tax and payroll dates in one view, and the client portal where documents are uploaded and every access is logged. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -2116,7 +2158,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: لوحة المواعيد التي تعرض مواعيد ضريبة القيمة المضافة وضريبة الشركات والرواتب لكل عميل في شاشة واحدة، وبوابة العملاء التي تُرفع إليها المستندات ويُسجَّل فيها كل دخول. هل أشاركهما معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Every client deadline in one view — two screens for {company}
@@ -2126,12 +2168,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — the deadline board that shows every client's VAT, corporate tax and payroll dates in one view, and the client portal where documents are uploaded and every access is logged. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -2142,7 +2185,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the practice system (clients and engagements, VAT and corporate tax deadlines, a client document portal, timesheets and sign-off). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -2153,7 +2196,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام إدارة المكتب (العملاء والمهام، ومواعيد ضريبة القيمة المضافة وضريبة الشركات، وبوابة مستندات العملاء، وسجلات الوقت، والاعتماد). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -2166,9 +2209,10 @@ I've written a couple of times about the practice system (clients and engagement
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Engineering & design consultancies · المكاتب الاستشارية الهندسية ومكاتب التصميم
@@ -2181,9 +2225,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the project system (timesheets per project, a drawing register with revisions and transmittals, site inspections and fees by stage). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the project system (timesheets per project, a drawing register with revisions and transmittals, site inspections and fees by stage). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -2191,9 +2235,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام إدارة المشاريع (سجلات الوقت لكل مشروع، وسجل المخططات بإصداراتها ومذكرات الإرسال، والتفتيش الميداني، والأتعاب حسب المرحلة). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام إدارة المشاريع (سجلات الوقت لكل مشروع، وسجل المخططات بإصداراتها ومذكرات الإرسال، والتفتيش الميداني، والأتعاب حسب المرحلة). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -2203,7 +2247,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you two sample screens — hours against the budget for every project and stage, and a site inspection report written on the phone with photos and actions. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -2213,7 +2257,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الساعات مقارنةً بالميزانية لكل مشروع ومرحلة، وتقرير تفتيش ميداني يُكتب على الهاتف مع الصور والإجراءات المطلوبة. هل أشاركهما معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Hours against budget and a site inspection report — two screens for {company}
@@ -2223,12 +2267,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — hours against the budget for every project and stage, and a site inspection report written on the phone with photos and actions. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -2239,7 +2284,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the project system (timesheets per project, a drawing register with revisions and transmittals, site inspections and fees by stage). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -2250,7 +2295,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام إدارة المشاريع (سجلات الوقت لكل مشروع، وسجل المخططات بإصداراتها ومذكرات الإرسال، والتفتيش الميداني، والأتعاب حسب المرحلة). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -2263,9 +2308,10 @@ I've written a couple of times about the project system (timesheets per project,
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Law firms · مكاتب المحاماة
@@ -2278,9 +2324,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the practice management system (matters, a hearings and deadlines calendar, documents by matter, timesheets, billing and a client portal). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the practice management system (matters, a hearings and deadlines calendar, documents by matter, timesheets, billing and a client portal). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -2288,9 +2334,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام إدارة المكتب (القضايا، وتقويم الجلسات والمهل، ومستندات كل قضية، وسجلات الوقت، والفوترة، وبوابة الموكّلين). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام إدارة المكتب (القضايا، وتقويم الجلسات والمهل، ومستندات كل قضية، وسجلات الوقت، والفوترة، وبوابة الموكّلين). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -2300,7 +2346,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you two sample screens — the matters list with every next hearing and deadline, and the phone screen where a lawyer records time and the outcome right after a hearing. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -2310,7 +2356,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: قائمة القضايا مع الجلسة القادمة والمهلة لكل قضية، وشاشة الهاتف التي يسجّل منها المحامي الوقت ونتيجة الجلسة فور انتهائها. هل أشاركهما معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Every next hearing in one list — two screens for {company}
@@ -2320,12 +2366,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — the matters list with every next hearing and deadline, and the phone screen where a lawyer records time and the outcome right after a hearing. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -2336,7 +2383,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the practice management system (matters, a hearings and deadlines calendar, documents by matter, timesheets, billing and a client portal). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -2347,7 +2394,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام إدارة المكتب (القضايا، وتقويم الجلسات والمهل، ومستندات كل قضية، وسجلات الوقت، والفوترة، وبوابة الموكّلين). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -2360,9 +2407,10 @@ I've written a couple of times about the practice management system (matters, a 
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Catering companies & central kitchens · شركات التموين والمطابخ المركزية
@@ -2375,9 +2423,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the kitchen system (orders and headcounts, production sheets from recipes, stock by batch and expiry, and the driver app). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the kitchen system (orders and headcounts, production sheets from recipes, stock by batch and expiry, and the driver app). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -2385,9 +2433,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام المطبخ (الطلبات والأعداد، وكشوف الإنتاج من الوصفات، والمخزون حسب الدفعة وتاريخ الانتهاء، وتطبيق السائقين). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام المطبخ (الطلبات والأعداد، وكشوف الإنتاج من الوصفات، والمخزون حسب الدفعة وتاريخ الانتهاء، وتطبيق السائقين). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -2397,7 +2445,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you two sample screens — tomorrow's production plan built from the confirmed orders and your recipes, and the driver app that records the delivery temperature and the client's signature. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -2407,7 +2455,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: خطة إنتاج الغد المبنية على الطلبات المؤكدة ووصفاتكم، وتطبيق السائق الذي يسجّل حرارة الطعام عند التسليم وتوقيع العميل. هل أشاركهما معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Tomorrow's production plan and the delivery temperature check — two screens for {company}
@@ -2417,12 +2465,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — tomorrow's production plan built from the confirmed orders and your recipes, and the driver app that records the delivery temperature and the client's signature. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -2433,7 +2482,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the kitchen system (orders and headcounts, production sheets from recipes, stock by batch and expiry, and the driver app). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -2444,7 +2493,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام المطبخ (الطلبات والأعداد، وكشوف الإنتاج من الوصفات، والمخزون حسب الدفعة وتاريخ الانتهاء، وتطبيق السائقين). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -2457,9 +2506,10 @@ I've written a couple of times about the kitchen system (orders and headcounts, 
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Recruitment agencies · وكالات التوظيف
@@ -2472,9 +2522,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the recruitment system (job orders, AI reading of CVs, client shortlist links, interviews and placement fees). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the recruitment system (job orders, AI reading of CVs, client shortlist links, interviews and placement fees). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -2482,9 +2532,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام التوظيف (طلبات التوظيف، وقراءة السير الذاتية بالذكاء الاصطناعي، وروابط القوائم المختصرة للعملاء، والمقابلات، ورسوم التعيين). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام التوظيف (طلبات التوظيف، وقراءة السير الذاتية بالذكاء الاصطناعي، وروابط القوائم المختصرة للعملاء، والمقابلات، ورسوم التعيين). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -2494,7 +2544,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you two sample screens — open jobs with their shortlists, and the shortlist your client opens on the phone to reply "interview" or "reject". Candidate consent is recorded in the system. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -2504,7 +2554,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الوظائف المفتوحة مع قوائمها المختصرة، والقائمة المختصرة التي يفتحها عميلكم على الهاتف ليرد بطلب مقابلة أو بالرفض. ويسجّل النظام موافقة كل مرشح. هل أشاركهما معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Shortlists your clients answer on the phone — two screens for {company}
@@ -2514,12 +2564,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — open jobs with their shortlists, and the shortlist your client opens on the phone to reply "interview" or "reject". Candidate consent is recorded in the system. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -2530,7 +2581,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the recruitment system (job orders, AI reading of CVs, client shortlist links, interviews and placement fees). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -2541,7 +2592,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام التوظيف (طلبات التوظيف، وقراءة السير الذاتية بالذكاء الاصطناعي، وروابط القوائم المختصرة للعملاء، والمقابلات، ورسوم التعيين). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -2554,9 +2605,10 @@ I've written a couple of times about the recruitment system (job orders, AI read
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Furniture & joinery workshops · ورش الأثاث والنجارة
@@ -2569,9 +2621,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the workshop system (quotes from drawings, a production board by workshop stage, cutting lists, the installation app and job costing). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the workshop system (quotes from drawings, a production board by workshop stage, cutting lists, the installation app and job costing). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -2579,9 +2631,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام الورشة (عروض الأسعار من المخططات، ولوحة الإنتاج حسب مرحلة الورشة، وقوائم القص، وتطبيق التركيب، وتكلفة كل عمل). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام الورشة (عروض الأسعار من المخططات، ولوحة الإنتاج حسب مرحلة الورشة، وقوائم القص، وتطبيق التركيب، وتكلفة كل عمل). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -2591,7 +2643,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you two sample screens — the production board that shows every order by workshop stage, and the installation app where the client signs off on the phone with photos. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -2601,7 +2653,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: لوحة الإنتاج التي تعرض كل طلب حسب مرحلة الورشة، وتطبيق التركيب الذي يعتمد منه العميل العمل على الهاتف مع الصور. هل أشاركهما معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Every order by workshop stage — two screens for {company}
@@ -2611,12 +2663,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — the production board that shows every order by workshop stage, and the installation app where the client signs off on the phone with photos. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -2627,7 +2680,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the workshop system (quotes from drawings, a production board by workshop stage, cutting lists, the installation app and job costing). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -2638,7 +2691,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام الورشة (عروض الأسعار من المخططات، ولوحة الإنتاج حسب مرحلة الورشة، وقوائم القص، وتطبيق التركيب، وتكلفة كل عمل). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -2651,9 +2704,10 @@ I've written a couple of times about the workshop system (quotes from drawings, 
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### A · Veterinary clinics · العيادات البيطرية
@@ -2666,9 +2720,9 @@ Global Link International, Abu Dhabi
 ```
 Good morning {company} team,
 
-Just following up on my message about the clinic system (appointments, pet records, WhatsApp vaccination reminders and medicine stock). Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}
+Just following up on my message about the clinic system (appointments, pet records, WhatsApp vaccination reminders and medicine stock). Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 2 · WhatsApp · AR**
@@ -2676,9 +2730,9 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 صباح الخير فريق {company}،
 
-أتابع معكم رسالتي السابقة بخصوص نظام العيادة (المواعيد، وسجلات الحيوانات الأليفة، وتذكيرات التطعيم عبر واتساب، ومخزون الأدوية). هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}
+أتابع معكم رسالتي السابقة بخصوص نظام العيادة (المواعيد، وسجلات الحيوانات الأليفة، وتذكيرات التطعيم عبر واتساب، ومخزون الأدوية). هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · WhatsApp · EN**
@@ -2688,7 +2742,7 @@ Hello {company} team,
 
 Something you might find useful: I can send you two sample screens — today's appointments by vet and room, and what the owner sees on the phone: the pet's record and the next vaccination reminder. Shall I share them here?
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 5 · WhatsApp · AR**
@@ -2698,7 +2752,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: مواعيد اليوم حسب الطبيب والغرفة، وما يراه صاحب الحيوان على هاتفه: سجل حيوانه الأليف وتذكير التطعيم القادم. هل أشاركهما معكم هنا؟
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 5 · Email · EN** — Subject: Today's appointments and the owner's reminder — two screens for {company}
@@ -2708,12 +2762,13 @@ Dear {company} team,
 
 Something you might find useful: I can send you two sample screens — today's appointments by vet and room, and what the owner sees on the phone: the pet's record and the next vaccination reminder. Shall I share them here?
 
-If it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}
+If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 **Day 10 · WhatsApp · EN**
@@ -2724,7 +2779,7 @@ Hello {company} team,
 I don't want to fill your inbox, so this is my last message about the clinic system (appointments, pet records, WhatsApp vaccination reminders and medicine stock). If the timing is better later in the year, just reply "later" and I'll check back in a few months. If it's not for you, no reply is needed.
 
 Thank you for your time.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **Day 10 · WhatsApp · AR**
@@ -2735,7 +2790,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 لا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص نظام العيادة (المواعيد، وسجلات الحيوانات الأليفة، وتذكيرات التطعيم عبر واتساب، ومخزون الأدوية). إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.
 
 شكراً لوقتكم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Day 10 · Email · EN** — Subject: Closing the loop — {company}
@@ -2748,9 +2803,10 @@ I've written a couple of times about the clinic system (appointments, pet record
 Thank you for your time.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ---
@@ -2772,7 +2828,7 @@ Thank you for your time today. To recap what we agreed:
 • Next step: I'll send the proposal for {service} by {date}.
 
 If I missed anything, just reply here.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **WhatsApp AR**
@@ -2786,7 +2842,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 • الخطوة التالية: سأرسل لكم العرض الخاص بـ{service} في موعد أقصاه {date}.
 
 إن فاتني أي شيء، يكفي الرد هنا.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Email EN**
@@ -2806,9 +2862,10 @@ Three points from our conversation:
 The proposal is valid until {valid_until}. I'm happy to walk your team through it on a short call.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ### B · Day 2
@@ -2820,8 +2877,8 @@ Global Link International, Abu Dhabi
 ```
 Hello {name},
 
-Did you get a chance to look at the proposal? If it helps, I can go through it in 15 minutes on Microsoft Teams with you and whoever else will decide. Pick a time here: {BOOKING_URL}
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Did you get a chance to look at the proposal? If it helps, I can go through it in 15 minutes on Microsoft Teams with you and whoever else will decide. Reply with a day from Monday to Thursday that suits you and our team will send the invitation.
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **WhatsApp AR**
@@ -2829,8 +2886,8 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 مرحباً {name}،
 
-هل سنحت لكم الفرصة للاطلاع على العرض؟ إن كان ذلك مفيداً، يمكنني شرحه في 15 دقيقة عبر Microsoft Teams لكم ولمن سيشارك في القرار. اختاروا الوقت المناسب من هنا: {BOOKING_URL}
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+هل سنحت لكم الفرصة للاطلاع على العرض؟ إن كان ذلك مفيداً، يمكنني شرحه في 15 دقيقة عبر Microsoft Teams لكم ولمن سيشارك في القرار. أخبروني بيوم يناسبكم من الإثنين إلى الخميس وسيرسل لكم فريقنا الدعوة.
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 ### B · Day 5
@@ -2845,7 +2902,7 @@ Hello {name},
 One thing companies usually ask at this stage is {concern}. Short answer: {answer}
 
 If it would help, I can also arrange a short call with one of our clients who uses the system every day.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **WhatsApp AR**
@@ -2856,7 +2913,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 من الأسئلة التي تطرحها الشركات عادةً في هذه المرحلة: {concern}. والإجابة باختصار: {answer}
 
 وإن كان ذلك مفيداً، يمكنني أيضاً ترتيب مكالمة قصيرة مع أحد عملائنا الذين يستخدمون النظام يومياً.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 ### B · Day 10
@@ -2869,7 +2926,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 Hello {name},
 
 I'm planning our project start dates for the coming weeks. Would you like me to keep a start slot for {company}? The proposal is valid until {valid_until}. If the timing isn't right, just tell me and I'll check back later — no pressure.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **WhatsApp AR**
@@ -2878,7 +2935,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 مرحباً {name}،
 
 أقوم حالياً بتنظيم مواعيد بدء المشاريع للأسابيع القادمة. هل ترغبون في أن أحجز موعد بدء لـ{company}؟ العرض ساري حتى {valid_until}. وإن لم يكن التوقيت مناسباً، يكفي أن تخبروني وسأتواصل معكم لاحقاً، دون أي ضغط.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Email EN**
@@ -2893,27 +2950,28 @@ I'm planning project start dates for the coming weeks and wanted to check whethe
 If you'd like to go ahead, reply to confirm the option you prefer and I'll send the service agreement and the first invoice. If the timing isn't right, just let me know and I'll check back later.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
+Online demos Monday to Thursday
 ```
 
 ---
 
 ## Sequence C · inbound website enquiries (forms, ads, WhatsApp)
 
-### C · Within 1 working hour
+### C · Within 2 working hours (support team)
 
-*Goal:* Reply fast; one question; offer a call.
-
-```
-Hello {name}, thank you for contacting Global Link about a website. I'm Muhammad Abrar. To suggest the right option, could you tell me: what does your business do, and do you have a website today (link)? Our one-page websites start from AED 2,500, in English and Arabic. Happy to call you if that's easier.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
-```
+*Goal:* Reply fast; one question only if the form did not carry it; offer the online demo.
 
 ```
-مرحباً {name}، شكراً لتواصلكم مع جلوبال لينك بخصوص الموقع الإلكتروني. معكم محمد أبرار. حتى أقترح عليكم الخيار المناسب، هل يمكنكم إخباري بنشاط شركتكم، وهل لديكم موقع حالياً (الرابط)؟ تبدأ مواقع الصفحة الواحدة لدينا من 2,500 درهم، بالعربية والإنجليزية. ويسعدني الاتصال بكم إن كان ذلك أسهل.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+Hello {name}, thank you for contacting Global Link about a website. To suggest the right option, could you tell us what your business does and whether you have a website today (link)? (If you used our enquiry form, we already have this.) Our one-page websites start from AED 2,500, in English and Arabic. We can also show you examples in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
+Global Link team · +971 50 524 2292 · global-link.ae
+```
+
+```
+مرحباً {name}، شكراً لتواصلكم مع جلوبال لينك بخصوص الموقع الإلكتروني. حتى نقترح عليكم الخيار المناسب، هل يمكنكم إخبارنا بنشاط شركتكم، وهل لديكم موقع حالياً (الرابط)؟ (إن استخدمتم نموذج الاستفسار، فهذه المعلومات لدينا بالفعل.) تبدأ مواقع الصفحة الواحدة لدينا من 2,500 درهم، بالعربية والإنجليزية. ويمكننا أيضاً أن نريكم أمثلة في عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 ### C · Day 2
@@ -2922,12 +2980,12 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 ```
 Hello {name}, here are a few sample websites we built for businesses like yours (in English and Arabic): {links}. Which style do you like most? From that I can send you a clear quote today.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 ```
 مرحباً {name}، إليكم بعض المواقع النموذجية التي صممناها لشركات مشابهة لنشاطكم (بالعربية والإنجليزية): {links}. أيّ أسلوب يعجبكم أكثر؟ وبناءً عليه أرسل لكم عرض سعر واضحاً اليوم.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 ### C · Day 5
@@ -2936,12 +2994,12 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 ```
 Hello {name}, to make it easy: all we need to start is your logo, a few photos (or we use professional images), your services list and contact details. We write the English and Arabic text with you. Most one-page websites are ready within a week. Shall I send the quote?
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 ```
 مرحباً {name}، لتسهيل الأمر: كل ما نحتاجه للبدء هو شعاركم، وبعض الصور (أو نستخدم صوراً احترافية)، وقائمة خدماتكم، وبيانات التواصل. ونكتب النصوص بالعربية والإنجليزية معكم. معظم مواقع الصفحة الواحدة تكون جاهزة خلال أسبوع. هل أرسل لكم عرض السعر؟
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 ### C · Day 10
@@ -2950,12 +3008,12 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 
 ```
 Hello {name}, I'll stop following up so I don't fill your chat. Whenever you're ready for the website, just message here and we'll start within days. Thank you!
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 ```
 مرحباً {name}، سأتوقف عن المتابعة حتى لا أثقل عليكم بالرسائل. متى ما كنتم جاهزين للموقع، يكفي أن تراسلونا هنا وسنبدأ خلال أيام. شكراً لكم!
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 Links for `{links}`: the website demo set (item 8/14) once it is online; until then send 2–3 screenshots from the demo gallery for their industry.
@@ -3006,9 +3064,9 @@ That's good — then you know what works and what doesn't. Many clients keep the
 
 ### "Just send me the details." · «أرسل لي التفاصيل فقط.»
 
-Of course — I'll send a one-page flyer now. Since every company works a little differently, the most useful next step is a 20-minute look at your own process; then the proposal fits you instead of being general. You can book a 20-minute online slot on Microsoft Teams that suits you: {BOOKING_URL}
+Of course — I'll send a one-page flyer now. Since every company works a little differently, the most useful next step is a 20-minute look at your own process; then the proposal fits you instead of being general. A free 20-minute online demo on Microsoft Teams works well for this — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
-بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. يمكنكم حجز موعد مدته 20 دقيقة عبر Microsoft Teams في الوقت الذي يناسبكم: {BOOKING_URL}
+بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. ويناسب ذلك عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
 → Send the matching service flyer (item 12) and offer two concrete times.
 
@@ -3174,6 +3232,7 @@ Before the call:
 ## For Abrar to check before use
 
 - Arabic text written and checked by Claude (formal MSA). Abrar to read the Arabic before first use.
+- v1.6 (20 Dec): no booking link anywhere — demo asks read "reply with a day that suits you (Monday to Thursday) and our team will send the invite"; the Global Link support team schedules the Teams call (enquiry-to-meeting SOP). Sign-offs read "Global Link team" (rule 20 Dec: Abrar is never named in Global Link material); messages Abrar sends after a demo may still use "I".
 - Data-safety answer: confirm the backup schedule, server location and whether the sold system has an audit log before stating them.
 - "Most one-page websites are ready within a week" (sequence C) — confirm this is realistic for current workload.
 - Referral fee for IT partners is not stated on purpose (10 % was only a suggestion).

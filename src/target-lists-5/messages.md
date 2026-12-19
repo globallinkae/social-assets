@@ -1,12 +1,12 @@
 # Global Link · first-message drafts, set 5 (v1.0, 16 Dec 2026)
 
-Drafts only. **Nothing has been sent.** Abrar sends every message himself after checking the company. Since 19 Dec every draft offers a 20-minute online demo on Microsoft Teams with the booking link {BOOKING_URL} (fill in once the Microsoft Bookings page exists).
+Drafts only. **Nothing has been sent.** Abrar sends every message himself after checking the company. Since 20 Dec (v1.3) every draft offers a free 20-minute online demo on Microsoft Teams: the prospect replies with a day (Monday to Thursday) and the Global Link support team sends the Teams invitation (enquiry-to-meeting SOP). No booking link in first messages.
 
 How to use
 - `{company}` = company name from the list; `{hook}` = one short line you write from the `notes` column (optional; delete it if not used).
 - WhatsApp: send only to the number the company publishes for enquiries (landline-only rows → email or call instead). One message, no follow-up spam; if they say no or ask to stop, mark the row "Do not contact".
 - Greeting: the drafts open with "Good morning" / «صباح الخير». If you send after 12:00, change it to "Good afternoon" / «مساء الخير» (same in the per-row draft in the xlsx).
-- Sign-off everywhere: Muhammad Abrar · Global Link International, Abu Dhabi · +971 50 524 2292 · global-link.ae
+- Sign-off everywhere: Global Link team · Global Link International, Abu Dhabi · +971 50 524 2292 · global-link.ae (20 Dec rule: never name Abrar in Global Link material).
 - No client names in cold messages, no Al Falaj, no prices except "One-page website from AED 2,500". The matching landing pages (set 5, not uploaded yet) are lp/engineering-consultancies, law-firms, catering, recruitment-agencies, furniture-joinery, veterinary-clinics — add the link only after they are live.
 - Law firms: the message offers practice management only (matters, hearings, documents, time, billing) — no legal advice, no link to court systems. Catering: no food-safety certification is promised. Recruitment: candidate consent is recorded — keep these lines as they are.
 
@@ -17,31 +17,31 @@ How to use
 ### WhatsApp (EN)
 Good morning {company} team,
 
-This is Muhammad Abrar from Global Link International in Abu Dhabi. We build bilingual (English and Arabic) project systems for engineering and design consultancies: projects and stages, timesheets per project, a drawing register with revisions and transmittals, site inspection reports from the phone, RFIs and authority approvals, and fees invoiced by stage.
+This is Global Link International in Abu Dhabi. We build bilingual (English and Arabic) project systems for engineering and design consultancies: projects and stages, timesheets per project, a drawing register with revisions and transmittals, site inspection reports from the phone, RFIs and authority approvals, and fees invoiced by stage.
 
-Could I show you a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
-If this is not relevant, just let me know and I won't message again.
+Could we show you a free 20-minute online demo on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
+If this is not relevant, just let us know and we won't message again.
 
-Muhammad Abrar · Global Link · global-link.ae
+Global Link team · global-link.ae
 
 ### WhatsApp (AR)
 صباح الخير فريق {company}،
 
-معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم للمكاتب الاستشارية الهندسية ومكاتب التصميم أنظمة لإدارة المشاريع باللغتين العربية والإنجليزية: المشاريع ومراحلها، وسجلات الوقت لكل مشروع، وسجل المخططات بإصداراتها ومذكرات الإرسال، وتقارير التفتيش الميداني من الهاتف، وطلبات الاستيضاح واعتمادات الجهات، والأتعاب المفوترة حسب المرحلة.
+معكم جلوبال لينك إنترناشيونال في أبوظبي. نقدّم للمكاتب الاستشارية الهندسية ومكاتب التصميم أنظمة لإدارة المشاريع باللغتين العربية والإنجليزية: المشاريع ومراحلها، وسجلات الوقت لكل مشروع، وسجل المخططات بإصداراتها ومذكرات الإرسال، وتقارير التفتيش الميداني من الهاتف، وطلبات الاستيضاح واعتمادات الجهات، والأتعاب المفوترة حسب المرحلة.
 
-هل يناسبكم عرض توضيحي عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
-احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}
-وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+هل يناسبكم عرض توضيحي مجاني عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
+أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
+وإن لم يكن الموضوع مناسباً، يكفي أن تخبرونا ولن نراسلكم مجدداً.
 
-محمد أبرار · جلوبال لينك · global-link.ae
+فريق جلوبال لينك · global-link.ae
 
 ### Email (EN)
 Subject: Hours per project and every drawing on its latest revision — for {company}
 
 Dear {company} team,
 
-I'm Muhammad Abrar from Global Link International in Abu Dhabi. {hook}
+We are Global Link International in Abu Dhabi. {hook}
 
 We build bilingual (English and Arabic) systems for engineering and design consultancies:
 - every project with its stages, team, budget hours and fee
@@ -50,11 +50,11 @@ We build bilingual (English and Arabic) systems for engineering and design consu
 - site inspection reports with photos, written on the phone on site, and RFIs tracked to the answer
 - fees by stage, VAT invoices and what is still to bill
 
-Could I show you a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
+Could we show you a free 20-minute online demo on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
 +971 50 524 2292 · global-link.ae
 
@@ -65,31 +65,31 @@ Global Link International, Abu Dhabi
 ### WhatsApp (EN)
 Good morning {company} team,
 
-This is Muhammad Abrar from Global Link International in Abu Dhabi. We build bilingual (English and Arabic) practice management systems for law firms: matters and clients, a shared calendar of hearings and deadlines with reminders, documents filed under each matter with access by role, timesheets, billing and retainers, and a secure client portal.
+This is Global Link International in Abu Dhabi. We build bilingual (English and Arabic) practice management systems for law firms: matters and clients, a shared calendar of hearings and deadlines with reminders, documents filed under each matter with access by role, timesheets, billing and retainers, and a secure client portal.
 
-Could I show you a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
-If this is not relevant, just let me know and I won't message again.
+Could we show you a free 20-minute online demo on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
+If this is not relevant, just let us know and we won't message again.
 
-Muhammad Abrar · Global Link · global-link.ae
+Global Link team · global-link.ae
 
 ### WhatsApp (AR)
 صباح الخير فريق {company}،
 
-معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لمكاتب المحاماة أنظمة لإدارة المكتب باللغتين العربية والإنجليزية: القضايا والموكّلين، وتقويماً مشتركاً للجلسات والمهل مع التذكيرات، والمستندات محفوظة في ملف كل قضية مع صلاحيات حسب الدور، وسجلات الوقت، والفوترة والأتعاب المقدمة، وبوابة آمنة للموكّلين.
+معكم جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لمكاتب المحاماة أنظمة لإدارة المكتب باللغتين العربية والإنجليزية: القضايا والموكّلين، وتقويماً مشتركاً للجلسات والمهل مع التذكيرات، والمستندات محفوظة في ملف كل قضية مع صلاحيات حسب الدور، وسجلات الوقت، والفوترة والأتعاب المقدمة، وبوابة آمنة للموكّلين.
 
-هل يناسبكم عرض توضيحي عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
-احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}
-وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+هل يناسبكم عرض توضيحي مجاني عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
+أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
+وإن لم يكن الموضوع مناسباً، يكفي أن تخبرونا ولن نراسلكم مجدداً.
 
-محمد أبرار · جلوبال لينك · global-link.ae
+فريق جلوبال لينك · global-link.ae
 
 ### Email (EN)
 Subject: Every hearing, deadline and billable hour in one place — for {company}
 
 Dear {company} team,
 
-I'm Muhammad Abrar from Global Link International in Abu Dhabi. {hook}
+We are Global Link International in Abu Dhabi. {hook}
 
 We build bilingual (English and Arabic) practice management systems for law firms:
 - every matter with client, opponent, court, case number, lawyers and status
@@ -98,11 +98,11 @@ We build bilingual (English and Arabic) practice management systems for law firm
 - time recorded per matter from the office, court or phone, and turned into invoices or retainer statements with VAT
 - a secure client page showing hearing outcomes, documents and invoices
 
-The data stays on your own server or cloud account. Could I show you a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
+The data stays on your own server or cloud account. Could we show you a free 20-minute online demo on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
 +971 50 524 2292 · global-link.ae
 
@@ -113,31 +113,31 @@ Global Link International, Abu Dhabi
 ### WhatsApp (EN)
 Good morning {company} team,
 
-This is Muhammad Abrar from Global Link International in Abu Dhabi. We build bilingual (English and Arabic) systems for catering companies and central kitchens: daily orders and event menus with headcounts, production sheets from your recipes, stock by batch and expiry, purchasing, a driver app with delivery temperature and signature, and food safety checklists on a tablet.
+This is Global Link International in Abu Dhabi. We build bilingual (English and Arabic) systems for catering companies and central kitchens: daily orders and event menus with headcounts, production sheets from your recipes, stock by batch and expiry, purchasing, a driver app with delivery temperature and signature, and food safety checklists on a tablet.
 
-Could I show you a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
-If this is not relevant, just let me know and I won't message again.
+Could we show you a free 20-minute online demo on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
+If this is not relevant, just let us know and we won't message again.
 
-Muhammad Abrar · Global Link · global-link.ae
+Global Link team · global-link.ae
 
 ### WhatsApp (AR)
 صباح الخير فريق {company}،
 
-معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لشركات التموين والمطابخ المركزية أنظمة باللغتين العربية والإنجليزية: الطلبات اليومية وقوائم طعام المناسبات بالأعداد، وكشوف الإنتاج من وصفاتكم، والمخزون حسب الدفعة وتاريخ الانتهاء، والمشتريات، وتطبيقاً للسائقين يسجّل حرارة الطعام عند التسليم وتوقيع العميل، وقوائم فحص سلامة الغذاء على جهاز لوحي.
+معكم جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لشركات التموين والمطابخ المركزية أنظمة باللغتين العربية والإنجليزية: الطلبات اليومية وقوائم طعام المناسبات بالأعداد، وكشوف الإنتاج من وصفاتكم، والمخزون حسب الدفعة وتاريخ الانتهاء، والمشتريات، وتطبيقاً للسائقين يسجّل حرارة الطعام عند التسليم وتوقيع العميل، وقوائم فحص سلامة الغذاء على جهاز لوحي.
 
-هل يناسبكم عرض توضيحي عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
-احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}
-وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+هل يناسبكم عرض توضيحي مجاني عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
+أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
+وإن لم يكن الموضوع مناسباً، يكفي أن تخبرونا ولن نراسلكم مجدداً.
 
-محمد أبرار · جلوبال لينك · global-link.ae
+فريق جلوبال لينك · global-link.ae
 
 ### Email (EN)
 Subject: Tomorrow's production plan from today's orders — for {company}
 
 Dear {company} team,
 
-I'm Muhammad Abrar from Global Link International in Abu Dhabi. {hook}
+We are Global Link International in Abu Dhabi. {hook}
 
 We build bilingual (English and Arabic) systems for catering companies and central kitchens:
 - daily orders from contract clients and event menus, with headcounts and delivery times — clients can confirm tomorrow's numbers on their own page before your cut-off
@@ -146,11 +146,11 @@ We build bilingual (English and Arabic) systems for catering companies and centr
 - a driver app that records the delivery temperature and the client's signature
 - temperature, cleaning and receiving checks on a tablet, stored with date, time and name, ready when an inspector asks
 
-Could I show you a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
+Could we show you a free 20-minute online demo on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
 +971 50 524 2292 · global-link.ae
 
@@ -161,31 +161,31 @@ Global Link International, Abu Dhabi
 ### WhatsApp (EN)
 Good morning {company} team,
 
-This is Muhammad Abrar from Global Link International in Abu Dhabi. We build bilingual (English and Arabic) systems for recruitment agencies: job orders, a candidate database where AI reads each CV for your consultant to check, shortlists your clients open on a secure link, interviews and offers, a joining-documents checklist, and placement fees with replacement periods.
+This is Global Link International in Abu Dhabi. We build bilingual (English and Arabic) systems for recruitment agencies: job orders, a candidate database where AI reads each CV for your consultant to check, shortlists your clients open on a secure link, interviews and offers, a joining-documents checklist, and placement fees with replacement periods.
 
-Could I show you a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
-If this is not relevant, just let me know and I won't message again.
+Could we show you a free 20-minute online demo on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
+If this is not relevant, just let us know and we won't message again.
 
-Muhammad Abrar · Global Link · global-link.ae
+Global Link team · global-link.ae
 
 ### WhatsApp (AR)
 صباح الخير فريق {company}،
 
-معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لوكالات التوظيف أنظمة باللغتين العربية والإنجليزية: طلبات التوظيف، وقاعدة بيانات للمرشحين يقرأ فيها الذكاء الاصطناعي كل سيرة ذاتية ليراجعها المستشار، وقوائم مختصرة يفتحها عملاؤكم عبر رابط آمن، والمقابلات والعروض، وقائمة بمستندات الالتحاق، ورسوم التعيين مع فترات الاستبدال.
+معكم جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لوكالات التوظيف أنظمة باللغتين العربية والإنجليزية: طلبات التوظيف، وقاعدة بيانات للمرشحين يقرأ فيها الذكاء الاصطناعي كل سيرة ذاتية ليراجعها المستشار، وقوائم مختصرة يفتحها عملاؤكم عبر رابط آمن، والمقابلات والعروض، وقائمة بمستندات الالتحاق، ورسوم التعيين مع فترات الاستبدال.
 
-هل يناسبكم عرض توضيحي عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
-احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}
-وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+هل يناسبكم عرض توضيحي مجاني عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
+أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
+وإن لم يكن الموضوع مناسباً، يكفي أن تخبرونا ولن نراسلكم مجدداً.
 
-محمد أبرار · جلوبال لينك · global-link.ae
+فريق جلوبال لينك · global-link.ae
 
 ### Email (EN)
 Subject: CVs read by AI and shortlists your clients answer online — for {company}
 
 Dear {company} team,
 
-I'm Muhammad Abrar from Global Link International in Abu Dhabi. {hook}
+We are Global Link International in Abu Dhabi. {hook}
 
 We build bilingual (English and Arabic) systems for recruitment agencies:
 - every vacancy with client, requirements, salary range, deadline and consultant
@@ -194,11 +194,11 @@ We build bilingual (English and Arabic) systems for recruitment agencies:
 - interviews, feedback, offers and a joining-documents checklist until the candidate starts
 - placement fees, replacement periods and VAT invoices — with each candidate's consent recorded
 
-Could I show you a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
+Could we show you a free 20-minute online demo on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
 +971 50 524 2292 · global-link.ae
 
@@ -209,31 +209,31 @@ Global Link International, Abu Dhabi
 ### WhatsApp (EN)
 Good morning {company} team,
 
-This is Muhammad Abrar from Global Link International in Abu Dhabi. We build bilingual (English and Arabic) systems for furniture and joinery workshops: quotes from drawings, production orders by workshop stage, materials and cutting lists, an installation app with photos and the client's sign-off, job costing, and advance and stage payments.
+This is Global Link International in Abu Dhabi. We build bilingual (English and Arabic) systems for furniture and joinery workshops: quotes from drawings, production orders by workshop stage, materials and cutting lists, an installation app with photos and the client's sign-off, job costing, and advance and stage payments.
 
-Could I show you a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
-If this is not relevant, just let me know and I won't message again.
+Could we show you a free 20-minute online demo on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
+If this is not relevant, just let us know and we won't message again.
 
-Muhammad Abrar · Global Link · global-link.ae
+Global Link team · global-link.ae
 
 ### WhatsApp (AR)
 صباح الخير فريق {company}،
 
-معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لورش الأثاث والنجارة أنظمة باللغتين العربية والإنجليزية: عروض الأسعار من المخططات، وأوامر الإنتاج حسب مرحلة الورشة، والمواد وقوائم القص، وتطبيقاً للتركيب مع الصور واعتماد العميل، وتكلفة كل عمل، والدفعات المقدمة ودفعات المراحل.
+معكم جلوبال لينك إنترناشيونال في أبوظبي. نقدّم لورش الأثاث والنجارة أنظمة باللغتين العربية والإنجليزية: عروض الأسعار من المخططات، وأوامر الإنتاج حسب مرحلة الورشة، والمواد وقوائم القص، وتطبيقاً للتركيب مع الصور واعتماد العميل، وتكلفة كل عمل، والدفعات المقدمة ودفعات المراحل.
 
-هل يناسبكم عرض توضيحي عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
-احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}
-وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+هل يناسبكم عرض توضيحي مجاني عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
+أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
+وإن لم يكن الموضوع مناسباً، يكفي أن تخبرونا ولن نراسلكم مجدداً.
 
-محمد أبرار · جلوبال لينك · global-link.ae
+فريق جلوبال لينك · global-link.ae
 
 ### Email (EN)
 Subject: Where every order is in the workshop, and what each job really cost — for {company}
 
 Dear {company} team,
 
-I'm Muhammad Abrar from Global Link International in Abu Dhabi. {hook}
+We are Global Link International in Abu Dhabi. {hook}
 
 We build bilingual (English and Arabic) systems for furniture and joinery workshops:
 - quotes from drawings with materials, sizes, finishes and installation, ready in minutes
@@ -242,11 +242,11 @@ We build bilingual (English and Arabic) systems for furniture and joinery worksh
 - board and fittings per job, cutting lists and purchase orders before materials run out
 - an installation app with photos and the client's signature, job costing against the quoted price, and advance and stage payments
 
-Could I show you a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
+Could we show you a free 20-minute online demo on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
 +971 50 524 2292 · global-link.ae
 
@@ -257,31 +257,31 @@ Global Link International, Abu Dhabi
 ### WhatsApp (EN)
 Good morning {company} team,
 
-This is Muhammad Abrar from Global Link International in Abu Dhabi. We build bilingual (English and Arabic) systems for veterinary clinics: appointments by vet and room, a full record for every pet and owner, vaccination reminders sent on WhatsApp automatically, treatment notes with photos, medicine stock by batch and expiry, and grooming, boarding and invoices.
+This is Global Link International in Abu Dhabi. We build bilingual (English and Arabic) systems for veterinary clinics: appointments by vet and room, a full record for every pet and owner, vaccination reminders sent on WhatsApp automatically, treatment notes with photos, medicine stock by batch and expiry, and grooming, boarding and invoices.
 
-Could I show you a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
-If this is not relevant, just let me know and I won't message again.
+Could we show you a free 20-minute online demo on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
+If this is not relevant, just let us know and we won't message again.
 
-Muhammad Abrar · Global Link · global-link.ae
+Global Link team · global-link.ae
 
 ### WhatsApp (AR)
 صباح الخير فريق {company}،
 
-معكم محمد أبرار من جلوبال لينك إنترناشيونال في أبوظبي. نقدّم للعيادات البيطرية أنظمة باللغتين العربية والإنجليزية: المواعيد حسب الطبيب والغرفة، وسجلاً كاملاً لكل حيوان أليف وصاحبه، وتذكيرات التطعيم تُرسل عبر واتساب تلقائياً، وملاحظات العلاج مع الصور، ومخزون الأدوية حسب الدفعة وتاريخ الانتهاء، والعناية والإيواء والفواتير.
+معكم جلوبال لينك إنترناشيونال في أبوظبي. نقدّم للعيادات البيطرية أنظمة باللغتين العربية والإنجليزية: المواعيد حسب الطبيب والغرفة، وسجلاً كاملاً لكل حيوان أليف وصاحبه، وتذكيرات التطعيم تُرسل عبر واتساب تلقائياً، وملاحظات العلاج مع الصور، ومخزون الأدوية حسب الدفعة وتاريخ الانتهاء، والعناية والإيواء والفواتير.
 
-هل يناسبكم عرض توضيحي عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
-احجزوا الوقت المناسب لكم من هنا: {BOOKING_URL}
-وإن لم يكن الموضوع مناسباً، يكفي أن تخبروني ولن أراسلكم مجدداً.
+هل يناسبكم عرض توضيحي مجاني عبر الإنترنت لمدة 20 دقيقة على Microsoft Teams؟
+أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
+وإن لم يكن الموضوع مناسباً، يكفي أن تخبرونا ولن نراسلكم مجدداً.
 
-محمد أبرار · جلوبال لينك · global-link.ae
+فريق جلوبال لينك · global-link.ae
 
 ### Email (EN)
 Subject: Vaccination reminders on WhatsApp, automatically — for {company}
 
 Dear {company} team,
 
-I'm Muhammad Abrar from Global Link International in Abu Dhabi. {hook}
+We are Global Link International in Abu Dhabi. {hook}
 
 We build bilingual (English and Arabic) systems for veterinary clinics:
 - appointments by vet, room and service, booked online, by WhatsApp link or by phone
@@ -290,10 +290,10 @@ We build bilingual (English and Arabic) systems for veterinary clinics:
 - examination notes, treatments, lab results and photos for every visit
 - medicine stock by batch and expiry, grooming and boarding bookings, and VAT invoices
 
-Could I show you a 20-minute online demo on Microsoft Teams?
-Book a time that suits you: {BOOKING_URL}
+Could we show you a free 20-minute online demo on Microsoft Teams?
+Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
 +971 50 524 2292 · global-link.ae

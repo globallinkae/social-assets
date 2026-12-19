@@ -2,12 +2,12 @@
 """Global Link · sales follow-up kit v1.1 (phase 2 item 16, 11 Dec 2026; v1.1 = item 20t, 14 Dec 2026: +12 segments from sets 3-4, Arabic review).
 All copy in one place (EN + AR). Drafts only: nothing here has been sent to anyone.
 No prospect data in this file (the repo is public). No prices except "One-page website from AED 2,500".
-Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Muhammad Abrar · Global Link."""
+Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Global Link team (20 Dec rule: Abrar is never named in Global Link material)."""
 
-VERSION = "v1.5 · 19 Dec 2026"
-SIGN_EN = "Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae"
-SIGN_AR = "محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
-EMAIL_SIGN = "Kind regards,\nMuhammad Abrar\nGlobal Link International, Abu Dhabi\n+971 50 524 2292 · global-link.ae"
+VERSION = "v1.6 · 20 Dec 2026"
+SIGN_EN = "Global Link team · +971 50 524 2292 · global-link.ae"
+SIGN_AR = "فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
+EMAIL_SIGN = "Kind regards,\nGlobal Link team\nGlobal Link International, Abu Dhabi\n+971 50 524 2292 · info@global-link.ae · global-link.ae\nOnline demos Monday to Thursday"
 
 RULES = [
     "Send every message yourself, from your own WhatsApp or email. Nothing in this kit is automated.",
@@ -26,7 +26,7 @@ STATUS_FLOW = [
     ("Not contacted", "Row researched, nothing sent yet."),
     ("Contacted", "Day-0 message sent. Start sequence A."),
     ("Replied", "Any reply that is not a no. Answer within 1 working hour; aim for a demo date."),
-    ("Demo booked", "Booked through Microsoft Bookings (the Teams link and reminders go out automatically). Send the WhatsApp confirmation from the online demo kit."),
+    ("Demo booked", "The Global Link support team has scheduled the Teams call (private Bookings link or Teams invitation from Abrar's calendar, Monday to Thursday 10:00–15:00; see the enquiry-to-meeting SOP). Confirmation and reminder come from the SOP messages."),
     ("Proposal", "Proposal sent after the demo. Start sequence B."),
     ("Won", "Signed and first payment received. Kick-off within 2 working days."),
     ("Not interested", "No reply after day 10, or \"not now\". Check again after 3 months."),
@@ -281,11 +281,11 @@ SEQ_A = dict(
     title_en="Sequence A · first message had no reply", title_ar="المتابعة (أ) · لم يصل رد على الرسالة الأولى",
     when="Start when the day-0 message (first-message drafts in the target-list kits) gets no reply. Stop at the first reply of any kind.",
     d0_en="Day 0 — the first message from the segment's messages.md (src/target-lists, -2, -3, -4 or -5). Status → Contacted.",
-    d2_en="Good morning {company} team,\n\nJust following up on my message about {topic}. Would a 20-minute online demo on Microsoft Teams suit you? Book a time that suits you here: {BOOKING_URL}\n\n" + SIGN_EN,
-    d2_ar="صباح الخير فريق {company}،\n\nأتابع معكم رسالتي السابقة بخصوص {topic}. هل يناسبكم عرض توضيحي عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ يمكنكم حجز الوقت المناسب لكم من هنا: {BOOKING_URL}\n\n" + SIGN_AR,
+    d2_en="Good morning {company} team,\n\nJust following up on my message about {topic}. Would a free 20-minute online demo on Microsoft Teams suit you? Reply with a day that suits you (Monday to Thursday) and our team will send the invite.\n\n" + SIGN_EN,
+    d2_ar="صباح الخير فريق {company}،\n\nأتابع معكم رسالتي السابقة بخصوص {topic}. هل يناسبكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.\n\n" + SIGN_AR,
     d5_en_wrap="Hello {company} team,\n\n{d5}\n\n" + SIGN_EN,
     d5_ar_wrap="مرحباً فريق {company}،\n\n{d5}\n\n" + SIGN_AR,
-    d5_mail="Subject: {subj}\n\nDear {company} team,\n\n{d5}\n\nIf it's easier, book a free 20-minute online demo on Microsoft Teams at a time that suits you: {BOOKING_URL}\n\n" + EMAIL_SIGN,
+    d5_mail="Subject: {subj}\n\nDear {company} team,\n\n{d5}\n\nIf it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.\n\n" + EMAIL_SIGN,
     d10_en="Hello {company} team,\n\nI don't want to fill your inbox, so this is my last message about {topic}. If the timing is better later in the year, just reply \"later\" and I'll check back in a few months. If it's not for you, no reply is needed.\n\nThank you for your time.\n" + SIGN_EN,
     d10_ar="مرحباً فريق {company}،\n\nلا أرغب في إزعاجكم بكثرة الرسائل، لذا هذه رسالتي الأخيرة بخصوص {topic}. إن كان التوقيت أنسب لاحقاً هذا العام، يكفي الرد بكلمة «لاحقاً» وسأتواصل معكم بعد بضعة أشهر. وإن لم يكن الموضوع مناسباً، فلا حاجة للرد.\n\nشكراً لوقتكم.\n" + SIGN_AR,
     d10_mail="Subject: Closing the loop — {company}\n\nDear {company} team,\n\nI've written a couple of times about {topic} and don't want to fill your inbox, so this is my last note. If the timing is better later in the year, just reply \"later\" and I'll get back in touch in a few months. If it's not a fit, no reply is needed.\n\nThank you for your time.\n\n" + EMAIL_SIGN,
@@ -298,8 +298,8 @@ SEQ_B = [
          ar="مرحباً {name}،\n\nشكراً لوقتكم اليوم. وتلخيصاً لما اتفقنا عليه:\n• هدفكم الرئيسي: {goal}\n• ما عرضناه: {what}\n• الخطوة التالية: سأرسل لكم العرض الخاص بـ{service} في موعد أقصاه {date}.\n\nإن فاتني أي شيء، يكفي الرد هنا.\n" + SIGN_AR,
          mail="Subject: Your Global Link proposal — {service}\n\nDear {name},\n\nThank you for your time today. As promised, the proposal for {service} is attached. It covers the scope we discussed, the timeline, the payment stages and what is included after go-live.\n\nThree points from our conversation:\n1. {point1}\n2. {point2}\n3. {point3}\n\nThe proposal is valid until {valid_until}. I'm happy to walk your team through it on a short call.\n\n" + EMAIL_SIGN),
     dict(day="Day 2", goal="Make it easy to ask questions; offer a short call with whoever decides.",
-         en="Hello {name},\n\nDid you get a chance to look at the proposal? If it helps, I can go through it in 15 minutes on Microsoft Teams with you and whoever else will decide. Pick a time here: {BOOKING_URL}\n" + SIGN_EN,
-         ar="مرحباً {name}،\n\nهل سنحت لكم الفرصة للاطلاع على العرض؟ إن كان ذلك مفيداً، يمكنني شرحه في 15 دقيقة عبر Microsoft Teams لكم ولمن سيشارك في القرار. اختاروا الوقت المناسب من هنا: {BOOKING_URL}\n" + SIGN_AR,
+         en="Hello {name},\n\nDid you get a chance to look at the proposal? If it helps, I can go through it in 15 minutes on Microsoft Teams with you and whoever else will decide. Reply with a day from Monday to Thursday that suits you and our team will send the invitation.\n" + SIGN_EN,
+         ar="مرحباً {name}،\n\nهل سنحت لكم الفرصة للاطلاع على العرض؟ إن كان ذلك مفيداً، يمكنني شرحه في 15 دقيقة عبر Microsoft Teams لكم ولمن سيشارك في القرار. أخبروني بيوم يناسبكم من الإثنين إلى الخميس وسيرسل لكم فريقنا الدعوة.\n" + SIGN_AR,
          mail=""),
     dict(day="Day 5", goal="Answer the likely concern before they raise it; offer proof (a screen, a reference call where the client agreed).",
          en="Hello {name},\n\nOne thing companies usually ask at this stage is {concern}. Short answer: {answer}\n\nIf it would help, I can also arrange a short call with one of our clients who uses the system every day.\n" + SIGN_EN,
@@ -313,9 +313,9 @@ SEQ_B = [
 
 # ---------------------------------------------------------------- sequence C (inbound website enquiry)
 SEQ_C = [
-    dict(day="Within 1 working hour", goal="Reply fast; one question; offer a call.",
-         en="Hello {name}, thank you for contacting Global Link about a website. I'm Muhammad Abrar. To suggest the right option, could you tell me: what does your business do, and do you have a website today (link)? Our one-page websites start from AED 2,500, in English and Arabic. Happy to call you if that's easier.\n" + SIGN_EN,
-         ar="مرحباً {name}، شكراً لتواصلكم مع جلوبال لينك بخصوص الموقع الإلكتروني. معكم محمد أبرار. حتى أقترح عليكم الخيار المناسب، هل يمكنكم إخباري بنشاط شركتكم، وهل لديكم موقع حالياً (الرابط)؟ تبدأ مواقع الصفحة الواحدة لدينا من 2,500 درهم، بالعربية والإنجليزية. ويسعدني الاتصال بكم إن كان ذلك أسهل.\n" + SIGN_AR),
+    dict(day="Within 2 working hours (support team)", goal="Reply fast; one question only if the form did not carry it; offer the online demo.",
+         en="Hello {name}, thank you for contacting Global Link about a website. To suggest the right option, could you tell us what your business does and whether you have a website today (link)? (If you used our enquiry form, we already have this.) Our one-page websites start from AED 2,500, in English and Arabic. We can also show you examples in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.\n" + SIGN_EN,
+         ar="مرحباً {name}، شكراً لتواصلكم مع جلوبال لينك بخصوص الموقع الإلكتروني. حتى نقترح عليكم الخيار المناسب، هل يمكنكم إخبارنا بنشاط شركتكم، وهل لديكم موقع حالياً (الرابط)؟ (إن استخدمتم نموذج الاستفسار، فهذه المعلومات لدينا بالفعل.) تبدأ مواقع الصفحة الواحدة لدينا من 2,500 درهم، بالعربية والإنجليزية. ويمكننا أيضاً أن نريكم أمثلة في عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.\n" + SIGN_AR),
     dict(day="Day 2", goal="Show examples in their industry.",
          en="Hello {name}, here are a few sample websites we built for businesses like yours (in English and Arabic): {links}. Which style do you like most? From that I can send you a clear quote today.\n" + SIGN_EN,
          ar="مرحباً {name}، إليكم بعض المواقع النموذجية التي صممناها لشركات مشابهة لنشاطكم (بالعربية والإنجليزية): {links}. أيّ أسلوب يعجبكم أكثر؟ وبناءً عليه أرسل لكم عرض سعر واضحاً اليوم.\n" + SIGN_AR),
@@ -350,8 +350,8 @@ OBJ = [
          a_ar="هذا جيد، فأنتم تعرفون ما ينجح وما لا ينجح. كثير من عملائنا يحتفظون ببرنامج المحاسبة لديهم ويستخدموننا للجزء الذي لا يغطيه جيداً، مثل كشوف دوام المواقع أو رواتب نظام حماية الأجور أو تطبيق لأولياء الأمور أو العملاء. ويمكننا أيضاً الربط مع ما لديكم. ما الجزء من نظامكم الحالي الذي تضطرون فيه إلى حلول جانبية أكثر من غيره؟",
          next_en="Position as an add-on module or an API connection (API-LINK), not a replacement."),
     dict(q_en="\"Just send me the details.\"", q_ar="«أرسل لي التفاصيل فقط.»",
-         a_en="Of course — I'll send a one-page flyer now. Since every company works a little differently, the most useful next step is a 20-minute look at your own process; then the proposal fits you instead of being general. You can book a 20-minute online slot on Microsoft Teams that suits you: {BOOKING_URL}",
-         a_ar="بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. يمكنكم حجز موعد مدته 20 دقيقة عبر Microsoft Teams في الوقت الذي يناسبكم: {BOOKING_URL}",
+         a_en="Of course — I'll send a one-page flyer now. Since every company works a little differently, the most useful next step is a 20-minute look at your own process; then the proposal fits you instead of being general. A free 20-minute online demo on Microsoft Teams works well for this — reply with a day that suits you (Monday to Thursday) and our team will send the invite.",
+         a_ar="بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. ويناسب ذلك عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.",
          next_en="Send the matching service flyer (item 12) and offer two concrete times."),
     dict(q_en="\"Not now — maybe next quarter.\"", q_ar="«ليس الآن، ربما في الربع القادم.»",
          a_en="Understood. Systems like this usually take a few weeks to set up, so if you'd like it running by then, it helps to see the demo now and plan calmly. If not, I'll note it and get back to you in the month you prefer — which month suits you?",
@@ -443,6 +443,7 @@ CLOSE = [
 
 REVIEW = [
     "Arabic text written and checked by Claude (formal MSA). Abrar to read the Arabic before first use.",
+    "v1.6 (20 Dec): no booking link anywhere — demo asks read \"reply with a day that suits you (Monday to Thursday) and our team will send the invite\"; the Global Link support team schedules the Teams call (enquiry-to-meeting SOP). Sign-offs read \"Global Link team\" (rule 20 Dec: Abrar is never named in Global Link material); messages Abrar sends after a demo may still use \"I\".",
     "Data-safety answer: confirm the backup schedule, server location and whether the sold system has an audit log before stating them.",
     "\"Most one-page websites are ready within a week\" (sequence C) — confirm this is realistic for current workload.",
     "Referral fee for IT partners is not stated on purpose (10 % was only a suggestion).",

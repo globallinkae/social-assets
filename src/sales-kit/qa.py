@@ -14,7 +14,7 @@ D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, D)
 from content import *
 
 ALLOWED_PH = {'company', 'name', 'service', 'date', 'valid_until', 'goal', 'what', 'concern', 'answer', 'links', 'point1', 'point2', 'point3',
-              'subj', 'date+2', 'decision-maker', 'BOOKING_URL'}
+              'subj', 'date+2', 'decision-maker'}
 CLIENTS = ['UEC', 'CKA', 'Eastwinds', 'LumiTech', 'Community Center', 'Creative Kids']
 URDU = re.compile('[ٹڈڑںھہےکیگپچژ]')  # ٹ ڈ ڑ ں ھ ہ ے ک ی گ پ چ ژ
 AR_LATIN_OK = {'Excel', 'HTTPS', 'WhatsApp', 'global', 'link', 'ae', 'AED', 'VAT', 'WPS', 'API', 'PDF', 'Microsoft', 'Teams'}
@@ -28,6 +28,8 @@ def check_text(where, t, lang, cold=False, wa=False):
         if '2,500' not in m.group(0): problems.append(f"{where}: price {m.group(0)}")
     if re.search(r'\bRs\.?\s?\d', t): problems.append(f"{where}: Rs price")
     if 'Falaj' in t or 'فلج' in t: problems.append(f"{where}: Al Falaj")
+    if re.search(r'Muhammad Abrar|محمد أبرار|[Ff]ounder|مؤسس', t): problems.append(f"{where}: names Abrar / 'founder' (rule 20 Dec)")
+    if 'BOOKING' in t or 'Book a time' in t or 'احجزوا' in t or 'Pick a time' in t: problems.append(f"{where}: booking link / self-booking ask (retired 19 Dec 22:06)")
     if re.search(r'\b650\b', t): problems.append(f"{where}: UEC figure 650 - no real client figures (17 Dec)")
     if 'Technology Solutions' in t or 'S.P.C' in t: problems.append(f"{where}: new legal name")
     if 'غلوبال' in t or 'جلوبل ' in t or 'قلوبال' in t: problems.append(f"{where}: Arabic brand spelling")

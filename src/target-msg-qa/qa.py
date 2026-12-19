@@ -48,7 +48,7 @@ def run(texts):
             for k, t in b.items():
                 w = f"{w0} / {k}"; ar = k.endswith('(AR)'); wa = k.startswith('WhatsApp')
                 ph = set(re.findall(r'\{([^{}]+)\}', t))
-                for p in ph - {'company', 'hook', 'BOOKING_URL'}: problems.append(f"{w}: unknown placeholder {{{p}}}")
+                for p in ph - {'company', 'hook'}: problems.append(f"{w}: unknown placeholder {{{p}}}")
                 if wa and 'hook' in ph: problems.append(f"{w}: {{hook}} in a WhatsApp message")
                 if 'company' not in ph: problems.append(f"{w}: no {{company}}")
                 for m in re.finditer(r'AED\s?[\d,]+|[\d,]+\s?درهم', t):
@@ -60,17 +60,20 @@ def run(texts):
                 for c in CLIENTS:
                     if re.search(r'\b' + re.escape(c) + r'\b', t): problems.append(f"{w}: client name '{c}' in a cold message")
                 if '  ' in t: warns.append(f"{w}: double space")
+                if re.search(r'Muhammad Abrar|محمد أبرار|[Ff]ounder|مؤسس', t): problems.append(f"{w}: names Abrar / 'founder' (rule 20 Dec)")
+                if 'BOOKING' in t or 'Book a time' in t or 'احجزوا' in t: problems.append(f"{w}: booking link / self-booking ask (retired 19 Dec 22:06)")
+                if ('20-minute' in t or '20 دقيقة' in t) and not ('Monday to Thursday' in t or 'من الإثنين إلى الخميس' in t): problems.append(f"{w}: demo ask without Monday-Thursday")
                 if any(l != l.rstrip() for l in t.split('\n')): warns.append(f"{w}: trailing space")
                 if wa:
                     last = t.strip().split('\n')[-1]
-                    if not (last.startswith('Muhammad Abrar · Global Link') or last.startswith('محمد أبرار · جلوبال لينك')):
+                    if not (last.startswith('Global Link team · ') or last.startswith('فريق جلوبال لينك · ')):
                         problems.append(f"{w}: sign-off missing")
                     if len(t) > 900: warns.append(f"{w}: {len(t)} chars")
-                    optout = 'لن أراسلكم مجدداً' if ar else "won't message again"
+                    optout = 'لن نراسلكم مجدداً' if ar else "won't message again"
                     if optout not in t: problems.append(f"{w}: opt-out line missing")
                 else:
                     if not t.startswith('Subject: '): problems.append(f"{w}: no Subject line")
-                    for s in ['Muhammad Abrar', 'Global Link International', '+971 50 524 2292', 'global-link.ae']:
+                    for s in ['Global Link team', 'Global Link International', '+971 50 524 2292', 'global-link.ae']:
                         if s not in t: problems.append(f"{w}: signature lacks {s}")
                 if ar:
                     if URDU.search(t): problems.append(f"{w}: Urdu/Persian letter {URDU.search(t).group(0)!r}")
@@ -96,9 +99,11 @@ if __name__ == '__main__':
     if '--selftest' in sys.argv:
         t = texts[0][1]
         bad = t.replace('مع ملف نظام حماية الأجور', 'مع ملف حماية الأجور', 1).replace('{company} team,', '{company} team, AED 900 {name}', 1) \
-               .replace("and I won't message again", 'and that is all', 1).replace('محمد أبرار · جلوبال لينك', 'محمد أبرار · غلوبال لينك', 1)
+               .replace("and we won't message again", 'and that is all', 1).replace('فريق جلوبال لينك · ', 'فريق غلوبال لينك · ', 1) \
+               .replace('Global Link team · global-link.ae', 'Muhammad Abrar · Global Link team · global-link.ae', 1) \
+               .replace('Reply with a day that suits you (Monday to Thursday)', 'Book a time that suits you: {BOOKING_URL}', 1)
         p, _, _ = run([('selftest', bad)])
-        kinds = ['glossary', 'price', 'placeholder', 'opt-out', 'brand spelling']
+        kinds = ['glossary', 'price', 'placeholder', 'opt-out', 'brand spelling', 'names Abrar', 'booking link']
         miss = [k for k in kinds if not any(k in x for x in p)]
         print('selftest:', 'OK - all', len(kinds), 'faults caught' if not miss else f'MISSED {miss}'); sys.exit(1 if miss else 0)
     problems, warns, rows = run(texts)
