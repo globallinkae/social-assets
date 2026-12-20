@@ -175,7 +175,7 @@ h.append(f"""<div class=cover><div><div class=b><img src=logo.png>Global Link</d
 <ul><li><b>Sequence A</b>No reply to the first message · day 2 / 5 / 10 · {len(SEG)} segments</li><li><b>Sequence B</b>After the demo and proposal · day 0 / 2 / 5 / 10</li>
 <li><b>Sequence C</b>Inbound website enquiries · reply within 1 hour</li><li><b>Objections</b>10 answers in English and Arabic</li>
 <li><b>Demo call</b>20-minute script + what to show per segment</li><li><b>Discovery &amp; close</b>12 questions + quote-to-close checklist</li></ul></div>
-<div class=note>{VERSION} · Drafts only — nothing in this kit has been sent to anyone. Every message is written out in full in sales-follow-up-kit.md and the xlsx message library.<br>Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae</div></div>""")
+<div class=note>{VERSION} · Drafts only — nothing in this kit has been sent to anyone. Every message is written out in full in sales-follow-up-kit.md and the xlsx message library.<br>Global Link team · +971 50 524 2292 · info@global-link.ae · global-link.ae</div></div>""")
 # rules + status
 h.append("<h2>Ground rules <span class=a>قواعد أساسية</span></h2><ul class=rules>" + ''.join(f"<li>{E(r)}</li>" for r in RULES) + "</ul>")
 h.append("<h3>Status flow (the drop-down in the target-list xlsx)</h3><table><tr><th style='width:22%'>Status</th><th>Meaning</th></tr>" + ''.join(f"<tr><td><b>{E(a)}</b></td><td>{E(b)}</td></tr>" for a, b in STATUS_FLOW) + "</table>")

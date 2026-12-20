@@ -1,6 +1,6 @@
 """P8 Enquiry-to-meeting SOP builder.
-python3 build.py → dist/enquiry-to-meeting-sop.md, dist/sop-messages.csv, dist/Global-Link-Enquiry-Log-v1.0.xlsx, out/sop.html
-then node render.js → dist/Global-Link-Enquiry-to-Meeting-SOP-v1.0.pdf"""
+python3 build.py → dist/enquiry-to-meeting-sop.md, dist/sop-messages.csv, dist/Global-Link-Enquiry-Log-v1.1.xlsx, out/sop.html
+then node render.js → dist/Global-Link-Enquiry-to-Meeting-SOP-v1.1.pdf"""
 import os, shutil, html, csv
 from content import *
 
@@ -32,7 +32,7 @@ md += ['', '## Office visits', ''] + [f'- {r}' for r in VISIT_RULES]
 md += ['', '## When to pass it to Abrar', '', '| Situation | What to do |', '|---|---|'] + [f'| {a} | {b} |' for a, b in ESCALATE]
 md += ['', '## Daily routine', ''] + [f'- **{a}:** {b}' for a, b in DAILY]
 md += ['', '## Privacy', ''] + [f'- {r}' for r in PRIVACY]
-md += ['', '## Enquiry log', '', 'File: `Global-Link-Enquiry-Log-v1.0.xlsx` (OneDrive, shared only with Abrar; move to Sheets later). Columns: Ref, Date, Time, Source, Name, Company, Industry, Emirate, Language, Need, Size, Meeting type, Status, First reply, Call date, Call time, Next step, Next step date, Notes.', '',
+md += ['', '## Enquiry log', '', 'File: `Global-Link-Enquiry-Log-v1.1.xlsx` (OneDrive, shared only with Abrar; move to Sheets later). Columns: Ref, Date, Time, Source, Name, Company, Industry, Emirate, Language, Need, Size, Meeting type, Status, First reply, Call date, Call time, Next step, Next step date, Notes.', '',
        '| Status | Meaning |', '|---|---|'] + [f'| {a} | {b} |' for a, b in STATUSES]
 md += ['', '## Client messages (WhatsApp + email, EN + AR)', '',
        'Same text for WhatsApp and email. For email, start with "Dear {name}," and end with the email signature. Reply in the language the client wrote in.', '',
@@ -118,7 +118,7 @@ rows = [('Global Link · enquiry log · how to use', True), ('', False),
 for i, (t, b) in enumerate(rows, 1):
     H.cell(i, 1, t).font = Font(bold=b, size=13 if i == 1 else 11, color=NAVY if b else '1B2333'); H.cell(i, 1).alignment = Alignment(wrap_text=True)
 H.column_dimensions['A'].width = 110
-wb.save(DIST + '/Global-Link-Enquiry-Log-v1.0.xlsx')
+wb.save(DIST + '/Global-Link-Enquiry-Log-v1.1.xlsx')
 
 # ================================================================ SOP PDF (A4)
 AR_RANGE = 'unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;'
@@ -195,7 +195,7 @@ h.append("<div class=sec><h2>When to pass it to Abrar</h2><table><tr><th>Situati
          ''.join(f'<tr><td class=s>{E(a)}</td><td>{E(b)}</td></tr>' for a, b in ESCALATE) + "</table>")
 h.append("<h3>Daily routine</h3><table>" + ''.join(f'<tr><td class=s>{E(a)}</td><td>{E(b)}</td></tr>' for a, b in DAILY) + "</table>")
 h.append("<h3>Privacy</h3><div class=box><ul class=r style='margin-bottom:0'>" + ''.join(f'<li>{E(r)}</li>' for r in PRIVACY) + "</ul></div>")
-h.append("<h3>Enquiry log (Global-Link-Enquiry-Log-v1.0.xlsx)</h3><p class=lead>One row per real enquiry. Columns: Ref · Date · Time · Source · Name · Company · Industry · Emirate · Language · Need · Size · Meeting type · Status · First reply · Call date · Call time · Next step · Next step date · Notes. Drop-downs, status colours, overdue next steps in red, and a Summary sheet.</p>"
+h.append("<h3>Enquiry log (Global-Link-Enquiry-Log-v1.1.xlsx)</h3><p class=lead>One row per real enquiry. Columns: Ref · Date · Time · Source · Name · Company · Industry · Emirate · Language · Need · Size · Meeting type · Status · First reply · Call date · Call time · Next step · Next step date · Notes. Drop-downs, status colours, overdue next steps in red, and a Summary sheet.</p>"
          "<table><tr><th>Status</th><th>Meaning</th></tr>" + ''.join(f'<tr><td class=s>{E(a)}</td><td>{E(b)}</td></tr>' for a, b in STATUSES) + "</table></div>")
 
 h.append("<div class=sec><h2>Client messages · WhatsApp and email · EN + AR</h2><p class=lead>Same text for WhatsApp and email. For email, start with \"Dear {name},\" and end with the email signature. Reply in the language the client wrote in. Write slots like \"Tuesday 23 December, 11:30\" / «الثلاثاء 23 ديسمبر، الساعة 11:30».</p>")

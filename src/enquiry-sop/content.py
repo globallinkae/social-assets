@@ -1,15 +1,15 @@
 """P8 · Enquiry-to-meeting SOP content (EN procedure; client messages EN + AR).
 Shared with the demo kit v1.1 (P6b): import MESSAGES / SLOT_GRID from here."""
 
-V = 'v1.0'
+V = 'v1.1'
 DATE = '19 Dec 2026'
 INFO = 'info@global-link.ae'
 SIGN_EN = 'Global Link support team · info@global-link.ae · global-link.ae'
 SIGN_AR = 'فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae'
 LINK = '{PRIVATE_BOOKING_LINK}'  # private Microsoft Bookings page: ONLY in staff messages to confirmed enquiries, never on the website, flyers or first-contact messages
 
-PURPOSE = ('Every enquiry gets a fast, friendly reply and, where it fits, a free 20-minute online demo on Microsoft Teams with '
-           'Muhammad Abrar, in a free slot of his calendar. The enquiry form already asks the qualifying questions, so the Global Link '
+PURPOSE = ('Every enquiry gets a fast, friendly reply and, where it fits, a free 20-minute online demo on Microsoft Teams, in a free slot of '
+           'Abrar\'s calendar (internal: clients only ever see "Global Link team"). The enquiry form already asks the qualifying questions, so the Global Link '
            'support team confirms and schedules. Route A: a private Microsoft Bookings link that only shows Abrar\'s free slots. '
            'Route B (fallback): offer 2 slots and send the Teams invitation from his shared calendar. Clients never see a public booking page.')
 
@@ -128,23 +128,23 @@ MESSAGES = [
     dict(code='T1', en='Form enquiry · confirm + private booking link (Route A)', ar='طلب عبر النموذج · تأكيد + رابط الحجز الخاص',
          when='First reply to a form enquiry, Monday–Thursday, within 2 working hours.',
          subj_en='Your Global Link enquiry — choose a time for your online demo', subj_ar='استفساركم لدى جلوبال لينك — اختاروا موعد العرض التوضيحي',
-         en_text='Hello {name},\n\nThank you for your enquiry about {need} — we have all your details.\n\nPlease choose a time for your free 20-minute online demo with Muhammad Abrar on Microsoft Teams here:\n' + LINK + '\n\nIt shows the free times, Monday to Thursday, 10:00–15:00 (UAE time). You will receive the Teams link and a reminder automatically. If none of the times suits you, just reply and we will find one.\n\n' + SIGN_EN,
-         ar_text='مرحباً {name}،\n\nشكراً لاستفساركم بخصوص {need}، وقد وصلتنا جميع بياناتكم.\n\nيُرجى اختيار موعد العرض التوضيحي المجاني عبر الإنترنت (20 دقيقة) مع الأستاذ محمد أبرار على Microsoft Teams من هنا:\n' + LINK + '\n\nيعرض الرابط المواعيد المتاحة من الإثنين إلى الخميس، من 10:00 إلى 15:00 (بتوقيت الإمارات). وستصلكم دعوة Teams وتذكير تلقائياً. وإن لم يناسبكم أي موعد، يكفي الرد على هذه الرسالة وسنحدد موعداً مناسباً.\n\n' + SIGN_AR),
+         en_text='Hello {name},\n\nThank you for your enquiry about {need} — we have all your details.\n\nPlease choose a time for your free 20-minute online demo with our team on Microsoft Teams here:\n' + LINK + '\n\nIt shows the free times, Monday to Thursday, 10:00–15:00 (UAE time). You will receive the Teams link and a reminder automatically. If none of the times suits you, just reply and we will find one.\n\n' + SIGN_EN,
+         ar_text='مرحباً {name}،\n\nشكراً لاستفساركم بخصوص {need}، وقد وصلتنا جميع بياناتكم.\n\nيُرجى اختيار موعد العرض التوضيحي المجاني عبر الإنترنت (20 دقيقة) مع فريقنا على Microsoft Teams من هنا:\n' + LINK + '\n\nيعرض الرابط المواعيد المتاحة من الإثنين إلى الخميس، من 10:00 إلى 15:00 (بتوقيت الإمارات). وستصلكم دعوة Teams وتذكير تلقائياً. وإن لم يناسبكم أي موعد، يكفي الرد على هذه الرسالة وسنحدد موعداً مناسباً.\n\n' + SIGN_AR),
     dict(code='T1b', en='Form enquiry · confirm + 2 times (Route B)', ar='طلب عبر النموذج · تأكيد + اقتراح موعدين',
          when='First reply to a form enquiry when Bookings is not used. Choose 2 slots close to the preferred time in the form.',
          subj_en='Your Global Link enquiry — free 20-minute online demo', subj_ar='استفساركم لدى جلوبال لينك — عرض توضيحي مجاني لمدة 20 دقيقة',
-         en_text='Hello {name},\n\nThank you for your enquiry about {need} — we have all your details.\n\nWe would be glad to show you a free 20-minute online demo on Microsoft Teams with Muhammad Abrar. Two times we can offer (UAE time):\n• {slot_1}\n• {slot_2}\n\nJust reply with the one that suits you and we will send the Teams invitation.\n\n' + SIGN_EN,
-         ar_text='مرحباً {name}،\n\nشكراً لاستفساركم بخصوص {need}، وقد وصلتنا جميع بياناتكم.\n\nيسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams مع الأستاذ محمد أبرار. يمكننا أن نقترح أحد الموعدين التاليين (بتوقيت الإمارات):\n• {slot_1}\n• {slot_2}\n\nيكفي الرد بالموعد المناسب لكم وسنرسل لكم دعوة Teams.\n\n' + SIGN_AR),
+         en_text='Hello {name},\n\nThank you for your enquiry about {need} — we have all your details.\n\nWe would be glad to show you a free 20-minute online demo on Microsoft Teams. Two times we can offer (UAE time):\n• {slot_1}\n• {slot_2}\n\nJust reply with the one that suits you and we will send the Teams invitation.\n\n' + SIGN_EN,
+         ar_text='مرحباً {name}،\n\nشكراً لاستفساركم بخصوص {need}، وقد وصلتنا جميع بياناتكم.\n\nيسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams. يمكننا أن نقترح أحد الموعدين التاليين (بتوقيت الإمارات):\n• {slot_1}\n• {slot_2}\n\nيكفي الرد بالموعد المناسب لكم وسنرسل لكم دعوة Teams.\n\n' + SIGN_AR),
     dict(code='T1c', en='WhatsApp / email enquiry (no form) · short questions', ar='استفسار عبر واتساب أو البريد (دون النموذج) · أسئلة قصيرة',
          when='First reply when the enquiry did not come through the form. Add the Bookings link (Route A) or 2 slots (Route B) at the end.',
          subj_en='Your enquiry to Global Link — free 20-minute online demo', subj_ar='استفساركم لدى جلوبال لينك — عرض توضيحي مجاني عبر الإنترنت لمدة 20 دقيقة',
-         en_text='Hello {name},\n\nThank you for contacting Global Link about {need}.\n\nSo we can prepare the right demo for you, could you tell us:\n1. Your company name and what it does\n2. {size_question}\n3. What you would most like the system to do first\n4. Your email, for the Teams invitation\n\nWe would be glad to show you a free 20-minute online demo on Microsoft Teams with Muhammad Abrar. Choose a time here: ' + LINK + '\n(or: two times we can offer, UAE time: {slot_1} · {slot_2})\n\n' + SIGN_EN,
-         ar_text='مرحباً {name}،\n\nشكراً لتواصلكم مع جلوبال لينك بخصوص {need}.\n\nحتى نجهّز لكم العرض المناسب، هل يمكنكم إخبارنا:\n1. اسم شركتكم وطبيعة نشاطها\n2. {size_question}\n3. ما أكثر ما تودّون أن يقوم به النظام أولاً\n4. بريدكم الإلكتروني لإرسال دعوة Teams\n\nيسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams مع الأستاذ محمد أبرار. اختاروا الموعد المناسب من هنا: ' + LINK + '\n(أو: يمكننا أن نقترح أحد الموعدين بتوقيت الإمارات: {slot_1} · {slot_2})\n\n' + SIGN_AR),
+         en_text='Hello {name},\n\nThank you for contacting Global Link about {need}.\n\nSo we can prepare the right demo for you, could you tell us:\n1. Your company name and what it does\n2. {size_question}\n3. What you would most like the system to do first\n4. Your email, for the Teams invitation\n\nWe would be glad to show you a free 20-minute online demo on Microsoft Teams. Choose a time here: ' + LINK + '\n(or: two times we can offer, UAE time: {slot_1} · {slot_2})\n\n' + SIGN_EN,
+         ar_text='مرحباً {name}،\n\nشكراً لتواصلكم مع جلوبال لينك بخصوص {need}.\n\nحتى نجهّز لكم العرض المناسب، هل يمكنكم إخبارنا:\n1. اسم شركتكم وطبيعة نشاطها\n2. {size_question}\n3. ما أكثر ما تودّون أن يقوم به النظام أولاً\n4. بريدكم الإلكتروني لإرسال دعوة Teams\n\nيسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams. اختاروا الموعد المناسب من هنا: ' + LINK + '\n(أو: يمكننا أن نقترح أحد الموعدين بتوقيت الإمارات: {slot_1} · {slot_2})\n\n' + SIGN_AR),
     dict(code='T2', en='Meeting confirmation with the Teams link', ar='تأكيد الموعد مع رابط Teams',
          when='Route B: when the client picks a time, in the body of the Outlook/Teams invitation and the same text on WhatsApp. Route A: Bookings sends its own confirmation; this text can be its custom message.',
          subj_en='Confirmed: Global Link online demo · {day} {date} at {time}', subj_ar='تأكيد: العرض التوضيحي من جلوبال لينك · {day} {date} الساعة {time}',
-         en_text='Hello {name},\n\nThank you — your free 20-minute online demo with Muhammad Abrar is confirmed:\n{day} {date} at {time} (UAE time), on Microsoft Teams.\n\nJoin here: {teams_link}\n\nThe invitation is also in your email. You don\'t need to install anything: the link opens in your browser. Feel free to invite a colleague who would use the system.\n\nIf the time no longer suits you, just reply and we\'ll find another.\n\n' + SIGN_EN,
-         ar_text='مرحباً {name}،\n\nشكراً لكم، تم تأكيد العرض التوضيحي المجاني عبر الإنترنت لمدة 20 دقيقة مع الأستاذ محمد أبرار:\n{day} {date} الساعة {time} (بتوقيت الإمارات)، على Microsoft Teams.\n\nرابط الانضمام: {teams_link}\n\nستجدون الدعوة أيضاً في بريدكم الإلكتروني. لا حاجة لتثبيت أي برنامج، فالرابط يعمل من المتصفح مباشرة. ويسعدنا انضمام أي زميل سيستخدم النظام.\n\nوإن لم يعد الموعد مناسباً، يكفي الرد على هذه الرسالة وسنحدد موعداً آخر.\n\n' + SIGN_AR),
+         en_text='Hello {name},\n\nThank you — your free 20-minute online demo with Global Link is confirmed:\n{day} {date} at {time} (UAE time), on Microsoft Teams.\n\nJoin here: {teams_link}\n\nThe invitation is also in your email. You don\'t need to install anything: the link opens in your browser. Feel free to invite a colleague who would use the system.\n\nIf the time no longer suits you, just reply and we\'ll find another.\n\n' + SIGN_EN,
+         ar_text='مرحباً {name}،\n\nشكراً لكم، تم تأكيد العرض التوضيحي المجاني عبر الإنترنت لمدة 20 دقيقة مع جلوبال لينك:\n{day} {date} الساعة {time} (بتوقيت الإمارات)، على Microsoft Teams.\n\nرابط الانضمام: {teams_link}\n\nستجدون الدعوة أيضاً في بريدكم الإلكتروني. لا حاجة لتثبيت أي برنامج، فالرابط يعمل من المتصفح مباشرة. ويسعدنا انضمام أي زميل سيستخدم النظام.\n\nوإن لم يعد الموعد مناسباً، يكفي الرد على هذه الرسالة وسنحدد موعداً آخر.\n\n' + SIGN_AR),
     dict(code='T3', en='Reminder the day before', ar='تذكير قبل يوم من الموعد',
          when='Route B only (Bookings reminds automatically): the working day before the call, by 16:00. For a Monday call, send it on Thursday.',
          subj_en='Reminder: Global Link online demo {day} at {time}', subj_ar='تذكير: العرض التوضيحي من جلوبال لينك يوم {day} الساعة {time}',
@@ -168,8 +168,8 @@ MESSAGES = [
     dict(code='T7', en='Office visit asked', ar='طلب زيارة إلى المكتب',
          when='When the client asks for a visit (also when the form says "office visit"). Then ask Abrar (U1). Never confirm a visit yourself.',
          subj_en='Your visit request', subj_ar='طلب الزيارة',
-         en_text='Hello {name},\n\nThank you. We\'ll check Muhammad Abrar\'s schedule for a visit and come back to you with a time.\n\nMany clients find a 20-minute online demo first is quicker — if that suits you, we can offer {slot_1} or {slot_2} (UAE time).\n\n' + SIGN_EN,
-         ar_text='مرحباً {name}،\n\nشكراً لكم. سنراجع جدول الأستاذ محمد أبرار بخصوص الزيارة ونعود إليكم بموعد.\n\nويجد كثير من عملائنا أن البدء بعرض توضيحي عبر الإنترنت مدته 20 دقيقة أسرع، فإن كان ذلك مناسباً لكم يمكننا أن نقترح {slot_1} أو {slot_2} (بتوقيت الإمارات).\n\n' + SIGN_AR),
+         en_text='Hello {name},\n\nThank you. We\'ll check our team\'s schedule for a visit and come back to you with a time.\n\nMany clients find a 20-minute online demo first is quicker — if that suits you, we can offer {slot_1} or {slot_2} (UAE time).\n\n' + SIGN_EN,
+         ar_text='مرحباً {name}،\n\nشكراً لكم. سنراجع جدول فريقنا بخصوص الزيارة ونعود إليكم بموعد.\n\nويجد كثير من عملائنا أن البدء بعرض توضيحي عبر الإنترنت مدته 20 دقيقة أسرع، فإن كان ذلك مناسباً لكم يمكننا أن نقترح {slot_1} أو {slot_2} (بتوقيت الإمارات).\n\n' + SIGN_AR),
     dict(code='T8', en='Follow-up · no reply after 2 working days', ar='متابعة · لا رد بعد يومي عمل',
          when='Once, 2 working days after T1 with no answer. After 7 days with no answer: status "Lost — no reply".',
          subj_en='Your Global Link enquiry', subj_ar='استفساركم لدى جلوبال لينك',
@@ -216,6 +216,7 @@ SETUP = [
 ]
 
 REVIEW = [
+    'v1.1 (20 Dec 2026, name sweep): client messages T1, T1b, T1c, T2 and T7 no longer name Abrar (standing rule 20 Dec: never name him in Global Link material) — they say "with our team" / «مع فريقنا» or "with Global Link". Internal steps for the support team still refer to his calendar.',
     'The support team member is unnamed in every message ("Global Link support team"). Give her name and email when ready.',
     'Route A (private Bookings link) is written as the first choice; it needs the setup in Appendix A, on hold until after Tuesday 22 Dec. Until then Route B (manual) applies.',
     'Is a 1-hour travel gap before and after outside meetings right? Is the 4-demos-a-day limit right?',

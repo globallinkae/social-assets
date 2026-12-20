@@ -1,4 +1,4 @@
-# Global Link · Enquiry-to-meeting procedure (SOP) · v1.0 · 19 Dec 2026
+# Global Link · Enquiry-to-meeting procedure (SOP) · v1.1 · 19 Dec 2026
 
 **For the Global Link support team member** (info@global-link.ae, Abrar's meetings). Procedure in English; client messages in English and Arabic.
 
@@ -6,7 +6,7 @@ Sources: GitHub `src/enquiry-sop/` (content.py, build.py). PDF + enquiry log: On
 
 ## Purpose
 
-Every enquiry gets a fast, friendly reply and, where it fits, a free 20-minute online demo on Microsoft Teams with Muhammad Abrar, in a free slot of his calendar. The enquiry form already asks the qualifying questions, so the Global Link support team confirms and schedules. Route A: a private Microsoft Bookings link that only shows Abrar's free slots. Route B (fallback): offer 2 slots and send the Teams invitation from his shared calendar. Clients never see a public booking page.
+Every enquiry gets a fast, friendly reply and, where it fits, a free 20-minute online demo on Microsoft Teams, in a free slot of Abrar's calendar (internal: clients only ever see "Global Link team"). The enquiry form already asks the qualifying questions, so the Global Link support team confirms and schedules. Route A: a private Microsoft Bookings link that only shows Abrar's free slots. Route B (fallback): offer 2 slots and send the Teams invitation from his shared calendar. Clients never see a public booking page.
 
 ## Where enquiries arrive
 
@@ -103,7 +103,7 @@ Every enquiry gets a fast, friendly reply and, where it fits, a free 20-minute o
 
 ## Enquiry log
 
-File: `Global-Link-Enquiry-Log-v1.0.xlsx` (OneDrive, shared only with Abrar; move to Sheets later). Columns: Ref, Date, Time, Source, Name, Company, Industry, Emirate, Language, Need, Size, Meeting type, Status, First reply, Call date, Call time, Next step, Next step date, Notes.
+File: `Global-Link-Enquiry-Log-v1.1.xlsx` (OneDrive, shared only with Abrar; move to Sheets later). Columns: Ref, Date, Time, Source, Name, Company, Industry, Emirate, Language, Need, Size, Meeting type, Status, First reply, Call date, Call time, Next step, Next step date, Notes.
 
 | Status | Meaning |
 |---|---|
@@ -141,7 +141,7 @@ Hello {name},
 
 Thank you for your enquiry about {need} — we have all your details.
 
-Please choose a time for your free 20-minute online demo with Muhammad Abrar on Microsoft Teams here:
+Please choose a time for your free 20-minute online demo with our team on Microsoft Teams here:
 {PRIVATE_BOOKING_LINK}
 
 It shows the free times, Monday to Thursday, 10:00–15:00 (UAE time). You will receive the Teams link and a reminder automatically. If none of the times suits you, just reply and we will find one.
@@ -156,7 +156,7 @@ Global Link support team · info@global-link.ae · global-link.ae
 
 شكراً لاستفساركم بخصوص {need}، وقد وصلتنا جميع بياناتكم.
 
-يُرجى اختيار موعد العرض التوضيحي المجاني عبر الإنترنت (20 دقيقة) مع الأستاذ محمد أبرار على Microsoft Teams من هنا:
+يُرجى اختيار موعد العرض التوضيحي المجاني عبر الإنترنت (20 دقيقة) مع فريقنا على Microsoft Teams من هنا:
 {PRIVATE_BOOKING_LINK}
 
 يعرض الرابط المواعيد المتاحة من الإثنين إلى الخميس، من 10:00 إلى 15:00 (بتوقيت الإمارات). وستصلكم دعوة Teams وتذكير تلقائياً. وإن لم يناسبكم أي موعد، يكفي الرد على هذه الرسالة وسنحدد موعداً مناسباً.
@@ -175,7 +175,7 @@ Hello {name},
 
 Thank you for your enquiry about {need} — we have all your details.
 
-We would be glad to show you a free 20-minute online demo on Microsoft Teams with Muhammad Abrar. Two times we can offer (UAE time):
+We would be glad to show you a free 20-minute online demo on Microsoft Teams. Two times we can offer (UAE time):
 • {slot_1}
 • {slot_2}
 
@@ -191,7 +191,7 @@ Global Link support team · info@global-link.ae · global-link.ae
 
 شكراً لاستفساركم بخصوص {need}، وقد وصلتنا جميع بياناتكم.
 
-يسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams مع الأستاذ محمد أبرار. يمكننا أن نقترح أحد الموعدين التاليين (بتوقيت الإمارات):
+يسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams. يمكننا أن نقترح أحد الموعدين التاليين (بتوقيت الإمارات):
 • {slot_1}
 • {slot_2}
 
@@ -217,7 +217,7 @@ So we can prepare the right demo for you, could you tell us:
 3. What you would most like the system to do first
 4. Your email, for the Teams invitation
 
-We would be glad to show you a free 20-minute online demo on Microsoft Teams with Muhammad Abrar. Choose a time here: {PRIVATE_BOOKING_LINK}
+We would be glad to show you a free 20-minute online demo on Microsoft Teams. Choose a time here: {PRIVATE_BOOKING_LINK}
 (or: two times we can offer, UAE time: {slot_1} · {slot_2})
 
 Global Link support team · info@global-link.ae · global-link.ae
@@ -236,7 +236,7 @@ Global Link support team · info@global-link.ae · global-link.ae
 3. ما أكثر ما تودّون أن يقوم به النظام أولاً
 4. بريدكم الإلكتروني لإرسال دعوة Teams
 
-يسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams مع الأستاذ محمد أبرار. اختاروا الموعد المناسب من هنا: {PRIVATE_BOOKING_LINK}
+يسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams. اختاروا الموعد المناسب من هنا: {PRIVATE_BOOKING_LINK}
 (أو: يمكننا أن نقترح أحد الموعدين بتوقيت الإمارات: {slot_1} · {slot_2})
 
 فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae
@@ -251,7 +251,7 @@ Global Link support team · info@global-link.ae · global-link.ae
 ```
 Hello {name},
 
-Thank you — your free 20-minute online demo with Muhammad Abrar is confirmed:
+Thank you — your free 20-minute online demo with Global Link is confirmed:
 {day} {date} at {time} (UAE time), on Microsoft Teams.
 
 Join here: {teams_link}
@@ -268,7 +268,7 @@ Global Link support team · info@global-link.ae · global-link.ae
 ```
 مرحباً {name}،
 
-شكراً لكم، تم تأكيد العرض التوضيحي المجاني عبر الإنترنت لمدة 20 دقيقة مع الأستاذ محمد أبرار:
+شكراً لكم، تم تأكيد العرض التوضيحي المجاني عبر الإنترنت لمدة 20 دقيقة مع جلوبال لينك:
 {day} {date} الساعة {time} (بتوقيت الإمارات)، على Microsoft Teams.
 
 رابط الانضمام: {teams_link}
@@ -411,7 +411,7 @@ Global Link support team · info@global-link.ae · global-link.ae
 ```
 Hello {name},
 
-Thank you. We'll check Muhammad Abrar's schedule for a visit and come back to you with a time.
+Thank you. We'll check our team's schedule for a visit and come back to you with a time.
 
 Many clients find a 20-minute online demo first is quicker — if that suits you, we can offer {slot_1} or {slot_2} (UAE time).
 
@@ -423,7 +423,7 @@ Global Link support team · info@global-link.ae · global-link.ae
 ```
 مرحباً {name}،
 
-شكراً لكم. سنراجع جدول الأستاذ محمد أبرار بخصوص الزيارة ونعود إليكم بموعد.
+شكراً لكم. سنراجع جدول فريقنا بخصوص الزيارة ونعود إليكم بموعد.
 
 ويجد كثير من عملائنا أن البدء بعرض توضيحي عبر الإنترنت مدته 20 دقيقة أسرع، فإن كان ذلك مناسباً لكم يمكننا أن نقترح {slot_1} أو {slot_2} (بتوقيت الإمارات).
 
@@ -520,6 +520,7 @@ Account settings — done by Abrar, or by Claude in his browser only with his OK
 
 ## For Abrar to check before use
 
+- v1.1 (20 Dec 2026, name sweep): client messages T1, T1b, T1c, T2 and T7 no longer name Abrar (standing rule 20 Dec: never name him in Global Link material) — they say "with our team" / «مع فريقنا» or "with Global Link". Internal steps for the support team still refer to his calendar.
 - The support team member is unnamed in every message ("Global Link support team"). Give her name and email when ready.
 - Route A (private Bookings link) is written as the first choice; it needs the setup in Appendix A, on hold until after Tuesday 22 Dec. Until then Route B (manual) applies.
 - Is a 1-hour travel gap before and after outside meetings right? Is the 4-demos-a-day limit right?

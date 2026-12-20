@@ -1,15 +1,15 @@
-# Global Link · P6 Online demo kit (v1.1, 19 Dec 2026) — all copy, EN + AR.
+# Global Link · P6 Online demo kit (v1.2, 20 Dec 2026 — name sweep: Global Link team sign-off; v1.1, 19 Dec 2026) — all copy, EN + AR.
 # Online meetings first: the Global Link support team schedules every demo (private Bookings link or Teams invitation from Abrar's calendar); clients never see a public booking page. No prices, no client figures, sample data only.
-V = 'v1.1'
+V = 'v1.2'
 import os, importlib.util
 _spec = importlib.util.spec_from_file_location('sop_content', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'enquiry-sop', 'content.py'))
 _sop = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_sop)  # P8 SOP: staff messages, LINK = {PRIVATE_BOOKING_LINK}
 LINK = _sop.LINK   # private Bookings link: only in staff messages to confirmed enquiries, never on the website, flyers or first-contact messages
 CTA_EN = 'Request a free 20-minute online demo (Microsoft Teams) — our team will confirm a time with you, Monday to Thursday.'
-SIG_EN = 'Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae'
-SIG_AR = 'محمد أبرار · جلوبال لينك · \u200e+971 50 524 2292\u200e · global-link.ae'
-MAIL_SIG_EN = 'Kind regards,\nMuhammad Abrar\nGlobal Link International, Abu Dhabi\n+971 50 524 2292 · global-link.ae'
-MAIL_SIG_AR = 'مع أطيب التحيات،\nمحمد أبرار\nجلوبال لينك إنترناشيونال، أبوظبي\n\u200e+971 50 524 2292\u200e · global-link.ae'
+SIG_EN = 'Global Link team · +971 50 524 2292 · global-link.ae'
+SIG_AR = 'فريق جلوبال لينك · \u200e+971 50 524 2292\u200e · global-link.ae'
+MAIL_SIG_EN = 'Kind regards,\nGlobal Link team\nGlobal Link International, Abu Dhabi\n+971 50 524 2292 · info@global-link.ae · global-link.ae'
+MAIL_SIG_AR = 'مع أطيب التحيات،\nفريق جلوبال لينك\nجلوبال لينك إنترناشيونال، أبوظبي\n\u200e+971 50 524 2292\u200e · info@global-link.ae · global-link.ae'
 
 RULES = [
     'Every first meeting is a free 20-minute online demo on Microsoft Teams, Monday–Thursday 10:00–15:00, scheduled by the Global Link support team (private Bookings link or Teams invitation from Abrar\'s calendar — see the enquiry-to-meeting SOP). No public booking page. Visits only for signing, onboarding, or a serious buyer who asks; Abrar decides them.',
@@ -313,7 +313,7 @@ INTRO = {
    s5=dict(k='Next step', h='Let\'s see if it fits <em>your</em> business',
            p='In the next 15 minutes: a few questions, the screens that matter to you, then one clear next step.',
            items=['A written proposal, or a trial set-up, within 24 hours', 'Questions any time on WhatsApp'],
-           contact='Muhammad Abrar · +971 50 524 2292 · global-link.ae')),
+           contact='Global Link team · +971 50 524 2292 · info@global-link.ae · global-link.ae')),
  'ar': dict(
    s1=dict(k='من نحن', h='أنظمة أعمال وتطبيقات ومواقع إلكترونية، <em>صُنعت في الإمارات</em>',
            p='جلوبال لينك شركة برمجيات في أبوظبي. فريق واحد يصمم كل نظام ويبنيه ويستضيفه ويدعمه، بالعربية والإنجليزية.',
@@ -336,10 +336,11 @@ INTRO = {
    s5=dict(k='الخطوة التالية', h='لنرَ إن كان يناسب <em>أعمالكم</em>',
            p='في الدقائق الخمس عشرة القادمة: بعض الأسئلة، ثم الشاشات التي تهمّكم، ثم خطوة تالية واضحة.',
            items=['عرض مكتوب أو إعداد نسخة تجريبية خلال 24 ساعة', 'أسئلتكم في أي وقت عبر واتساب'],
-           contact='محمد أبرار · +971 50 524 2292 · global-link.ae')),
+           contact='فريق جلوبال لينك · +971 50 524 2292 · info@global-link.ae · global-link.ae')),
 }
 
 REVIEW = [
+    'v1.2 (20 Dec 2026, name sweep): every sign-off, email signature and intro screen 5 now reads "Global Link team" / «فريق جلوبال لينك» with info@global-link.ae (standing rule 20 Dec: never name Abrar or call anyone "founder" in Global Link material). The staff messages come from the P8 SOP v1.1.',
     'Arabic written and checked by Claude (formal MSA). Abrar to read it once before first use.',
     'v1.1 (22:06 / 22:09 / 22:12 changes): no public booking link anywhere. Before the call the support team sends the messages (enquiry reply, confirmation, reminder, no-show, weekend reply) from the P8 SOP; after the call Abrar sends the recap and follow-ups. {PRIVATE_BOOKING_LINK} appears only in the support team\'s enquiry reply (Route A) and works once the Bookings page is set up (on hold until after Tue 22 Dec); until then they use the 2-slot reply (Route B).',
     'Nursery close: the trial with the nursery\'s own name and logo needs Stage 1 (Go Ahead). Until then, close on the written proposal.',

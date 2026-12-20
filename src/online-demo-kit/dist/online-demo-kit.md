@@ -1,4 +1,4 @@
-# Global Link · Online demo kit (v1.1 · 19 Dec 2026)
+# Global Link · Online demo kit (v1.2 · 19 Dec 2026)
 
 Drafts only. **Nothing has been sent and nothing is live.** Abrar runs every call. Before the call the Global Link support team sends the scheduling messages (P8 SOP); after the call Abrar sends the recap and follow-ups himself.
 Every call to action: **"Request a free 20-minute online demo (Microsoft Teams) — our team will confirm a time with you, Monday to Thursday."** No public booking page; `{PRIVATE_BOOKING_LINK}` only in the support team's reply to a confirmed enquiry.
@@ -250,7 +250,7 @@ Hello {name},
 
 Thank you for your enquiry about {need} — we have all your details.
 
-Please choose a time for your free 20-minute online demo with Muhammad Abrar on Microsoft Teams here:
+Please choose a time for your free 20-minute online demo with our team on Microsoft Teams here:
 {PRIVATE_BOOKING_LINK}
 
 It shows the free times, Monday to Thursday, 10:00–15:00 (UAE time). You will receive the Teams link and a reminder automatically. If none of the times suits you, just reply and we will find one.
@@ -265,7 +265,7 @@ Global Link support team · info@global-link.ae · global-link.ae
 
 شكراً لاستفساركم بخصوص {need}، وقد وصلتنا جميع بياناتكم.
 
-يُرجى اختيار موعد العرض التوضيحي المجاني عبر الإنترنت (20 دقيقة) مع الأستاذ محمد أبرار على Microsoft Teams من هنا:
+يُرجى اختيار موعد العرض التوضيحي المجاني عبر الإنترنت (20 دقيقة) مع فريقنا على Microsoft Teams من هنا:
 {PRIVATE_BOOKING_LINK}
 
 يعرض الرابط المواعيد المتاحة من الإثنين إلى الخميس، من 10:00 إلى 15:00 (بتوقيت الإمارات). وستصلكم دعوة Teams وتذكير تلقائياً. وإن لم يناسبكم أي موعد، يكفي الرد على هذه الرسالة وسنحدد موعداً مناسباً.
@@ -286,7 +286,7 @@ Hello {name},
 
 Thank you for your enquiry about {need} — we have all your details.
 
-We would be glad to show you a free 20-minute online demo on Microsoft Teams with Muhammad Abrar. Two times we can offer (UAE time):
+We would be glad to show you a free 20-minute online demo on Microsoft Teams. Two times we can offer (UAE time):
 • {slot_1}
 • {slot_2}
 
@@ -302,7 +302,7 @@ Global Link support team · info@global-link.ae · global-link.ae
 
 شكراً لاستفساركم بخصوص {need}، وقد وصلتنا جميع بياناتكم.
 
-يسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams مع الأستاذ محمد أبرار. يمكننا أن نقترح أحد الموعدين التاليين (بتوقيت الإمارات):
+يسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams. يمكننا أن نقترح أحد الموعدين التاليين (بتوقيت الإمارات):
 • {slot_1}
 • {slot_2}
 
@@ -322,7 +322,7 @@ Global Link support team · info@global-link.ae · global-link.ae
 ```
 Hello {name},
 
-Thank you — your free 20-minute online demo with Muhammad Abrar is confirmed:
+Thank you — your free 20-minute online demo with Global Link is confirmed:
 {day} {date} at {time} (UAE time), on Microsoft Teams.
 
 Join here: {teams_link}
@@ -339,7 +339,7 @@ Global Link support team · info@global-link.ae · global-link.ae
 ```
 مرحباً {name}،
 
-شكراً لكم، تم تأكيد العرض التوضيحي المجاني عبر الإنترنت لمدة 20 دقيقة مع الأستاذ محمد أبرار:
+شكراً لكم، تم تأكيد العرض التوضيحي المجاني عبر الإنترنت لمدة 20 دقيقة مع جلوبال لينك:
 {day} {date} الساعة {time} (بتوقيت الإمارات)، على Microsoft Teams.
 
 رابط الانضمام: {teams_link}
@@ -460,7 +460,7 @@ Hello {name}, thank you for your time today. A short recap:
 • Next step: {next_step} by {proposal_date}.
 
 If I missed anything, just reply here.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **WhatsApp · AR**
@@ -472,7 +472,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 • الخطوة التالية: {next_step} في موعد أقصاه {proposal_date}.
 
 إن فاتني أي شيء، يكفي الرد هنا.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Email · EN** · Subject: Thank you, {name}: recap of today's demo and next step
@@ -489,9 +489,9 @@ Next step: {next_step} by {proposal_date}.
 If anyone else at {company} should see the demo, just reply and our team will arrange a time with them (Monday to Thursday).
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
 ```
 
 **Email · AR** · الموضوع: شكراً لكم: ملخص العرض التوضيحي اليوم والخطوة التالية
@@ -508,9 +508,9 @@ Global Link International, Abu Dhabi
 وإن رغب أي شخص آخر في {company} في مشاهدة العرض، يكفي الرد وسيرتّب فريقنا معه موعداً مناسباً (من الإثنين إلى الخميس).
 
 مع أطيب التحيات،
-محمد أبرار
+فريق جلوبال لينك
 جلوبال لينك إنترناشيونال، أبوظبي
-‎+971 50 524 2292‎ · global-link.ae
+‎+971 50 524 2292‎ · info@global-link.ae · global-link.ae
 ```
 
 ### Proposal follow-up · day 2 · متابعة العرض · اليوم الثاني · Abrar
@@ -522,7 +522,7 @@ Global Link International, Abu Dhabi
 ```
 Hello {name}, did you get a chance to look at the proposal? If it helps, I can walk you and whoever else decides through it in 15 minutes on Teams. Reply with a day from Monday to Thursday that suits you and our team will send the invitation.
 
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **WhatsApp · AR**
@@ -530,7 +530,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 ```
 مرحباً {name}، هل سنحت لكم الفرصة للاطلاع على العرض؟ إن كان ذلك مفيداً، يمكنني شرحه في 15 دقيقة عبر Teams لكم ولمن سيشارك في القرار. أخبروني بيوم يناسبكم من الإثنين إلى الخميس وسيرسل لكم فريقنا الدعوة.
 
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Email · EN** · Subject: Your Global Link proposal: a 15-minute walk-through?
@@ -543,9 +543,9 @@ I hope the proposal for {service} reached you well. If it would help, I can go t
 Reply with a day from Monday to Thursday that suits you and our team will send the Teams invitation.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
 ```
 
 **Email · AR** · الموضوع: عرض جلوبال لينك: هل نراجعه معاً في 15 دقيقة؟
@@ -558,9 +558,9 @@ Global Link International, Abu Dhabi
 أخبرونا بيوم يناسبكم من الإثنين إلى الخميس وسيرسل لكم فريقنا دعوة Teams.
 
 مع أطيب التحيات،
-محمد أبرار
+فريق جلوبال لينك
 جلوبال لينك إنترناشيونال، أبوظبي
-‎+971 50 524 2292‎ · global-link.ae
+‎+971 50 524 2292‎ · info@global-link.ae · global-link.ae
 ```
 
 ### Proposal follow-up · day 5 · متابعة العرض · اليوم الخامس · Abrar
@@ -573,7 +573,7 @@ Global Link International, Abu Dhabi
 Hello {name}, one question companies often ask at this stage is {concern}. Short answer: {answer}
 
 The proposal is valid until {valid_until}. If you'd like to go ahead, reply "yes" and I'll send the agreement and a start date. If the timing isn't right, just tell me and I'll check back later.
-Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
+Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 **WhatsApp · AR**
@@ -582,7 +582,7 @@ Muhammad Abrar · Global Link · +971 50 524 2292 · global-link.ae
 مرحباً {name}، من الأسئلة التي تطرحها الشركات عادةً في هذه المرحلة: {concern}. والإجابة باختصار: {answer}
 
 العرض ساري حتى {valid_until}. وإن رغبتم في البدء، يكفي الرد بكلمة «نعم» وسأرسل لكم الاتفاقية وموعد البدء. وإن لم يكن التوقيت مناسباً، أخبروني وسأتواصل معكم لاحقاً.
-محمد أبرار · جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
 **Email · EN** · Subject: {company}: one common question, and a start date
@@ -595,9 +595,9 @@ One question companies often ask at this stage is {concern}. Short answer: {answ
 The proposal for {service} is valid until {valid_until}. If you'd like to go ahead, reply to confirm and I'll send the service agreement and a start date. If the timing isn't right, just let me know and I'll check back later. No pressure.
 
 Kind regards,
-Muhammad Abrar
+Global Link team
 Global Link International, Abu Dhabi
-+971 50 524 2292 · global-link.ae
++971 50 524 2292 · info@global-link.ae · global-link.ae
 ```
 
 **Email · AR** · الموضوع: {company}: سؤال شائع وموعد البدء
@@ -610,9 +610,9 @@ Global Link International, Abu Dhabi
 العرض الخاص بـ{service} ساري حتى {valid_until}. وإن رغبتم في البدء، يكفي الرد بالموافقة وسأرسل لكم اتفاقية الخدمة وموعد البدء. وإن لم يكن التوقيت مناسباً، أخبروني وسأتواصل معكم لاحقاً، دون أي ضغط.
 
 مع أطيب التحيات،
-محمد أبرار
+فريق جلوبال لينك
 جلوبال لينك إنترناشيونال، أبوظبي
-‎+971 50 524 2292‎ · global-link.ae
+‎+971 50 524 2292‎ · info@global-link.ae · global-link.ae
 ```
 
 ## 5-screen intro (shared at the start of the call)
@@ -627,6 +627,7 @@ Files: `Global-Link-Intro-EN.pdf` / `-AR.pdf` (16:9, 5 pages) and `intro-en-1..5
 
 ## For Abrar to check before use
 
+- v1.2 (20 Dec 2026, name sweep): every sign-off, email signature and intro screen 5 now reads "Global Link team" / «فريق جلوبال لينك» with info@global-link.ae (standing rule 20 Dec: never name Abrar or call anyone "founder" in Global Link material). The staff messages come from the P8 SOP v1.1.
 - Arabic written and checked by Claude (formal MSA). Abrar to read it once before first use.
 - v1.1 (22:06 / 22:09 / 22:12 changes): no public booking link anywhere. Before the call the support team sends the messages (enquiry reply, confirmation, reminder, no-show, weekend reply) from the P8 SOP; after the call Abrar sends the recap and follow-ups. {PRIVATE_BOOKING_LINK} appears only in the support team's enquiry reply (Route A) and works once the Bookings page is set up (on hold until after Tue 22 Dec); until then they use the 2-slot reply (Route B).
 - Nursery close: the trial with the nursery's own name and logo needs Stage 1 (Go Ahead). Until then, close on the written proposal.

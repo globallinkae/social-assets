@@ -3,7 +3,7 @@ T1,Form enquiry · confirm + private booking link (Route A),"First reply to a fo
 
 Thank you for your enquiry about {need} — we have all your details.
 
-Please choose a time for your free 20-minute online demo with Muhammad Abrar on Microsoft Teams here:
+Please choose a time for your free 20-minute online demo with our team on Microsoft Teams here:
 {PRIVATE_BOOKING_LINK}
 
 It shows the free times, Monday to Thursday, 10:00–15:00 (UAE time). You will receive the Teams link and a reminder automatically. If none of the times suits you, just reply and we will find one.
@@ -13,7 +13,7 @@ T1,Form enquiry · confirm + private booking link (Route A),"First reply to a fo
 
 شكراً لاستفساركم بخصوص {need}، وقد وصلتنا جميع بياناتكم.
 
-يُرجى اختيار موعد العرض التوضيحي المجاني عبر الإنترنت (20 دقيقة) مع الأستاذ محمد أبرار على Microsoft Teams من هنا:
+يُرجى اختيار موعد العرض التوضيحي المجاني عبر الإنترنت (20 دقيقة) مع فريقنا على Microsoft Teams من هنا:
 {PRIVATE_BOOKING_LINK}
 
 يعرض الرابط المواعيد المتاحة من الإثنين إلى الخميس، من 10:00 إلى 15:00 (بتوقيت الإمارات). وستصلكم دعوة Teams وتذكير تلقائياً. وإن لم يناسبكم أي موعد، يكفي الرد على هذه الرسالة وسنحدد موعداً مناسباً.
@@ -23,7 +23,7 @@ T1b,Form enquiry · confirm + 2 times (Route B),First reply to a form enquiry wh
 
 Thank you for your enquiry about {need} — we have all your details.
 
-We would be glad to show you a free 20-minute online demo on Microsoft Teams with Muhammad Abrar. Two times we can offer (UAE time):
+We would be glad to show you a free 20-minute online demo on Microsoft Teams. Two times we can offer (UAE time):
 • {slot_1}
 • {slot_2}
 
@@ -34,7 +34,7 @@ T1b,Form enquiry · confirm + 2 times (Route B),First reply to a form enquiry wh
 
 شكراً لاستفساركم بخصوص {need}، وقد وصلتنا جميع بياناتكم.
 
-يسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams مع الأستاذ محمد أبرار. يمكننا أن نقترح أحد الموعدين التاليين (بتوقيت الإمارات):
+يسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams. يمكننا أن نقترح أحد الموعدين التاليين (بتوقيت الإمارات):
 • {slot_1}
 • {slot_2}
 
@@ -51,7 +51,7 @@ So we can prepare the right demo for you, could you tell us:
 3. What you would most like the system to do first
 4. Your email, for the Teams invitation
 
-We would be glad to show you a free 20-minute online demo on Microsoft Teams with Muhammad Abrar. Choose a time here: {PRIVATE_BOOKING_LINK}
+We would be glad to show you a free 20-minute online demo on Microsoft Teams. Choose a time here: {PRIVATE_BOOKING_LINK}
 (or: two times we can offer, UAE time: {slot_1} · {slot_2})
 
 Global Link support team · info@global-link.ae · global-link.ae"
@@ -65,13 +65,13 @@ T1c,WhatsApp / email enquiry (no form) · short questions,First reply when the e
 3. ما أكثر ما تودّون أن يقوم به النظام أولاً
 4. بريدكم الإلكتروني لإرسال دعوة Teams
 
-يسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams مع الأستاذ محمد أبرار. اختاروا الموعد المناسب من هنا: {PRIVATE_BOOKING_LINK}
+يسعدنا أن نقدّم لكم عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams. اختاروا الموعد المناسب من هنا: {PRIVATE_BOOKING_LINK}
 (أو: يمكننا أن نقترح أحد الموعدين بتوقيت الإمارات: {slot_1} · {slot_2})
 
 فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae"
 T2,Meeting confirmation with the Teams link,"Route B: when the client picks a time, in the body of the Outlook/Teams invitation and the same text on WhatsApp. Route A: Bookings sends its own confirmation; this text can be its custom message.",EN,Confirmed: Global Link online demo · {day} {date} at {time},"Hello {name},
 
-Thank you — your free 20-minute online demo with Muhammad Abrar is confirmed:
+Thank you — your free 20-minute online demo with Global Link is confirmed:
 {day} {date} at {time} (UAE time), on Microsoft Teams.
 
 Join here: {teams_link}
@@ -83,7 +83,7 @@ If the time no longer suits you, just reply and we'll find another.
 Global Link support team · info@global-link.ae · global-link.ae"
 T2,Meeting confirmation with the Teams link,"Route B: when the client picks a time, in the body of the Outlook/Teams invitation and the same text on WhatsApp. Route A: Bookings sends its own confirmation; this text can be its custom message.",AR,تأكيد: العرض التوضيحي من جلوبال لينك · {day} {date} الساعة {time},"مرحباً {name}،
 
-شكراً لكم، تم تأكيد العرض التوضيحي المجاني عبر الإنترنت لمدة 20 دقيقة مع الأستاذ محمد أبرار:
+شكراً لكم، تم تأكيد العرض التوضيحي المجاني عبر الإنترنت لمدة 20 دقيقة مع جلوبال لينك:
 {day} {date} الساعة {time} (بتوقيت الإمارات)، على Microsoft Teams.
 
 رابط الانضمام: {teams_link}
@@ -161,14 +161,14 @@ T6,We need to move the call,"When Abrar has to move a booked demo, or the client
 فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae"
 T7,Office visit asked,"When the client asks for a visit (also when the form says ""office visit""). Then ask Abrar (U1). Never confirm a visit yourself.",EN,Your visit request,"Hello {name},
 
-Thank you. We'll check Muhammad Abrar's schedule for a visit and come back to you with a time.
+Thank you. We'll check our team's schedule for a visit and come back to you with a time.
 
 Many clients find a 20-minute online demo first is quicker — if that suits you, we can offer {slot_1} or {slot_2} (UAE time).
 
 Global Link support team · info@global-link.ae · global-link.ae"
 T7,Office visit asked,"When the client asks for a visit (also when the form says ""office visit""). Then ask Abrar (U1). Never confirm a visit yourself.",AR,طلب الزيارة,"مرحباً {name}،
 
-شكراً لكم. سنراجع جدول الأستاذ محمد أبرار بخصوص الزيارة ونعود إليكم بموعد.
+شكراً لكم. سنراجع جدول فريقنا بخصوص الزيارة ونعود إليكم بموعد.
 
 ويجد كثير من عملائنا أن البدء بعرض توضيحي عبر الإنترنت مدته 20 دقيقة أسرع، فإن كان ذلك مناسباً لكم يمكننا أن نقترح {slot_1} أو {slot_2} (بتوقيت الإمارات).
 
