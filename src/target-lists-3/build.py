@@ -2,7 +2,7 @@
 Prospect data is NOT kept in this public repo: it lives on OneDrive
 "Global Link/Work 2026-12 phase 2/20d Target client lists set 3/data/<segment>.csv".
 Usage: DATA=<folder with segment csvs> OUT=<out folder> python3 build.py
-Builds Global-Link-Target-Clients-set3-v1.1.xlsx + target-clients-set3-all.csv
+Builds Global-Link-Target-Clients-set3-v1.3.xlsx + target-clients-set3-all.csv
 from whichever segment CSVs exist (header: segment,company,area,emirate,website,phone,email,branches,source_url,notes).
 """
 import csv, os, re, pathlib
@@ -68,13 +68,13 @@ for line in [
     "Most contacts come from directories (see source_url and 'directory — confirm' in notes) — confirm on the company's own site before contacting.",
     "Blank = not found (never guessed). Rows marked 'check' had conflicting sources.",
     "Excluded on purpose: existing clients (CKA, UEC, Eastwinds, LumiTech, Al Ain Community Center), Al Falaj, large chains/groups, government entities, dealership service centres, international franchises and online marketplaces, web/software agencies.",
-    "Message drafts v1.1 (14 Dec: Arabic review, greeting note): Messages sheet (EN + AR WhatsApp, EN email for all 6 segments). Before 12:00 'Good morning', after 12:00 'Good afternoon' / مساء الخير. Abrar sends every message himself; honour any 'stop' reply.",
+    "Message drafts v1.3 (20 Dec: free 20-minute online demo on Microsoft Teams — reply with a day Monday to Thursday and our team sends the invite; signed 'Global Link team', no booking link; v1.2 18 Dec: UEC figure removed; v1.1 14 Dec: Arabic review): Messages sheet and per-row drafts (EN + AR WhatsApp, EN email per segment). Before 12:00 'Good morning', after 12:00 'Good afternoon' / مساء الخير. Drafts only, nothing sent; honour any 'stop' reply. Older versions of this file (v1.0–v1.2) carry the old first message — DO NOT USE.",
     "Status column has a drop-down: Not contacted / Contacted / Replied / Demo booked / Proposal / Won / Not interested / Do not contact.",
 ]:
     ab.append([line])
 ab["A1"].font = Font(bold=True, size=13); ab.column_dimensions["A"].width = 140
 
-wb.save(OUT / "Global-Link-Target-Clients-set3-v1.1.xlsx")
+wb.save(OUT / "Global-Link-Target-Clients-set3-v1.3.xlsx")
 keys = ["segment", "company", "area", "emirate", "website", "phone", "email", "branches", "source_url", "notes", "status", "draft_whatsapp_en"]
 with open(OUT / "target-clients-set3-all.csv", "w", newline="", encoding="utf-8-sig") as f:
     w = csv.DictWriter(f, fieldnames=keys); w.writeheader(); w.writerows(rows_all)
