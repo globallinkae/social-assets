@@ -1,0 +1,14 @@
+{
+ "workers": 150,
+ "periods": 4,
+ "t_manual": 4,
+ "t_review": 0.5,
+ "flag_pct": 15,
+ "t_fix": 3,
+ "docs": 200,
+ "t_doc": 5,
+ "t_conf": 1,
+ "h_pay_now": 10,
+ "h_pay_new": 3,
+ "rate": ""
+}
