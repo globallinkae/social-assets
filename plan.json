@@ -1168,32 +1168,35 @@
   {
    "date": "2026-12-22",
    "channel": "instagram",
-   "status": "todo",
+   "status": "scheduled",
    "asset": "batch3/i12-led-site.jpg",
    "kind": "image",
    "title": "Your best projects, in their pocket.",
    "text": "A project-led website, fast on every phone — so every installation you are proud of brings the next enquiry.\n\nglobal-link.ae\n\n#LED #signage #website #UAE #GlobalLink",
-   "batch": "batch3"
+   "batch": "batch3",
+   "buffer_id": "6b276a8bc7a6e541bd122ab7"
   },
   {
    "date": "2026-12-22",
    "channel": "linkedin",
-   "status": "todo",
+   "status": "scheduled",
    "asset": "batch3/l12-project-site.jpg",
    "kind": "image",
    "title": "Your finished projects are your best salespeople. Are they on your website?",
    "text": "Your finished projects are your best salespeople — if clients can see them. A project-led website turns landmark work into the next enquiry, in English and Arabic.\n\nglobal-link.ae\n\n#marketing #construction #signage #website #UAE",
-   "batch": "batch3"
+   "batch": "batch3",
+   "buffer_id": "6b276a8c8853afb10b0d7f40"
   },
   {
    "date": "2026-12-22",
    "channel": "tiktok",
-   "status": "todo",
+   "status": "hold-privacy",
    "asset": "batch3/r12-led-web.mp4",
    "kind": "video",
    "title": "You light up the city.",
    "text": "A project-led website for an LED display company — landmarks, day/night views, enquiries. global-link.ae #LED #digitalsignage #website #UAE #GlobalLink",
-   "batch": "batch3"
+   "batch": "batch3",
+   "hold_reason": "20 Dec check: opening scene shows people in national dress and a Dubai-style tower (Burj-like) — re-cut needed"
   },
   {
    "date": "2026-12-23",
