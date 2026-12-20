@@ -1,4 +1,4 @@
-# Global Link · first-message drafts, set 3 (v1.1, 14 Dec 2026 — Arabic review; v1.0 12 Dec 2026)
+# Global Link · first-message drafts, set 3 (v1.3, 20 Dec 2026 — online demo request, team sign-off; v1.1, 14 Dec 2026 — Arabic review; v1.0 12 Dec 2026)
 
 Drafts only. **Nothing has been sent.** Abrar sends every message himself after checking the company. Since 20 Dec (v1.3) every draft offers a free 20-minute online demo on Microsoft Teams: the prospect replies with a day (Monday to Thursday) and the Global Link support team sends the Teams invitation (enquiry-to-meeting SOP). No booking link in first messages.
 

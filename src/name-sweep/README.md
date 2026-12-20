@@ -15,11 +15,7 @@ Old files — **DO NOT USE**: Global-Link-Online-Demo-Kit-v1.0.pdf and v1.1.pdf,
 ## Checked and clean (scan.py: 0 problems)
 Every built file under src/*/dist (md, csv, txt, html, json, PDF text, xlsx cells, zip contents incl. landing pages v2.1 and flyers v1.4), all first-message drafts (messages.md sets 1–5), plan.json captions. No file in the repo is a photo of Abrar (file names and library catalogue checked; AI presenters are invented people).
 
-## Still open (outside the repo)
-- Target-list xlsx per-row drafts (OneDrive, prospect data, sets 1–5) still carry the old first message with the name; use messages-set1..5.md (v1.3) until those columns are regenerated. Prospect data is kept out of this public repo, so this is done in OneDrive.
-- Project doc claude/referral-partners.md email draft signs as "Muhammad Abrar, Lead Developer" — fix before use.
-- Fiverr / Upwork profiles are Abrar's personal freelancer accounts (live — not edited).
-
-## Scripts
-- `sweep.py` — the replacements (idempotent); then rebuild enquiry-sop, online-demo-kit, sales-kit.
-- `scan.py` — fails on "Muhammad Abrar", «محمد أبرار», founder / co-founder, «مؤسس» / «المؤسس» (not «مؤسسات»); `--selftest` 5/5 faults caught, 0 false positives.
+## Closed 20 Dec 2026 (09:57 Dubai run)
+- Target-list xlsx per-row drafts, sets 1–5: rebuilt as **v1.3** from messages.md v1.3 in OneDrive only (set 1 "Break work 2026-12/06 Target client lists/", set 2 "11 More target client lists/", set 3 "20d …", set 4 "20j …", set 5 "20ah …"): Global-Link-Target-Clients(-setN)-v1.3.xlsx + target-clients(-setN)-all.csv + messages.md + README-v1.3-20Dec.txt; older xlsx versions DO NOT USE. 0 name / founder / booking-link hits.
+- Set 1 prospect data (data/*.csv) and its built dist/ were removed from this public repo (copies in OneDrive "06 Target client lists/data/"); build.py now takes DATA=/OUT= like sets 2–5.
+- Project doc claude/referral-partners.md email draft → "Global Link team" + online-demo ask (v1.1).

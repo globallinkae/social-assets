@@ -9,7 +9,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
 PAT = re.compile(r'Muhammad\s+Abrar|محمد\s+أبرار|\bco-?founders?\b|\bfounders?\b|(?<![\u0600-\u06FF])(?:ال)?مؤسس(?:ها|نا)?(?![\u0600-\u06FF])', re.I)
 # Known, outside the repo's reach: prospect per-row drafts of target-list set 1 (old copy kept in the repo; the OneDrive
 # xlsx files are the working copies) — see README.
-KNOWN = {'src/target-lists/dist/target-clients-all.csv', 'src/target-lists/dist/Global-Link-Target-Clients-v1.0.xlsx'}
+KNOWN = set()  # set-1 dist removed from the public repo 20 Dec (v1.3 lives in OneDrive)
 SKIP_DIRS = {'node_modules', '.git', '__pycache__'}
 ALLOW = re.compile(r'rule 20 Dec|standing rule|name / founder|Abrar\'s name / founder|20 Dec rule')
 OLD = re.compile(r'(Demo-Kit-v1\.[01]\.pdf|SOP-v1\.0\.pdf|Enquiry-Log-v1\.0\.xlsx|landing-pages-all-v1\.|landing-pages-all-v2\.0)')
