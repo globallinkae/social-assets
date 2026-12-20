@@ -9,6 +9,7 @@ from specs_b3 import VIDEOS
 from specs_b4 import VIDEOS as V4; VIDEOS.update(V4)
 from specs_b5 import VIDEOS as V5; VIDEOS.update(V5)
 from specs_b6 import VIDEOS as V6; VIDEOS.update(V6)
+from specs_b8 import VIDEOS as V8; VIDEOS.update(V8)
 from music import compose
 D = os.path.dirname(os.path.abspath(__file__)); os.makedirs(D + '/out', exist_ok=True); os.makedirs(D + '/tmp', exist_ok=True)
 TTS = os.environ.get('TTS', D + '/tts/')

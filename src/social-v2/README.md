@@ -93,3 +93,10 @@ same in src/ads-month1/vid/specs.py), r11 "Book a private demo" → "Request a p
 "Book a free live demo" → "Request a free online demo, in English or Arabic." Rebuilt (copy, voices, music, seeds otherwise unchanged):
 r03-install-ig, r04-cleaning-ig, r05-audit-docs-ig, r06-payslips-ig, r10-daily-pdf-ig, r11-office-ig, ai-pack-ig, x10-live-demo-tt
 (+ ads-month1 s1-payroll-ig). End frames: videos/contact-sheet-20ba-end-cards.jpg. Drafts only — plan.json, media/ and Buffer untouched.
+
+## Item 20bc (20 Dec 2026) · Instagram reel versions of x01–x10
+`specs_b8.py` adds `x01…x10-*-ig`, the Instagram pair of every 20az TikTok draft: different hook, screen order, voice, music
+(style + seeds 211–220 + key) and ending. Same SAMPLE screens as the -tt versions (no new images; qa_real.py: 0 real screens).
+Ending = `END_IG` "Request a free 20-minute online demo. Link in bio." (19 Dec request flow); x08 New Year has its own
+greeting end card without an offer. Captions: `captions-ig-bridge.md`. Frames: `videos/contact-sheet-x01-x10-ig.jpg`.
+make.py and qa_real.py load specs_b8. DRAFTS — not in plan.json / Buffer.
