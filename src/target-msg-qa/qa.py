@@ -61,7 +61,7 @@ def run(texts):
                     if re.search(r'\b' + re.escape(c) + r'\b', t): problems.append(f"{w}: client name '{c}' in a cold message")
                 if '  ' in t: warns.append(f"{w}: double space")
                 if re.search(r'Muhammad Abrar|محمد أبرار|[Ff]ounder|مؤسس', t): problems.append(f"{w}: names Abrar / 'founder' (rule 20 Dec)")
-                if 'BOOKING' in t or 'Book a time' in t or 'احجزوا' in t: problems.append(f"{w}: booking link / self-booking ask (retired 19 Dec 22:06)")
+                if 'BOOKING' in t or 'Book a time' in t or 'احجزوا' in t or re.search(r'[Cc]ould we book', t): problems.append(f"{w}: booking link / self-booking ask (retired 19 Dec 22:06)")
                 if ('20-minute' in t or '20 دقيقة' in t) and not ('Monday to Thursday' in t or 'من الإثنين إلى الخميس' in t): problems.append(f"{w}: demo ask without Monday-Thursday")
                 if any(l != l.rstrip() for l in t.split('\n')): warns.append(f"{w}: trailing space")
                 if wa:
@@ -105,6 +105,9 @@ if __name__ == '__main__':
         p, _, _ = run([('selftest', bad)])
         kinds = ['glossary', 'price', 'placeholder', 'opt-out', 'brand spelling', 'names Abrar', 'booking link']
         miss = [k for k in kinds if not any(k in x for x in p)]
+        p2, _, _ = run([('selftest', t.replace('\nCould we show you a free', '\nCould we book a', 1))])  # 20bb: "Could we book" ask
+        if not any('booking link' in x for x in p2): miss.append('could-we-book')
+        kinds = kinds + ['could-we-book']
         print('selftest:', 'OK - all', len(kinds), 'faults caught' if not miss else f'MISSED {miss}'); sys.exit(1 if miss else 0)
     problems, warns, rows = run(texts)
     out = HERE / 'dist'; out.mkdir(exist_ok=True)

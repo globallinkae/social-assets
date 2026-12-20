@@ -1,4 +1,4 @@
-# Global Link · first-message drafts by segment (v1.3, 20 Dec 2026 — online demo request, team sign-off; v1.2, 18 Dec 2026 — UEC figure removed; v1.1 14 Dec 2026 — Arabic review; v1.0 9 Dec 2026)
+# Global Link · first-message drafts by segment (v1.3.1, 20 Dec 2026 evening — contracting + manpower email ask "Could we show you a free 20-minute online demo" instead of "Could we book"; v1.3, 20 Dec 2026 — online demo request, team sign-off; v1.2, 18 Dec 2026 — UEC figure removed; v1.1 14 Dec 2026 — Arabic review; v1.0 9 Dec 2026)
 
 Drafts only. **Nothing has been sent.** Abrar sends every message himself after checking the company. Since 20 Dec (v1.3) every draft offers a free 20-minute online demo on Microsoft Teams: the prospect replies with a day (Monday to Thursday) and the Global Link support team sends the Teams invitation (enquiry-to-meeting SOP). No booking link in first messages.
 
@@ -99,7 +99,7 @@ Most contractors we speak to still type handwritten site timesheets into Excel e
 
 The same system is in daily use at a UAE manpower company. It runs on your own hosting, in English and Arabic.
 
-Could we book a 20-minute online demo on Microsoft Teams?
+Could we show you a free 20-minute online demo on Microsoft Teams?
 Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 If you prefer, send one timesheet (names hidden) and we will return what the AI reads.
 
@@ -149,7 +149,7 @@ For manpower suppliers the monthly cycle is the same every time: collect sheets 
 
 It is in daily use at a UAE manpower company. English and Arabic, on your own hosting.
 
-Could we book a 20-minute online demo on Microsoft Teams?
+Could we show you a free 20-minute online demo on Microsoft Teams?
 Reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
 Kind regards,
