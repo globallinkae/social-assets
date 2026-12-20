@@ -85,3 +85,11 @@ SAMPLE screens copied into img/ from src/industry-lp-2 (logistics, realestate, s
 (web-clinic-ar-ph, web-restaurant-ar-ph, web-marine). Voices am_michael, bf_emma, af_heart, am_echo, bf_isabella; music pop / piano /
 marimba / oud / electro with seeds 206–210 and own keys. Captions: `captions-tt-bridge.md`. Frames: `videos/contact-sheet-x06-x10.jpg`.
 DRAFTS — not in plan.json / Buffer.
+
+## Item 20ba part 2 (20 Dec 2026) · "Request a free online demo" voice-overs
+Abrar's 19 Dec flow: no self-booking, our team confirms a time Monday–Thursday. Instagram end card voice-over
+`END_IG` default "Book a free demo. Link in bio." → "Request a free 20-minute online demo. Link in bio." (specs_b3, specs_b5;
+same in src/ads-month1/vid/specs.py), r11 "Book a private demo" → "Request a private online demo", x10 list scene
+"Book a free live demo" → "Request a free online demo, in English or Arabic." Rebuilt (copy, voices, music, seeds otherwise unchanged):
+r03-install-ig, r04-cleaning-ig, r05-audit-docs-ig, r06-payslips-ig, r10-daily-pdf-ig, r11-office-ig, ai-pack-ig, x10-live-demo-tt
+(+ ads-month1 s1-payroll-ig). End frames: videos/contact-sheet-20ba-end-cards.jpg. Drafts only — plan.json, media/ and Buffer untouched.

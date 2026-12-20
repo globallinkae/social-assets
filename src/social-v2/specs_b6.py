@@ -91,6 +91,6 @@ VIDEOS.update({
    dict(type='hook', tag='New year, new system?', text='See it working before you decide.', hl=['working', 'decide.'], vo='Thinking about a new system this year? See it working before you decide.', cap='See it working before you decide.', capHl=['working', 'decide.']),
    dict(type='screen', img='school.jpg', focus=[.18, .26, .8, .36], pill='Sample: training institute', vo='A live demo with sample data from your own industry.', capHl=['your', 'own', 'industry.']),
    dict(type='screen', img='pharmacy.jpg', focus=[.18, .26, .8, .36], pill='Sample: pharmacy group', vo='Click through it yourself, and ask anything.', capHl=['yourself,']),
-   dict(type='list', title='Your free live demo', items=['Sample data from your industry', 'English &amp; Arabic', 'Questions answered live'], vo='Book a free live demo, in English or Arabic.', cap='Book a free live demo · English or Arabic'),
+   dict(type='list', title='Your free live demo', items=['Sample data from your industry', 'English &amp; Arabic', 'Questions answered live'], vo='Request a free online demo, in English or Arabic.', cap='Request a free online demo · English or Arabic'),
    END_TT('Business systems built in the UAE')]),
 })

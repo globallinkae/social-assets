@@ -3,7 +3,7 @@ Every video: own music (style + seed + key shift unique), own voice vs. its pair
 WA = 'WhatsApp +971 50 524 2292'
 END_TT = lambda line: dict(type='end', name='Global Link', line=line, cta=[WA, 'global-link.ae', '@globallink.ae'], wa=True,
                            vo='Global Link. Message us on WhatsApp.', cap='Message us on WhatsApp')
-END_IG = lambda line, vo='Book a free demo. Link in bio.': dict(type='end', name='Global Link', line=line, cta=['Link in bio', 'global-link.ae'], wa=False, vo=vo, cap='Link in bio')
+END_IG = lambda line, vo='Request a free 20-minute online demo. Link in bio.': dict(type='end', name='Global Link', line=line, cta=['Link in bio', 'global-link.ae'], wa=False, vo=vo, cap='Link in bio')
 NAVY = 'radial-gradient(1200px 1400px at 50% 40%,#1B1F4A 0%,#0A0D1C 70%)'
 PURPLE = 'radial-gradient(1200px 1400px at 50% 40%,#3B1D5C 0%,#140A22 72%)'
 TEAL = 'radial-gradient(1200px 1400px at 50% 40%,#0F3B44 0%,#071318 72%)'

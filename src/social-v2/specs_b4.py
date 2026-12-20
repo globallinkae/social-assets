@@ -52,5 +52,5 @@ VIDEOS = {
    dict(type='screen', dev='phone', img='po-approve-ph.jpg', focus=[0, .16, 1, .2], pill='Approvals on your phone', vo='Approvals come to your phone, ready to sign with a pin.', capHl=['phone,', 'pin.']),
    dict(type='screen', img='po-entities.jpg', focus=CARDS, noring=True, pill='Every company, one view', vo='Licences, staff and documents for every company, in one view.', capHl=['one', 'view.']),
    dict(type='list', title='Built for private offices', items=['Payroll by company', 'Licence &amp; lease reminders', 'Your own private server'], vo='Payroll by company, licence and lease reminders, on your own private server.', cap='Payroll by company · licence & lease reminders · your own server'),
-   END_IG('Private office systems across the UAE', 'Book a private demo. Link in bio.')]),
+   END_IG('Private office systems across the UAE', 'Request a private online demo. Link in bio.')]),
 }

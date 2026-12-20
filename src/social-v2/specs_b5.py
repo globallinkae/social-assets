@@ -18,5 +18,5 @@ VIDEOS = {
    dict(type='screen', dev='phone', img='pack-phone.jpg', focus=[0, .17, 1, .2], noring=True, pill='Only the flagged cells', vo='Your team only reviews what the AI flags.', capHl=['only', 'flags.']),
    dict(type='screen', img='pack-review.jpg', focus=[.72, .27, .2, .1], pill='It checks its own work', vo='Every page is checked against the total written on the sheet.', capHl=['checked', 'total']),
    dict(type='list', title='Paper to payslips', items=['Upload the monthly pack', 'AI reads &amp; checks', 'Client approves → payroll &amp; WPS'], vo='Upload the pack. The AI reads and checks it. The client approves, and payroll follows.', cap='Upload → AI reads & checks → client approves → payroll'),
-   END_IG('AI document reading for UAE payroll teams', 'Book a free demo. Link in bio.')]),
+   END_IG('AI document reading for UAE payroll teams', 'Request a free 20-minute online demo. Link in bio.')]),
 }

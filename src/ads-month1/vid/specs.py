@@ -2,7 +2,7 @@ WA = 'WhatsApp +971 50 524 2292'
 BG_NAVY = 'radial-gradient(1200px 1400px at 50% 40%,#1B1F4A 0%,#0A0D1C 70%)'
 END_TT = lambda line: dict(type='end', name='Global Link', line=line, cta=[WA, 'global-link.ae', '@globallink.ae'], wa=True,
                            vo='Global Link. Message us on WhatsApp.', cap='Message us on WhatsApp')
-END_IG = lambda line, vo='Book a free demo. Link in bio.': dict(type='end', name='Global Link', line=line, cta=['Link in bio', 'global-link.ae'], wa=False, vo=vo, cap='Link in bio')
+END_IG = lambda line, vo='Request a free 20-minute online demo. Link in bio.': dict(type='end', name='Global Link', line=line, cta=['Link in bio', 'global-link.ae'], wa=False, vo=vo, cap='Link in bio')
 VIDEOS = {
  's1-payroll-tt': dict(music='pop', seed=11, voice='am_michael', ac='#F5B82E', bg=BG_NAVY,
    blobs=[(600, 100, 700, '#5B2EE0'), (-200, 1200, 600, '#F5B82E')], scenes=[
