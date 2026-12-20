@@ -35,3 +35,6 @@ Day-0 messages live in ../target-lists, -2, -3, -4 and -5 (messages.md). Proposa
 - Abrar 19 Dec 22:06: no public booking link. Every `{BOOKING_URL}` removed; demo asks read "a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite". Status "Demo booked" = scheduled by the Global Link support team (enquiry-to-meeting SOP, src/enquiry-sop). Sequence C first reply comes from the support team within 2 working hours and skips the question when the enquiry form already carried it.
 - Rule 20 Dec: Abrar is never named in Global Link material → SIGN_EN / SIGN_AR / EMAIL_SIGN read "Global Link team" (email adds info@global-link.ae and "Online demos Monday to Thursday").
 - qa.py now fails on `{BOOKING_URL}` / self-booking asks and on "Muhammad Abrar" / "founder". Script: ../demo-cta/p7_rework.py. QA 0 / 0.
+
+## v1.7 (21 Dec 2026, item 20be)
+Demo paths for contracting, manpower and cleaning start with the payroll time calculator (../payroll-calc); call prep line added for timesheet / payroll segments. Messages unchanged (270 rows). qa.py 0 problems / 0 warnings. v1.6 PDF / xlsx removed from dist/.

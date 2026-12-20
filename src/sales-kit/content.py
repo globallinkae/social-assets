@@ -4,7 +4,7 @@ All copy in one place (EN + AR). Drafts only: nothing here has been sent to anyo
 No prospect data in this file (the repo is public). No prices except "One-page website from AED 2,500".
 Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Global Link team (20 Dec rule: Abrar is never named in Global Link material)."""
 
-VERSION = "v1.6 · 20 Dec 2026"
+VERSION = "v1.7 · 21 Dec 2026"
 SIGN_EN = "Global Link team · +971 50 524 2292 · global-link.ae"
 SIGN_AR = "فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
 EMAIL_SIGN = "Kind regards,\nGlobal Link team\nGlobal Link International, Abu Dhabi\n+971 50 524 2292 · info@global-link.ae · global-link.ae\nOnline demos Monday to Thursday"
@@ -51,7 +51,7 @@ SEG = [
          d5_en="A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, exactly what our AI reads from it — hours, overtime and anything it flags. No cost and no commitment.",
          d5_ar="عرض سريع: أرسلوا لي صورة لكشف دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه بالضبط: الساعات والعمل الإضافي وأي ملاحظات. دون أي تكلفة أو التزام.",
          mail_subj="Send us one site timesheet — we'll show you what the AI reads",
-         demo="Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Show the SAMPLE screens (contracting / manpower landing pages, AI timesheet-pack drafts); name UEC only as 'in daily use' — no real UEC screen, no UEC figures.",
+         demo="Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote. Show the SAMPLE screens (contracting / manpower landing pages, AI timesheet-pack drafts); name UEC only as 'in daily use' — no real UEC screen, no UEC figures.",
          tpl="SYS-HR + AI-DOC (+ SYS-APP)"),
     dict(key="manpower", set="Set 1 (item 6)", en="Manpower supply companies", ar="شركات توريد العمالة",
          topic_en="AI timesheet reading, client sheets, invoices and WPS payroll",
@@ -59,7 +59,7 @@ SEG = [
          d5_en="A quick offer: send me a photo of one client-site timesheet (names hidden is fine) and I'll send back, the same day, what our AI reads from it and how it fills the client sheet, the invoice hours and the payroll hours in one step. No cost and no commitment.",
          d5_ar="عرض سريع: أرسلوا لي صورة لكشف دوام واحد من موقع أحد العملاء (لا مانع من إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه وكيف يملأ كشف العميل وساعات الفاتورة وساعات الرواتب في خطوة واحدة. دون أي تكلفة أو التزام.",
          mail_subj="One timesheet in, client sheet + invoice + payroll hours out",
-         demo="Client-site timesheet photo → AI reading → client sheet and invoice hours → payroll and WPS file. This is the flow in daily use at UEC — name UEC only as 'in daily use' and quote no UEC figures (headcount, payroll time); show the sample screens.",
+         demo="Client-site timesheet photo → AI reading → client sheet and invoice hours → payroll and WPS file. Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote. This is the flow in daily use at UEC — name UEC only as 'in daily use' and quote no UEC figures (headcount, payroll time); show the sample screens.",
          tpl="SYS-HR + AI-DOC (+ SYS-CPORTAL)"),
     dict(key="it", set="Set 1 (item 6)", en="IT companies (customers and partners)", ar="شركات تقنية المعلومات (عملاء وشركاء)",
          topic_en="an AMC and service portal for your team, and a referral partnership",
@@ -83,7 +83,7 @@ SEG = [
          d5_en="A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per person, overtime and the lines it flags for checking. No cost and no commitment.",
          d5_ar="عرض سريع: أرسلوا لي صورة لكشف دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه: ساعات كل موظف والعمل الإضافي والأسطر التي تحتاج إلى مراجعة. دون أي تكلفة أو التزام.",
          mail_subj="Send us one site timesheet — we'll show you what the AI reads",
-         demo="Weekly site timesheet photo → AI reading with flags → payroll and WPS file → site/team schedule and job sheets (cleaning ops sample).",
+         demo="Weekly site timesheet photo → AI reading with flags → payroll and WPS file → site/team schedule and job sheets (cleaning ops sample). Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote.",
          tpl="SYS-HR + AI-DOC (+ SYS-OPS)"),
     dict(key="realestate", set="Set 2 (item 11)", en="Real-estate brokers & property managers", ar="الوساطة العقارية وإدارة العقارات",
          topic_en="a listings website and a portal for leads, tenancies and rent reminders",
@@ -407,6 +407,7 @@ SCRIPT_PREP = [
     "Read the company's website and the notes column in the target list (5 minutes).",
     "Pick the segment's demo path below and open the screens before the call (sample screens with invented data only — never a live client screen).",
     "Have the matching flyer (item 12) and the proposal template code ready.",
+    "Timesheet / payroll segments (contracting, manpower, cleaning, security, facility): open the payroll time calculator (Global-Link-Payroll-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the hours-saved estimate in the recap; no AED value unless they give an office-hour cost.",
     "Microsoft Teams ready: camera and screen share tested, phone on silent, notifications off, a clean browser with no other client tabs (full checklist in the online demo kit).",
 ]
 
@@ -442,6 +443,7 @@ CLOSE = [
 ]
 
 REVIEW = [
+    "v1.7 (21 Dec): timesheet / payroll demo paths (contracting, manpower, cleaning) and the call prep use the payroll time calculator (item 20bd) — the client's own numbers on screen, estimate only, not a quote. The calculator is not on the website.",
     "Arabic text written and checked by Claude (formal MSA). Abrar to read the Arabic before first use.",
     "v1.6 (20 Dec): no booking link anywhere — demo asks read \"reply with a day that suits you (Monday to Thursday) and our team will send the invite\"; the Global Link support team schedules the Teams call (enquiry-to-meeting SOP). Sign-offs read \"Global Link team\" (rule 20 Dec: Abrar is never named in Global Link material); messages Abrar sends after a demo may still use \"I\".",
     "Data-safety answer: confirm the backup schedule, server location and whether the sold system has an audit log before stating them.",

@@ -13,3 +13,6 @@ v1.1 (P6b, Abrar 22:06 / 22:09 / 22:12): no public booking link. Every call to a
 
 ## Rules followed
 No prices except "one-page websites from AED 2,500"; no client figures; sample screens only; approved client names only (17 Dec list); legal name Global Link International LLC; Arabic checked by Claude (MSA). Nothing sent, nothing uploaded to any server.
+
+## v1.3 (21 Dec 2026, item 20be)
+The AI document reading & payroll script now uses the payroll time calculator (../payroll-calc, item 20bd): tab list, minutes 2–5 "Discover + their numbers" (type the client's own numbers in with them; estimate, not a quote; no AED value unless they give an office-hour cost), close step (reload the calculator before you stop sharing), pre-demo checklist line (calculator open and reloaded), same-day recap note (hours-saved estimate in {what}). PDF `Global-Link-Online-Demo-Kit-v1.3.pdf` (15 pages; checklist still one page). v1.2 and older PDFs = DO NOT USE.

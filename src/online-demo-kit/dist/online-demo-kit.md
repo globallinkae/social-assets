@@ -1,4 +1,4 @@
-# Global Link · Online demo kit (v1.2 · 19 Dec 2026)
+# Global Link · Online demo kit (v1.3 · 19 Dec 2026)
 
 Drafts only. **Nothing has been sent and nothing is live.** Abrar runs every call. Before the call the Global Link support team sends the scheduling messages (P8 SOP); after the call Abrar sends the recap and follow-ups himself.
 Every call to action: **"Request a free 20-minute online demo (Microsoft Teams) — our team will confirm a time with you, Monday to Thursday."** No public booking page; `{PRIVATE_BOOKING_LINK}` only in the support team's reply to a confirmed enquiry.
@@ -23,6 +23,7 @@ Sources: GitHub `src/online-demo-kit/` (content.py, build.py). PDF + intro scree
 - [ ] Open the demo tabs in a separate browser profile used only for demos (no client bookmarks, no saved passwords showing).
 - [ ] Sample logins ready and tested (demo nursery / sample portal / demo websites). No real client login anywhere on screen.
 - [ ] Intro deck open (5 screens, EN or AR to match the enquiry language).
+- [ ] AI reading + payroll: payroll time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last client's.
 
 **10 minutes before**
 
@@ -123,6 +124,7 @@ AR: «ما رأيكم أن نتفق على التالي: أرسل لكم خلا�
 **Tabs to open before the call**
 
 - Intro deck (5 screens)
+- Payroll time calculator (offline HTML, EN / AR button top right): Global-Link-Payroll-Time-Calculator.html
 - AI reading demo with the invented sample sheets (contracting site, cleaning weekly, manpower client sheet)
 - Sample timesheet screen: "Timesheets · Week 49", AI-read rows and the flagged line
 - Sample payroll by client + "Create WPS file"
@@ -142,12 +144,12 @@ AR: «ما رأيكم أن نتفق على التالي: أرسل لكم خلا�
 
 | Min | Step | What to do and say |
 |---|---|---|
-| 2–5 | Discover | Workers and sites, how sheets arrive, payroll day, client invoicing by hours (manpower), who signs off. |
+| 2–5 | Discover + their numbers | Workers and sites, how sheets arrive, payroll day, client invoicing by hours (manpower), who signs off. Share the payroll time calculator and type THEIR answers in with them (workers, sheets per month, minutes per sheet, documents, payroll hours); leave the office-hour cost empty unless they give it. Say: "This is an estimate from your own numbers, not a quote." Note the hours saved for the recap. |
 | 5–9 | The AI reading (the result) | Upload a sample handwritten sheet. Show what the AI reads: name, ID, in / out, hours, overtime. Point at the flags: over 10 hours, unclear cell, missing day. Say: "A person confirms only the flagged lines." |
 | 9–12 | Into payroll | Approved hours flow into the payroll run and, for manpower, the client sheet and invoice hours. No retyping. |
 | 12–14 | WPS and payslip | "Create WPS file", then the bilingual payslip on the phone. Mention document expiry alerts (visa, Emirates ID, labour card) on the HR overview. |
 | 14–17 | Questions and objections | "What would stop this from working for you?" |
-| 17–20 | Close | Offer the free test on one of their own sheets, and the proposal within 24 hours. |
+| 17–20 | Close | Offer the free test on one of their own sheets, and the proposal within 24 hours. Reload the calculator (back to the example numbers) before you stop sharing. |
 
 *Proof:* This is the flow in daily use at UEC. Say "in daily use at UEC"; show no UEC screen and quote no UEC figures (headcount, payroll time).
 
@@ -449,7 +451,7 @@ Global Link support team · info@global-link.ae · global-link.ae
 
 ### Same-day thank-you + recap + next step · شكر في اليوم نفسه + ملخص + الخطوة التالية · Abrar
 
-*When:* Within 2 hours of the call, WhatsApp and email. Use their own words for the goal.
+*When:* Within 2 hours of the call, WhatsApp and email. Use their own words for the goal. AI reading + payroll: add the calculator result to {what}, e.g. "your estimate from your own numbers: about {hours} hours a month saved (an estimate, not a quote)".
 
 **WhatsApp · EN**
 
@@ -627,6 +629,7 @@ Files: `Global-Link-Intro-EN.pdf` / `-AR.pdf` (16:9, 5 pages) and `intro-en-1..5
 
 ## For Abrar to check before use
 
+- v1.3 (21 Dec 2026): the AI reading + payroll script uses the payroll time calculator (item 20bd, offline HTML EN / AR) in minutes 2–5 — the client's own numbers on screen, hours saved go into the recap. Estimate only, never a quote; no AED value unless the client gives an office-hour cost. Pre-demo checklist: calculator open and reloaded. The calculator is NOT on the website (a public page needs Abrar's OK).
 - v1.2 (20 Dec 2026, name sweep): every sign-off, email signature and intro screen 5 now reads "Global Link team" / «فريق جلوبال لينك» with info@global-link.ae (standing rule 20 Dec: never name Abrar or call anyone "founder" in Global Link material). The staff messages come from the P8 SOP v1.1.
 - Arabic written and checked by Claude (formal MSA). Abrar to read it once before first use.
 - v1.1 (22:06 / 22:09 / 22:12 changes): no public booking link anywhere. Before the call the support team sends the messages (enquiry reply, confirmation, reminder, no-show, weekend reply) from the P8 SOP; after the call Abrar sends the recap and follow-ups. {PRIVATE_BOOKING_LINK} appears only in the support team's enquiry reply (Route A) and works once the Bookings page is set up (on hold until after Tue 22 Dec); until then they use the 2-slot reply (Route B).
