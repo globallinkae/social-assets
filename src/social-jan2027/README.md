@@ -7,6 +7,9 @@
 - LinkedIn gets post N on day N. Instagram gets the next post of the same week (Fri → Mon), so the two channels never show the same post on the same day, and each image is used once per channel.
 - Arabic posts p04, p09, p14, p19: Instagram caption in Arabic, LinkedIn caption EN + AR.
 
+## v1.8 (20 Dec 2026, item 20ba)
+Call to action → the 19 Dec request flow (no self-booking): "Book a free 20-minute demo" / "Book a demo" / «احجز عرضًا مجانيًا» replaced by "Request a free 20-minute online demo" (LinkedIn adds Microsoft Teams + "our team will confirm a time with you, Monday to Thursday"; Arabic = landing pages v2.1). Captions p04, p05, p13, p18, p20; image footers p13 + p18. Script: ../social-cta-v2/apply.py. social-qa bans booking wording and Abrar's name / "founder" from now on. 0 problems / 1 intended warning; render 0.
+
 ## v1.7 (18 Dec 2026, item 20au)
 p04, p12 and p13 no longer show real (blurred) Eastwinds screens — now every screen in the set is a SAMPLE with invented data (17 Dec rule). p04 (Arabic) → sample Arabic internal-audit screen (../sales-flyers/img/qms-sample-ar.jpg, 20ar), note «شاشة نموذجية · بيانات افتراضية»; p12 (Eastwinds client story) → sample daily supervision reports laptop + surveyor phone (../industry-lp-2/img/marine-dsr.jpg / marine-dsr-ph.jpg, 20as) — Eastwinds stays named as the client, as on the marine landing page; p13 (ISO 9001) → sample corrective-actions laptop + NCR phone (qms-sample.jpg / marine-ncr-ph.jpg). Notes "Names hidden" → "Sample screens · invented data"; alt texts say sample. Captions unchanged. The v1.6 build could no longer find qms-ar-dashboard.jpg (removed from sales-flyers in 20ar) — fixed by this change. Unused real-screen copies img/cka-dashboard.jpg, cka-staff-phone.jpg, uec-phone.jpg removed. social-qa now flags real client screen files and a "Names hidden" note.
 

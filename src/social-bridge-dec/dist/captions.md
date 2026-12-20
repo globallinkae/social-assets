@@ -58,7 +58,7 @@ Alt text: Arabic post: construction site with a sample crane timesheet on a lapt
 • جداول دوام الرافعات تُقرأ بالذكاء الاصطناعي: اليوم العادي والعمل الإضافي والجمعة والعطل الرسمية
 • أيام الأعطال لا تُحتسب، والعمل الإضافي يصل إلى رواتب المشغّلين
 
-نظام من جلوبال لينك. احجز عرضًا مجانيًا لمدة 20 دقيقة — الرابط في البايو.
+نظام من جلوبال لينك. اطلب عرضاً توضيحياً مجانياً عبر الإنترنت لمدة 20 دقيقة — الرابط في البايو.
 
 #أبوظبي #الإمارات #تأجير_المعدات #رافعات #GlobalLinkAE
 ```
@@ -319,7 +319,7 @@ Alt text: Arabic post: site engineer with a tablet and a phone showing a sample 
 
 أقل أسئلة لقسم الموارد البشرية، ووقت أكثر للعمل.
 
-احجز عرضًا مجانيًا — الرابط في البايو.
+اطلب عرضاً توضيحياً مجانياً عبر الإنترنت لمدة 20 دقيقة — الرابط في البايو.
 
 #أبوظبي #الإمارات #الموارد_البشرية #الرواتب #GlobalLinkAE
 ```
@@ -355,7 +355,7 @@ New year, fewer spreadsheets. 🚀
 
 Pick your business type in the Global Link live demo and see the screens your team would use: logistics, retail, salons, gyms, training centres, restaurants, real estate, trading and more.
 
-Then book a free 20-minute call and we'll show you a system like yours running.
+Then request a free 20-minute online demo on Microsoft Teams and we'll show you a system like yours running.
 
 Link in bio.
 
@@ -369,7 +369,7 @@ If 2027 is the year your business leaves spreadsheets behind, start with 20 minu
 
 In the Global Link live demo you pick your business type — logistics, retail, salons, gyms, training, restaurants, real estate, trading and more — and see the screens your team would use every day.
 
-Then book a free 20-minute call: we show a system like yours running and answer your questions. Systems go live in stages, in English and Arabic, and you own the system and the data.
+Then request a free 20-minute online demo on Microsoft Teams — our team will confirm a time with you, Monday to Thursday. We show a system like yours running and answer your questions. Systems go live in stages, in English and Arabic, and you own the system and the data.
 
 Try it: https://demo.global-link.ae
 

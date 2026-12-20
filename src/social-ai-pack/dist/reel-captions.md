@@ -20,7 +20,7 @@ Upload the scanned monthly pack and the AI reads every page, checks it against t
 
 Runs on your own Claude API account — or we bill AI usage monthly.
 
-Book a free demo — link in bio.
+Request a free 20-minute online demo — link in bio.
 
 #AbuDhabi #UAEBusiness #GlobalLinkAE #AI #PayrollUAE
 ```

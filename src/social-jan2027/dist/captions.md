@@ -143,7 +143,7 @@ Alt text: Sample Arabic internal-audit screen of a business system on a laptop (
 • سجل تدقيق لكل تعديل
 • النظام وبياناته ملك لشركتك
 
-احجز عرضًا مجانيًا لمدة 20 دقيقة — الرابط في البايو.
+اطلب عرضاً توضيحياً مجانياً عبر الإنترنت لمدة 20 دقيقة — الرابط في البايو.
 
 #أبوظبي #أنظمة_الأعمال #تحول_رقمي #AbuDhabi #GlobalLinkAE
 ```
@@ -160,7 +160,7 @@ Every Global Link system works in Arabic and English — on every screen, in eve
 • A full audit trail · سجل تدقيق لكل تعديل
 • You own the system and the data · النظام وبياناته ملك لشركتك
 
-Book a free 20-minute demo: https://global-link.ae
+Request a free 20-minute online demo on Microsoft Teams: https://global-link.ae — our team will confirm a time with you, Monday to Thursday.
 
 #UAE #AbuDhabi #DigitalTransformation #Arabic #SMEs
 ```
@@ -182,7 +182,7 @@ How a Global Link system gets built 🛠️
 
 Business systems typically go live in 6–12 weeks, in stages. And the system and its data are yours.
 
-Book your demo — link in bio.
+Request a free 20-minute online demo — link in bio.
 
 #BusinessSoftware #ERP #UAEBusiness #AbuDhabi #GlobalLinkAE
 ```
@@ -492,7 +492,7 @@ Global Link's ISO 9001 quality portal keeps documents, audits, non-conformities,
 
 English and Arabic, on desktop and phone.
 
-Book a demo — link in bio.
+Request a free 20-minute online demo — link in bio.
 
 #ISO9001 #QualityManagement #Compliance #AbuDhabi #GlobalLinkAE
 ```
@@ -511,7 +511,7 @@ Global Link's quality portal makes the system part of daily work:
 
 English and Arabic, desktop and phone.
 
-Book a free 20-minute demo: https://global-link.ae
+Request a free 20-minute online demo on Microsoft Teams: https://global-link.ae — our team will confirm a time with you, Monday to Thursday.
 
 #ISO9001 #QualityManagement #Compliance #UAE #SMEs
 ```
@@ -676,7 +676,7 @@ Global Link's operations portal puts every job, team and invoice on one board. T
 
 Works across cities, in English and Arabic.
 
-Book a demo — link in bio.
+Request a free 20-minute online demo — link in bio.
 
 #CleaningBusiness #FacilityManagement #FieldService #AbuDhabi #GlobalLinkAE
 ```
@@ -694,7 +694,7 @@ Global Link's operations portal brings it together:
 
 Screens shown are samples with an invented company and staff.
 
-Book a free 20-minute demo: https://global-link.ae
+Request a free 20-minute online demo on Microsoft Teams: https://global-link.ae — our team will confirm a time with you, Monday to Thursday.
 
 #FacilityManagement #FieldService #Operations #UAE #SMEs
 ```
@@ -751,7 +751,7 @@ Tell us your business, and we'll show you a live system for your industry — th
 
 In English or Arabic, no obligation.
 
-Book your free demo on WhatsApp — link in bio.
+Request your free 20-minute online demo on Microsoft Teams — form or WhatsApp, link in bio. Our team will confirm a time with you, Monday to Thursday.
 
 #BusinessSoftware #ERP #UAEBusiness #AbuDhabi #GlobalLinkAE
 ```

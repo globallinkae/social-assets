@@ -1,6 +1,6 @@
 # Social drafts · QA report · src/social-bridge-dec
 
-Run 2026-12-19 09:03 UTC · src/social-qa/qa.py over src/social-bridge-dec (content.py + dist/).
+Run 2026-12-20 08:59 UTC · src/social-qa/qa.py over src/social-bridge-dec (content.py + dist/).
 
 **0 problems · 4 warnings** · 10 posts · 20 calendar rows · 10 images
 
@@ -21,7 +21,7 @@ Run 2026-12-19 09:03 UTC · src/social-qa/qa.py over src/social-bridge-dec (cont
 |---|---|---|---|---|---|---|
 | b01 | Instagram | en | 460 | 5 | 1 | 57 |
 | b01 | LinkedIn | en | 635 | 5 | 0 | 58 |
-| b02 | Instagram | ar | 480 | 5 | 0 | 43 |
+| b02 | Instagram | ar | 502 | 5 | 0 | 43 |
 | b02 | LinkedIn | ar | 730 | 5 | 0 | 69 |
 | b03 | Instagram | en | 454 | 5 | 1 | 44 |
 | b03 | LinkedIn | en | 726 | 5 | 0 | 64 |
@@ -35,7 +35,7 @@ Run 2026-12-19 09:03 UTC · src/social-qa/qa.py over src/social-bridge-dec (cont
 | b07 | LinkedIn | en | 547 | 5 | 0 | 53 |
 | b08 | Instagram | en | 219 | 5 | 1 | 47 |
 | b08 | LinkedIn | en | 244 | 3 | 0 | 41 |
-| b09 | Instagram | ar | 363 | 5 | 0 | 29 |
+| b09 | Instagram | ar | 399 | 5 | 0 | 29 |
 | b09 | LinkedIn | ar | 489 | 5 | 0 | 69 |
-| b10 | Instagram | en | 390 | 5 | 1 | 31 |
-| b10 | LinkedIn | en | 562 | 5 | 0 | 84 |
+| b10 | Instagram | en | 419 | 5 | 1 | 31 |
+| b10 | LinkedIn | en | 651 | 5 | 0 | 84 |

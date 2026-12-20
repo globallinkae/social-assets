@@ -71,7 +71,7 @@ dict(id='a3', pillar='How it works', theme='AI to payroll', lang='en', layout='s
   ig=("From a stack of paper to payslips — in four steps. 🧾\n\n"
       "1. Upload the scanned timesheet pack\n2. AI reads every page and checks it against the written totals\n"
       "3. A draft client sheet is filled in, and the client approves it\n4. Approved hours go to payroll, the WPS file and payslips — and can be sent to QuickBooks Online\n\n"
-      + COST_EN + "\n\nBook a free demo — link in bio."),
+      + COST_EN + "\n\nRequest a free 20-minute online demo — link in bio."),
   ig_tags=CORE_IG + ' #PayrollUAE #WPS',
   li=("From a stack of paper timesheets to payslips, in four steps:\n\n"
       "1. Upload the scanned monthly pack — one page or hundreds.\n"
@@ -79,7 +79,7 @@ dict(id='a3', pillar='How it works', theme='AI to payroll', lang='en', layout='s
       "3. The hours fill a draft client sheet; the client approves it.\n"
       "4. Approved hours go to payroll, the WPS file and payslips — and invoices can be sent to QuickBooks Online.\n\n"
       "On cost: AI reading runs on your own Claude API account (you pay Anthropic directly and set your own spend limit), or Global Link bills the AI usage monthly. Your choice.\n\n"
-      "Book a free 20-minute demo: https://global-link.ae"),
+      "Request a free 20-minute online demo on Microsoft Teams: https://global-link.ae — our team will confirm a time with you, Monday to Thursday."),
   li_tags='#Payroll #WPS #AI #UAE #SMEs'),
 
 dict(id='a4', pillar='Arabic', theme='AI pack AR', lang='ar', layout='pack',
@@ -94,7 +94,7 @@ dict(id='a4', pillar='Arabic', theme='AI pack AR', lang='ar', layout='pack',
       "• جداول مكتوبة بخط اليد، وبعضها بلغتين\n• مطابقة كل صفحة مع المجموع المكتوب عليها، وإعادة القراءة عند عدم التطابق\n"
       "• تنبيه للخانات غير الواضحة ليؤكدها شخص\n• ثم كشف العميل وموافقته، فالرواتب وملف نظام حماية الأجور وقسائم الرواتب\n\n"
       "تعمل القراءة على حسابك الخاص في Claude API، أو نُضيف تكلفة الاستخدام إلى فاتورة شهرية منّا.\n\n"
-      "احجز عرضاً مجانياً — الرابط في البايو."),
+      "اطلب عرضاً توضيحياً مجانياً عبر الإنترنت لمدة 20 دقيقة — الرابط في البايو."),
   ig_tags='#أبوظبي #الإمارات #ذكاء_اصطناعي #الرواتب #GlobalLinkAE',
   li=("A month of paper timesheets — read with AI.\nجداول دوام شهر كامل على الورق… تُقرأ بالذكاء الاصطناعي.\n\n"
       "• Whole monthly packs, read in the background · ملف الشهر كاملاً يُقرأ في الخلفية\n"

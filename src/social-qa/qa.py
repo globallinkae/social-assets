@@ -22,6 +22,11 @@ IG_HOOK = 125              # Instagram feed shows about the first 125 characters
 BANNED = [r'civic\s*cent', r'المركز المدني', r'al\s*falaj', r'الفلج', r'\bdubai\b', r'دبي', r'burj', r'mr\.?\s*cleaner', r'darsgah', r'\bhamdan\b', r'\bRs\.?\s?\d', r'\bPKR\b',
           r'غلوبال', r'جلوبل\b', r'technology solutions', r's\.p\.c', r'revolutionary', r'cutting-edge', r'game-changing', r'best in the uae',
           r'we provide e-invoicing', r'lorem', r'\{\{', r'\[price\]', r'TODO']
+# 20ba (20 Dec): Abrar 19 Dec 22:06 - no self-booking; CTA = "Request a free 20-minute online demo" (team confirms, Mon-Thu).
+# Standing rule 20 Dec: never name Abrar or call anyone founder in Global Link material.
+CTA_BANNED = [r'\bbook(ing)?\b[^.\n]{0,40}\b(demo|call|time|meeting)', r'احجز', r'\{BOOKING_URL\}', r'muhammad\s+abrar', r'\babrar\b',
+              r'محمد\s*أبرار', r'أبرار', r'\bfounders?\b', r'مؤسس(?![اةي])']
+BANNED += CTA_BANNED
 PRICE = r'(AED|د\.إ|درهم|\$|USD)\s?\d|\d[\d,]*\s?(AED|درهم)'
 URDU = re.compile('[ٹڈڑںھہےۓ]')
 AR_GLOSSARY = [  # (pattern, decided wording)
@@ -182,6 +187,13 @@ if '--selftest' in sys.argv:
     ok = sum(1 for t in tests if any(re.search(b, t) for b, _ in AR_GLOSSARY))
     clean = ['مواقع نموذجية لشركات خيالية', 'تصدير إلى إكسل', 'المكتوبة بخط اليد', 'جاهز للظهور في جوجل', 'العرض التجريبي']
     fp = sum(1 for t in clean if any(re.search(b, t) for b, _ in AR_GLOSSARY))
-    print(f'selftest glossary: {ok}/{len(tests)} caught, {fp} false positives'); sys.exit(0 if ok == len(tests) and fp == 0 else 1)
+    print(f'selftest glossary: {ok}/{len(tests)} caught, {fp} false positives')
+    ct = ['Book a free 20-minute demo: https://global-link.ae', 'Then book a free 20-minute call', 'احجز عرضًا مجانيًا', 'Book your demo — link in bio.',
+          'Muhammad Abrar, Lead Developer', 'Our founder built it', 'المؤسس محمد أبرار', '{BOOKING_URL}']
+    cc = ['Request a free 20-minute online demo — link in bio.', 'اطلب عرضاً توضيحياً مجانياً عبر الإنترنت لمدة 20 دقيقة', 'للشركات والمؤسسات', 'مؤسسة تعليمية',
+          'Your bookings in one place', 'appointment booking for clinics']
+    ok2 = sum(1 for t in ct if any(re.search(b, t, re.I) for b in CTA_BANNED)); fp2 = sum(1 for t in cc if any(re.search(b, t, re.I) for b in CTA_BANNED))
+    print(f'selftest CTA / name: {ok2}/{len(ct)} caught, {fp2} false positives')
+    sys.exit(0 if ok == len(tests) and fp == 0 and ok2 == len(ct) and fp2 == 0 else 1)
 if '--json' in sys.argv: json.dump(dict(problems=problems, warnings=warns), open(sys.argv[sys.argv.index('--json') + 1], 'w'), ensure_ascii=False, indent=1)
 sys.exit(1 if problems else 0)

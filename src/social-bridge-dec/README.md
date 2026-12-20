@@ -21,6 +21,9 @@ Why: the live plan (`plan.json`) ends on 24 Dec and the January drafts (`src/soc
 | b09 | Arabic · employee app / payslip on the phone | Sat 2 Jan | Sun 3 Jan |
 | b10 | Call to action · live demo by business type | Sun 3 Jan | Thu 31 Dec |
 
+## v1.1 (20 Dec 2026, item 20ba)
+Call to action → "Request a free 20-minute online demo" (19 Dec request flow, no self-booking): b02 + b09 Arabic captions, b10 image line + IG + LinkedIn captions. Script: ../social-cta-v2/apply.py. 0 problems / 4 intended warnings; render 0.
+
 ## Rules applied
 No prices, no real figures. Client names only UEC, CKA Connect / Creative Kids Academy, Eastwinds, LumiTech, Al Ain Community Center (no Mr Cleaner / Darsgah in social, as social-qa enforces). Every system screen is a SAMPLE with invented data, labelled on the image (crane timesheet + handover phone from industry-lp-6, HR overview + clinic from industry-lp, payslip phone from sales-flyers, industry screens from industry-lp-2); LumiTech is its public website. Library photos only, invented people, no national dress. Instagram ≤ 5 hashtags, ≤ 3 emoji; LinkedIn ≤ 1 emoji.
 

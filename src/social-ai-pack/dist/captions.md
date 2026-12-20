@@ -103,7 +103,7 @@ From a stack of paper to payslips — in four steps. 🧾
 
 AI reading runs on your own Claude API account — or we bill AI usage monthly.
 
-Book a free demo — link in bio.
+Request a free 20-minute online demo — link in bio.
 
 #AbuDhabi #UAEBusiness #GlobalLinkAE #PayrollUAE #WPS
 ```
@@ -120,7 +120,7 @@ From a stack of paper timesheets to payslips, in four steps:
 
 On cost: AI reading runs on your own Claude API account (you pay Anthropic directly and set your own spend limit), or Global Link bills the AI usage monthly. Your choice.
 
-Book a free 20-minute demo: https://global-link.ae
+Request a free 20-minute online demo on Microsoft Teams: https://global-link.ae — our team will confirm a time with you, Monday to Thursday.
 
 #Payroll #WPS #AI #UAE #SMEs
 ```
@@ -143,7 +143,7 @@ Alt text: Arabic post: a stack of handwritten paper timesheets next to a laptop 
 
 تعمل القراءة على حسابك الخاص في Claude API، أو نُضيف تكلفة الاستخدام إلى فاتورة شهرية منّا.
 
-احجز عرضاً مجانياً — الرابط في البايو.
+اطلب عرضاً توضيحياً مجانياً عبر الإنترنت لمدة 20 دقيقة — الرابط في البايو.
 
 #أبوظبي #الإمارات #ذكاء_اصطناعي #الرواتب #GlobalLinkAE
 ```

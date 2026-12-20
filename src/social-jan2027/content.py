@@ -93,13 +93,13 @@ dict(id='p04', pillar='Arabic', theme='Systems', lang='ar', layout='showcase',
   ig=("نظامك بالعربية والإنجليزية في كل شاشة\n\n"
       "في كل نظام من جلوبال لينك: لوحة الإدارة والتقارير وتطبيق الموظفين على الهاتف — كلها باللغتين، وتنتقل بينهما بضغطة واحدة.\n\n"
       "• ملفات PDF موثّقة برمز QR\n• اعتمادات برمز PIN\n• سجل تدقيق لكل تعديل\n• النظام وبياناته ملك لشركتك\n\n"
-      "احجز عرضًا مجانيًا لمدة 20 دقيقة — الرابط في البايو."),
+      "اطلب عرضاً توضيحياً مجانياً عبر الإنترنت لمدة 20 دقيقة — الرابط في البايو."),
   ig_tags='#أبوظبي #الإمارات #أنظمة_الأعمال #الموارد_البشرية #الرواتب #تحول_رقمي #AbuDhabi #GlobalLinkAE',
   li=("Every Global Link system works in Arabic and English — on every screen, in every report, and in the phone app.\n\n"
       "كل نظام من جلوبال لينك يعمل بالعربية والإنجليزية في كل شاشة وكل تقرير وفي تطبيق الهاتف.\n\n"
       "• QR-verified PDFs · ملفات PDF موثّقة برمز QR\n• Approvals with a pin · اعتمادات برمز PIN\n"
       "• A full audit trail · سجل تدقيق لكل تعديل\n• You own the system and the data · النظام وبياناته ملك لشركتك\n\n"
-      "Book a free 20-minute demo: https://global-link.ae"),
+      "Request a free 20-minute online demo on Microsoft Teams: https://global-link.ae — our team will confirm a time with you, Monday to Thursday."),
   li_tags='#UAE #AbuDhabi #DigitalTransformation #Arabic #SMEs'),
 
 dict(id='p05', pillar='Behind the build', theme='Process', lang='en', layout='steps',
@@ -114,7 +114,7 @@ dict(id='p05', pillar='Behind the build', theme='Process', lang='en', layout='st
   ig=("How a Global Link system gets built 🛠️\n\n"
       "1. Free 20-minute demo\n2. Fixed scope — built around how your business really works\n3. Built in stages you test as they land\n"
       "4. Training in English and Arabic, then go-live\n\n"
-      "Business systems typically go live in 6–12 weeks, in stages. And the system and its data are yours.\n\nBook your demo — link in bio."),
+      "Business systems typically go live in 6–12 weeks, in stages. And the system and its data are yours.\n\nRequest a free 20-minute online demo — link in bio."),
   ig_tags=CORE_IG + ' #ERP #HRSystem #DigitalTransformation #UAESME',
   li=("\"How long will it take?\" is the first question every business owner asks us. Here is the honest answer.\n\n"
       "1. Free 20-minute demo — see a system like yours running.\n"
@@ -276,18 +276,18 @@ dict(id='p13', pillar='Product screen', theme='ISO / QMS', lang='en', layout='sh
   sub='Documents, audits, NCRs, corrective actions and objectives — live on one dashboard, ready for your auditor.',
   dev=[('laptop', 'qms-sample.jpg'), ('phone', 'marine-ncr-ph.jpg')],
   chips=['Document control with versions', 'Audits and NCRs tracked to closure', 'Management review in one click'],
-  note='Sample screens · invented data', foot='Book a free 20-minute demo · ' + SITE,
+  note='Sample screens · invented data', foot='Request a free 20-minute online demo · ' + SITE,
   alt='Sample screens (invented data): ISO 9001 corrective actions on a laptop and a non-conformity report on a phone, headline "ISO 9001, without the binders".',
   ig=("Audit week shouldn't mean a week of hunting for files. 📂\n\n"
       "Global Link's ISO 9001 quality portal keeps documents, audits, non-conformities, corrective actions and quality objectives in one place — "
       "with versions, owners and due dates. When the auditor asks, it's one click.\n\n"
-      "English and Arabic, on desktop and phone.\n\nBook a demo — link in bio."),
+      "English and Arabic, on desktop and phone.\n\nRequest a free 20-minute online demo — link in bio."),
   ig_tags=CORE_IG + ' #ISO9001 #QualityManagement #Compliance',
   li=("Most ISO 9001 systems still live in binders and shared folders. They pass the audit — and then nobody opens them until the next one.\n\n"
       "Global Link's quality portal makes the system part of daily work:\n"
       "• document control with versions and approvals\n• internal audits and NCRs tracked to closure\n"
       "• corrective actions with owners and due dates\n• quality objectives and KPIs on a live dashboard\n• management review pack in one click\n\n"
-      "English and Arabic, desktop and phone.\n\nBook a free 20-minute demo: https://global-link.ae"),
+      "English and Arabic, desktop and phone.\n\nRequest a free 20-minute online demo on Microsoft Teams: https://global-link.ae — our team will confirm a time with you, Monday to Thursday."),
   li_tags='#ISO9001 #QualityManagement #Compliance #UAE #SMEs'),
 
 dict(id='p14', pillar='Arabic', theme='Websites', lang='ar', layout='showcase',
@@ -374,18 +374,18 @@ dict(id='p18', pillar='Product screen', theme='Operations', lang='en', layout='s
   sub='For cleaning, maintenance and field-service companies: jobs, teams, photos, cash and invoices in one portal.',
   dev=[('laptop', 'cleaning.jpg'), ('phone', 'cleaning-ph.jpg')],
   chips=['Job board across cities', 'Team app with before / after photos', 'Cash reconciliation built in'],
-  note='Sample screens · invented company and staff', foot='Book a free 20-minute demo · ' + SITE,
+  note='Sample screens · invented company and staff', foot='Request a free 20-minute online demo · ' + SITE,
   alt='Operations portal job board on a laptop and the team app on a phone, for a cleaning company (sample data).',
   ig=("Running a cleaning or field-service team on WhatsApp groups? 🧽\n\n"
       "Global Link's operations portal puts every job, team and invoice on one board. Teams get their jobs in the app, upload before/after photos and collect payment; "
       "the office sees it live, reconciles cash and invoices the same day.\n\n"
-      "Works across cities, in English and Arabic.\n\nBook a demo — link in bio."),
+      "Works across cities, in English and Arabic.\n\nRequest a free 20-minute online demo — link in bio."),
   ig_tags=CORE_IG + ' #CleaningBusiness #FacilityManagement #FieldService',
   li=("For cleaning and field-service companies, the hardest part of the day is not the work — it is keeping track of it.\n\n"
       "Global Link's operations portal brings it together:\n• one job board across cities and teams\n"
       "• a team app with job details, before/after photos and sign-off\n• cash collected in the field reconciled in the office\n"
       "• invoices and payslips straight from completed jobs\n\n"
-      "Screens shown are samples with an invented company and staff.\n\nBook a free 20-minute demo: https://global-link.ae"),
+      "Screens shown are samples with an invented company and staff.\n\nRequest a free 20-minute online demo on Microsoft Teams: https://global-link.ae — our team will confirm a time with you, Monday to Thursday."),
   li_tags='#FacilityManagement #FieldService #Operations #UAE #SMEs'),
 
 dict(id='p19', pillar='Arabic', theme='AI', lang='ar', layout='showcase',
@@ -418,7 +418,7 @@ dict(id='p20', pillar='Call to action', theme='Brand', lang='en', layout='steps'
   alt='Business meeting photo with the headline "See a system like yours, running" and three steps of the free 20-minute demo.',
   ig=("20 minutes. No slides. A real system, running. 💻\n\n"
       "Tell us your business, and we'll show you a live system for your industry — the screens, the phone app and the reports — then give you a clear plan for what to build first.\n\n"
-      "In English or Arabic, no obligation.\n\nBook your free demo on WhatsApp — link in bio."),
+      "In English or Arabic, no obligation.\n\nRequest your free 20-minute online demo on Microsoft Teams — form or WhatsApp, link in bio. Our team will confirm a time with you, Monday to Thursday."),
   ig_tags=CORE_IG + ' #ERP #HRSystem #DigitalTransformation #UAESME',
   li=("If 2027 is the year you stop running the business on spreadsheets and WhatsApp groups, start with 20 minutes.\n\n"
       "In a free Global Link demo:\n1. You tell us your business — industry, team and what slows you down today.\n"

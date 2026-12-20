@@ -53,7 +53,7 @@ dict(id='b02', pillar='Arabic', theme='Equipment rental', lang='ar', layout='sho
       "• توقيع المشغّل وبصمته وصورته، ورمز PIN للمشرف، وخطاب عهدة باللغتين برمز QR\n"
       "• جداول دوام الرافعات تُقرأ بالذكاء الاصطناعي: اليوم العادي والعمل الإضافي والجمعة والعطل الرسمية\n"
       "• أيام الأعطال لا تُحتسب، والعمل الإضافي يصل إلى رواتب المشغّلين\n\n"
-      "نظام من جلوبال لينك. احجز عرضًا مجانيًا لمدة 20 دقيقة — الرابط في البايو."),
+      "نظام من جلوبال لينك. اطلب عرضاً توضيحياً مجانياً عبر الإنترنت لمدة 20 دقيقة — الرابط في البايو."),
   ig_tags='#أبوظبي #الإمارات #تأجير_المعدات #رافعات #GlobalLinkAE',
   li=("Crane and equipment rental, from handover to invoice — in one system.\n\n"
       "تأجير الرافعات والمعدات، من التسليم إلى الفاتورة، في نظام واحد.\n\n"
@@ -206,7 +206,7 @@ dict(id='b09', pillar='Arabic', theme='Employee app', lang='ar', layout='showcas
       "في تطبيق الموظف من جلوبال لينك:\n"
       "• قسيمة الراتب بالعربية والإنجليزية وتنزيلها PDF\n• طلب الإجازة والموافقة عليها من الهاتف\n"
       "• تنبيه قبل انتهاء التأشيرة أو الهوية\n• تسجيل الحضور من الموقع\n\n"
-      "أقل أسئلة لقسم الموارد البشرية، ووقت أكثر للعمل.\n\nاحجز عرضًا مجانيًا — الرابط في البايو."),
+      "أقل أسئلة لقسم الموارد البشرية، ووقت أكثر للعمل.\n\nاطلب عرضاً توضيحياً مجانياً عبر الإنترنت لمدة 20 دقيقة — الرابط في البايو."),
   ig_tags='#أبوظبي #الإمارات #الموارد_البشرية #الرواتب #GlobalLinkAE',
   li=("Every employee's payslip, on their own phone — in Arabic and English.\n\n"
       "قسيمة راتب كل موظف على هاتفه، بالعربية والإنجليزية.\n\n"
@@ -222,19 +222,19 @@ dict(id='b10', pillar='Call to action', theme='Demo', lang='en', layout='mosaic'
   tag='Free demo', h='Start 2027 with <em>a system built around your business</em>',
   tiles=[('logistics.jpg', 'Logistics'), ('retail.jpg', 'Retail'), ('salon.jpg', 'Salons'), ('gym.jpg', 'Gyms'),
          ('school.jpg', 'Training'), ('restaurant.jpg', 'Restaurants'), ('realestate.jpg', 'Real estate'), ('trading.jpg', 'Trading')],
-  sub='Pick your business type in the live demo · book a free 20-minute call',
+  sub='Pick your business type in the live demo · request a free <span style="white-space:nowrap">20-minute</span> online demo',
   note='Sample screens · invented companies',
   foot='Live demo · ' + DEMO,
   alt='Grid of eight sample system screens for logistics, retail, salons, gyms, training, restaurants, real estate and trading, with the headline "Start 2027 with a system built around your business".',
   ig=("New year, fewer spreadsheets. 🚀\n\n"
       "Pick your business type in the Global Link live demo and see the screens your team would use: logistics, retail, salons, gyms, "
       "training centres, restaurants, real estate, trading and more.\n\n"
-      "Then book a free 20-minute call and we'll show you a system like yours running.\n\nLink in bio."),
+      "Then request a free 20-minute online demo on Microsoft Teams and we'll show you a system like yours running.\n\nLink in bio."),
   ig_tags='#AbuDhabi #UAEBusiness #SmallBusinessUAE #BusinessSoftware #GlobalLinkAE',
   li=("If 2027 is the year your business leaves spreadsheets behind, start with 20 minutes.\n\n"
       "In the Global Link live demo you pick your business type — logistics, retail, salons, gyms, training, restaurants, real estate, trading and more — "
       "and see the screens your team would use every day.\n\n"
-      "Then book a free 20-minute call: we show a system like yours running and answer your questions. Systems go live in stages, "
+      "Then request a free 20-minute online demo on Microsoft Teams — our team will confirm a time with you, Monday to Thursday. We show a system like yours running and answer your questions. Systems go live in stages, "
       "in English and Arabic, and you own the system and the data.\n\n"
       "Try it: https://demo.global-link.ae"),
   li_tags='#UAE #SMEs #DigitalTransformation #ERP #BusinessSoftware'),
