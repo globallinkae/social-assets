@@ -9,7 +9,7 @@ Checks every EN/AR pair in content.py (COMMON, the 8 flyers, OV, OV_SERV) and WA
 import os, re, sys, json, copy, importlib.util
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ALLOW = {'PDF', 'SIF', 'PIN', 'WPS', 'QR', 'SSL', 'CKA', 'Connect', 'Al', 'Ain', 'Community', 'Center', 'Eastwinds', 'UEC',
-         'LumiTech', 'Search', 'Console', 'Claude', 'API', 'Anthropic', 'QuickBooks', 'Online', 'Google', 'Analytics', 'Global', 'Link', 'International', 'LLC', 'PNG', 'SVG'}
+         'LumiTech', 'Search', 'Console', 'Claude', 'API', 'Anthropic', 'QuickBooks', 'Online', 'Google', 'Analytics', 'Global', 'Link', 'International', 'LLC', 'PNG', 'SVG', 'Microsoft', 'Teams'}   # Microsoft Teams: product name (P7, 20 Dec)
 URDU = re.compile('[ٹپچڈڑژکگںھہۃیے]')
 BANNED = [(r'فلج|Falaj', 'Al Falaj'), (r'Civic Cent|المركز المدني', 'client name is Al Ain Community Center (17 Dec)'), (r'غلوبال|جلوبل لينك|قلوبال|جلوبال لنك', 'Arabic brand spelling is جلوبال لينك'),
           (r'Technology Solutions|تكنولوجي سوليوشنز', 'new legal name not applied yet'), (r'\bRs\b|روبية', 'Rs')]

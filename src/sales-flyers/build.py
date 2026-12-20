@@ -4,7 +4,7 @@ and the 2-page services overview (EN and AR) into dist/.
 Needs: pip install qrcode; Node + Playwright (render.js). Fonts are taken from ../website-demos/fonts (OFL)."""
 import os, io, shutil, subprocess, urllib.parse, json
 import qrcode, qrcode.image.svg
-from content import F, COMMON, OV, OV_SERV, CLIENTS, WA, WA_SHOW, SITE, LEGAL, WA_AR, BOOKING
+from content import F, COMMON, OV, OV_SERV, CLIENTS, WA, WA_SHOW, SITE, LEGAL, WA_AR, EMAIL
 
 D = os.path.dirname(os.path.abspath(__file__)); OUT = D + '/out'; DIST = D + '/dist'
 if os.path.exists(OUT): shutil.rmtree(OUT)
@@ -141,8 +141,8 @@ def topbar(lang, lbl):
 def cta(lang, h, p, url):
     c = COMMON[lang]
     return f'''<div class="cta"><div class="c1"><h3>{h}</h3><p>{p}</p>
-<div class="ct"><div><small>{c['wa']}</small><span class="ltr">{WA_SHOW}</span></div><div><small>{c['web']}</small><span class="ltr">{SITE}</span></div></div></div>
-<div class="qr">{qr_svg(BOOKING if BOOKING.startswith('https://') else url)}<span>{c['scan_book'] if BOOKING.startswith('https://') else c['scan']}</span></div></div>
+<div class="ct"><div><small>{c['wa']}</small><span class="ltr">{WA_SHOW}</span></div><div><small>{c['web']}</small><span class="ltr">{SITE}</span></div><div><small>{c['email']}</small><span class="ltr">{EMAIL}</span></div></div></div>
+<div class="qr">{qr_svg(url)}<span>{c['scan']}</span></div></div>
 <div class="legal"><span>{LEGAL[lang]}</span><span class="ltr">{SITE}</span></div>'''
 
 def flyer_page(fl, lang):
@@ -176,7 +176,7 @@ def overview(lang):
     why = ''.join(f'<div class="ft"><b>{a}</b><span>{b}</span></div>' for a, b in o['why'])
     ind = ''.join(f'<span>{x}</span>' for x in o['ind'])
     cl = ''.join(f'<span class="ltr">{x}</span>' for x in CLIENTS)
-    wa_t = 'Hello Global Link, I would like to book a free online demo.' if lang == 'en' else 'مرحباً جلوبال لينك، أود حجز عرض توضيحي عبر الإنترنت.'
+    wa_t = 'Hello Global Link, I would like to request a free online demo.' if lang == 'en' else 'مرحباً جلوبال لينك، أود طلب عرض توضيحي مجاني عبر الإنترنت.'
     p2 = f'''<section class="pg ov"{d}><div class="band" style="background-image:url(img/globallink-0014.jpg)"><div>{o['why_h']}</div></div>
 <div class="body" style="padding-top:7mm"><div class="why">{why}</div>
 <div><h2>{o['how_h']}</h2><div class="steps">{how}</div></div>

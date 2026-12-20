@@ -7,8 +7,9 @@ into one upload folder (72 pages since v1.6, shared img/) and tests every page.
 python3 ../ads-month1/lp.py            # month-1 pages (HTML only if the original screens are not present)
 for s in industry-lp industry-lp-2 industry-lp-3 industry-lp-4 industry-lp-5; do (cd ../$s && python3 build.py); done
 python3 bundle.py                      # -> out/lp + out/README-UPLOAD.txt + out/pages.csv
-python3 cta_v2.py                      # v2.0 (P7): online-demo booking buttons, {BOOKING_URL} (or BOOKING_URL=<link>)
-node check_book.js out/lp placeholder  # booking buttons (or: node check_book.js out/lp <link>)
+python3 cta_v2.py                      # v2.1 (P7 rework 20 Dec): "Request a free 20-minute online demo (Microsoft Teams)" -> form with the 22:09 questions; no booking link
+node check_request.js out/lp           # request buttons + new form questions + POST fields
+php contact_mail_v2.php --preview dist # enquiry email layout for contact.php (build only) -> dist/preview.html
 python3 lint.py out/lp out             # static checks
 OUT=out/check-results.json node check.js out/lp   # Playwright: layout 1440/390, WhatsApp, form empty/OK/fail
 python3 report.py                      # -> out/QA-REPORT.md + dist/global-link-landing-pages-all-v1.1.zip

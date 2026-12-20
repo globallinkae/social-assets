@@ -72,3 +72,10 @@ Abrar 19 Dec: sales by online meetings first (Microsoft Bookings + Teams). CTA b
 - QR codes: still WhatsApp (same pre-filled texts, so the flyer QR codes are identical; overview QR text now asks for a free online demo). Label "Scan to book on WhatsApp" / «امسح للحجز عبر واتساب».
 - `BOOKING = '{BOOKING_URL}'` in content.py: once it is the real Microsoft Bookings https link, `python3 build.py` puts that link in every QR code instead (label "Scan to book a free demo" / «امسح لحجز عرض مجاني»). Note: print-qa then reports "QR not wa.me" by design — check the QR by phone instead.
 - render.js 0 problems (flyer 04 AR back page fits after shortening the QR label); print-qa 0 problems, 9 warnings (same 145-ppi hero photos + brand words as before). Same file names. Not printed, not sent.
+
+## P7 rework (20 Dec 2026) — v1.4: online demo by request (replaces v1.3)
+Abrar 19 Dec 22:06: no public booking page — enquiries go to info@global-link.ae and the Global Link support team confirms a time (Mon–Thu).
+- CTA band on all 8 flyers (EN + AR) and the overview: "Request a free 20-minute online demo (Microsoft Teams)" / «اطلب عرضاً مجانياً لمدة 20 دقيقة عبر Microsoft Teams» (overview AR «اطلب عرضاً توضيحياً مجانياً لمدة 20 دقيقة عبر الإنترنت (Microsoft Teams)»); text starts "Our team will confirm a time with you, Monday to Thursday." / «يؤكد فريقنا الموعد معك من الإثنين إلى الخميس.»
+- Contact row: WhatsApp · Website · **Email info@global-link.ae** (new, constant EMAIL in content.py). QR = WhatsApp (flyer texts unchanged; overview text "request a free online demo"); label "Scan to request on WhatsApp" / «امسح للطلب عبر واتساب» (one line on the AR pages).
+- `BOOKING` / `{BOOKING_URL}` removed. qa/qa_ar.py allow-list + Microsoft, Teams (product name).
+- Checks: render 0 problems (flyer 04 AR back page 2 px free); qa_ar 271 pairs 0 problems (3 known length warnings), selftest 9/9; print-qa 10 PDFs 0 problems, 9 warnings (known 145-ppi photos + brand words). Same file names. Not printed, not sent.

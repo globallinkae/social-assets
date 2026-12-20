@@ -1,21 +1,26 @@
-Global Link - ALL landing pages in one bundle v2.0 (built 19 Dec 2026, NOT uploaded)
+Global Link - ALL landing pages in one bundle v2.1 (built 20 Dec 2026, NOT uploaded)
 This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-6 v1.0). 74 pages
 (37 English + 37 Arabic) + one shared img/ folder (90 images).
 
-WHAT CHANGED IN v2.0 (19 Dec, night) - sales by online demo first (Abrar, 19 Dec)
-- Every page (74): the main button is now "Book a free 20-minute online demo (Microsoft Teams)" /
-  «احجز عرضاً توضيحياً مجانياً لمدة 20 دقيقة عبر الإنترنت (Microsoft Teams)», with a line under it: on Microsoft
-  Teams, at a time that suits you, no visit needed. The enquiry form is the second button ("Send an enquiry";
-  websites keeps "Get a free quote"). The header button "WhatsApp us" became "Book a free demo".
-- Form section: heading "Book a free 20-minute online demo" + a booking button above the form; the form itself,
-  its checks and the WhatsApp fallback are unchanged.
-- WhatsApp stays (floating green button, and on ai-payroll the "send one timesheet page" button). Its pre-filled
-  message now asks to book a free 20-minute online demo (Microsoft Teams).
-- BOOKING LINK: still the placeholder {BOOKING_URL}. It sits ONCE per page, in the small script at the end of
-  <body> (var B=...). While it is the placeholder, the booking buttons simply scroll to the form, so the pages
-  work as they are. When the Microsoft Bookings page exists: rebuild with
-  BOOKING_URL=<link> python3 src/lp-qa/cta_v2.py (after bundle.py), or replace {BOOKING_URL} in the 74 files.
-  GA4: book_demo_click (every click) + generate_lead {method: booking} once the link is real.
+WHAT CHANGED IN v2.1 (20 Dec 2026, early morning) - online demo by REQUEST (Abrar 19 Dec 22:06 + 22:09)
+- Replaces v2.0 (19 Dec night, DO NOT USE: it had a public "Book a time" link {BOOKING_URL}, retired by Abrar).
+- Every page (74): main button "Request a free 20-minute online demo (Microsoft Teams)" /
+  «اطلب عرضاً توضيحياً مجانياً عبر الإنترنت لمدة 20 دقيقة (Microsoft Teams)» -> opens the page's enquiry form;
+  second button WhatsApp; line under them "Our team will confirm a time with you, Monday to Thursday."
+  Header button "WhatsApp us" -> "Request a free demo". No booking link anywhere; no booking script.
+- Form section heading "Request a free 20-minute online demo"; the form now asks the qualifying questions:
+  name, company, mobile/WhatsApp, email (optional), industry (pre-filled with the page's industry, can be changed),
+  number of staff (or children on the nursery page; skipped where the "need" list already asks the size),
+  what they need, meeting type (online demo on Microsoft Teams = default / office visit subject to availability),
+  preferred day (any / Monday-Thursday) and time (10:00-12:00 / 12:00-15:00), message. Button "Request my online
+  demo" (websites: "Send request"). Thank-you: our team will confirm a time (Mon-Thu).
+- The form posts the new fields industry, size, meeting, day, time to /contact.php together with the old ones.
+  How the live contact.php treats unknown fields cannot be seen from outside (the PHP is only on the server).
+  Before or with this upload, contact.php should build the email to info@global-link.ae as described in
+  CONTACT-EMAIL-LAYOUT.md (drop-in code: contact_mail_v2.php, both in this zip, NOT uploaded; the server change
+  needs Abrar's OK). Until then the new answers may be missing from the email.
+- WhatsApp pre-filled text asks to request the online demo; if contact.php fails, WhatsApp opens with every
+  answer labelled in the page language.
 - Text, pictures and prices otherwise the same as v1.12.
 
 WHAT CHANGED IN v1.12 (18 Dec, afternoon)
