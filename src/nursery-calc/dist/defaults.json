@@ -1,0 +1,18 @@
+{
+ "children": 80,
+ "days": 22,
+ "t_rep_now": 4,
+ "t_rep_app": 1.5,
+ "notices": 20,
+ "t_not_now": 20,
+ "t_not_app": 5,
+ "invoices": 80,
+ "t_fee_now": 8,
+ "t_fee_app": 2,
+ "obs": 4,
+ "t_obs_now": 10,
+ "t_obs_app": 5,
+ "h_pay_now": 8,
+ "h_pay_new": 3,
+ "rate": ""
+}
