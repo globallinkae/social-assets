@@ -4,7 +4,7 @@ All copy in one place (EN + AR). Drafts only: nothing here has been sent to anyo
 No prospect data in this file (the repo is public). No prices except "One-page website from AED 2,500".
 Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Global Link team (20 Dec rule: Abrar is never named in Global Link material)."""
 
-VERSION = "v1.7 · 21 Dec 2026"
+VERSION = "v1.8 · 23 Dec 2026"
 SIGN_EN = "Global Link team · +971 50 524 2292 · global-link.ae"
 SIGN_AR = "فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
 EMAIL_SIGN = "Kind regards,\nGlobal Link team\nGlobal Link Technology Solutions, Abu Dhabi\n+971 50 524 2292 · info@global-link.ae · global-link.ae\nOnline demos Monday to Thursday"
@@ -43,7 +43,7 @@ SEG = [
          d5_en="I made a short screen video that shows a nursery morning in our system: children checked in, the parent app updated with a photo, and the fee reminder going out on its own. Shall I send it here? It takes under a minute to watch.",
          d5_ar="أعددتُ فيديو قصيراً يعرض صباحاً في الحضانة على نظامنا: تسجيل حضور الأطفال، وتحديث تطبيق أولياء الأمور بصورة، وإرسال تذكير الرسوم تلقائياً. هل أرسله لكم هنا؟ مدته أقل من دقيقة.",
          mail_subj="A one-minute look at a nursery morning in our system",
-         demo="Parent app (photos, daily report, fee statement) → morning attendance and pick-up → fees and reminders → staff payroll with the WPS file. Show the SAMPLE nursery screens (nurseries landing page: dashboard, parent app, class tablet, staff policies); CKA Connect may be named as built by Global Link, but show no real CKA screen and quote no CKA figures.",
+         demo="Parent app (photos, daily report, fee statement) → morning attendance and pick-up → fees and reminders → staff payroll with the WPS file. Start with the nursery admin time calculator (offline HTML, EN / AR): type in THEIR children, nursery days and minutes per report, notice, invoice and observation — an estimate from their own numbers, never a quote. Show the SAMPLE nursery screens (nurseries landing page: dashboard, parent app, class tablet, staff policies); CKA Connect may be named as built by Global Link, but show no real CKA screen and quote no CKA figures.",
          tpl="SYS-NURSERY (+ SYS-APP, CARE)"),
     dict(key="contracting", set="Set 1 (item 6)", en="Contracting companies", ar="شركات المقاولات",
          topic_en="site attendance, AI timesheet reading and WPS payroll",
@@ -408,6 +408,7 @@ SCRIPT_PREP = [
     "Pick the segment's demo path below and open the screens before the call (sample screens with invented data only — never a live client screen).",
     "Have the matching flyer (item 12) and the proposal template code ready.",
     "Timesheet / payroll segments (contracting, manpower, cleaning, security, facility): open the payroll time calculator (Global-Link-Payroll-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the hours-saved estimate in the recap; no AED value unless they give an office-hour cost.",
+    "Nurseries: open the nursery admin time calculator (Global-Link-Nursery-Admin-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the staff-hours-saved estimate in the recap; no AED value unless they give a staff-hour cost.",
     "Microsoft Teams ready: camera and screen share tested, phone on silent, notifications off, a clean browser with no other client tabs (full checklist in the online demo kit).",
 ]
 
@@ -443,6 +444,7 @@ CLOSE = [
 ]
 
 REVIEW = [
+    "v1.8 (23 Dec): the nurseries demo path and the call prep use the nursery admin time calculator (item 20bf) — the nursery's own numbers on screen, estimate only, not a quote. The calculator is not on the website and shows no product name or prices.",
     "v1.7 (21 Dec): timesheet / payroll demo paths (contracting, manpower, cleaning) and the call prep use the payroll time calculator (item 20bd) — the client's own numbers on screen, estimate only, not a quote. The calculator is not on the website.",
     "Arabic text written and checked by Claude (formal MSA). Abrar to read the Arabic before first use.",
     "v1.6 (20 Dec): no booking link anywhere — demo asks read \"reply with a day that suits you (Monday to Thursday) and our team will send the invite\"; the Global Link support team schedules the Teams call (enquiry-to-meeting SOP). Sign-offs read \"Global Link team\" (rule 20 Dec: Abrar is never named in Global Link material); messages Abrar sends after a demo may still use \"I\".",

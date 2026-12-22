@@ -3,7 +3,7 @@
 Checks every message row (ROWS from build.py logic, re-created here from content.py) and the objection / discovery / script texts:
  - placeholders: only the documented set; EN and AR of the same message use the same placeholders
  - prices: no AED amount except 2,500; no Rs
- - banned: Al Falaj / فلج, Urdu-only letters, wrong Arabic brand spellings, new legal name, unfilled {topic}/{d5}
+ - banned: Al Falaj / فلج, Urdu-only letters, wrong Arabic brand spellings, old company name (Global Link International, since 22 Dec 2026), unfilled {topic}/{d5}
  - sequence A (cold) messages: no client names (UEC, CKA, Eastwinds, LumiTech, Al Ain Community Center)
  - Arabic: Latin comma / question mark inside Arabic sentences, Latin words outside an allow-list
  - WhatsApp length (warn > 900 chars), paragraph parity EN vs AR, double spaces, trailing spaces
@@ -31,7 +31,7 @@ def check_text(where, t, lang, cold=False, wa=False):
     if re.search(r'Muhammad Abrar|محمد أبرار|[Ff]ounder|مؤسس', t): problems.append(f"{where}: names Abrar / 'founder' (rule 20 Dec)")
     if 'BOOKING' in t or 'Book a time' in t or 'احجزوا' in t or 'Pick a time' in t: problems.append(f"{where}: booking link / self-booking ask (retired 19 Dec 22:06)")
     if re.search(r'\b650\b', t): problems.append(f"{where}: UEC figure 650 - no real client figures (17 Dec)")
-    if 'Technology Solutions' in t or 'S.P.C' in t: problems.append(f"{where}: new legal name")
+    if 'Global Link International' in t or 'إنترناشيونال' in t: problems.append(f"{where}: old company name (legal name since 22 Dec 2026: Global Link Technology Solutions L.L.C - S.P.C)")
     if 'غلوبال' in t or 'جلوبل ' in t or 'قلوبال' in t: problems.append(f"{where}: Arabic brand spelling")
     if cold:
         for c in CLIENTS:
@@ -108,7 +108,7 @@ if os.path.exists(D + '/dist/follow-up-messages.csv'):
     if len(rows) != exp: problems.append(f"csv has {len(rows)} rows, expected {exp}")
 
 rep = [f"# Sales follow-up kit · QA report ({VERSION})", "", f"Segments: {len(SEG)} · message rows: {stats.get('message rows')} · problems: {len(problems)} · warnings: {len(warns)}", "",
-       "Checks: placeholders (allowed set, EN = AR), prices (only AED 2,500), Rs, Al Falaj, new legal name, Arabic brand spelling, client names in cold (sequence A) messages, "
+       "Checks: placeholders (allowed set, EN = AR), prices (only AED 2,500), Rs, Al Falaj, old company name, Arabic brand spelling, client names in cold (sequence A) messages, "
        "Urdu/Persian letters, Latin punctuation and Latin words in Arabic, WhatsApp length > 900, paragraph parity, double/trailing spaces, segment fields, proposal template codes, day-0 source files, csv row count.", "",
        "## Problems", ""] + ([f"- {p}" for p in problems] or ["- none"]) + ["", "## Warnings", ""] + ([f"- {w}" for w in warns] or ["- none"]) + [""]
 open(D + '/dist/QA-REPORT.md', 'w', encoding='utf-8').write('\n'.join(rep))

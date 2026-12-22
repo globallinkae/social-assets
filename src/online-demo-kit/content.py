@@ -1,6 +1,6 @@
-# Global Link · P6 Online demo kit (v1.3, 21 Dec 2026 — payroll time calculator in the ai-payroll script; v1.2, 20 Dec 2026 — name sweep: Global Link team sign-off; v1.1, 19 Dec 2026) — all copy, EN + AR.
+# Global Link · P6 Online demo kit (v1.4, 23 Dec 2026 — nursery admin time calculator in the nursery script; v1.3, 21 Dec 2026 — payroll time calculator in the ai-payroll script; v1.2, 20 Dec 2026 — name sweep: Global Link team sign-off; v1.1, 19 Dec 2026) — all copy, EN + AR.
 # Online meetings first: the Global Link support team schedules every demo (private Bookings link or Teams invitation from Abrar's calendar); clients never see a public booking page. No prices, no client figures, sample data only.
-V = 'v1.3'
+V = 'v1.4'
 import os, importlib.util
 _spec = importlib.util.spec_from_file_location('sop_content', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'enquiry-sop', 'content.py'))
 _sop = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_sop)  # P8 SOP: staff messages, LINK = {PRIVATE_BOOKING_LINK}
@@ -27,6 +27,7 @@ CHECKLIST = [
         'Open the demo tabs in a separate browser profile used only for demos (no client bookmarks, no saved passwords showing).',
         'Sample logins ready and tested (demo nursery / sample portal / demo websites). No real client login anywhere on screen.',
         'Intro deck open (5 screens, EN or AR to match the enquiry language).',
+        'Nursery & school platform: nursery admin time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last nursery\'s.',
         'AI reading + payroll: payroll time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last client\'s.',
     ]),
     ('10 minutes before', [
@@ -54,7 +55,7 @@ CHECKLIST = [
 SCRIPTS = [
   dict(code='nursery', en='Nursery & school platform', ar='منصة الحضانات والمدارس',
        who='Nursery owners, managers and admin heads (UAE first: Abu Dhabi, then Dubai and the other emirates; also academies and tuition centres).',
-       tabs=['Intro deck (5 screens)', 'Sample nursery portal: "Today at a glance" (classes, children in, daily reports, fees)',
+       tabs=['Intro deck (5 screens)', 'Nursery admin time calculator (offline HTML, EN / AR button top right): Global-Link-Nursery-Admin-Time-Calculator.html', 'Sample nursery portal: "Today at a glance" (classes, children in, daily reports, fees)',
              'Parent app on a phone frame: today\'s report, photo, fees', 'Class tablet: sign-in with a teacher pin, attendance, daily log',
              'Staff & payroll sample screens (leave, payslip, WPS file)', 'Demo nursery with invented families, once it is ready (Stage 1)'],
        pain_en=[
@@ -66,13 +67,13 @@ SCRIPTS = [
            '«أين يذهب معظم الوقت: التقارير اليومية، أم رسائل أولياء الأمور، أم الرسوم والتذكيرات، أم الموظفون والرواتب؟»',
            '«ما أكثر ما يشتكي منه أولياء الأمور؟»'],
        show=[
-           ('2–5', 'Discover', 'Number of children and classes, current tools (paper, WhatsApp groups, Excel, another app), authority (ADEK, KHDA, other), who decides.'),
+           ('2–5', 'Discover + their numbers', 'Number of children and classes, current tools (paper, WhatsApp groups, Excel, another app), authority (ADEK, KHDA, other), who decides. Share the nursery admin time calculator and type THEIR answers in with them (children, nursery days, minutes per daily report, notices, fee invoices, learning-journal observations, staff and payroll hours); leave the staff-hour cost empty unless they give it. Say: "This is an estimate from your own numbers, not a quote." Note the hours saved for the recap.'),
            ('5–8', 'Parent app first (the result)', 'Phone frame: "Great day!" card, lunch and nap, a class photo, a message, the fee due. Say: "This is what every parent sees by 5 pm, without one WhatsApp group."'),
            ('8–11', 'How it gets there', 'Class tablet: teacher signs in with a pin, marks attendance, adds meals, naps and a photo in a few taps. The daily report builds itself.'),
            ('11–13', 'Office view', 'Today at a glance: children in, reports sent, fees overdue. Fee reminders go out on their own; invoices and receipts in English and Arabic.'),
            ('13–14', 'Staff, if relevant', 'Leave, staff attendance, payslips and the WPS file in the same platform (Staff, HR & payroll module).'),
            ('14–17', 'Questions and objections', 'Ask: "What would stop this from working in your nursery?" Use the answers below.'),
-           ('17–20', 'Close', 'Agree the trial or the proposal, the date, and who joins the next call.'),
+           ('17–20', 'Close', 'Agree the trial or the proposal, the date, and who joins the next call. Reload the calculator (back to the example numbers) before you stop sharing.'),
        ],
        objections=[
            ('"Our parents already use WhatsApp."', '«أولياء الأمور يستخدمون واتساب بالفعل.»',
@@ -199,7 +200,7 @@ MESSAGES = [
   _staff('T1', 'enquiry-link'), _staff('T1b', 'enquiry-slots'), _staff('T2', 'confirm'), _staff('T3', 'reminder'),
   _staff('T4', 'noshow'), _staff('T5', 'weekend'),
   dict(key='thanks', by='abrar', en='Same-day thank-you + recap + next step', ar='شكر في اليوم نفسه + ملخص + الخطوة التالية',
-       when='Within 2 hours of the call, WhatsApp and email. Use their own words for the goal. AI reading + payroll: add the calculator result to {what}, e.g. "your estimate from your own numbers: about {hours} hours a month saved (an estimate, not a quote)".',
+       when='Within 2 hours of the call, WhatsApp and email. Use their own words for the goal. AI reading + payroll: add the calculator result to {what}, e.g. "your estimate from your own numbers: about {hours} hours a month saved (an estimate, not a quote)". Nursery & school platform: the same with the nursery admin time calculator result ("about {hours} staff hours a month").',
        wa_en=f"""Hello {{name}}, thank you for your time today. A short recap:
 • Your main goal: {{goal}}
 • What we showed: {{what}}
@@ -341,6 +342,7 @@ INTRO = {
 }
 
 REVIEW = [
+    'v1.4 (23 Dec 2026): the nursery & school platform script uses the nursery admin time calculator (item 20bf, offline HTML EN / AR) in minutes 2–5 — the nursery\'s own numbers on screen (daily reports, notices, fees, learning journals, staff and payroll), staff hours saved go into the recap. Estimate only, never a quote; no AED value unless the nursery gives a staff-hour cost. Pre-demo checklist: calculator open and reloaded. The calculator shows no product name, prices or online-payment claim and is NOT on the website (a public page needs Abrar\'s OK).',
     'v1.3 (21 Dec 2026): the AI reading + payroll script uses the payroll time calculator (item 20bd, offline HTML EN / AR) in minutes 2–5 — the client\'s own numbers on screen, hours saved go into the recap. Estimate only, never a quote; no AED value unless the client gives an office-hour cost. Pre-demo checklist: calculator open and reloaded. The calculator is NOT on the website (a public page needs Abrar\'s OK).',
     'v1.2 (20 Dec 2026, name sweep): every sign-off, email signature and intro screen 5 now reads "Global Link team" / «فريق جلوبال لينك» with info@global-link.ae (standing rule 20 Dec: never name Abrar or call anyone "founder" in Global Link material). The staff messages come from the P8 SOP v1.1.',
     'Arabic written and checked by Claude (formal MSA). Abrar to read it once before first use.',

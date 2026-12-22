@@ -38,3 +38,6 @@ Day-0 messages live in ../target-lists, -2, -3, -4 and -5 (messages.md). Proposa
 
 ## v1.7 (21 Dec 2026, item 20be)
 Demo paths for contracting, manpower and cleaning start with the payroll time calculator (../payroll-calc); call prep line added for timesheet / payroll segments. Messages unchanged (270 rows). qa.py 0 problems / 0 warnings. v1.6 PDF / xlsx removed from dist/.
+
+## v1.8 (23 Dec 2026, item 20bg)
+Nurseries demo path starts with the nursery admin time calculator (../nursery-calc, item 20bf); call prep line added for nurseries. Messages unchanged (270 rows). qa.py: the legal-name check is now the right way round — it fails on the OLD name "Global Link International" / «إنترناشيونال» (legal name Global Link Technology Solutions L.L.C – S.P.C since 22 Dec 2026); before this fix the v1.7 rebuild of 22 Dec reported 58 false "new legal name" problems. Now 0 problems / 0 warnings. v1.7 PDF / xlsx removed from dist/.
