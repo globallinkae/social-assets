@@ -175,7 +175,7 @@ h.append(f"""<div class=cover><div class=b><img src=img/logo.png>Global Link</di
 <div class=flow><div><b>1</b>Enquiry arrives at info@, form or WhatsApp</div><div><b>2</b>Reply within 2 working hours and confirm (the form has the details)</div>
 <div><b>3</b>Send the private Bookings link (or offer 2 slots and send the Teams invitation)</div><div><b>4</b>The meeting lands in Abrar's calendar; log it</div></div>
 <div class=hours><div><b>Mon–Thu · 10:00–15:00</b>Online demos on Microsoft Teams</div><div><b>Friday</b>No meetings</div><div><b>Sat–Sun</b>WhatsApp replies only (calls are Abrar's own)</div></div></div>
-<div class=cnote>Procedure in English · client messages in English and Arabic · internal draft, {DATE} · Global Link International LLC, Abu Dhabi.</div></div>""")
+<div class=cnote>Procedure in English · client messages in English and Arabic · internal draft, {DATE} · Global Link Technology Solutions L.L.C – S.P.C, Abu Dhabi.</div></div>""")
 
 h.append("<h2>Where enquiries arrive and targets</h2><table><tr><th>Channel</th><th>Where</th><th>Note</th></tr>" +
          ''.join(f'<tr><td class=s>{E(a)}</td><td>{E(b)}</td><td>{E(c)}</td></tr>' for a, b, c in SOURCES) + "</table>")

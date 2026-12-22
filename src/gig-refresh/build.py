@@ -100,7 +100,7 @@ AR_LINE = {'g1-hr': 'رواتب وحضور وانصراف — بالعربية �
            'g4-web': 'موقع ثنائي اللغة بتصميم عربي صحيح', 'g6-nur': 'بوابة الحضانة مع تطبيق لأولياء الأمور', 'g8-soc': 'محتوى شهري بالعربية والإنجليزية',
            'g9-ai': 'الذكاء الاصطناعي يقرأ مستنداتك', 'g10-one': 'موقع من صفحة واحدة، جاهز خلال أيام'}
 
-def foot(note): return f'<div class="foot"><div class="brand"><img src="img/logo.png" alt=""><div><b>Global Link International</b><span>Abu Dhabi · business systems and websites</span></div></div>{f"<div class=note>{note}</div>" if note else ""}</div>'
+def foot(note): return f'<div class="foot"><div class="brand"><img src="img/logo.png" alt=""><div><b>Global Link Technology Solutions</b><span>Abu Dhabi · business systems and websites</span></div></div>{f"<div class=note>{note}</div>" if note else ""}</div>'
 def page(w, h, body, cls=''): return f'<!doctype html><html lang="en"><head><meta charset="utf-8"><style>{CSS}</style></head><body class="{cls}{" t43" if h > 800 else ""}" style="--W:{w}px;--H:{h}px">{body}</body></html>'
 def chip(): return f'<span class="chip">English&nbsp;·&nbsp;<span class="ar">العربية</span></span>'
 

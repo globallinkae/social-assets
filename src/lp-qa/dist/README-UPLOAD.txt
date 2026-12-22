@@ -1,6 +1,14 @@
-Global Link - ALL landing pages in one bundle v2.1 (built 20 Dec 2026, NOT uploaded)
-This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-6 v1.0). 74 pages
-(37 English + 37 Arabic) + one shared img/ folder (90 images).
+Global Link - ALL landing pages in one bundle v2.2 (built 22 Dec 2026, NOT uploaded)
+This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-6 v1.0). 72 pages
+(36 English + 36 Arabic) + one shared img/ folder (87 images).
+
+WHAT CHANGED IN v2.2 (22 Dec 2026)
+- PRIVATE OFFICE REMOVED COMPLETELY (Abrar, 22 Dec): private-offices.html, private-offices-ar.html and their
+  three sample screens (img/office.jpg, img/office-ph.jpg, img/office-audit.jpg) are gone. No other page linked
+  to them. The other 72 pages are the same as v2.1.
+- ON THE SERVER: if these files were uploaded before, DELETE them from public_html/lp/ (uploading this zip does
+  not remove them): private-offices.html, private-offices-ar.html, img/office.jpg, img/office-ph.jpg,
+  img/office-audit.jpg. The form type value "private-offices" can be removed from contact.php's list.
 
 WHAT CHANGED IN v2.1 (20 Dec 2026, early morning) - online demo by REQUEST (Abrar 19 Dec 22:06 + 22:09)
 - Replaces v2.0 (19 Dec night, DO NOT USE: it had a public "Book a time" link {BOOKING_URL}, retired by Abrar).
@@ -106,7 +114,7 @@ WHAT CHANGED IN v1.1 (13 Dec)
 
 UPLOAD (only after Abrar's Go Ahead)
 1. cPanel > File Manager > public_html/ > create the folder lp (if it is not there yet).
-2. Upload the CONTENTS of the lp/ folder in this zip into public_html/lp/ (74 .html files + img/). Overwrite is fine.
+2. Upload the CONTENTS of the lp/ folder in this zip into public_html/lp/ (72 .html files + img/). Overwrite is fine.
 3. Test: open https://global-link.ae/lp/websites.html and one industry page on a phone; press the form button once
    with the form empty (it must show the red message and send nothing), then send one real test enquiry.
 4. Check the test enquiry ARRIVED where contact.php delivers leads (mailbox / leads list) with its type, page and
@@ -118,13 +126,13 @@ FORM + TRACKING
 - Every form posts to /contact.php with: name, company, phone, email, need, message, type, source, channel, campaign,
   page, gclid. If contact.php answers with an error, WhatsApp +971 50 524 2292 opens with the details filled in.
 - If contact.php only accepts a fixed list of "type" values, it must accept ALL of these:
-  ai-payroll, website, cleaning, clinics, contracting, it-companies, manpower, nurseries, private-offices, retail, gyms, logistics, marine, real-estate, restaurants, salons-spas, schools-training, trading, auto-garages, car-rental, events, interior-fitout, laundry, security-services, ac-mep-maintenance, accounting-firms, pest-control, pharmacies, printing-signage, travel-agencies, catering, engineering-consultancies, furniture-joinery, law-firms, recruitment-agencies, veterinary-clinics, equipment-rental
+  ai-payroll, website, cleaning, clinics, contracting, it-companies, manpower, nurseries, retail, gyms, logistics, marine, real-estate, restaurants, salons-spas, schools-training, trading, auto-garages, car-rental, events, interior-fitout, laundry, security-services, ac-mep-maintenance, accounting-firms, pest-control, pharmacies, printing-signage, travel-agencies, catering, engineering-consultancies, furniture-joinery, law-firms, recruitment-agencies, veterinary-clinics, equipment-rental
   (the websites pages send "website"; every other page sends its page name).
 - GA4 G-LHDRMET5RN: generate_lead on form submit and on every WhatsApp click (+ whatsapp_click). UTM tags + gclid kept.
 
 PAGES BY SET (each also has an Arabic page: <name>-ar.html)
   Month-1 ad pages: ai-payroll, websites
-  Industry set 1: cleaning, clinics, contracting, it-companies, manpower, nurseries, private-offices, retail
+  Industry set 1: cleaning, clinics, contracting, it-companies, manpower, nurseries, retail
   Industry set 2: gyms, logistics, marine, real-estate, restaurants, salons-spas, schools-training, trading
   Industry set 3: auto-garages, car-rental, events, interior-fitout, laundry, security-services
   Industry set 4: ac-mep-maintenance, accounting-firms, pest-control, pharmacies, printing-signage, travel-agencies

@@ -8,9 +8,10 @@
 #   guidance   = rough floor discussed 5 Nov 2026 (starter-kits doc), not confirmed
 #   suggested  = Claude's suggestion only (9 Dec 2026), Abrar to set; NOT put in list_price
 #
-# Brand/legal: "Global Link" brand, legal name Global Link International LLC (rebrand NOT applied yet).
+# Brand/legal: "Global Link" brand; legal name Global Link Technology Solutions L.L.C - S.P.C, Abu Dhabi licence CN-6932282 (applied 22 Dec 2026).
 
-COMPANY = "Global Link International LLC"
+COMPANY = "Global Link Technology Solutions L.L.C – S.P.C"
+LICENCE = "Licence CN-6932282"
 
 # ---------------------------------------------------------------- price-list lines
 # portal_section maps to the portal v1.2 price list: package | module | monthly plan | rate

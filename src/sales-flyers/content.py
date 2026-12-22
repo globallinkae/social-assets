@@ -2,14 +2,14 @@
 """Copy for the Global Link sales flyers (A4, English front + Arabic back) and the 2-page services overview.
 Rules: big-company tone, no small counts, approved client names only (UEC, CKA Connect, Eastwinds, LumiTech,
 Al Ain Community Center), no prices except "One-page website from AED 2,500", invented people only, no national dress,
-legal name Global Link International LLC (rebrand not applied yet). Arabic brand spelling: جلوبال لينك."""
+legal name Global Link Technology Solutions L.L.C - S.P.C, licence CN-6932282 (applied 22 Dec 2026). Arabic brand spelling: جلوبال لينك."""
 
 WA = '971505242292'
 WA_SHOW = '+971 50 524 2292'
 SITE = 'global-link.ae'
 EMAIL = 'info@global-link.ae'   # P7 rework (20 Dec 2026, v1.4): enquiries go to info@; no public booking link (retired 19 Dec 22:06)
-LEGAL = {'en': 'Global Link International LLC · Abu Dhabi, United Arab Emirates',
-         'ar': 'Global Link International LLC · أبوظبي، الإمارات العربية المتحدة'}
+LEGAL = {'en': 'Global Link Technology Solutions L.L.C – S.P.C · Licence CN-6932282 · Abu Dhabi, United Arab Emirates',
+         'ar': 'جلوبال لينك لحلول تقنية المعلومات ذ.م.م - ش.ش.و · رخصة رقم CN-6932282 · أبوظبي، الإمارات العربية المتحدة'}
 
 COMMON = {
  'en': dict(feats_h='What you get', see_h='See it working', cta_h='Request a free 20-minute online demo (Microsoft Teams)',

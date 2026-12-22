@@ -29,7 +29,6 @@ AR = re.compile(r'[؀-ۿ]')
 URDU = re.compile(r'[ٹڈڑںھہےۓ]')  # ٹ ڈ ڑ ں ھ ہ ے ۓ
 BANNED = [(re.compile(r'civic\s*cent', re.I), 'old client name (Al Ain Community Center)'), (re.compile(r'al[\s-]*falaj', re.I), 'Al Falaj'), (re.compile('فلج'), 'Falaj (AR)'),
           (re.compile('غلوبال'), 'wrong AR brand spelling غلوبال'), (re.compile(r'\bRs\.?\s?\d|\bPKR\b|\bINR\b'), 'Rs/PKR/INR price'),
-          (re.compile(r'Technology Solutions', re.I), 'new legal name (not applied yet)'),
           (re.compile(r'lorem|ipsum|TODO|FIXME|\{\{?\s*\w+\s*\}?\}', re.I), 'placeholder text')]
 # Latin words allowed on Arabic pages (brands, products, standards, units)
 ALLOWED_LATIN = set('''global link ae www com wa me whatsapp iso uec cka connect eastwinds lumitech al ain civic community center centre
@@ -110,7 +109,7 @@ def run(paths):
             if kind != 'proposals':
                 bad = [a for a in amounts if a.replace(',', '') not in ('2500',)]
                 if bad: pf.append(f'AED amounts other than 2,500: {bad}')
-                if 'Global Link International LLC' not in text and 'جلوبال لينك' not in text:
+                if 'GlobalLinkTechnologySolutions' not in re.sub(r'\s', '', text) and 'CN-6932282' not in text and 'جلوبال لينك' not in text:
                     pf.append('legal name / brand line missing')
                 flat = re.sub(r'\s', '', text)
                 if contact_page and '+971505242292' not in flat and '971505242292' not in flat and '٩٧١' not in flat:

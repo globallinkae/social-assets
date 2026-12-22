@@ -1,4 +1,4 @@
-page,lang,industry,title,description_len,bytes,images,form_type
+﻿page,lang,industry,title,description_len,bytes,images,form_type
 ac-mep-maintenance-ar.html,ar,ac-mep-maintenance,برنامج إدارة صيانة التكييف والأعمال الكهروميكانيكية في الإمارات | جلوبال لينك,177,24877,6,ac-mep-maintenance
 ac-mep-maintenance.html,en,ac-mep-maintenance,"AC & MEP maintenance management software, UAE | Global Link",185,21307,6,ac-mep-maintenance
 accounting-firms-ar.html,ar,accounting-firms,برنامج إدارة مكاتب المحاسبة والتدقيق في الإمارات | جلوبال لينك,169,24554,6,accounting-firms
@@ -49,8 +49,6 @@ pharmacies-ar.html,ar,pharmacies,برنامج إدارة مخزون وفروع �
 pharmacies.html,en,pharmacies,"Pharmacy stock & branch management software, UAE | Global Link",166,21290,6,pharmacies
 printing-signage-ar.html,ar,printing-signage,برنامج إدارة أعمال المطابع واللوحات الإعلانية في الإمارات | جلوبال لينك,169,24536,6,printing-signage
 printing-signage.html,en,printing-signage,"Printing & signage job management software, UAE | Global Link",156,21170,6,printing-signage
-private-offices-ar.html,ar,private-offices,نظام إدارة المكاتب الخاصة والمكاتب العائلية في الإمارات | جلوبال لينك,147,24036,6,private-offices
-private-offices.html,en,private-offices,"Private office & family office management system, UAE | Global Link",160,20945,6,private-offices
 real-estate-ar.html,ar,real-estate,برنامج إدارة العقارات وبوابة المستأجرين في الإمارات | جلوبال لينك,151,24337,6,real-estate
 real-estate.html,en,real-estate,"Property management & tenant portal software, UAE | Global Link",158,21107,6,real-estate
 recruitment-agencies-ar.html,ar,recruitment-agencies,برنامج إدارة مكاتب التوظيف في الإمارات | جلوبال لينك,175,24699,6,recruitment-agencies

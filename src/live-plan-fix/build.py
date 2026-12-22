@@ -84,7 +84,7 @@ def card(n, kick, head, body, sb, ss, shot, site):
     ar = ' class="ar"' if any('؀' <= ch <= 'ۿ' for ch in head) else ''
     html = (f'<!doctype html><html><head><meta charset="utf-8"><style>{LCSS}</style></head><body{ar}><div class="g1"></div><div class="g2"></div>'
             f'<div class="m"><div class="k">{kick}</div><div class="h">{head}</div><div class="b">{body}</div></div><div class="st"><b>{sb}</b><small>{ss}</small></div>'
-            f'<div class="sh"><img src="file://{shot}"></div><div class="ft"><span><img src="file://{V2}/logo.png">Global Link International</span>{site}</div></body></html>')
+            f'<div class="sh"><img src="file://{shot}"></div><div class="ft"><span><img src="file://{V2}/logo.png">Global Link Technology Solutions</span>{site}</div></body></html>')
     p = f'{D}/.{n}.html'; open(p, 'w', encoding='utf-8').write(html)
     subprocess.run(['node', '-e', f"""const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:1080,height:1350}}}});await p.goto('file://{p}');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(300);await p.screenshot({{path:'{OUT}/{n}.png'}});await b.close();}})();"""], check=True)
     os.remove(p)

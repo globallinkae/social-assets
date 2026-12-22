@@ -4,7 +4,7 @@ Reads src/target-lists*/messages.md (drafts only - no prospect data) and checks:
  - structure: every segment has WhatsApp (EN), WhatsApp (AR), Email (EN); email has a Subject line
  - placeholders: only {company} and {hook}; WhatsApp EN and AR use the same set; {hook} only in emails
  - sign-off: WhatsApp ends with the short sign-off, email with name + legal name + phone + website
- - prices: no AED amount except 2,500, no Rs; no Al Falaj; no new legal name; Arabic brand spelling (جلوبال لينك)
+ - prices: no AED amount except 2,500, no Rs; no Al Falaj; no old company name (Global Link International); Arabic brand spelling (جلوبال لينك)
  - cold messages: no client names (UEC, CKA, Eastwinds, LumiTech, Al Ain Community Center, Creative Kids)
  - no UEC figure ("650 staff in under 2 hours") in any WhatsApp message (rule 17 Dec: no real client figures; 20ao)
  - opt-out line present in EN and AR WhatsApp ("won't message again" / «لن أراسلكم مجدداً»)
@@ -55,7 +55,7 @@ def run(texts):
                     if '2,500' not in m.group(0): problems.append(f"{w}: price {m.group(0)}")
                 if re.search(r'\bRs\.?\s?\d', t): problems.append(f"{w}: Rs price")
                 if 'Falaj' in t or 'فلج' in t: problems.append(f"{w}: Al Falaj")
-                if 'Technology Solutions' in t or 'S.P.C' in t: problems.append(f"{w}: new legal name")
+                if 'Global Link International' in t or 'إنترناشيونال' in t: problems.append(f"{w}: old company name (legal name since 22 Dec 2026: Global Link Technology Solutions)")
                 if re.search('غلوبال|قلوبال|جلوبل ', t): problems.append(f"{w}: Arabic brand spelling")
                 for c in CLIENTS:
                     if re.search(r'\b' + re.escape(c) + r'\b', t): problems.append(f"{w}: client name '{c}' in a cold message")
@@ -73,7 +73,7 @@ def run(texts):
                     if optout not in t: problems.append(f"{w}: opt-out line missing")
                 else:
                     if not t.startswith('Subject: '): problems.append(f"{w}: no Subject line")
-                    for s in ['Global Link team', 'Global Link International', '+971 50 524 2292', 'global-link.ae']:
+                    for s in ['Global Link team', 'Global Link Technology Solutions', '+971 50 524 2292', 'global-link.ae']:
                         if s not in t: problems.append(f"{w}: signature lacks {s}")
                 if ar:
                     if URDU.search(t): problems.append(f"{w}: Urdu/Persian letter {URDU.search(t).group(0)!r}")

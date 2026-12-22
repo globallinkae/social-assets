@@ -492,7 +492,7 @@ If anyone else at {company} should see the demo, just reply and our team will ar
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 ```
 
@@ -511,7 +511,7 @@ Global Link International, Abu Dhabi
 
 مع أطيب التحيات،
 فريق جلوبال لينك
-جلوبال لينك إنترناشيونال، أبوظبي
+جلوبال لينك لحلول تقنية المعلومات، أبوظبي
 ‎+971 50 524 2292‎ · info@global-link.ae · global-link.ae
 ```
 
@@ -546,7 +546,7 @@ Reply with a day from Monday to Thursday that suits you and our team will send t
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 ```
 
@@ -561,7 +561,7 @@ Global Link International, Abu Dhabi
 
 مع أطيب التحيات،
 فريق جلوبال لينك
-جلوبال لينك إنترناشيونال، أبوظبي
+جلوبال لينك لحلول تقنية المعلومات، أبوظبي
 ‎+971 50 524 2292‎ · info@global-link.ae · global-link.ae
 ```
 
@@ -598,7 +598,7 @@ The proposal for {service} is valid until {valid_until}. If you'd like to go ahe
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 ```
 
@@ -613,7 +613,7 @@ Global Link International, Abu Dhabi
 
 مع أطيب التحيات،
 فريق جلوبال لينك
-جلوبال لينك إنترناشيونال، أبوظبي
+جلوبال لينك لحلول تقنية المعلومات، أبوظبي
 ‎+971 50 524 2292‎ · info@global-link.ae · global-link.ae
 ```
 
@@ -638,4 +638,4 @@ Files: `Global-Link-Intro-EN.pdf` / `-AR.pdf` (16:9, 5 pages) and `intro-en-1..5
 - AI reading: the public demo is not uploaded (Go Ahead + Claude API key). Show sample results or run it locally.
 - Intro deck screen 3 lists all approved clients (17 Dec list). Remove any name a client later asks to hide.
 - "Most one-page websites are ready for review within a week": confirm it fits the current workload.
-- Legal name stays Global Link International LLC in email signatures until Abrar says to switch.
+- Legal name Global Link Technology Solutions L.L.C – S.P.C (licence CN-6932282) since 22 Dec 2026.

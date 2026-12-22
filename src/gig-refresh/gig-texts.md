@@ -2,7 +2,7 @@
 
 Phase 2 item 17. Nothing here has been entered on Fiverr, Upwork or Hsoub. Abrar copies what he approves, or says Go Ahead for Claude to enter it with him at the PC.
 
-Same rules as the Nov packs (claude/fiverr-pack.md, claude/upwork-pack.md): demo/sample data only on screens; approved client names only (UEC, CKA Connect, Eastwinds, LumiTech, Al Ain Community Center); no phone numbers, emails, website addresses or QR codes in gig text or images (both sites ban off-platform contact); title **Lead Developer, Global Link International**; legal name unchanged; prices in USD are **suggestions** for the two new gigs (marked ▲) — Abrar sets the final numbers.
+Same rules as the Nov packs (claude/fiverr-pack.md, claude/upwork-pack.md): demo/sample data only on screens; approved client names only (UEC, CKA Connect, Eastwinds, LumiTech, Al Ain Community Center); no phone numbers, emails, website addresses or QR codes in gig text or images (both sites ban off-platform contact); title **Lead Developer, Global Link Technology Solutions** (legal name Global Link Technology Solutions L.L.C – S.P.C since 22 Dec 2026); prices in USD are **suggestions** for the two new gigs (marked ▲) — Abrar sets the final numbers.
 
 What is new in this refresh:
 1. Two new gigs / catalog listings: **AI document reading** (G9) and **One-page website** (G10).
@@ -17,7 +17,7 @@ Why G2 images must change: the current g2-ops-1 screen shows **Rs** prices (an o
 ## 1. Profile text
 
 ### Fiverr — seller description (≤600 chars; 527)
-I build working business systems in Arabic and English: HR and payroll portals with the WPS file, operations portals, ISO 9001 quality portals, nursery portals with a parent app, AI tools that read timesheets and invoices into Excel, and fast one-page or full bilingual websites. Your staff use them on a phone, and you own the code on your hosting. Systems I built run daily at companies in the UAE and Saudi Arabia. Finance background, so payroll, VAT and reports add up. Lead Developer, Global Link International, Abu Dhabi.
+I build working business systems in Arabic and English: HR and payroll portals with the WPS file, operations portals, ISO 9001 quality portals, nursery portals with a parent app, AI tools that read timesheets and invoices into Excel, and fast one-page or full bilingual websites. Your staff use them on a phone, and you own the code on your hosting. Systems I built run daily at companies in the UAE and Saudi Arabia. Finance background, so payroll, VAT and reports add up. Lead Developer, Global Link Technology Solutions, Abu Dhabi.
 
 Note: Fiverr languages = English + Urdu only (Arabic was removed in Nov because Abrar does not speak it — keep it that way; the gigs still deliver Arabic screens).
 

@@ -340,4 +340,4 @@ P['private-offices'] = dict(
   faq=[('من يرى ماذا؟', 'تُحدَّد الصلاحيات حسب الدور، حتى مستوى كل شركة أو عقار أو مجلد، ويُسجَّل كل اطلاع وتعديل.')],
   wa_text='مرحباً جلوبال لينك، أرغب في عرض توضيحي سري لنظام المكتب الخاص.'))
 
-ORDER = ['nurseries', 'contracting', 'clinics', 'manpower', 'cleaning', 'it-companies', 'retail', 'private-offices']
+ORDER = ['nurseries', 'contracting', 'clinics', 'manpower', 'cleaning', 'it-companies', 'retail']  # private-offices removed 22 Dec 2026 (Abrar)

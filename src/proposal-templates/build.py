@@ -2,10 +2,10 @@
 """Build Global Link proposal templates.
 
 python3 build.py            -> templates/*.md, dist/price-list.csv, dist/price-list.json, out/book.html
-node pdf.js                 -> dist/Global-Link-Proposal-Templates-v1.1.pdf
+node pdf.js                 -> dist/Global-Link-Proposal-Templates-v1.2.pdf
 """
 import csv, json, html, os, base64, pathlib
-from services import T, PRICE_LINES, COMMON_EXCLUDED, PROOF, COMPANY
+from services import T, PRICE_LINES, COMMON_EXCLUDED, PROOF, COMPANY, LICENCE
 
 HERE = pathlib.Path(__file__).parent
 (HERE / "templates").mkdir(exist_ok=True)
@@ -156,7 +156,7 @@ def header(t=None):
             f'<div class="meta">{meta}</div></div>')
 
 def footer(n, label):
-    return f'<div class="ft"><span>{e(COMPANY)} · Abu Dhabi, UAE · global-link.ae</span><span>{e(label)} · {n}</span></div>'
+    return f'<div class="ft"><span>{e(COMPANY)} · {e(LICENCE)} · Abu Dhabi, UAE · global-link.ae</span><span>{e(label)} · {n}</span></div>'
 
 def h2(en, key):
     return f'<h2><span>{e(en)}</span><span class="ar">{AR[key]}</span></h2>'
@@ -164,8 +164,8 @@ def h2(en, key):
 pages = []
 pages.append(f"""<div class="page cover"><img src="data:image/png;base64,{logo}" style="width:64px;border-radius:12px">
 <div class="bar"></div><h1>Proposal templates</h1>
-<div class="sub">One template per service in the Sales Plan service list ({len(T)} templates, {len(PRICE_LINES)} price-list lines), with the prices agreed on 8 Dec 2026. Draft v1.1 · 13 Dec 2026 (v1.0 9 Dec; v1.1 = print fonts only) · for review, not sent to anyone.</div>
-<div style="margin-top:40mm;font-size:9pt;color:#8A93A6">Legal name on templates: {e(COMPANY)} (rebrand to Global Link Technology Solutions L.L.C – S.P.C not applied yet).</div></div>""")
+<div class="sub">One template per service in the Sales Plan service list ({len(T)} templates, {len(PRICE_LINES)} price-list lines), with the prices agreed on 8 Dec 2026. Draft v1.2 · 22 Dec 2026 (v1.0 9 Dec; v1.1 print fonts; v1.2 legal name and licence) · for review, not sent to anyone.</div>
+<div style="margin-top:40mm;font-size:9pt;color:#8A93A6">Legal name on templates: {e(COMPANY)}, Abu Dhabi {e(LICENCE)} (updated 22 Dec 2026).</div></div>""")
 
 # how-to + price list page(s)
 rows = "".join(

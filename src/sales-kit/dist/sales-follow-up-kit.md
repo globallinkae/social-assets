@@ -93,7 +93,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -131,7 +131,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -192,7 +192,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -230,7 +230,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -291,7 +291,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -329,7 +329,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -390,7 +390,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -428,7 +428,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -489,7 +489,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -527,7 +527,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -588,7 +588,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -626,7 +626,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -687,7 +687,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -725,7 +725,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -786,7 +786,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -824,7 +824,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -885,7 +885,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -923,7 +923,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -984,7 +984,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1022,7 +1022,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1083,7 +1083,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1121,7 +1121,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1182,7 +1182,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1220,7 +1220,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1281,7 +1281,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1319,7 +1319,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1380,7 +1380,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1418,7 +1418,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1479,7 +1479,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1517,7 +1517,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1578,7 +1578,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1616,7 +1616,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1677,7 +1677,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1715,7 +1715,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1776,7 +1776,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1814,7 +1814,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1875,7 +1875,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1913,7 +1913,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -1974,7 +1974,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2012,7 +2012,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2073,7 +2073,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2111,7 +2111,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2172,7 +2172,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2210,7 +2210,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2271,7 +2271,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2309,7 +2309,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2370,7 +2370,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2408,7 +2408,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2469,7 +2469,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2507,7 +2507,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2568,7 +2568,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2606,7 +2606,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2667,7 +2667,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2705,7 +2705,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2766,7 +2766,7 @@ If it's easier, we can show you in a free 20-minute online demo on Microsoft Tea
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2804,7 +2804,7 @@ Thank you for your time.
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2863,7 +2863,7 @@ The proposal is valid until {valid_until}. I'm happy to walk your team through i
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```
@@ -2951,7 +2951,7 @@ If you'd like to go ahead, reply to confirm the option you prefer and I'll send 
 
 Kind regards,
 Global Link team
-Global Link International, Abu Dhabi
+Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 Online demos Monday to Thursday
 ```

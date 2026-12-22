@@ -7,7 +7,7 @@ Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Global 
 VERSION = "v1.7 · 21 Dec 2026"
 SIGN_EN = "Global Link team · +971 50 524 2292 · global-link.ae"
 SIGN_AR = "فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
-EMAIL_SIGN = "Kind regards,\nGlobal Link team\nGlobal Link International, Abu Dhabi\n+971 50 524 2292 · info@global-link.ae · global-link.ae\nOnline demos Monday to Thursday"
+EMAIL_SIGN = "Kind regards,\nGlobal Link team\nGlobal Link Technology Solutions, Abu Dhabi\n+971 50 524 2292 · info@global-link.ae · global-link.ae\nOnline demos Monday to Thursday"
 
 RULES = [
     "Send every message yourself, from your own WhatsApp or email. Nothing in this kit is automated.",

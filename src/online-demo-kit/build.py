@@ -117,7 +117,7 @@ h.append(f"""<div class=cover><div><div class=b><img src=img/logo.png>Global Lin
 <li><b>Messages</b>Support team: enquiry reply · confirmation · reminder · no-show · weekend. Abrar: same-day recap · proposal day 2 and day 5 (EN + AR)</li>
 <li><b>Intro screens</b>Who we are · what we offer · trusted by · how a project works · next step</li></ul>
 <div class=cta>Every call to action: {E(CTA_EN)}</div></div>
-<div class=cnote>Drafts only. Nothing is live and nothing has been sent. Sample data only on every screen. Global Link International LLC · Abu Dhabi.</div></div>""")
+<div class=cnote>Drafts only. Nothing is live and nothing has been sent. Sample data only on every screen. Global Link Technology Solutions L.L.C – S.P.C · Abu Dhabi.</div></div>""")
 
 h.append("<h2>Ground rules <span class=a>القواعد الأساسية</span></h2><ul class=rules>" + ''.join(f'<li>{E(r)}</li>' for r in RULES) + "</ul>")
 h.append("<h3>How a demo flows</h3><table><tr><th>Min</th><th>Step</th><th>What happens</th></tr>" + ''.join(

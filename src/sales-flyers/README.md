@@ -14,7 +14,7 @@ One A4 flyer per main service (English front page + Arabic back page) and a 2-pa
 | dist/Global-Link-Flyer-08-managed-social-media.pdf | Managed social media |
 | dist/Global-Link-Services-Overview-EN.pdf / -AR.pdf | 2-page services overview |
 
-Every page: QR code + WhatsApp +971 50 524 2292 (wa.me link with a pre-filled message per service), global-link.ae, legal line "Global Link International LLC" (rebrand not applied yet).
+Every page: QR code + WhatsApp +971 50 524 2292 (wa.me link with a pre-filled message per service), global-link.ae, legal line "Global Link Technology Solutions L.L.C – S.P.C · Licence CN-6932282" (updated 22 Dec 2026).
 
 ## Changes
 - 14 Dec 2026 (phase 2 item 20o): the UEC payroll / staff-phone and CKA dashboard / staff-phone screens in img/ are now the blurred masters from src/screen-privacy (no readable personal names or real pay figures). Rebuilt: flyer 04 (HR & payroll), flyer 05 (nursery) and the services overview EN + AR; other flyers unchanged. print-qa: 0 problems.

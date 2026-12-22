@@ -30,7 +30,6 @@ marine EN + AR: real (blurred) Eastwinds screens (daily report laptop + phone, N
 
 ## v1.11 (18 Dec)
 
-private-offices EN + AR: real (blurred) quality-portal screen replaced by a SAMPLE access-log & audit screen (invented data). Other 72 pages unchanged.
 
 ## v1.10 (17 Dec, night)
 
@@ -133,8 +132,6 @@ nurseries / contracting / manpower EN + AR: real client screens replaced by SAMP
 | pharmacies.html | 2 | pharmacies | none |
 | printing-signage-ar.html | 2 | printing-signage | none |
 | printing-signage.html | 2 | printing-signage | none |
-| private-offices-ar.html | 2 | private-offices | none |
-| private-offices.html | 2 | private-offices | none |
 | real-estate-ar.html | 2 | real-estate | none |
 | real-estate.html | 2 | real-estate | none |
 | recruitment-agencies-ar.html | 2 | recruitment-agencies | none |

@@ -8,8 +8,8 @@ LINK = _sop.LINK   # private Bookings link: only in staff messages to confirmed 
 CTA_EN = 'Request a free 20-minute online demo (Microsoft Teams) — our team will confirm a time with you, Monday to Thursday.'
 SIG_EN = 'Global Link team · +971 50 524 2292 · global-link.ae'
 SIG_AR = 'فريق جلوبال لينك · \u200e+971 50 524 2292\u200e · global-link.ae'
-MAIL_SIG_EN = 'Kind regards,\nGlobal Link team\nGlobal Link International, Abu Dhabi\n+971 50 524 2292 · info@global-link.ae · global-link.ae'
-MAIL_SIG_AR = 'مع أطيب التحيات،\nفريق جلوبال لينك\nجلوبال لينك إنترناشيونال، أبوظبي\n\u200e+971 50 524 2292\u200e · info@global-link.ae · global-link.ae'
+MAIL_SIG_EN = 'Kind regards,\nGlobal Link team\nGlobal Link Technology Solutions, Abu Dhabi\n+971 50 524 2292 · info@global-link.ae · global-link.ae'
+MAIL_SIG_AR = 'مع أطيب التحيات،\nفريق جلوبال لينك\nجلوبال لينك لحلول تقنية المعلومات، أبوظبي\n\u200e+971 50 524 2292\u200e · info@global-link.ae · global-link.ae'
 
 RULES = [
     'Every first meeting is a free 20-minute online demo on Microsoft Teams, Monday–Thursday 10:00–15:00, scheduled by the Global Link support team (private Bookings link or Teams invitation from Abrar\'s calendar — see the enquiry-to-meeting SOP). No public booking page. Visits only for signing, onboarding, or a serious buyer who asks; Abrar decides them.',
@@ -350,5 +350,5 @@ REVIEW = [
     'AI reading: the public demo is not uploaded (Go Ahead + Claude API key). Show sample results or run it locally.',
     'Intro deck screen 3 lists all approved clients (17 Dec list). Remove any name a client later asks to hide.',
     '"Most one-page websites are ready for review within a week": confirm it fits the current workload.',
-    'Legal name stays Global Link International LLC in email signatures until Abrar says to switch.',
+    'Legal name Global Link Technology Solutions L.L.C – S.P.C (licence CN-6932282) since 22 Dec 2026.',
 ]

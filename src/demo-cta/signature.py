@@ -2,25 +2,25 @@
 - No booking link (Abrar 19 Dec 22:06): the button asks for a free 20-minute online demo by email to info@global-link.ae;
   the Global Link support team confirms a time, Monday to Thursday.
 - Rule 20 Dec: Abrar is never named in Global Link material -> signed "Global Link team".
-- Legal name stays Global Link International LLC until Abrar says to switch (rebrand rule 8 Dec)."""
+- Legal name Global Link Technology Solutions L.L.C – S.P.C, licence CN-6932282 (switched 22 Dec 2026)."""
 import pathlib, urllib.parse
 D = pathlib.Path(__file__).parent / 'dist'; D.mkdir(exist_ok=True)
 INFO = 'info@global-link.ae'
 MAILTO = 'mailto:' + INFO + '?subject=' + urllib.parse.quote('Online demo request')
 MAILTO_AR = 'mailto:' + INFO + '?subject=' + urllib.parse.quote('طلب عرض توضيحي عبر الإنترنت')
 TXT_EN = f"""Global Link team
-Global Link International LLC · Abu Dhabi, UAE
+Global Link Technology Solutions L.L.C – S.P.C · Abu Dhabi, UAE
 +971 50 524 2292 · {INFO} · global-link.ae
 Request a free 20-minute online demo (Microsoft Teams): reply to this email — online demos Monday to Thursday."""
 TXT_AR = f"""فريق جلوبال لينك
-جلوبال لينك إنترناشيونال · أبوظبي، الإمارات
+جلوبال لينك لحلول تقنية المعلومات · أبوظبي، الإمارات
 \u200e+971 50 524 2292\u200e · {INFO} · global-link.ae
 اطلبوا عرضاً توضيحياً مجانياً عبر الإنترنت مدته 20 دقيقة على Microsoft Teams بالرد على هذه الرسالة، والعروض من الإثنين إلى الخميس."""
 F = "font-family:Segoe UI,Arial,sans-serif"
 def block(lang):
     rtl = lang == 'ar'
     d = 'rtl' if rtl else 'ltr'; al = 'right' if rtl else 'left'
-    name, co = ('فريق جلوبال لينك', 'جلوبال لينك إنترناشيونال · أبوظبي، الإمارات') if rtl else ('Global Link team', 'Global Link International LLC · Abu Dhabi, UAE')
+    name, co = ('فريق جلوبال لينك', 'جلوبال لينك لحلول تقنية المعلومات · أبوظبي، الإمارات') if rtl else ('Global Link team', 'Global Link Technology Solutions L.L.C – S.P.C · Abu Dhabi, UAE')
     btn = 'اطلبوا عرضاً توضيحياً مجانياً مدته 20 دقيقة · Microsoft Teams' if rtl else 'Request a free 20-minute online demo · Microsoft Teams'
     hours = 'العروض التوضيحية عبر الإنترنت من الإثنين إلى الخميس' if rtl else 'Online demos Monday to Thursday'
     href = MAILTO_AR if rtl else MAILTO
