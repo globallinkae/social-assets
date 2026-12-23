@@ -1201,62 +1201,70 @@
   {
    "date": "2026-12-23",
    "channel": "instagram",
-   "status": "todo",
+   "status": "hold-privacy",
    "asset": "batch3/i13-new-year.jpg",
    "kind": "image",
    "title": "Book in December, live in January.",
    "text": "Most portals go live in 2 to 3 weeks. Book in December and start 2027 with HR, payroll, operations and quality on one system.\n\ndemo.global-link.ae\n\n#2027 #business #UAE #AbuDhabi #GlobalLink",
-   "batch": "batch3"
+   "batch": "batch3",
+   "hold_reason": "23 Dec check: real accounting dashboard with AED figures (client portal) — use sample-screen version from 20ax (src/live-plan-fix)"
   },
   {
    "date": "2026-12-23",
    "channel": "linkedin",
-   "status": "todo",
+   "status": "hold-privacy",
    "asset": "batch3/l13-plan-2027.jpg",
    "kind": "image",
    "title": "The best time to replace spreadsheets is before the new year’s first payroll.",
    "text": "The best time to replace spreadsheets is before the new year’s first payroll. Most of our portals go live in 2 to 3 weeks — book in December and start 2027 on one system.\n\ndemo.global-link.ae\n\n#planning #2027 #operations #UAE #AbuDhabi",
-   "batch": "batch3"
+   "batch": "batch3",
+   "hold_reason": "23 Dec check: real UEC overview unblurred (payroll/receivable figures, user name, client list) — use 20ax sample version"
   },
   {
    "date": "2026-12-23",
    "channel": "tiktok",
-   "status": "todo",
+   "status": "scheduled",
    "asset": "batch3/r13-year-end.mp4",
    "kind": "video",
    "title": "New year. Same spreadsheets?",
    "text": "Start 2027 on one system — HR, payroll, operations, quality. Most portals live in 2–3 weeks. demo.global-link.ae #2027 #business #UAE #AbuDhabi #GlobalLink",
-   "batch": "batch3"
+   "batch": "batch3",
+   "buffer_id": "6b2b5f320e2d6912ecd6e2e0",
+   "time": "11:00",
+   "note": "09:00 slot had passed when scheduled on 23 Dec; posted 11:00"
   },
   {
    "date": "2026-12-24",
    "channel": "instagram",
-   "status": "todo",
+   "status": "hold-privacy",
    "asset": "batch3/i14-tablet-door.jpg",
    "kind": "image",
    "title": "The register is on the tablet.",
    "text": "Each room checks children in and out on its own tablet, with a PIN and photo — and parents are notified straight away.\n\ndemo.global-link.ae\n\n#nursery #childcare #parents #AbuDhabi #GlobalLink",
-   "batch": "batch3"
+   "batch": "batch3",
+   "hold_reason": "23 Dec check: real nursery staff clock with readable first names — use 20ax sample version"
   },
   {
    "date": "2026-12-24",
    "channel": "linkedin",
-   "status": "todo",
+   "status": "hold-privacy",
    "asset": "batch3/l14-safeguarding.jpg",
    "kind": "image",
    "title": "A paper register is a safeguarding record. Treat it like one.",
    "text": "A paper register is a safeguarding record — so treat it like one. Tablet check-in with PIN and photo gives every arrival and collection a time, a name and a witness, and parents are notified straight away.\n\ndemo.global-link.ae\n\n#nursery #safeguarding #earlyyears #AbuDhabi #UAE",
-   "batch": "batch3"
+   "batch": "batch3",
+   "hold_reason": "23 Dec check: real child EYFS record (child name, staff names, CKA logo) — use 20ax sample version"
   },
   {
    "date": "2026-12-24",
    "channel": "tiktok",
-   "status": "todo",
+   "status": "scheduled",
    "asset": "batch3/r14-tablet-signin.mp4",
    "kind": "video",
    "title": "Morning drop-off. Who signed in?",
    "text": "Room tablets for check-in/out, parents notified, a live register of every child. demo.global-link.ae #nursery #childcare #AbuDhabi #EYFS #GlobalLink",
-   "batch": "batch3"
+   "batch": "batch3",
+   "buffer_id": "6b2b5f33a30292cd834fc0cd"
   }
  ]
 }
