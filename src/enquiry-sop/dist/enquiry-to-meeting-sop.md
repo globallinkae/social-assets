@@ -1,4 +1,4 @@
-# Global Link · Enquiry-to-meeting procedure (SOP) · v1.1 · 19 Dec 2026
+# Global Link · Enquiry-to-meeting procedure (SOP) · v1.2 · 23 Dec 2026
 
 **For the Global Link support team member** (info@global-link.ae, Abrar's meetings). Procedure in English; client messages in English and Arabic.
 
@@ -32,7 +32,7 @@ Every enquiry gets a fast, friendly reply and, where it fits, a free 20-minute o
 |---|---|---|
 | 1 | Read | Open the enquiry. Form enquiries already carry the answers. Check: real client (not a job seeker, supplier or spam)? Which service? Online demo or office visit? Which language? An existing client with a problem → tell Abrar at once, no demo. |
 | 2 | Log it | Add a row in the enquiry log with the form details. Status "New". Next reference ENQ-YYMMDD-NN. |
-| 3 | Reply and confirm | In the client's language (Arabic if they wrote in Arabic). Form enquiry → T1 (Route A, Bookings link) or T1b (Route B, 2 slots near their preferred time). WhatsApp / email without the form → T1c (short qualifying questions + link or slots). Saturday/Sunday → T5 only. Status → "Replied". |
+| 3 | Reply and confirm | In the client's language (Arabic if they wrote in Arabic). Form enquiry → T1 (Route A, Bookings link) or T1b (Route B, 2 slots near their preferred time). WhatsApp / email without the form → T1c (short qualifying questions + link or slots). Saturday/Sunday → T5 only. Need = AI document reading + payroll or Nursery platform → add the Q&A sheet line (QA-ADD) and send that product's two-page Q&A sheet in their language. Asked for "details / a brochure first" → T9. Status → "Replied". |
 | 4A | Route A · Bookings (first choice) | The private link shows only Abrar's free slots Mon–Thu 10:00–15:00. When the client picks one, Bookings creates the Teams link, sends their confirmation and reminders, and puts the meeting in Abrar's calendar. You get a notification: check the entry, status → "Call booked". |
 | 4B | Route B · manual (fallback) | Check Abrar's calendar (rules below). Offer 2 free slots on 2 different days and hold them as "Tentative · hold — {company}". When they pick one: turn the hold into a Teams meeting from Abrar's calendar, add the client's email, paste the T2 text, send; delete the other hold; send T2 on WhatsApp too. Status → "Call booked". |
 | 5 | Office visit asked | Never confirm a visit yourself. Send T7, ask Abrar (U1), wait for his answer. |
@@ -119,7 +119,7 @@ File: `Global-Link-Enquiry-Log-v1.1.xlsx` (OneDrive, shared only with Abrar; mov
 
 Same text for WhatsApp and email. For email, start with "Dear {name}," and end with the email signature. Reply in the language the client wrote in.
 
-Placeholders: `{name}` `{need}` `{PRIVATE_BOOKING_LINK}` `{size_question}` `{slot_1}` `{slot_2}` `{day}` `{date}` `{time}` `{teams_link}`. Write slots like "Tuesday 23 December, 11:30".
+Placeholders: `{name}` `{need}` `{PRIVATE_BOOKING_LINK}` `{size_question}` `{slot_1}` `{slot_2}` `{day}` `{date}` `{time}` `{teams_link}` `{qa_topic}`. Write slots like "Tuesday 23 December, 11:30".
 
 **`{size_question}` by need**
 
@@ -129,6 +129,35 @@ Placeholders: `{name}` `{need}` `{PRIVATE_BOOKING_LINK}` `{size_question}` `{slo
 | AI reading + payroll / HR & payroll | How many staff do you have, roughly, and do you pay through WPS? | كم عدد الموظفين لديكم تقريباً، وهل تُصرف الرواتب عبر نظام حماية الأجور؟ |
 | Website | Do you have a website today? If yes, please share the link. | هل لديكم موقع إلكتروني حالياً؟ إن وُجد، يُرجى مشاركة الرابط. |
 | Not clear yet | Which part of your work would you like to make easier first? | ما الجزء من عملكم الذي تودّون تسهيله أولاً؟ |
+
+**Buyer Q&A sheets (v1.2)** — two-page sheets, EN + AR, no prices
+
+| Need | Also for | File EN | File AR | `{qa_topic}` EN | `{qa_topic}` AR |
+|---|---|---|---|---|---|
+| AI document reading + payroll | HR & payroll, when they mention paper timesheets or attendance sheets | Global-Link-AI-Timesheet-Reading-QA-EN.pdf | Global-Link-AI-Timesheet-Reading-QA-AR.pdf | the questions companies ask us most about AI timesheet reading | أكثر الأسئلة التي تطرحها علينا الشركات حول قراءة كشوف الدوام بالذكاء الاصطناعي |
+| Nursery platform | schools and training centres asking about the nursery & school platform | Global-Link-Nursery-Platform-QA-EN.pdf | Global-Link-Nursery-Platform-QA-AR.pdf | the questions nursery owners ask us most about the platform | أكثر الأسئلة التي يطرحها علينا أصحاب الحضانات حول المنصة |
+
+- Only these two products have a Q&A sheet. Websites, HR & payroll without paper timesheets, and other systems: no sheet — use T1 / T1b / T1c as they are.
+- Send the sheet in the language the client wrote in (EN or AR file). Email: attach the PDF. WhatsApp: send the PDF as a document straight after the message.
+- The sheet is the only attachment staff send before a call: no price list, proposal, client screens or other files (Abrar sends proposals after the demo).
+- Use the files from OneDrive "Work 2026-12 phase 2/20bi AI reading buyer QA sheet/" and "/20bk Nursery platform buyer QA sheet/" — always the newest version there.
+- Log it: in the enquiry log Notes write "QA sheet sent (EN/AR)".
+
+### QA-ADD · Add-on line · Q&A sheet (for T1, T1b, T1c) · سطر إضافي · ورقة الأسئلة (لرسائل الرد الأولى)
+
+*When:* Only when the need is AI document reading + payroll or the nursery platform. Insert it after the first "Thank you …" paragraph of T1 / T1b (in T1c: before the demo offer). {qa_topic} = the topic for that product (table above).
+
+**EN**
+
+```
+We are also sending you a two-page sheet with straight answers to {qa_topic}, so you and your colleagues can read them before the call.
+```
+
+**AR**
+
+```
+ونرسل لكم أيضاً ورقة من صفحتين تجيب بوضوح عن {qa_topic}، لتطّلعوا عليها أنتم وزملاؤكم قبل الاتصال.
+```
 
 ### T1 · Form enquiry · confirm + private booking link (Route A) · طلب عبر النموذج · تأكيد + رابط الحجز الخاص
 
@@ -454,6 +483,36 @@ Global Link support team · info@global-link.ae · global-link.ae
 فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae
 ```
 
+### T9 · "Send me the details first" · Q&A sheet + demo offer · «أرسلوا لي التفاصيل أولاً» · ورقة الأسئلة + عرض توضيحي
+
+*When:* A WhatsApp or email enquiry about AI document reading + payroll or the nursery platform that asks for details, a brochure or information before any call. Send the product's Q&A sheet with it (rules above). Other products: T1c. No prices: if they ask for a price, say Abrar sends a written proposal after the demo.
+
+**EN** · Subject: Your enquiry to Global Link — Q&A sheet and a free online demo
+
+```
+Hello {name},
+
+Thank you for contacting Global Link about {need}. We are sending you a two-page sheet with straight answers to {qa_topic}, so you and your colleagues can read them too.
+
+The quickest way to see whether it fits your work is a free 20-minute online demo on Microsoft Teams, with sample data only. Choose a time here: {PRIVATE_BOOKING_LINK}
+(or: two times we can offer, UAE time: {slot_1} · {slot_2})
+
+Global Link support team · info@global-link.ae · global-link.ae
+```
+
+**AR** · الموضوع: استفساركم لدى جلوبال لينك — ورقة الأسئلة وعرض توضيحي مجاني
+
+```
+مرحباً {name}،
+
+شكراً لتواصلكم مع جلوبال لينك بخصوص {need}. نرسل لكم ورقة من صفحتين تجيب بوضوح عن {qa_topic}، لتطّلعوا عليها أنتم وزملاؤكم.
+
+وأسرع طريقة لمعرفة مدى ملاءمة ذلك لعملكم هي عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، ببيانات نموذجية فقط. اختاروا الموعد المناسب من هنا: {PRIVATE_BOOKING_LINK}
+(أو: يمكننا أن نقترح أحد الموعدين بتوقيت الإمارات: {slot_1} · {slot_2})
+
+فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae
+```
+
 ## Messages to Abrar (direct WhatsApp chat only, EN)
 
 Booked demos need no message: the meeting appears in Abrar's Outlook calendar and his phone notifies him. Message him only for these:
@@ -520,6 +579,7 @@ Account settings — done by Abrar, or by Claude in his browser only with his OK
 
 ## For Abrar to check before use
 
+- v1.2 (23 Dec 2026): buyer Q&A sheets (items 20bi / 20bk) in the staff replies — add-on line QA-ADD for T1 / T1b / T1c when the need is AI document reading + payroll or the nursery platform, and new T9 for "send me the details first" enquiries (sheet + demo offer, no prices). Same files and topic wording as the online demo kit v1.7 recap. Check: is the support team happy to send the sheet before the call, or only after the demo?
 - v1.1 (20 Dec 2026, name sweep): client messages T1, T1b, T1c, T2 and T7 no longer name Abrar (standing rule 20 Dec: never name him in Global Link material) — they say "with our team" / «مع فريقنا» or "with Global Link". Internal steps for the support team still refer to his calendar.
 - The support team member is unnamed in every message ("Global Link support team"). Give her name and email when ready.
 - Route A (private Bookings link) is written as the first choice; it needs the setup in Appendix A, on hold until after Tuesday 22 Dec. Until then Route B (manual) applies.

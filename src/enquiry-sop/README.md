@@ -1,4 +1,4 @@
-# P8 · Enquiry-to-meeting SOP (v1.0 · 19 Dec 2026)
+# P8 · Enquiry-to-meeting SOP (v1.2 · 23 Dec 2026; v1.0 · 19 Dec 2026)
 
 Abrar 19 Dec 22:06 / 22:09 / 22:12: no public self-booking. Enquiries arrive at info@global-link.ae; the website/landing-page form already asks the qualifying questions; the Global Link support team (unnamed) confirms and schedules — Route A: a PRIVATE Microsoft Bookings link ({PRIVATE_BOOKING_LINK}, staff messages to confirmed enquiries only) that shows Abrar's free slots and puts the Teams meeting in his calendar; Route B: 2 slots + Teams invitation from his shared calendar. Online demos Mon–Thu 10:00–15:00; Friday none; Sat/Sun WhatsApp replies only (calls are Abrar's own). Microsoft 365 setup on hold until after Tue 22 Dec.
 
@@ -7,3 +7,6 @@ Abrar 19 Dec 22:06 / 22:09 / 22:12: no public self-booking. Enquiries arrive at 
 - `render.js` → dist/Global-Link-Enquiry-to-Meeting-SOP-v1.0.pdf (A4, 10 pages)
 
 Build: `python3 build.py && node render.js`. No client data, no prices except "one-page websites from AED 2,500". Nothing sent, nothing live.
+
+
+v1.2 (23 Dec 2026, item 20bn): buyer Q&A sheets (20bi AI timesheet reading, 20bk nursery platform) in the staff replies — QA_SHEETS table + QA_RULES, add-on line QA-ADD for T1 / T1b / T1c, new T9 "send me the details first" (sheet + demo offer, no prices). PDF name and footer now follow V in content.py (out/version.txt). The enquiry log is unchanged (v1.1).
