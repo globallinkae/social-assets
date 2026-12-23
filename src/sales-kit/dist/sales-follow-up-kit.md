@@ -1,4 +1,4 @@
-# Global Link · sales follow-up kit (v1.9 · 23 Dec 2026)
+# Global Link · sales follow-up kit (v1.10 · 23 Dec 2026)
 
 Drafts only. **Nothing has been sent.** Abrar sends every message himself. Sources: GitHub `src/sales-kit/` (content.py).
 
@@ -67,7 +67,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-I made a short screen video that shows a nursery morning in our system: children checked in, the parent app updated with a photo, and the fee reminder going out on its own. Shall I send it here? It takes under a minute to watch.
+I made a short screen video that shows a nursery morning in our system: children checked in, the parent app updated with a photo, and the fee reminder going out on its own. Shall I send it here? It takes under a minute to watch. I'll also attach a two-page sheet with straight answers to the questions nursery owners ask us most about the platform.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -77,7 +77,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-أعددتُ فيديو قصيراً يعرض صباحاً في الحضانة على نظامنا: تسجيل حضور الأطفال، وتحديث تطبيق أولياء الأمور بصورة، وإرسال تذكير الرسوم تلقائياً. هل أرسله لكم هنا؟ مدته أقل من دقيقة.
+أعددتُ فيديو قصيراً يعرض صباحاً في الحضانة على نظامنا: تسجيل حضور الأطفال، وتحديث تطبيق أولياء الأمور بصورة، وإرسال تذكير الرسوم تلقائياً. هل أرسله لكم هنا؟ مدته أقل من دقيقة. وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الحضانات حول المنصة.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -87,7 +87,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-I made a short screen video that shows a nursery morning in our system: children checked in, the parent app updated with a photo, and the fee reminder going out on its own. Shall I send it here? It takes under a minute to watch.
+I made a short screen video that shows a nursery morning in our system: children checked in, the parent app updated with a photo, and the fee reminder going out on its own. Shall I send it here? It takes under a minute to watch. I'll also attach a two-page sheet with straight answers to the questions nursery owners ask us most about the platform.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -3068,7 +3068,7 @@ Of course — I'll send a one-page flyer now. Since every company works a little
 
 بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. ويناسب ذلك عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-→ Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well.
+→ Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well. Nurseries: send the nursery buyer Q&A sheet (item 20bk, EN or AR PDF).
 
 ### "Not now — maybe next quarter." · «ليس الآن، ربما في الربع القادم.»
 
@@ -3149,7 +3149,7 @@ Before the call:
 - Pick the segment's demo path below and open the screens before the call (sample screens with invented data only — never a live client screen).
 - Have the matching flyer (item 12) and the proposal template code ready.
 - Timesheet / payroll segments (contracting, manpower, cleaning, security, facility): open the payroll time calculator (Global-Link-Payroll-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the hours-saved estimate in the recap; no AED value unless they give an office-hour cost. Attach the buyer Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN.pdf / -AR.pdf, their language) to the recap.
-- Nurseries: open the nursery admin time calculator (Global-Link-Nursery-Admin-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the staff-hours-saved estimate in the recap; no AED value unless they give a staff-hour cost.
+- Nurseries: open the nursery admin time calculator (Global-Link-Nursery-Admin-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the staff-hours-saved estimate in the recap; no AED value unless they give a staff-hour cost. Attach the nursery buyer Q&A sheet (Global-Link-Nursery-Platform-QA-EN.pdf / -AR.pdf, their language) to the recap.
 - Microsoft Teams ready: camera and screen share tested, phone on silent, notifications off, a clean browser with no other client tabs (full checklist in the online demo kit).
 
 | Time | Step | What to do |
@@ -3233,6 +3233,7 @@ Before the call:
 
 ## For Abrar to check before use
 
+- v1.10 (23 Dec): day 5 for nurseries also attaches the nursery & school platform buyer Q&A sheet (item 20bk, 2 A4 pages, EN / AR); the "Just send me the details" answer and the nurseries call prep use it too. No prices, no trial offer, no online-payment claim, no product name in the sheet.
 - v1.9 (23 Dec): day 5 for contracting, manpower, cleaning and security also attaches the AI timesheet reading buyer Q&A sheet (item 20bi, 2 A4 pages, EN / AR); the "Just send me the details" answer and the call prep use it too. Answers come from the verified landing-page wording; no prices, no accuracy %, no real figures.
 - v1.8 (23 Dec): the nurseries demo path and the call prep use the nursery admin time calculator (item 20bf) — the nursery's own numbers on screen, estimate only, not a quote. The calculator is not on the website and shows no product name or prices.
 - v1.7 (21 Dec): timesheet / payroll demo paths (contracting, manpower, cleaning) and the call prep use the payroll time calculator (item 20bd) — the client's own numbers on screen, estimate only, not a quote. The calculator is not on the website.

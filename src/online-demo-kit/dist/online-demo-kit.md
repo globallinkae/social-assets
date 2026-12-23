@@ -1,4 +1,4 @@
-# Global Link · Online demo kit (v1.5 · 19 Dec 2026)
+# Global Link · Online demo kit (v1.6 · 19 Dec 2026)
 
 Drafts only. **Nothing has been sent and nothing is live.** Abrar runs every call. Before the call the Global Link support team sends the scheduling messages (P8 SOP); after the call Abrar sends the recap and follow-ups himself.
 Every call to action: **"Request a free 20-minute online demo (Microsoft Teams) — our team will confirm a time with you, Monday to Thursday."** No public booking page; `{PRIVATE_BOOKING_LINK}` only in the support team's reply to a confirmed enquiry.
@@ -23,7 +23,7 @@ Sources: GitHub `src/online-demo-kit/` (content.py, build.py). PDF + intro scree
 - [ ] Open the demo tabs in a separate browser profile used only for demos (no client bookmarks, no saved passwords showing).
 - [ ] Sample logins ready and tested (demo nursery / sample portal / demo websites). No real client login anywhere on screen.
 - [ ] Intro deck open (5 screens, EN or AR to match the enquiry language).
-- [ ] Nursery & school platform: nursery admin time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last nursery's.
+- [ ] Nursery & school platform: nursery admin time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last nursery's; the nursery buyer Q&A sheet PDF (EN and AR) ready to attach to the recap.
 - [ ] AI reading + payroll: payroll time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last client's; the buyer Q&A sheet PDF (EN and AR) ready to attach to the recap.
 
 **10 minutes before**
@@ -89,7 +89,7 @@ Then share the 5-screen intro (1 minute) and stop sharing before the questions.
 | 11–13 | Office view | Today at a glance: children in, reports sent, fees overdue. Fee reminders go out on their own; invoices and receipts in English and Arabic. |
 | 13–14 | Staff, if relevant | Leave, staff attendance, payslips and the WPS file in the same platform (Staff, HR & payroll module). |
 | 14–17 | Questions and objections | Ask: "What would stop this from working in your nursery?" Use the answers below. |
-| 17–20 | Close | Agree the trial or the proposal, the date, and who joins the next call. Reload the calculator (back to the example numbers) before you stop sharing. |
+| 17–20 | Close | Agree the trial or the proposal, the date, and who joins the next call. Say the two-page Q&A sheet (their language) comes with the recap, so the owner and the other managers can read the answers. Reload the calculator (back to the example numbers) before you stop sharing. |
 
 *Proof:* CKA Connect is the nursery platform Global Link built and runs for a UAE nursery. Name it; show no CKA screen and quote no CKA figures.
 
@@ -453,7 +453,7 @@ Global Link support team · info@global-link.ae · global-link.ae
 
 ### Same-day thank-you + recap + next step · شكر في اليوم نفسه + ملخص + الخطوة التالية · Abrar
 
-*When:* Within 2 hours of the call, WhatsApp and email. Use their own words for the goal. AI reading + payroll: add the calculator result to {what}, e.g. "your estimate from your own numbers: about {hours} hours a month saved (an estimate, not a quote)". Nursery & school platform: the same with the nursery admin time calculator result ("about {hours} staff hours a month"). AI reading + payroll: attach the buyer Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN.pdf or -AR.pdf, their language) to the email, or send the PDF after the WhatsApp recap.
+*When:* Within 2 hours of the call, WhatsApp and email. Use their own words for the goal. AI reading + payroll: add the calculator result to {what}, e.g. "your estimate from your own numbers: about {hours} hours a month saved (an estimate, not a quote)". Nursery & school platform: the same with the nursery admin time calculator result ("about {hours} staff hours a month"). AI reading + payroll: attach the buyer Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN.pdf or -AR.pdf, their language) to the email, or send the PDF after the WhatsApp recap. Nursery & school platform: attach the nursery buyer Q&A sheet (Global-Link-Nursery-Platform-QA-EN.pdf or -AR.pdf, their language) the same way.
 
 **WhatsApp · EN**
 
@@ -631,6 +631,7 @@ Files: `Global-Link-Intro-EN.pdf` / `-AR.pdf` (16:9, 5 pages) and `intro-en-1..5
 
 ## For Abrar to check before use
 
+- v1.6 (23 Dec 2026): the nursery & school platform script uses the nursery buyer Q&A sheet (item 20bk, 2 A4 pages, EN / AR): ready in the pre-demo checklist, promised at the close, attached to the same-day recap. Its answers come only from the checked landing-page, flyer, calculator and demo-kit wording; no prices, no trial offer, no online-payment claim, no hosting location or backup schedule, no product name. Check once before first use: training "about 45 minutes per group" and "we stay with you in the first week".
 - v1.5 (23 Dec 2026): the AI reading + payroll script uses the buyer Q&A sheet (item 20bi, 2 A4 pages, EN / AR): ready in the pre-demo checklist, promised at the close, attached to the same-day recap. Every answer in it comes from the verified landing-page wording; no prices, no accuracy %, no real figures. Two sentences are new (data flow to the Claude API, cover names first): read them once before first use.
 - v1.4 (23 Dec 2026): the nursery & school platform script uses the nursery admin time calculator (item 20bf, offline HTML EN / AR) in minutes 2–5 — the nursery's own numbers on screen (daily reports, notices, fees, learning journals, staff and payroll), staff hours saved go into the recap. Estimate only, never a quote; no AED value unless the nursery gives a staff-hour cost. Pre-demo checklist: calculator open and reloaded. The calculator shows no product name, prices or online-payment claim and is NOT on the website (a public page needs Abrar's OK).
 - v1.3 (21 Dec 2026): the AI reading + payroll script uses the payroll time calculator (item 20bd, offline HTML EN / AR) in minutes 2–5 — the client's own numbers on screen, hours saved go into the recap. Estimate only, never a quote; no AED value unless the client gives an office-hour cost. Pre-demo checklist: calculator open and reloaded. The calculator is NOT on the website (a public page needs Abrar's OK).

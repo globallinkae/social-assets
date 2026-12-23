@@ -44,3 +44,6 @@ Nurseries demo path starts with the nursery admin time calculator (../nursery-ca
 
 ## v1.9 (23 Dec 2026, item 20bj)
 Day 5 of sequence A for contracting, manpower, cleaning and security (timesheet offers) now also attaches the AI timesheet reading buyer Q&A sheet (../ai-reading-faq, item 20bi, EN / AR PDF). The "Just send me the details" next step and the timesheet / payroll call-prep line use it too. 270 rows; qa.py 0 problems / 0 warnings. v1.8 PDF / xlsx removed from dist/.
+
+## v1.10 (23 Dec 2026, item 20bl)
+Day 5 of sequence A for nurseries now also attaches the nursery & school platform buyer Q&A sheet (../nursery-faq, item 20bk, EN / AR PDF). The "Just send me the details" next step and the nurseries call-prep line use it too. 270 rows; qa.py 0 problems / 0 warnings. v1.9 PDF / xlsx removed from dist/.
