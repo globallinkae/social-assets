@@ -41,3 +41,6 @@ Demo paths for contracting, manpower and cleaning start with the payroll time ca
 
 ## v1.8 (23 Dec 2026, item 20bg)
 Nurseries demo path starts with the nursery admin time calculator (../nursery-calc, item 20bf); call prep line added for nurseries. Messages unchanged (270 rows). qa.py: the legal-name check is now the right way round — it fails on the OLD name "Global Link International" / «إنترناشيونال» (legal name Global Link Technology Solutions L.L.C – S.P.C since 22 Dec 2026); before this fix the v1.7 rebuild of 22 Dec reported 58 false "new legal name" problems. Now 0 problems / 0 warnings. v1.7 PDF / xlsx removed from dist/.
+
+## v1.9 (23 Dec 2026, item 20bj)
+Day 5 of sequence A for contracting, manpower, cleaning and security (timesheet offers) now also attaches the AI timesheet reading buyer Q&A sheet (../ai-reading-faq, item 20bi, EN / AR PDF). The "Just send me the details" next step and the timesheet / payroll call-prep line use it too. 270 rows; qa.py 0 problems / 0 warnings. v1.8 PDF / xlsx removed from dist/.

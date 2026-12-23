@@ -1,4 +1,4 @@
-# Global Link · sales follow-up kit (v1.8 · 23 Dec 2026)
+# Global Link · sales follow-up kit (v1.9 · 23 Dec 2026)
 
 Drafts only. **Nothing has been sent.** Abrar sends every message himself. Sources: GitHub `src/sales-kit/` (content.py).
 
@@ -166,7 +166,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, exactly what our AI reads from it — hours, overtime and anything it flags. No cost and no commitment.
+A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, exactly what our AI reads from it — hours, overtime and anything it flags. No cost and no commitment. I'll also attach a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -176,7 +176,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-عرض سريع: أرسلوا لي صورة لكشف دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه بالضبط: الساعات والعمل الإضافي وأي ملاحظات. دون أي تكلفة أو التزام.
+عرض سريع: أرسلوا لي صورة لكشف دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه بالضبط: الساعات والعمل الإضافي وأي ملاحظات. دون أي تكلفة أو التزام. وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي تطرحها علينا الشركات حول قراءة كشوف الدوام بالذكاء الاصطناعي.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -186,7 +186,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, exactly what our AI reads from it — hours, overtime and anything it flags. No cost and no commitment.
+A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, exactly what our AI reads from it — hours, overtime and anything it flags. No cost and no commitment. I'll also attach a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -265,7 +265,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-A quick offer: send me a photo of one client-site timesheet (names hidden is fine) and I'll send back, the same day, what our AI reads from it and how it fills the client sheet, the invoice hours and the payroll hours in one step. No cost and no commitment.
+A quick offer: send me a photo of one client-site timesheet (names hidden is fine) and I'll send back, the same day, what our AI reads from it and how it fills the client sheet, the invoice hours and the payroll hours in one step. No cost and no commitment. I'll also attach a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -275,7 +275,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-عرض سريع: أرسلوا لي صورة لكشف دوام واحد من موقع أحد العملاء (لا مانع من إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه وكيف يملأ كشف العميل وساعات الفاتورة وساعات الرواتب في خطوة واحدة. دون أي تكلفة أو التزام.
+عرض سريع: أرسلوا لي صورة لكشف دوام واحد من موقع أحد العملاء (لا مانع من إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه وكيف يملأ كشف العميل وساعات الفاتورة وساعات الرواتب في خطوة واحدة. دون أي تكلفة أو التزام. وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي تطرحها علينا الشركات حول قراءة كشوف الدوام بالذكاء الاصطناعي.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -285,7 +285,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-A quick offer: send me a photo of one client-site timesheet (names hidden is fine) and I'll send back, the same day, what our AI reads from it and how it fills the client sheet, the invoice hours and the payroll hours in one step. No cost and no commitment.
+A quick offer: send me a photo of one client-site timesheet (names hidden is fine) and I'll send back, the same day, what our AI reads from it and how it fills the client sheet, the invoice hours and the payroll hours in one step. No cost and no commitment. I'll also attach a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -562,7 +562,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per person, overtime and the lines it flags for checking. No cost and no commitment.
+A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per person, overtime and the lines it flags for checking. No cost and no commitment. I'll also attach a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -572,7 +572,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-عرض سريع: أرسلوا لي صورة لكشف دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه: ساعات كل موظف والعمل الإضافي والأسطر التي تحتاج إلى مراجعة. دون أي تكلفة أو التزام.
+عرض سريع: أرسلوا لي صورة لكشف دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه: ساعات كل موظف والعمل الإضافي والأسطر التي تحتاج إلى مراجعة. دون أي تكلفة أو التزام. وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي تطرحها علينا الشركات حول قراءة كشوف الدوام بالذكاء الاصطناعي.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -582,7 +582,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per person, overtime and the lines it flags for checking. No cost and no commitment.
+A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per person, overtime and the lines it flags for checking. No cost and no commitment. I'll also attach a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1354,7 +1354,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-A quick offer: send me a photo of one handwritten guard attendance sheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per guard per site, overtime and the lines it flags for checking. No cost and no commitment.
+A quick offer: send me a photo of one handwritten guard attendance sheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per guard per site, overtime and the lines it flags for checking. No cost and no commitment. I'll also attach a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1364,7 +1364,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-عرض سريع: أرسلوا لي صورة لكشف حضور واحد للحراس مكتوب بخط اليد (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه: ساعات كل حارس في كل موقع، والعمل الإضافي، والأسطر التي تحتاج إلى مراجعة. دون أي تكلفة أو التزام.
+عرض سريع: أرسلوا لي صورة لكشف حضور واحد للحراس مكتوب بخط اليد (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه: ساعات كل حارس في كل موقع، والعمل الإضافي، والأسطر التي تحتاج إلى مراجعة. دون أي تكلفة أو التزام. وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي تطرحها علينا الشركات حول قراءة كشوف الدوام بالذكاء الاصطناعي.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1374,7 +1374,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-A quick offer: send me a photo of one handwritten guard attendance sheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per guard per site, overtime and the lines it flags for checking. No cost and no commitment.
+A quick offer: send me a photo of one handwritten guard attendance sheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per guard per site, overtime and the lines it flags for checking. No cost and no commitment. I'll also attach a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -3068,7 +3068,7 @@ Of course — I'll send a one-page flyer now. Since every company works a little
 
 بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. ويناسب ذلك عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-→ Send the matching service flyer (item 12) and offer two concrete times.
+→ Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well.
 
 ### "Not now — maybe next quarter." · «ليس الآن، ربما في الربع القادم.»
 
@@ -3148,7 +3148,7 @@ Before the call:
 - Read the company's website and the notes column in the target list (5 minutes).
 - Pick the segment's demo path below and open the screens before the call (sample screens with invented data only — never a live client screen).
 - Have the matching flyer (item 12) and the proposal template code ready.
-- Timesheet / payroll segments (contracting, manpower, cleaning, security, facility): open the payroll time calculator (Global-Link-Payroll-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the hours-saved estimate in the recap; no AED value unless they give an office-hour cost.
+- Timesheet / payroll segments (contracting, manpower, cleaning, security, facility): open the payroll time calculator (Global-Link-Payroll-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the hours-saved estimate in the recap; no AED value unless they give an office-hour cost. Attach the buyer Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN.pdf / -AR.pdf, their language) to the recap.
 - Nurseries: open the nursery admin time calculator (Global-Link-Nursery-Admin-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the staff-hours-saved estimate in the recap; no AED value unless they give a staff-hour cost.
 - Microsoft Teams ready: camera and screen share tested, phone on silent, notifications off, a clean browser with no other client tabs (full checklist in the online demo kit).
 
@@ -3233,6 +3233,7 @@ Before the call:
 
 ## For Abrar to check before use
 
+- v1.9 (23 Dec): day 5 for contracting, manpower, cleaning and security also attaches the AI timesheet reading buyer Q&A sheet (item 20bi, 2 A4 pages, EN / AR); the "Just send me the details" answer and the call prep use it too. Answers come from the verified landing-page wording; no prices, no accuracy %, no real figures.
 - v1.8 (23 Dec): the nurseries demo path and the call prep use the nursery admin time calculator (item 20bf) — the nursery's own numbers on screen, estimate only, not a quote. The calculator is not on the website and shows no product name or prices.
 - v1.7 (21 Dec): timesheet / payroll demo paths (contracting, manpower, cleaning) and the call prep use the payroll time calculator (item 20bd) — the client's own numbers on screen, estimate only, not a quote. The calculator is not on the website.
 - Arabic text written and checked by Claude (formal MSA). Abrar to read the Arabic before first use.

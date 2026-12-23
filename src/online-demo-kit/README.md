@@ -19,3 +19,6 @@ The AI document reading & payroll script now uses the payroll time calculator (.
 
 ## v1.4 (23 Dec 2026, item 20bg)
 The nursery & school platform script now uses the nursery admin time calculator (../nursery-calc, item 20bf): tab list, minutes 2–5 "Discover + their numbers" (type the nursery's own children, days, minutes per report / notice / invoice / observation and staff-payroll hours in with them; estimate, not a quote; no AED value unless they give a staff-hour cost), close step (reload the calculator before you stop sharing), pre-demo checklist line (calculator open and reloaded), same-day recap note (staff hours saved in {what}). Legal name Global Link Technology Solutions L.L.C – S.P.C (22 Dec). PDF `Global-Link-Online-Demo-Kit-v1.4.pdf` (15 pages; checklist still one page). v1.3 and older PDFs = DO NOT USE.
+
+## v1.5 (23 Dec 2026, item 20bj)
+The AI document reading & payroll script uses the buyer Q&A sheet (../ai-reading-faq, item 20bi, 2 A4 pages EN / AR): pre-demo checklist line (PDF ready to attach), close step (promise it with the recap so others at the company can read the answers), same-day recap note (attach it in their language). PDF `Global-Link-Online-Demo-Kit-v1.5.pdf` (15 pages; checklist still one page). v1.4 and older PDFs = DO NOT USE.

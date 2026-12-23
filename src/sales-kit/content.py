@@ -4,7 +4,7 @@ All copy in one place (EN + AR). Drafts only: nothing here has been sent to anyo
 No prospect data in this file (the repo is public). No prices except "One-page website from AED 2,500".
 Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Global Link team (20 Dec rule: Abrar is never named in Global Link material)."""
 
-VERSION = "v1.8 · 23 Dec 2026"
+VERSION = "v1.9 · 23 Dec 2026"
 SIGN_EN = "Global Link team · +971 50 524 2292 · global-link.ae"
 SIGN_AR = "فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
 EMAIL_SIGN = "Kind regards,\nGlobal Link team\nGlobal Link Technology Solutions, Abu Dhabi\n+971 50 524 2292 · info@global-link.ae · global-link.ae\nOnline demos Monday to Thursday"
@@ -48,16 +48,16 @@ SEG = [
     dict(key="contracting", set="Set 1 (item 6)", en="Contracting companies", ar="شركات المقاولات",
          topic_en="site attendance, AI timesheet reading and WPS payroll",
          topic_ar="حضور المواقع وقراءة كشوف الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور",
-         d5_en="A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, exactly what our AI reads from it — hours, overtime and anything it flags. No cost and no commitment.",
-         d5_ar="عرض سريع: أرسلوا لي صورة لكشف دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه بالضبط: الساعات والعمل الإضافي وأي ملاحظات. دون أي تكلفة أو التزام.",
+         d5_en="A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, exactly what our AI reads from it — hours, overtime and anything it flags. No cost and no commitment. I'll also attach a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading.",
+         d5_ar="عرض سريع: أرسلوا لي صورة لكشف دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه بالضبط: الساعات والعمل الإضافي وأي ملاحظات. دون أي تكلفة أو التزام. وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي تطرحها علينا الشركات حول قراءة كشوف الدوام بالذكاء الاصطناعي.",
          mail_subj="Send us one site timesheet — we'll show you what the AI reads",
          demo="Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote. Show the SAMPLE screens (contracting / manpower landing pages, AI timesheet-pack drafts); name UEC only as 'in daily use' — no real UEC screen, no UEC figures.",
          tpl="SYS-HR + AI-DOC (+ SYS-APP)"),
     dict(key="manpower", set="Set 1 (item 6)", en="Manpower supply companies", ar="شركات توريد العمالة",
          topic_en="AI timesheet reading, client sheets, invoices and WPS payroll",
          topic_ar="قراءة كشوف الدوام بالذكاء الاصطناعي وكشوف العملاء والفواتير ورواتب نظام حماية الأجور",
-         d5_en="A quick offer: send me a photo of one client-site timesheet (names hidden is fine) and I'll send back, the same day, what our AI reads from it and how it fills the client sheet, the invoice hours and the payroll hours in one step. No cost and no commitment.",
-         d5_ar="عرض سريع: أرسلوا لي صورة لكشف دوام واحد من موقع أحد العملاء (لا مانع من إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه وكيف يملأ كشف العميل وساعات الفاتورة وساعات الرواتب في خطوة واحدة. دون أي تكلفة أو التزام.",
+         d5_en="A quick offer: send me a photo of one client-site timesheet (names hidden is fine) and I'll send back, the same day, what our AI reads from it and how it fills the client sheet, the invoice hours and the payroll hours in one step. No cost and no commitment. I'll also attach a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading.",
+         d5_ar="عرض سريع: أرسلوا لي صورة لكشف دوام واحد من موقع أحد العملاء (لا مانع من إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه وكيف يملأ كشف العميل وساعات الفاتورة وساعات الرواتب في خطوة واحدة. دون أي تكلفة أو التزام. وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي تطرحها علينا الشركات حول قراءة كشوف الدوام بالذكاء الاصطناعي.",
          mail_subj="One timesheet in, client sheet + invoice + payroll hours out",
          demo="Client-site timesheet photo → AI reading → client sheet and invoice hours → payroll and WPS file. Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote. This is the flow in daily use at UEC — name UEC only as 'in daily use' and quote no UEC figures (headcount, payroll time); show the sample screens.",
          tpl="SYS-HR + AI-DOC (+ SYS-CPORTAL)"),
@@ -80,8 +80,8 @@ SEG = [
     dict(key="cleaning", set="Set 2 (item 11)", en="Cleaning & facility management", ar="التنظيف وإدارة المرافق",
          topic_en="AI timesheet reading and WPS payroll for site staff",
          topic_ar="قراءة كشوف الدوام بالذكاء الاصطناعي ورواتب نظام حماية الأجور لموظفي المواقع",
-         d5_en="A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per person, overtime and the lines it flags for checking. No cost and no commitment.",
-         d5_ar="عرض سريع: أرسلوا لي صورة لكشف دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه: ساعات كل موظف والعمل الإضافي والأسطر التي تحتاج إلى مراجعة. دون أي تكلفة أو التزام.",
+         d5_en="A quick offer: send me a photo of one handwritten site timesheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per person, overtime and the lines it flags for checking. No cost and no commitment. I'll also attach a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading.",
+         d5_ar="عرض سريع: أرسلوا لي صورة لكشف دوام واحد مكتوب بخط اليد من أحد المواقع (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه: ساعات كل موظف والعمل الإضافي والأسطر التي تحتاج إلى مراجعة. دون أي تكلفة أو التزام. وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي تطرحها علينا الشركات حول قراءة كشوف الدوام بالذكاء الاصطناعي.",
          mail_subj="Send us one site timesheet — we'll show you what the AI reads",
          demo="Weekly site timesheet photo → AI reading with flags → payroll and WPS file → site/team schedule and job sheets (cleaning ops sample). Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote.",
          tpl="SYS-HR + AI-DOC (+ SYS-OPS)"),
@@ -150,8 +150,8 @@ SEG += [
     dict(key="security", set="Set 3 (item 20d)", en="Security services companies", ar="شركات خدمات الأمن والحراسة",
          topic_en="guard rosters, phone check-in at the post, patrol checkpoints and WPS payroll",
          topic_ar="جداول مناوبات الحراس، وتسجيل الحضور بالهاتف في موقع الحراسة، ونقاط تفتيش الدوريات، ورواتب نظام حماية الأجور",
-         d5_en="A quick offer: send me a photo of one handwritten guard attendance sheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per guard per site, overtime and the lines it flags for checking. No cost and no commitment.",
-         d5_ar="عرض سريع: أرسلوا لي صورة لكشف حضور واحد للحراس مكتوب بخط اليد (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه: ساعات كل حارس في كل موقع، والعمل الإضافي، والأسطر التي تحتاج إلى مراجعة. دون أي تكلفة أو التزام.",
+         d5_en="A quick offer: send me a photo of one handwritten guard attendance sheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per guard per site, overtime and the lines it flags for checking. No cost and no commitment. I'll also attach a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading.",
+         d5_ar="عرض سريع: أرسلوا لي صورة لكشف حضور واحد للحراس مكتوب بخط اليد (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه: ساعات كل حارس في كل موقع، والعمل الإضافي، والأسطر التي تحتاج إلى مراجعة. دون أي تكلفة أو التزام. وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي تطرحها علينا الشركات حول قراءة كشوف الدوام بالذكاء الاصطناعي.",
          mail_subj="Send us one guard attendance sheet — we'll show you what the AI reads",
          demo="Roster by site → phone check-in at the post and patrol checkpoints → incident report with photos → licence expiry alerts → payroll with the WPS file. Use the set-3 security sample screens.",
          tpl="SYS-HR + AI-DOC (+ SYS-APP)"),
@@ -352,7 +352,7 @@ OBJ = [
     dict(q_en="\"Just send me the details.\"", q_ar="«أرسل لي التفاصيل فقط.»",
          a_en="Of course — I'll send a one-page flyer now. Since every company works a little differently, the most useful next step is a 20-minute look at your own process; then the proposal fits you instead of being general. A free 20-minute online demo on Microsoft Teams works well for this — reply with a day that suits you (Monday to Thursday) and our team will send the invite.",
          a_ar="بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. ويناسب ذلك عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.",
-         next_en="Send the matching service flyer (item 12) and offer two concrete times."),
+         next_en="Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well."),
     dict(q_en="\"Not now — maybe next quarter.\"", q_ar="«ليس الآن، ربما في الربع القادم.»",
          a_en="Understood. Systems like this usually take a few weeks to set up, so if you'd like it running by then, it helps to see the demo now and plan calmly. If not, I'll note it and get back to you in the month you prefer — which month suits you?",
          a_ar="مفهوم. إعداد مثل هذه الأنظمة يستغرق عادةً بضعة أسابيع، فإذا رغبتم أن يكون جاهزاً بحلول ذلك الوقت، فمن المفيد مشاهدة العرض الآن والتخطيط بهدوء. وإن لم يكن ذلك مناسباً، سأدوّن ذلك وأتواصل معكم في الشهر الذي تفضّلونه. أيّ شهر يناسبكم؟",
@@ -407,7 +407,7 @@ SCRIPT_PREP = [
     "Read the company's website and the notes column in the target list (5 minutes).",
     "Pick the segment's demo path below and open the screens before the call (sample screens with invented data only — never a live client screen).",
     "Have the matching flyer (item 12) and the proposal template code ready.",
-    "Timesheet / payroll segments (contracting, manpower, cleaning, security, facility): open the payroll time calculator (Global-Link-Payroll-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the hours-saved estimate in the recap; no AED value unless they give an office-hour cost.",
+    "Timesheet / payroll segments (contracting, manpower, cleaning, security, facility): open the payroll time calculator (Global-Link-Payroll-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the hours-saved estimate in the recap; no AED value unless they give an office-hour cost. Attach the buyer Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN.pdf / -AR.pdf, their language) to the recap.",
     "Nurseries: open the nursery admin time calculator (Global-Link-Nursery-Admin-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the staff-hours-saved estimate in the recap; no AED value unless they give a staff-hour cost.",
     "Microsoft Teams ready: camera and screen share tested, phone on silent, notifications off, a clean browser with no other client tabs (full checklist in the online demo kit).",
 ]
@@ -444,6 +444,7 @@ CLOSE = [
 ]
 
 REVIEW = [
+    "v1.9 (23 Dec): day 5 for contracting, manpower, cleaning and security also attaches the AI timesheet reading buyer Q&A sheet (item 20bi, 2 A4 pages, EN / AR); the \"Just send me the details\" answer and the call prep use it too. Answers come from the verified landing-page wording; no prices, no accuracy %, no real figures.",
     "v1.8 (23 Dec): the nurseries demo path and the call prep use the nursery admin time calculator (item 20bf) — the nursery's own numbers on screen, estimate only, not a quote. The calculator is not on the website and shows no product name or prices.",
     "v1.7 (21 Dec): timesheet / payroll demo paths (contracting, manpower, cleaning) and the call prep use the payroll time calculator (item 20bd) — the client's own numbers on screen, estimate only, not a quote. The calculator is not on the website.",
     "Arabic text written and checked by Claude (formal MSA). Abrar to read the Arabic before first use.",
