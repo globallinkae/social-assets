@@ -1,6 +1,6 @@
 # Starter kit presets - copy QA (EN + AR)
 
-Presets checked: 28
+Presets checked: 29
 
 | preset | EN chars | AR chars | AR/EN |
 |---|---|---|---|
@@ -32,6 +32,7 @@ Presets checked: 28
 | engineering | 1700 | 1452 | 0.85 |
 | recruitment | 1664 | 1464 | 0.88 |
 | law | 1514 | 1280 | 0.85 |
+| joinery | 1658 | 1410 | 0.85 |
 
 ## Problems: 0
 

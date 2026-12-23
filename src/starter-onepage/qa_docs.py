@@ -36,6 +36,7 @@ LABELS = {
     'pharmacy': ('pharmacy', 'صيدلية'),
     'catering': ('catering', 'خدمات تموين'), 'engineering': ('engineering consultancy', 'استشارات هندسية'),
     'recruitment': ('recruitment agency', 'وكالة توظيف'), 'law': ('law firm', 'مكتب محاماة'),
+    'joinery': ('furniture & joinery', 'نجارة وأثاث'),
 }
 OTHER = ('other', 'غير ذلك')
 # Latin words allowed inside the Arabic column of INTAKE.md
@@ -184,8 +185,8 @@ def check_zip(zp):
 
 def selftest():
     faults = [
-        ('INTAKE.md', 'law firm, other', 'other', 'EN preset missing'),
-        ('INTAKE.md', 'مكتب محاماة، غير ذلك', 'غير ذلك', 'AR preset missing'),
+        ('INTAKE.md', 'furniture & joinery, other', 'other', 'EN preset missing'),
+        ('INTAKE.md', 'نجارة وأثاث، غير ذلك', 'غير ذلك', 'AR preset missing'),
         ('INTAKE.md', 'name of their hosting company', 'hosting login of their hosting company', 'asks for login'),
         ('INTAKE.md', 'Up to 6 real photos', 'Up to 8 real photos', 'photo count'),
         ('INTAKE.md', 'جلوبال لينك', 'غلوبال لينك', 'brand spelling'),
@@ -193,7 +194,7 @@ def selftest():
         ('DELIVERY-CHECKLIST.md', ', drive —', ' —', 'theme missing'),
         ('DELIVERY-CHECKLIST.md', 'build.py --check', 'build.py --verify', 'unknown option'),
         ('DELIVERY-CHECKLIST.md', 'AED 2,500', 'AED 1,900', 'price'),
-        ('README.md', '**28 industry presets**', '**22 industry presets**', 'preset count'),
+        ('README.md', '**29 industry presets**', '**22 industry presets**', 'preset count'),
         ('HANDOVER.md', 'التجديد: تتجدد الاستضافة لدى {hosting_company}', 'التجديد: تتجدد الاستضافة', 'handover placeholder'),
         ('HANDOVER.md', 'updates in the first year are free.', 'updates in the first year are free (AED 500 a month after that).', 'handover price'),
     ]

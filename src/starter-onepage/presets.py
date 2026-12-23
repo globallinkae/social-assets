@@ -1298,4 +1298,50 @@ PRESETS['law'] = dict(
   wa_msg='مرحباً {company}، أرغب في استشارة بخصوص:',
   topics=['العقود', 'شؤون الشركات', 'قضايا العمل', 'العقارات', 'نزاع', 'سؤال آخر']))
 
-ORDER = ['nursery', 'clinic', 'cleaning', 'contracting', 'restaurant', 'salon', 'realestate', 'trading', 'gym', 'it', 'logistics', 'marine', 'garage', 'fitout', 'events', 'laundry', 'carrental', 'security', 'mep', 'accounting', 'pest', 'printing', 'travel', 'pharmacy', 'catering', 'engineering', 'recruitment', 'law']
+# ------------------------------------------------------------------ furniture & joinery workshop (v1.12) - Image Library photos only, no lead times promised
+PRESETS['joinery'] = dict(
+ theme='warm', icon='ruler',
+ photos=dict(hero='ad-website-0145.jpg', about='ad-website-0198.jpg',
+             gallery=['ad-payroll-0785.jpg', 'ad-website-0119.jpg', 'ad-website-0187.jpg', 'ad-payroll-0523.jpg']),
+ en=dict(
+  tag='Furniture & joinery · {area}',
+  hero_h='Custom furniture and joinery, made in our own workshop',
+  hero_p='{company} in {area}, {city} designs, makes and installs furniture, kitchens, wardrobes, doors and joinery for homes, offices and shops.',
+  cta1='Request a quote', cta2='Our services',
+  facts=['Made in our own workshop', 'Drawings approved before we cut', 'Fitted by our own team'],
+  services_h='What we make', services_p='From one piece of furniture to the joinery for a whole office or villa.',
+  services=[('sofa', 'Custom furniture', 'Tables, beds, shelving and reception desks made to your sizes, finish and budget.'),
+            ('home', 'Kitchens & wardrobes', 'Kitchen cabinets, built-in wardrobes and storage for villas and apartments.'),
+            ('layers', 'Doors & wall panelling', 'Wooden doors, frames, wall panels and decorative ceilings, finished on site.'),
+            ('building', 'Office & shop joinery', 'Counters, display units, workstations and meeting tables for offices, shops and cafés.'),
+            ('ruler', 'Design & shop drawings', 'Measurements, drawings and material samples agreed with you before production.'),
+            ('truck', 'Delivery & installation', 'Our own team delivers, installs and checks every piece, then clears the site.')],
+  about_h='Why clients choose {company}',
+  about_p='Everything is made in our own workshop, so we control the materials, the finish and the timing. You approve the drawings and samples first, one contact person follows your order, and our own team installs it.',
+  points=['Drawings and samples approved first', 'Quality checked before delivery', 'One contact from order to installation'],
+  gallery_h='From our workshop',
+  cta_h='Planning furniture or joinery?', cta_p='Send us your sizes, photos or drawings, and we will arrange a site measurement and a quote.',
+  wa_msg='Hello {company}, I would like a quote for furniture / joinery. What I need and the location:',
+  topics=['Custom furniture', 'Kitchen / wardrobes', 'Doors & panelling', 'Office / shop joinery', 'Other question']),
+ ar=dict(
+  tag='نجارة وأثاث · {area}',
+  hero_h='أثاث وأعمال نجارة حسب الطلب، تُصنع في ورشتنا الخاصة',
+  hero_p='تصمّم {company} في {area}، {city} وتصنع وتركّب الأثاث والمطابخ وخزائن الملابس والأبواب وأعمال النجارة للمنازل والمكاتب والمحلات.',
+  cta1='اطلب عرض سعر', cta2='خدماتنا',
+  facts=['صناعة في ورشتنا الخاصة', 'نعتمد الرسومات معك قبل التصنيع', 'تركيب بفريقنا الخاص'],
+  services_h='ما نصنعه', services_p='من قطعة أثاث واحدة إلى أعمال النجارة لمكتب أو فيلا كاملة.',
+  services=[('sofa', 'أثاث حسب الطلب', 'طاولات وأسرّة ورفوف ومكاتب استقبال بالمقاسات والتشطيب والميزانية التي تناسبك.'),
+            ('home', 'المطابخ وخزائن الملابس', 'خزائن المطابخ وخزائن الملابس المدمجة ووحدات التخزين للفلل والشقق.'),
+            ('layers', 'الأبواب وتكسيات الجدران', 'أبواب خشبية وإطاراتها وألواح جدران وأسقف ديكورية، مع التشطيب في الموقع.'),
+            ('building', 'نجارة المكاتب والمحلات', 'كاونترات ووحدات عرض ومحطات عمل وطاولات اجتماعات للمكاتب والمحلات والمقاهي.'),
+            ('ruler', 'التصميم والرسومات التنفيذية', 'القياسات والرسومات وعيّنات المواد نتفق عليها معك قبل التصنيع.'),
+            ('truck', 'التوصيل والتركيب', 'يوصل فريقنا كل قطعة ويركّبها ويفحصها، ثم ينظّف الموقع.')],
+  about_h='لماذا يختار العملاء {company}',
+  about_p='نصنع كل شيء في ورشتنا الخاصة، فنتحكّم في المواد والتشطيب والمواعيد. تعتمد الرسومات والعيّنات أولاً، ويتابع طلبك مسؤول تواصل واحد، ويتولّى فريقنا التركيب.',
+  points=['اعتماد الرسومات والعيّنات أولاً', 'فحص الجودة قبل التوصيل', 'مسؤول تواصل واحد من الطلب حتى التركيب'],
+  gallery_h='من ورشتنا',
+  cta_h='تخطّط لأثاث أو أعمال نجارة؟', cta_p='أرسل لنا المقاسات أو الصور أو الرسومات، وسنرتّب زيارة لأخذ القياسات وعرض سعر.',
+  wa_msg='مرحباً {company}، أرغب في عرض سعر لأثاث / أعمال نجارة. ما أحتاجه والموقع:',
+  topics=['أثاث حسب الطلب', 'مطبخ / خزائن ملابس', 'أبواب وتكسيات', 'نجارة مكاتب / محلات', 'سؤال آخر']))
+
+ORDER = ['nursery', 'clinic', 'cleaning', 'contracting', 'restaurant', 'salon', 'realestate', 'trading', 'gym', 'it', 'logistics', 'marine', 'garage', 'fitout', 'events', 'laundry', 'carrental', 'security', 'mep', 'accounting', 'pest', 'printing', 'travel', 'pharmacy', 'catering', 'engineering', 'recruitment', 'law', 'joinery']

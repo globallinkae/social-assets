@@ -25,7 +25,7 @@ def _first(*ps): return next((p for p in ps if os.path.isdir(p)), ps[-1])
 # kit zip ships img/ and fonts/ next to build.py; in the GitHub repo they are shared with src/website-demos/
 IMG_SRC = os.environ.get('IMG_SRC') or _first(D + '/img', os.path.join(D, '..', 'website-demos', 'img'))
 FONT_SRC = os.environ.get('FONT_SRC') or _first(D + '/fonts', os.path.join(D, '..', 'website-demos', 'fonts'))
-VERSION = '1.11'
+VERSION = '1.12'
 e = H.escape
 
 UI = {
@@ -48,7 +48,8 @@ SCHEMA_TYPE = dict(nursery='ChildCare', clinic='MedicalClinic', cleaning='HomeAn
                    garage='AutoRepair', fitout='HomeAndConstructionBusiness', events='ProfessionalService', laundry='DryCleaningOrLaundry', carrental='AutoRental', security='ProfessionalService',
                    mep='HVACBusiness', accounting='AccountingService', pest='LocalBusiness', printing='LocalBusiness',
                    travel='TravelAgency', pharmacy='Pharmacy',
-                   catering='FoodEstablishment', engineering='ProfessionalService', recruitment='EmploymentAgency', law='LegalService')
+                   catering='FoodEstablishment', engineering='ProfessionalService', recruitment='EmploymentAgency', law='LegalService',
+                   joinery='HomeAndConstructionBusiness')
 
 # ------------------------------------------------------------------ icons (own 24px stroke drawings)
 ICONS = {

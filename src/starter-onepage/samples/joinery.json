@@ -1,0 +1,48 @@
+{
+ "_note": "SAMPLE client file - fictional company. Copy this file for a real client and change every field.",
+ "preset": "joinery",
+ "slug": "cedarline",
+ "sample": true,
+ "company": {
+  "en": "Cedarline Joinery Works",
+  "ar": "سيدرلاين لأعمال النجارة"
+ },
+ "area": {
+  "en": "Mussafah",
+  "ar": "مصفح"
+ },
+ "city": {
+  "en": "Abu Dhabi",
+  "ar": "أبوظبي"
+ },
+ "phone": "+971 2 000 0000",
+ "whatsapp": "971500000000",
+ "email": "hello@yourcompany.ae",
+ "address": {
+  "en": "Workshop 12, Example Street, Mussafah Industrial, Abu Dhabi",
+  "ar": "ورشة 12، شارع نموذجي، مصفح الصناعية، أبوظبي"
+ },
+ "hours": {
+  "en": "Sat–Thu, 7:30 am – 6:00 pm",
+  "ar": "السبت – الخميس، 7:30 صباحاً – 6:00 مساءً"
+ },
+ "map_query": "",
+ "domain": "",
+ "logo": "",
+ "theme": "",
+ "colors": {},
+ "photos": {},
+ "form": "whatsapp",
+ "ga4": "",
+ "social": {
+  "instagram": "",
+  "facebook": "",
+  "tiktok": "",
+  "linkedin": ""
+ },
+ "credit": true,
+ "overrides": {
+  "en": {},
+  "ar": {}
+ }
+}
