@@ -1,4 +1,4 @@
-# Global Link · Online demo kit (v1.6 · 19 Dec 2026)
+# Global Link · Online demo kit (v1.7 · 19 Dec 2026)
 
 Drafts only. **Nothing has been sent and nothing is live.** Abrar runs every call. Before the call the Global Link support team sends the scheduling messages (P8 SOP); after the call Abrar sends the recap and follow-ups himself.
 Every call to action: **"Request a free 20-minute online demo (Microsoft Teams) — our team will confirm a time with you, Monday to Thursday."** No public booking page; `{PRIVATE_BOOKING_LINK}` only in the support team's reply to a confirmed enquiry.
@@ -453,7 +453,7 @@ Global Link support team · info@global-link.ae · global-link.ae
 
 ### Same-day thank-you + recap + next step · شكر في اليوم نفسه + ملخص + الخطوة التالية · Abrar
 
-*When:* Within 2 hours of the call, WhatsApp and email. Use their own words for the goal. AI reading + payroll: add the calculator result to {what}, e.g. "your estimate from your own numbers: about {hours} hours a month saved (an estimate, not a quote)". Nursery & school platform: the same with the nursery admin time calculator result ("about {hours} staff hours a month"). AI reading + payroll: attach the buyer Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN.pdf or -AR.pdf, their language) to the email, or send the PDF after the WhatsApp recap. Nursery & school platform: attach the nursery buyer Q&A sheet (Global-Link-Nursery-Platform-QA-EN.pdf or -AR.pdf, their language) the same way.
+*When:* Within 2 hours of the call, WhatsApp and email. Use their own words for the goal. AI reading + payroll: add the calculator result to {what}, e.g. "your estimate from your own numbers: about {hours} hours a month saved (an estimate, not a quote)". Nursery & school platform: the same with the nursery admin time calculator result ("about {hours} staff hours a month"). AI reading + payroll: attach the buyer Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN.pdf or -AR.pdf, their language) to the email, or send the PDF after the WhatsApp recap. Nursery & school platform: attach the nursery buyer Q&A sheet (Global-Link-Nursery-Platform-QA-EN.pdf or -AR.pdf, their language) the same way. Since v1.7 the two recap versions right after this one already carry the Q&A sheet line: use them for those two products, and this one for websites.
 
 **WhatsApp · EN**
 
@@ -508,6 +508,154 @@ Global Link Technology Solutions, Abu Dhabi
 هدفكم الرئيسي: {goal}
 ما عرضناه: {what}
 الخطوة التالية: {next_step} في موعد أقصاه {proposal_date}.
+
+وإن رغب أي شخص آخر في {company} في مشاهدة العرض، يكفي الرد وسيرتّب فريقنا معه موعداً مناسباً (من الإثنين إلى الخميس).
+
+مع أطيب التحيات،
+فريق جلوبال لينك
+جلوبال لينك لحلول تقنية المعلومات، أبوظبي
+‎+971 50 524 2292‎ · info@global-link.ae · global-link.ae
+```
+
+### Same-day recap · AI reading + payroll (with the Q&A sheet) · ملخص اليوم نفسه · قراءة المستندات بالذكاء الاصطناعي والرواتب (مع ورقة الأسئلة) · Abrar
+
+*When:* Same moment and rules as the recap above. Email: attach Global-Link-AI-Timesheet-Reading-QA-EN.pdf (English) or Global-Link-AI-Timesheet-Reading-QA-AR.pdf (Arabic), their language. WhatsApp: send the same PDF as a document straight after the recap. Put the calculator estimate in {what} as above.
+
+**WhatsApp · EN**
+
+```
+Hello {name}, thank you for your time today. A short recap:
+• Your main goal: {goal}
+• What we showed: {what}
+• Next step: {next_step} by {proposal_date}.
+
+I'm sending a two-page sheet right after this message, with straight answers to the questions companies ask us most about AI timesheet reading, so your colleagues can read them too.
+
+If I missed anything, just reply here.
+Global Link team · +971 50 524 2292 · global-link.ae
+```
+
+**WhatsApp · AR**
+
+```
+مرحباً {name}، شكراً لوقتكم اليوم. وهذا ملخص قصير:
+• هدفكم الرئيسي: {goal}
+• ما عرضناه: {what}
+• الخطوة التالية: {next_step} في موعد أقصاه {proposal_date}.
+
+وسأرسل لكم بعد هذه الرسالة مباشرةً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي تطرحها علينا الشركات حول قراءة كشوف الدوام بالذكاء الاصطناعي، ليطّلع عليها زملاؤكم أيضاً.
+
+إن فاتني أي شيء، يكفي الرد هنا.
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Email · EN** · Subject: Thank you, {name}: recap of today's demo, Q&A sheet and next step
+
+```
+Dear {name},
+
+Thank you for your time today. To recap what we agreed:
+
+Your main goal: {goal}
+What we showed: {what}
+Next step: {next_step} by {proposal_date}.
+
+I have attached a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading, so your colleagues can read them too.
+
+If anyone else at {company} should see the demo, just reply and our team will arrange a time with them (Monday to Thursday).
+
+Kind regards,
+Global Link team
+Global Link Technology Solutions, Abu Dhabi
++971 50 524 2292 · info@global-link.ae · global-link.ae
+```
+
+**Email · AR** · الموضوع: شكراً لكم: ملخص العرض التوضيحي اليوم وورقة الأسئلة والخطوة التالية
+
+```
+السادة {name} المحترمون،
+
+شكراً لوقتكم اليوم. وتلخيصاً لما اتفقنا عليه:
+
+هدفكم الرئيسي: {goal}
+ما عرضناه: {what}
+الخطوة التالية: {next_step} في موعد أقصاه {proposal_date}.
+
+وقد أرفقتُ لكم ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي تطرحها علينا الشركات حول قراءة كشوف الدوام بالذكاء الاصطناعي، ليطّلع عليها زملاؤكم أيضاً.
+
+وإن رغب أي شخص آخر في {company} في مشاهدة العرض، يكفي الرد وسيرتّب فريقنا معه موعداً مناسباً (من الإثنين إلى الخميس).
+
+مع أطيب التحيات،
+فريق جلوبال لينك
+جلوبال لينك لحلول تقنية المعلومات، أبوظبي
+‎+971 50 524 2292‎ · info@global-link.ae · global-link.ae
+```
+
+### Same-day recap · nursery & school platform (with the Q&A sheet) · ملخص اليوم نفسه · منصة الحضانات والمدارس (مع ورقة الأسئلة) · Abrar
+
+*When:* Same moment and rules as the recap above. Email: attach Global-Link-Nursery-Platform-QA-EN.pdf (English) or Global-Link-Nursery-Platform-QA-AR.pdf (Arabic), their language. WhatsApp: send the same PDF as a document straight after the recap. Put the calculator estimate in {what} as above.
+
+**WhatsApp · EN**
+
+```
+Hello {name}, thank you for your time today. A short recap:
+• Your main goal: {goal}
+• What we showed: {what}
+• Next step: {next_step} by {proposal_date}.
+
+I'm sending a two-page sheet right after this message, with straight answers to the questions nursery owners ask us most about the platform, so your colleagues can read them too.
+
+If I missed anything, just reply here.
+Global Link team · +971 50 524 2292 · global-link.ae
+```
+
+**WhatsApp · AR**
+
+```
+مرحباً {name}، شكراً لوقتكم اليوم. وهذا ملخص قصير:
+• هدفكم الرئيسي: {goal}
+• ما عرضناه: {what}
+• الخطوة التالية: {next_step} في موعد أقصاه {proposal_date}.
+
+وسأرسل لكم بعد هذه الرسالة مباشرةً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الحضانات حول المنصة، ليطّلع عليها زملاؤكم أيضاً.
+
+إن فاتني أي شيء، يكفي الرد هنا.
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Email · EN** · Subject: Thank you, {name}: recap of today's demo, Q&A sheet and next step
+
+```
+Dear {name},
+
+Thank you for your time today. To recap what we agreed:
+
+Your main goal: {goal}
+What we showed: {what}
+Next step: {next_step} by {proposal_date}.
+
+I have attached a two-page sheet with straight answers to the questions nursery owners ask us most about the platform, so your colleagues can read them too.
+
+If anyone else at {company} should see the demo, just reply and our team will arrange a time with them (Monday to Thursday).
+
+Kind regards,
+Global Link team
+Global Link Technology Solutions, Abu Dhabi
++971 50 524 2292 · info@global-link.ae · global-link.ae
+```
+
+**Email · AR** · الموضوع: شكراً لكم: ملخص العرض التوضيحي اليوم وورقة الأسئلة والخطوة التالية
+
+```
+السادة {name} المحترمون،
+
+شكراً لوقتكم اليوم. وتلخيصاً لما اتفقنا عليه:
+
+هدفكم الرئيسي: {goal}
+ما عرضناه: {what}
+الخطوة التالية: {next_step} في موعد أقصاه {proposal_date}.
+
+وقد أرفقتُ لكم ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الحضانات حول المنصة، ليطّلع عليها زملاؤكم أيضاً.
 
 وإن رغب أي شخص آخر في {company} في مشاهدة العرض، يكفي الرد وسيرتّب فريقنا معه موعداً مناسباً (من الإثنين إلى الخميس).
 
@@ -631,6 +779,7 @@ Files: `Global-Link-Intro-EN.pdf` / `-AR.pdf` (16:9, 5 pages) and `intro-en-1..5
 
 ## For Abrar to check before use
 
+- v1.7 (23 Dec 2026): two same-day recap versions (WhatsApp + email, EN + AR) for AI reading + payroll and for the nursery & school platform carry one line about the attached two-page buyer Q&A sheet (items 20bi / 20bk), worded as in the sales kit day-5 message. Email: attach the PDF in their language; WhatsApp: send the PDF as a document straight after the recap. The general recap stays for websites. Arabic written and checked by Claude.
 - v1.6 (23 Dec 2026): the nursery & school platform script uses the nursery buyer Q&A sheet (item 20bk, 2 A4 pages, EN / AR): ready in the pre-demo checklist, promised at the close, attached to the same-day recap. Its answers come only from the checked landing-page, flyer, calculator and demo-kit wording; no prices, no trial offer, no online-payment claim, no hosting location or backup schedule, no product name. Check once before first use: training "about 45 minutes per group" and "we stay with you in the first week".
 - v1.5 (23 Dec 2026): the AI reading + payroll script uses the buyer Q&A sheet (item 20bi, 2 A4 pages, EN / AR): ready in the pre-demo checklist, promised at the close, attached to the same-day recap. Every answer in it comes from the verified landing-page wording; no prices, no accuracy %, no real figures. Two sentences are new (data flow to the Claude API, cover names first): read them once before first use.
 - v1.4 (23 Dec 2026): the nursery & school platform script uses the nursery admin time calculator (item 20bf, offline HTML EN / AR) in minutes 2–5 — the nursery's own numbers on screen (daily reports, notices, fees, learning journals, staff and payroll), staff hours saved go into the recap. Estimate only, never a quote; no AED value unless the nursery gives a staff-hour cost. Pre-demo checklist: calculator open and reloaded. The calculator shows no product name, prices or online-payment claim and is NOT on the website (a public page needs Abrar's OK).

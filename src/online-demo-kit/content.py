@@ -1,6 +1,6 @@
-# Global Link · P6 Online demo kit (v1.6, 23 Dec 2026 — nursery & school platform buyer Q&A sheet in the nursery script, checklist and recap; v1.5, 23 Dec 2026 — AI timesheet reading buyer Q&A sheet in the ai-payroll script, checklist and recap; v1.4, 23 Dec 2026 — nursery admin time calculator in the nursery script; v1.3, 21 Dec 2026 — payroll time calculator in the ai-payroll script; v1.2, 20 Dec 2026 — name sweep: Global Link team sign-off; v1.1, 19 Dec 2026) — all copy, EN + AR.
+# Global Link · P6 Online demo kit (v1.7, 23 Dec 2026 — two same-day recap versions that carry the buyer Q&A sheet line, EN + AR; v1.6, 23 Dec 2026 — nursery & school platform buyer Q&A sheet in the nursery script, checklist and recap; v1.5, 23 Dec 2026 — AI timesheet reading buyer Q&A sheet in the ai-payroll script, checklist and recap; v1.4, 23 Dec 2026 — nursery admin time calculator in the nursery script; v1.3, 21 Dec 2026 — payroll time calculator in the ai-payroll script; v1.2, 20 Dec 2026 — name sweep: Global Link team sign-off; v1.1, 19 Dec 2026) — all copy, EN + AR.
 # Online meetings first: the Global Link support team schedules every demo (private Bookings link or Teams invitation from Abrar's calendar); clients never see a public booking page. No prices, no client figures, sample data only.
-V = 'v1.6'
+V = 'v1.7'
 import os, importlib.util
 _spec = importlib.util.spec_from_file_location('sop_content', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'enquiry-sop', 'content.py'))
 _sop = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_sop)  # P8 SOP: staff messages, LINK = {PRIVATE_BOOKING_LINK}
@@ -200,7 +200,7 @@ MESSAGES = [
   _staff('T1', 'enquiry-link'), _staff('T1b', 'enquiry-slots'), _staff('T2', 'confirm'), _staff('T3', 'reminder'),
   _staff('T4', 'noshow'), _staff('T5', 'weekend'),
   dict(key='thanks', by='abrar', en='Same-day thank-you + recap + next step', ar='شكر في اليوم نفسه + ملخص + الخطوة التالية',
-       when='Within 2 hours of the call, WhatsApp and email. Use their own words for the goal. AI reading + payroll: add the calculator result to {what}, e.g. "your estimate from your own numbers: about {hours} hours a month saved (an estimate, not a quote)". Nursery & school platform: the same with the nursery admin time calculator result ("about {hours} staff hours a month"). AI reading + payroll: attach the buyer Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN.pdf or -AR.pdf, their language) to the email, or send the PDF after the WhatsApp recap. Nursery & school platform: attach the nursery buyer Q&A sheet (Global-Link-Nursery-Platform-QA-EN.pdf or -AR.pdf, their language) the same way.',
+       when='Within 2 hours of the call, WhatsApp and email. Use their own words for the goal. AI reading + payroll: add the calculator result to {what}, e.g. "your estimate from your own numbers: about {hours} hours a month saved (an estimate, not a quote)". Nursery & school platform: the same with the nursery admin time calculator result ("about {hours} staff hours a month"). AI reading + payroll: attach the buyer Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN.pdf or -AR.pdf, their language) to the email, or send the PDF after the WhatsApp recap. Nursery & school platform: attach the nursery buyer Q&A sheet (Global-Link-Nursery-Platform-QA-EN.pdf or -AR.pdf, their language) the same way. Since v1.7 the two recap versions right after this one already carry the Q&A sheet line: use them for those two products, and this one for websites.',
        wa_en=f"""Hello {{name}}, thank you for your time today. A short recap:
 • Your main goal: {{goal}}
 • What we showed: {{what}}
@@ -291,6 +291,40 @@ The proposal for {{service}} is valid until {{valid_until}}. If you'd like to go
 {MAIL_SIG_AR}"""),
 ]
 
+# v1.7: same-day recap versions that carry the buyer Q&A sheet line (items 20bi / 20bk).
+QA_SHEETS = [
+  dict(key='thanks-ai', en='Same-day recap · AI reading + payroll (with the Q&A sheet)', ar='ملخص اليوم نفسه · قراءة المستندات بالذكاء الاصطناعي والرواتب (مع ورقة الأسئلة)',
+       file_en='Global-Link-AI-Timesheet-Reading-QA-EN.pdf', file_ar='Global-Link-AI-Timesheet-Reading-QA-AR.pdf',
+       topic_en='the questions companies ask us most about AI timesheet reading',
+       topic_ar='أكثر الأسئلة التي تطرحها علينا الشركات حول قراءة كشوف الدوام بالذكاء الاصطناعي',
+       who_en='your colleagues', who_ar='زملاؤكم'),
+  dict(key='thanks-nursery', en='Same-day recap · nursery & school platform (with the Q&A sheet)', ar='ملخص اليوم نفسه · منصة الحضانات والمدارس (مع ورقة الأسئلة)',
+       file_en='Global-Link-Nursery-Platform-QA-EN.pdf', file_ar='Global-Link-Nursery-Platform-QA-AR.pdf',
+       topic_en='the questions nursery owners ask us most about the platform',
+       topic_ar='أكثر الأسئلة التي يطرحها علينا أصحاب الحضانات حول المنصة',
+       who_en='your colleagues', who_ar='زملاؤكم'),
+]
+
+def _with_sheet(q):
+    t = MESSAGES[6]; assert t['key'] == 'thanks'
+    wa_en = f"I'm sending a two-page sheet right after this message, with straight answers to {q['topic_en']}, so {q['who_en']} can read them too."
+    wa_ar = f"وسأرسل لكم بعد هذه الرسالة مباشرةً ورقة من صفحتين تجيب بوضوح عن {q['topic_ar']}، ليطّلع عليها {q['who_ar']} أيضاً."
+    ml_en = f"I have attached a two-page sheet with straight answers to {q['topic_en']}, so {q['who_en']} can read them too."
+    ml_ar = f"وقد أرفقتُ لكم ورقة من صفحتين تجيب بوضوح عن {q['topic_ar']}، ليطّلع عليها {q['who_ar']} أيضاً."
+    def ins(text, marker, line):
+        assert text.count(marker) == 1, marker
+        return text.replace(marker, line + '\n\n' + marker)
+    return dict(key=q['key'], by='abrar', en=q['en'], ar=q['ar'],
+        when=f"Same moment and rules as the recap above. Email: attach {q['file_en']} (English) or {q['file_ar']} (Arabic), their language. WhatsApp: send the same PDF as a document straight after the recap. Put the calculator estimate in {{what}} as above.",
+        wa_en=ins(t['wa_en'], 'If I missed anything', wa_en),
+        wa_ar=ins(t['wa_ar'], 'إن فاتني أي شيء', wa_ar),
+        mail_subj_en="Thank you, {name}: recap of today's demo, Q&A sheet and next step",
+        mail_subj_ar='شكراً لكم: ملخص العرض التوضيحي اليوم وورقة الأسئلة والخطوة التالية',
+        mail_en=ins(t['mail_en'], 'If anyone else at', ml_en),
+        mail_ar=ins(t['mail_ar'], 'وإن رغب أي شخص آخر', ml_ar))
+
+MESSAGES[7:7] = [_with_sheet(q) for q in QA_SHEETS]
+
 # ---------------------------------------------------------------- intro deck (5 screens)
 INTRO = {
  'en': dict(
@@ -342,6 +376,7 @@ INTRO = {
 }
 
 REVIEW = [
+    'v1.7 (23 Dec 2026): two same-day recap versions (WhatsApp + email, EN + AR) for AI reading + payroll and for the nursery & school platform carry one line about the attached two-page buyer Q&A sheet (items 20bi / 20bk), worded as in the sales kit day-5 message. Email: attach the PDF in their language; WhatsApp: send the PDF as a document straight after the recap. The general recap stays for websites. Arabic written and checked by Claude.',
     'v1.6 (23 Dec 2026): the nursery & school platform script uses the nursery buyer Q&A sheet (item 20bk, 2 A4 pages, EN / AR): ready in the pre-demo checklist, promised at the close, attached to the same-day recap. Its answers come only from the checked landing-page, flyer, calculator and demo-kit wording; no prices, no trial offer, no online-payment claim, no hosting location or backup schedule, no product name. Check once before first use: training "about 45 minutes per group" and "we stay with you in the first week".',
     'v1.5 (23 Dec 2026): the AI reading + payroll script uses the buyer Q&A sheet (item 20bi, 2 A4 pages, EN / AR): ready in the pre-demo checklist, promised at the close, attached to the same-day recap. Every answer in it comes from the verified landing-page wording; no prices, no accuracy %, no real figures. Two sentences are new (data flow to the Claude API, cover names first): read them once before first use.',
     'v1.4 (23 Dec 2026): the nursery & school platform script uses the nursery admin time calculator (item 20bf, offline HTML EN / AR) in minutes 2–5 — the nursery\'s own numbers on screen (daily reports, notices, fees, learning journals, staff and payroll), staff hours saved go into the recap. Estimate only, never a quote; no AED value unless the nursery gives a staff-hour cost. Pre-demo checklist: calculator open and reloaded. The calculator shows no product name, prices or online-payment claim and is NOT on the website (a public page needs Abrar\'s OK).',

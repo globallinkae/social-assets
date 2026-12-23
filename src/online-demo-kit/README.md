@@ -25,3 +25,6 @@ The AI document reading & payroll script uses the buyer Q&A sheet (../ai-reading
 
 ## v1.6 (23 Dec 2026, item 20bl)
 The nursery & school platform script uses the nursery buyer Q&A sheet (../nursery-faq, item 20bk, 2 A4 pages EN / AR): pre-demo checklist line (PDF ready to attach), close step (promise it with the recap so the owner and other managers can read the answers), same-day recap note (attach it in their language). PDF footer now shows the right version. PDF `Global-Link-Online-Demo-Kit-v1.6.pdf` (15 pages; checklist still one page). v1.5 and older PDFs = DO NOT USE.
+
+## v1.7 (23 Dec 2026, item 20bm)
+Two same-day recap versions (WhatsApp + email, EN + AR) that carry one line about the attached buyer Q&A sheet: AI reading + payroll (../ai-reading-faq, 20bi) and nursery & school platform (../nursery-faq, 20bk); built from the general recap in content.py (`QA_SHEETS`, `_with_sheet`). Email: attach the PDF in their language; WhatsApp: send the PDF as a document straight after the recap. The general recap stays for websites. PDF `Global-Link-Online-Demo-Kit-v1.7.pdf` (17 pages; checklist still one page). v1.6 and older PDFs = DO NOT USE.

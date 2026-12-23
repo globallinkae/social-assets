@@ -21,9 +21,9 @@ const step = process.argv[2] || 'all';
     const p = await b.newPage(); watch(p);
     await p.goto('file://' + OUT + '/kit.html'); await p.evaluate(() => document.fonts.ready);
     const bad = await p.evaluate(() => [...document.images].filter(i => !i.naturalWidth).map(i => i.src)); if (bad.length) errs.push('broken ' + bad);
-    await p.pdf({ path: `${DIST}/Global-Link-Online-Demo-Kit-v1.6.pdf`, format: 'A4', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: true,
+    await p.pdf({ path: `${DIST}/Global-Link-Online-Demo-Kit-v1.7.pdf`, format: 'A4', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: true,
       headerTemplate: '<span></span>',
-      footerTemplate: '<div style="font-size:7.5px;color:#8a92a6;width:100%;padding:0 13mm;display:flex;justify-content:space-between;font-family:sans-serif"><span>Global Link · online demo kit v1.6 · internal draft</span><span><span class=pageNumber></span> / <span class=totalPages></span></span></div>' });
+      footerTemplate: '<div style="font-size:7.5px;color:#8a92a6;width:100%;padding:0 13mm;display:flex;justify-content:space-between;font-family:sans-serif"><span>Global Link · online demo kit v1.7 · internal draft</span><span><span class=pageNumber></span> / <span class=totalPages></span></span></div>' });
   }
   console.log(JSON.stringify({ errors: errs }));
   await b.close(); if (errs.length) process.exit(1);
