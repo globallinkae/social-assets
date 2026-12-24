@@ -4,7 +4,7 @@ All copy in one place (EN + AR). Drafts only: nothing here has been sent to anyo
 No prospect data in this file (the repo is public). No prices except "One-page website from AED 2,500".
 Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Global Link team (20 Dec rule: Abrar is never named in Global Link material)."""
 
-VERSION = "v1.11 · 24 Dec 2026"
+VERSION = "v1.12 · 24 Dec 2026"
 SIGN_EN = "Global Link team · +971 50 524 2292 · global-link.ae"
 SIGN_AR = "فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
 EMAIL_SIGN = "Kind regards,\nGlobal Link team\nGlobal Link Technology Solutions, Abu Dhabi\n+971 50 524 2292 · info@global-link.ae · global-link.ae\nOnline demos Monday to Thursday"
@@ -289,6 +289,41 @@ for _s in SEG:
         _s["d5_ar"] = _s["d5_ar"] + " " + WEB_QA_AR
 assert sum(_s["key"] in WEB_QA_SEGS for _s in SEG) == len(WEB_QA_SEGS)
 
+# v1.12 (24 Dec 2026, item 20bu): day 5 for the 12 segments with their own business-portal flyer (items 20bq / 20br / 20bt,
+# src/portal-flyers/dist, A4 English front + Arabic back) attaches that flyer too. P11 logistics has no outreach segment
+# (inbound / overview only). Other industries: the portal flyers overview sheet (all 13 industries on one page).
+PORTAL_FLYERS = {  # segment key -> flyer number, file in ../portal-flyers/dist
+    "clinics": ("P1", "Global-Link-Portal-Flyer-P1-clinics.pdf"),
+    "realestate": ("P2", "Global-Link-Portal-Flyer-P2-real-estate.pdf"),
+    "mep": ("P3", "Global-Link-Portal-Flyer-P3-ac-mep-maintenance.pdf"),
+    "fitout": ("P4", "Global-Link-Portal-Flyer-P4-interior-fitout.pdf"),
+    "carrental": ("P5", "Global-Link-Portal-Flyer-P5-car-rental.pdf"),
+    "garages": ("P6", "Global-Link-Portal-Flyer-P6-auto-garages.pdf"),
+    "laundry": ("P7", "Global-Link-Portal-Flyer-P7-laundry.pdf"),
+    "pest": ("P8", "Global-Link-Portal-Flyer-P8-pest-control.pdf"),
+    "events": ("P9", "Global-Link-Portal-Flyer-P9-events.pdf"),
+    "engineering": ("P10", "Global-Link-Portal-Flyer-P10-engineering-consultancies.pdf"),
+    "trading": ("P12", "Global-Link-Portal-Flyer-P12-trading.pdf"),
+    "security": ("P13", "Global-Link-Portal-Flyer-P13-security-services.pdf"),
+}
+PORTAL_OVERVIEW_EN, PORTAL_OVERVIEW_AR = "Global-Link-Portal-Flyers-Overview-EN.pdf", "Global-Link-Portal-Flyers-Overview-AR.pdf"
+FLYER_EN = "Our one-page flyer on the business portal we build for {x} is attached as well (English on one side, Arabic on the other)."
+FLYER_AR = "ومرفقة أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها {x} (بالإنجليزية على وجه وبالعربية على الوجه الآخر)."
+def _lower_first(t): return t if (len(t) > 1 and t[1].isupper()) else t[0].lower() + t[1:]
+def _li(t): return "لل" + t[2:] if t.startswith("ال") else "ل" + t
+for _s in SEG:
+    _s["attach"] = []
+    if _s["key"] in ("contracting", "manpower", "cleaning", "security"): _s["attach"].append("AI timesheet reading Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN / -AR.pdf)")
+    if _s["key"] == "nurseries": _s["attach"].append("Nursery platform Q&A sheet (Global-Link-Nursery-Platform-QA-EN / -AR.pdf)")
+    if _s["key"] in WEB_QA_SEGS: _s["attach"].append("Websites & portals Q&A sheet (" + WEB_QA_FILE_EN[:-7] + "-EN / -AR.pdf)")
+    if _s["key"] in PORTAL_FLYERS:
+        num, fn = PORTAL_FLYERS[_s["key"]]
+        _s["flyer"] = fn
+        _s["d5_en"] = _s["d5_en"] + " " + FLYER_EN.replace("{x}", _lower_first(_s["en"]))
+        _s["d5_ar"] = _s["d5_ar"] + " " + FLYER_AR.replace("{x}", _li(_s["ar"]))
+        _s["attach"].append(f"Portal flyer {num} ({fn}, EN front + AR back)")
+assert sum(_s["key"] in PORTAL_FLYERS for _s in SEG) == len(PORTAL_FLYERS)
+
 # ---------------------------------------------------------------- sequence A (no reply to the first message)
 SEQ_A = dict(
     title_en="Sequence A · first message had no reply", title_ar="المتابعة (أ) · لم يصل رد على الرسالة الأولى",
@@ -365,7 +400,7 @@ OBJ = [
     dict(q_en="\"Just send me the details.\"", q_ar="«أرسل لي التفاصيل فقط.»",
          a_en="Of course — I'll send a one-page flyer now. Since every company works a little differently, the most useful next step is a 20-minute look at your own process; then the proposal fits you instead of being general. A free 20-minute online demo on Microsoft Teams works well for this — reply with a day that suits you (Monday to Thursday) and our team will send the invite.",
          a_ar="بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. ويناسب ذلك عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.",
-         next_en="Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well. Nurseries: send the nursery buyer Q&A sheet (item 20bk, EN or AR PDF). Websites, business portals and other custom systems: send the websites & portals buyer Q&A sheet (item 20bo, EN or AR PDF)."),
+         next_en="Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well. Nurseries: send the nursery buyer Q&A sheet (item 20bk, EN or AR PDF). Websites, business portals and other custom systems: send the websites & portals buyer Q&A sheet (item 20bo, EN or AR PDF). Business portals: send the industry's portal flyer (items 20bq–20bt) or, for an industry without one, the portal flyers overview sheet."),
     dict(q_en="\"Not now — maybe next quarter.\"", q_ar="«ليس الآن، ربما في الربع القادم.»",
          a_en="Understood. Systems like this usually take a few weeks to set up, so if you'd like it running by then, it helps to see the demo now and plan calmly. If not, I'll note it and get back to you in the month you prefer — which month suits you?",
          a_ar="مفهوم. إعداد مثل هذه الأنظمة يستغرق عادةً بضعة أسابيع، فإذا رغبتم أن يكون جاهزاً بحلول ذلك الوقت، فمن المفيد مشاهدة العرض الآن والتخطيط بهدوء. وإن لم يكن ذلك مناسباً، سأدوّن ذلك وأتواصل معكم في الشهر الذي تفضّلونه. أيّ شهر يناسبكم؟",
@@ -423,6 +458,7 @@ SCRIPT_PREP = [
     "Timesheet / payroll segments (contracting, manpower, cleaning, security, facility): open the payroll time calculator (Global-Link-Payroll-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the hours-saved estimate in the recap; no AED value unless they give an office-hour cost. Attach the buyer Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN.pdf / -AR.pdf, their language) to the recap.",
     "Nurseries: open the nursery admin time calculator (Global-Link-Nursery-Admin-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the staff-hours-saved estimate in the recap; no AED value unless they give a staff-hour cost. Attach the nursery buyer Q&A sheet (Global-Link-Nursery-Platform-QA-EN.pdf / -AR.pdf, their language) to the recap.",
     "Websites, business portals and other custom systems (all segments not listed above): have the websites & portals buyer Q&A sheet (Global-Link-Websites-and-Portals-QA-EN.pdf / -AR.pdf, their language) ready and attach it to the recap.",
+    "Business-portal segments with their own flyer (clinics, real estate, AC & MEP, fit-out, car rental, garages, laundry, pest control, events, engineering, trading, security — the Attach column in \"What to show, per segment\"): have that industry's portal flyer (src/portal-flyers, EN front + AR back) ready and attach it to the recap; any other industry: the portal flyers overview sheet (Global-Link-Portal-Flyers-Overview-EN.pdf / -AR.pdf, their language).",
     "Microsoft Teams ready: camera and screen share tested, phone on silent, notifications off, a clean browser with no other client tabs (full checklist in the online demo kit).",
 ]
 
@@ -458,6 +494,7 @@ CLOSE = [
 ]
 
 REVIEW = [
+    "v1.12 (24 Dec): day 5 for the 12 segments that have their own business-portal flyer (clinics P1, real estate P2, AC & MEP P3, fit-out P4, car rental P5, garages P6, laundry P7, pest control P8, events P9, engineering P10, trading P12, security P13) also attaches that flyer (A4, English front + Arabic back; items 20bq / 20br / 20bt); the call prep and the \"Just send me the details\" next move use the flyer or, for other industries, the portal flyers overview sheet. New Attach column in \"What to show, per segment\". P11 logistics has no outreach segment yet (inbound enquiries / overview only). Check once: the trading and security day-5 messages now carry three items (AI offer, Q&A sheet or e-invoicing check, flyer) — drop the flyer line there if it feels too long.",
     "v1.11 (24 Dec): services first (Abrar, 23 Dec 21:34). Day 5 for the 18 segments whose offer is a custom business portal or a website (clinics, real estate, garages, fit-out, events, laundry, car rental, AC & MEP, pest control, pharmacies, printing, accounting, engineering, law, catering, recruitment, joinery, vet) also attaches the company websites & business portals buyer Q&A sheet (item 20bo, 2 A4 pages, EN / AR); sequence C day 2, the \"Just send me the details\" answer and the call prep use it too. No prices in the sheet (the AED 2,500 line stays only in sequence C day 0). Check once: the sheet's timings (one-page review within a week, larger sites 2–4 weeks, portals a few weeks) and free updates in the first year.",
     "v1.10 (23 Dec): day 5 for nurseries also attaches the nursery & school platform buyer Q&A sheet (item 20bk, 2 A4 pages, EN / AR); the \"Just send me the details\" answer and the nurseries call prep use it too. No prices, no trial offer, no online-payment claim, no product name in the sheet.",
     "v1.9 (23 Dec): day 5 for contracting, manpower, cleaning and security also attaches the AI timesheet reading buyer Q&A sheet (item 20bi, 2 A4 pages, EN / AR); the \"Just send me the details\" answer and the call prep use it too. Answers come from the verified landing-page wording; no prices, no accuracy %, no real figures.",

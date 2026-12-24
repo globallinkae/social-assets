@@ -53,6 +53,14 @@ need = ['key', 'set', 'en', 'ar', 'topic_en', 'topic_ar', 'd5_en', 'd5_ar', 'mai
 keys = [s['key'] for s in SEG]
 if len(keys) != len(set(keys)): problems.append('duplicate segment keys')
 TPL = set(f[:-3] for f in os.listdir(D + '/../proposal-templates/templates'))
+# v1.12: portal flyers named in day 5 must exist in ../portal-flyers/dist and be announced in both languages
+for k, (num, fn) in PORTAL_FLYERS.items():
+    if not os.path.exists(D + '/../portal-flyers/dist/' + fn): problems.append(f"portal flyer {num} missing: {fn}")
+for f in (PORTAL_OVERVIEW_EN, PORTAL_OVERVIEW_AR):
+    if not os.path.exists(D + '/../portal-flyers/dist/' + f): problems.append(f"portal flyers overview missing: {f}")
+for s in SEG:
+    has_en, has_ar = 'business portal we build for' in s['d5_en'], 'بوابة الأعمال التي نبنيها' in s['d5_ar']
+    if (s['key'] in PORTAL_FLYERS) != has_en or has_en != has_ar: problems.append(f"segment {s['key']}: portal flyer line EN {has_en} / AR {has_ar}, flyer {s['key'] in PORTAL_FLYERS}")
 for s in SEG:
     for k in need:
         if not s.get(k): problems.append(f"segment {s.get('key')}: missing {k}")

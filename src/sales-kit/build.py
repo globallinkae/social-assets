@@ -76,7 +76,7 @@ for g, qs in DISC:
     md += [f"### {g}", ""] + [f"- {e}  \n  {a}" for e, a in qs] + [""]
 md += ["---", "", "## Demo-call script (20 minutes)", "", "Before the call:", ""] + [f"- {x}" for x in SCRIPT_PREP] + ["", "| Time | Step | What to do |", "|---|---|---|"]
 md += [f"| {t} | {st} | {w}" + (f"<br>AR: {a}" if a else "") + " |" for t, st, w, a in SCRIPT]
-md += ["", "### What to show, per segment", "", "| Segment | Demo path | Proposal template |", "|---|---|---|"] + [f"| {s['en']} | {s['demo']} | {s['tpl']} |" for s in SEG]
+md += ["", "### What to show, per segment", "", "| Segment | Demo path | Proposal template | Attach (day 5 / recap) |", "|---|---|---|---|"] + [f"| {s['en']} | {s['demo']} | {s['tpl']} | {'; '.join(s['attach']) or 'service flyer (item 12)'} |" for s in SEG]
 md += ["", "---", "", "## Quote-to-close checklist", ""]
 for g, items in CLOSE:
     md += [f"### {g}", ""] + [f"- [ ] {x}" for x in items] + [""]
@@ -121,6 +121,7 @@ sheet('Objections', ['Objection (EN)', 'Objection (AR)', 'Answer (EN)', 'Answer 
 sheet('Discovery', ['Group', 'Question (EN)', 'Question (AR)'], [(g, e, a) for g, qs in DISC for e, a in qs], [20, 60, 60], rtl_cols=(2,))
 sheet('Demo script', ['Time', 'Step', 'What to do', 'Arabic line'], [('Before', 'Prepare', '\n'.join('• ' + x for x in SCRIPT_PREP), '')] + list(SCRIPT) +
       [('', 'Show: ' + s['en'], s['demo'] + '\nTemplate: ' + s['tpl'], '') for s in SEG], [12, 30, 80, 50], rtl_cols=(3,))
+sheet('Attachments', ['Segment', 'Attach on day 5 and with the recap', 'Portal flyer file (../portal-flyers/dist)'], [(s['en'], '\n'.join(s['attach']) or 'service flyer (item 12)', s.get('flyer', 'overview: ' + PORTAL_OVERVIEW_EN + ' / ' + PORTAL_OVERVIEW_AR)) for s in SEG], [30, 70, 60])
 sheet('Close checklist', ['Stage', 'Check', 'Done'], [(g, x, '') for g, items in CLOSE for x in items], [22, 90, 8])
 sheet('Check before use', ['For Abrar to check'], [(x,) for x in REVIEW], [120])
 wb.save(DIST + f'/Global-Link-Follow-up-Messages-{V}.xlsx')
@@ -218,8 +219,8 @@ h.append("<h3>Discovery questions <span style='font-family:Plex;color:#5B6478'>�
 for g, qs in DISC:
     h.append(f"<table><tr><th colspan=2>{E(g)}</th></tr>" + ''.join(f"<tr><td style='width:50%'>{E(e)}</td><td class=ar>{E(a)}</td></tr>" for e, a in qs) + "</table>")
 h.append("</div>")
-h.append("<div class=sec><h2>What to show, per segment <span class=a>ما نعرضه لكل قطاع</span></h2><table><tr><th style='width:20%'>Segment</th><th>Demo path (3 screens, result first)</th><th style='width:22%'>Proposal template</th></tr>" +
-         ''.join(f"<tr><td><b>{E(s['en'])}</b></td><td>{E(s['demo'])}</td><td>{E(s['tpl'])}</td></tr>" for s in SEG) + "</table>")
+h.append("<div class=sec><h2>What to show, per segment <span class=a>ما نعرضه لكل قطاع</span></h2><table><tr><th style='width:20%'>Segment</th><th>Demo path (3 screens, result first)</th><th style='width:16%'>Proposal template</th><th style='width:22%'>Attach (day 5 / recap)</th></tr>" +
+         ''.join(f"<tr><td><b>{E(s['en'])}</b></td><td>{E(s['demo'])}</td><td>{E(s['tpl'])}</td><td>{'<br>'.join(E(a) for a in s['attach']) or 'service flyer (item 12)'}</td></tr>" for s in SEG) + "</table>")
 h.append("<h2 style='margin-top:14px'>Quote-to-close checklist <span class=a>من العرض إلى التوقيع</span></h2><div class=cols>")
 for g, items in CLOSE:
     h.append(f"<div><h3>{E(g)}</h3><ul class='rules chk'>" + ''.join(f"<li>{E(x)}</li>" for x in items) + "</ul></div>")

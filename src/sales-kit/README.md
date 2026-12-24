@@ -50,3 +50,8 @@ Day 5 of sequence A for nurseries now also attaches the nursery & school platfor
 
 ## v1.11 (24 Dec 2026, item 20bp)
 Services first (Abrar, 23 Dec 21:34). Day 5 of sequence A for the 18 segments whose offer is a custom business portal or a website (clinics, real estate, garages, fit-out, events, laundry, car rental, AC & MEP, pest control, pharmacies, printing, accounting, engineering, law, catering, recruitment, joinery, vet) now also attaches the company websites & business portals buyer Q&A sheet (../services-faq, item 20bo, EN / AR PDF). Sequence C day 2, the "Just send me the details" next step and the call prep use it too. 270 rows; qa.py 0 problems / 0 warnings. v1.10 PDF / xlsx removed from dist/.
+
+## v1.12 (24 Dec 2026, item 20bu)
+- Day 5 for the 12 segments that have their own business-portal flyer (../portal-flyers, items 20bq / 20br / 20bt: clinics P1, real estate P2, AC & MEP P3, fit-out P4, car rental P5, garages P6, laundry P7, pest control P8, events P9, engineering P10, trading P12, security P13) also attaches that flyer (A4, English front + Arabic back), EN + AR line. Call prep and the "Just send me the details" next move use the flyer, or the portal flyers overview sheet for other industries.
+- New **Attach** column in "What to show, per segment" (PDF + md) and an **Attachments** sheet in the xlsx: every Q&A sheet and flyer per segment.
+- qa.py: flyer files must exist in ../portal-flyers/dist, flyer line present in EN and AR exactly for the flyer segments (fault tests: AR line removed → 12 problems; P7 file missing → caught). 0 problems / 0 warnings, 270 rows.

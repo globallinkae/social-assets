@@ -1,4 +1,4 @@
-# Global Link · sales follow-up kit (v1.11 · 24 Dec 2026)
+# Global Link · sales follow-up kit (v1.12 · 24 Dec 2026)
 
 Drafts only. **Nothing has been sent.** Abrar sends every message himself. Sources: GitHub `src/sales-kit/` (content.py).
 
@@ -463,7 +463,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two screens — a sample clinic website with online appointment requests in English and Arabic, and the staff screen that warns 60 days before a licence, visa or Emirates ID expires. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you two screens — a sample clinic website with online appointment requests in English and Arabic, and the staff screen that warns 60 days before a licence, visa or Emirates ID expires. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for clinics & medical centres is attached as well (English on one side, Arabic on the other).
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -473,7 +473,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين، الأولى موقع نموذجي لعيادة مع طلب المواعيد عبر الإنترنت بالعربية والإنجليزية، والثانية شاشة الموظفين التي تنبّه قبل 60 يوماً من انتهاء الترخيص أو الإقامة أو الهوية الإماراتية. هل أشاركها معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين، الأولى موقع نموذجي لعيادة مع طلب المواعيد عبر الإنترنت بالعربية والإنجليزية، والثانية شاشة الموظفين التي تنبّه قبل 60 يوماً من انتهاء الترخيص أو الإقامة أو الهوية الإماراتية. هل أشاركها معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال. ومرفقة أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها للعيادات والمراكز الطبية (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -483,7 +483,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two screens — a sample clinic website with online appointment requests in English and Arabic, and the staff screen that warns 60 days before a licence, visa or Emirates ID expires. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you two screens — a sample clinic website with online appointment requests in English and Arabic, and the staff screen that warns 60 days before a licence, visa or Emirates ID expires. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for clinics & medical centres is attached as well (English on one side, Arabic on the other).
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -661,7 +661,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you a few screens of a sample property website (listings, filters and enquiry form in English and Arabic) and the portal screen that lists every cheque and rent due date with automatic reminders. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you a few screens of a sample property website (listings, filters and enquiry form in English and Arabic) and the portal screen that lists every cheque and rent due date with automatic reminders. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for real-estate brokers & property managers is attached as well (English on one side, Arabic on the other).
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -671,7 +671,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم بعض الشاشات من موقع عقاري نموذجي (قائمة العقارات والتصفية ونموذج الاستفسار بالعربية والإنجليزية)، وشاشة البوابة التي تعرض كل شيك وموعد استحقاق الإيجار مع تذكيرات تلقائية. هل أشاركها معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
+قد يفيدكم هذا: يمكنني أن أرسل لكم بعض الشاشات من موقع عقاري نموذجي (قائمة العقارات والتصفية ونموذج الاستفسار بالعربية والإنجليزية)، وشاشة البوابة التي تعرض كل شيك وموعد استحقاق الإيجار مع تذكيرات تلقائية. هل أشاركها معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال. ومرفقة أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها للوساطة العقارية وإدارة العقارات (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -681,7 +681,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you a few screens of a sample property website (listings, filters and enquiry form in English and Arabic) and the portal screen that lists every cheque and rent due date with automatic reminders. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you a few screens of a sample property website (listings, filters and enquiry form in English and Arabic) and the portal screen that lists every cheque and rent due date with automatic reminders. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for real-estate brokers & property managers is attached as well (English on one side, Arabic on the other).
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -958,7 +958,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Two things that may help: first, send me a photo of one supplier invoice or purchase order and I'll show you, the same day, what our AI reads from it. Second, with UAE e-invoicing being phased in, we offer a short e-invoicing readiness check of your current invoicing. Would either be useful?
+Two things that may help: first, send me a photo of one supplier invoice or purchase order and I'll show you, the same day, what our AI reads from it. Second, with UAE e-invoicing being phased in, we offer a short e-invoicing readiness check of your current invoicing. Would either be useful? Our one-page flyer on the business portal we build for trading companies is attached as well (English on one side, Arabic on the other).
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -968,7 +968,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-أمران قد يفيدانكم: أولاً، أرسلوا لي صورة لفاتورة مورد أو أمر شراء، وسأريكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منها. ثانياً، مع التطبيق التدريجي للفوترة الإلكترونية في الإمارات، نقدّم فحصاً قصيراً لجاهزية نظام الفوترة الحالي لديكم. هل يفيدكم أيّ منهما؟
+أمران قد يفيدانكم: أولاً، أرسلوا لي صورة لفاتورة مورد أو أمر شراء، وسأريكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منها. ثانياً، مع التطبيق التدريجي للفوترة الإلكترونية في الإمارات، نقدّم فحصاً قصيراً لجاهزية نظام الفوترة الحالي لديكم. هل يفيدكم أيّ منهما؟ ومرفقة أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها للشركات التجارية (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -978,7 +978,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Two things that may help: first, send me a photo of one supplier invoice or purchase order and I'll show you, the same day, what our AI reads from it. Second, with UAE e-invoicing being phased in, we offer a short e-invoicing readiness check of your current invoicing. Would either be useful?
+Two things that may help: first, send me a photo of one supplier invoice or purchase order and I'll show you, the same day, what our AI reads from it. Second, with UAE e-invoicing being phased in, we offer a short e-invoicing readiness check of your current invoicing. Would either be useful? Our one-page flyer on the business portal we build for trading companies is attached as well (English on one side, Arabic on the other).
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1057,7 +1057,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you three sample screens — a job card with the check-in photos, the WhatsApp message a customer receives to approve extra work, and the profit per car after parts and technician hours. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you three sample screens — a job card with the check-in photos, the WhatsApp message a customer receives to approve extra work, and the profit per car after parts and technician hours. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for auto garages & service workshops is attached as well (English on one side, Arabic on the other).
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1067,7 +1067,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم ثلاث شاشات نموذجية: بطاقة عمل مع صور استلام السيارة، ورسالة واتساب التي تصل العميل للموافقة على الأعمال الإضافية، وربح كل سيارة بعد احتساب قطع الغيار وساعات الفنيين. هل أشاركها معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
+قد يفيدكم هذا: يمكنني أن أرسل لكم ثلاث شاشات نموذجية: بطاقة عمل مع صور استلام السيارة، ورسالة واتساب التي تصل العميل للموافقة على الأعمال الإضافية، وربح كل سيارة بعد احتساب قطع الغيار وساعات الفنيين. هل أشاركها معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال. ومرفقة أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها للكراجات ومراكز صيانة السيارات (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1077,7 +1077,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you three sample screens — a job card with the check-in photos, the WhatsApp message a customer receives to approve extra work, and the profit per car after parts and technician hours. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you three sample screens — a job card with the check-in photos, the WhatsApp message a customer receives to approve extra work, and the profit per car after parts and technician hours. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for auto garages & service workshops is attached as well (English on one side, Arabic on the other).
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1156,7 +1156,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — the daily site diary with photos, and the snag list that turns into the handover report for the client. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you two sample screens — the daily site diary with photos, and the snag list that turns into the handover report for the client. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for interior fit-out companies is attached as well (English on one side, Arabic on the other).
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1166,7 +1166,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: يومية الموقع مع الصور، وقائمة الملاحظات التي تتحول إلى تقرير التسليم للعميل. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: يومية الموقع مع الصور، وقائمة الملاحظات التي تتحول إلى تقرير التسليم للعميل. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال. ومرفقة أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها لشركات التصميم الداخلي والتشطيبات (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1176,7 +1176,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — the daily site diary with photos, and the snag list that turns into the handover report for the client. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you two sample screens — the daily site diary with photos, and the snag list that turns into the handover report for the client. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for interior fit-out companies is attached as well (English on one side, Arabic on the other).
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1255,7 +1255,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — one event's budget against actual cost, and the run sheet your crew and freelancers see on their phones. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you two sample screens — one event's budget against actual cost, and the run sheet your crew and freelancers see on their phones. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for events & exhibition companies is attached as well (English on one side, Arabic on the other).
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1265,7 +1265,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: ميزانية فعالية واحدة مقارنةً بالتكلفة الفعلية، وجدول التشغيل الذي يراه الطاقم والمتعاونون على هواتفهم. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: ميزانية فعالية واحدة مقارنةً بالتكلفة الفعلية، وجدول التشغيل الذي يراه الطاقم والمتعاونون على هواتفهم. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال. ومرفقة أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها لشركات تنظيم الفعاليات والمعارض (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1275,7 +1275,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — one event's budget against actual cost, and the run sheet your crew and freelancers see on their phones. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you two sample screens — one event's budget against actual cost, and the run sheet your crew and freelancers see on their phones. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for events & exhibition companies is attached as well (English on one side, Arabic on the other).
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1354,7 +1354,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-A quick offer: send me a photo of one handwritten guard attendance sheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per guard per site, overtime and the lines it flags for checking. No cost and no commitment. I'll also attach a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading.
+A quick offer: send me a photo of one handwritten guard attendance sheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per guard per site, overtime and the lines it flags for checking. No cost and no commitment. I'll also attach a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading. Our one-page flyer on the business portal we build for security services companies is attached as well (English on one side, Arabic on the other).
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1364,7 +1364,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-عرض سريع: أرسلوا لي صورة لكشف حضور واحد للحراس مكتوب بخط اليد (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه: ساعات كل حارس في كل موقع، والعمل الإضافي، والأسطر التي تحتاج إلى مراجعة. دون أي تكلفة أو التزام. وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي تطرحها علينا الشركات حول قراءة كشوف الدوام بالذكاء الاصطناعي.
+عرض سريع: أرسلوا لي صورة لكشف حضور واحد للحراس مكتوب بخط اليد (يمكنكم إخفاء الأسماء)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منه: ساعات كل حارس في كل موقع، والعمل الإضافي، والأسطر التي تحتاج إلى مراجعة. دون أي تكلفة أو التزام. وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي تطرحها علينا الشركات حول قراءة كشوف الدوام بالذكاء الاصطناعي. ومرفقة أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها لشركات خدمات الأمن والحراسة (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1374,7 +1374,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-A quick offer: send me a photo of one handwritten guard attendance sheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per guard per site, overtime and the lines it flags for checking. No cost and no commitment. I'll also attach a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading.
+A quick offer: send me a photo of one handwritten guard attendance sheet (cover the names if you like) and I'll send back, the same day, what our AI reads from it — hours per guard per site, overtime and the lines it flags for checking. No cost and no commitment. I'll also attach a two-page sheet with straight answers to the questions companies ask us most about AI timesheet reading. Our one-page flyer on the business portal we build for security services companies is attached as well (English on one side, Arabic on the other).
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1453,7 +1453,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — an order with tagged items and the WhatsApp message the customer receives when it is ready, and a monthly statement for a corporate linen account. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you two sample screens — an order with tagged items and the WhatsApp message the customer receives when it is ready, and a monthly statement for a corporate linen account. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for laundry & dry cleaning is attached as well (English on one side, Arabic on the other).
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1463,7 +1463,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: طلب بقطع مرقّمة مع رسالة واتساب التي تصل العميل عند جاهزيته، وكشف حساب شهري لعميل من الشركات (المفارش والبياضات). هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: طلب بقطع مرقّمة مع رسالة واتساب التي تصل العميل عند جاهزيته، وكشف حساب شهري لعميل من الشركات (المفارش والبياضات). هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال. ومرفقة أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها للمغاسل وخدمات التنظيف الجاف (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1473,7 +1473,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — an order with tagged items and the WhatsApp message the customer receives when it is ready, and a monthly statement for a corporate linen account. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you two sample screens — an order with tagged items and the WhatsApp message the customer receives when it is ready, and a monthly statement for a corporate linen account. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for laundry & dry cleaning is attached as well (English on one side, Arabic on the other).
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1552,7 +1552,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — the check-out and return photos side by side for one contract, and the list of traffic fines and Salik charges matched to the right contract and customer. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you two sample screens — the check-out and return photos side by side for one contract, and the list of traffic fines and Salik charges matched to the right contract and customer. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for car rental companies is attached as well (English on one side, Arabic on the other).
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1562,7 +1562,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: صور تسليم السيارة وإرجاعها جنباً إلى جنب لعقد واحد، وقائمة المخالفات المرورية ورسوم سالك مطابَقةً مع العقد والعميل الصحيحين. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: صور تسليم السيارة وإرجاعها جنباً إلى جنب لعقد واحد، وقائمة المخالفات المرورية ورسوم سالك مطابَقةً مع العقد والعميل الصحيحين. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال. ومرفقة أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها لشركات تأجير السيارات (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1572,7 +1572,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — the check-out and return photos side by side for one contract, and the list of traffic fines and Salik charges matched to the right contract and customer. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you two sample screens — the check-out and return photos side by side for one contract, and the list of traffic fines and Salik charges matched to the right contract and customer. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for car rental companies is attached as well (English on one side, Arabic on the other).
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1651,7 +1651,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — an AMC contract that creates its planned maintenance visits for the whole year automatically, and the service report with before/after photos and the customer's signature. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you two sample screens — an AMC contract that creates its planned maintenance visits for the whole year automatically, and the service report with before/after photos and the customer's signature. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for AC & MEP maintenance companies is attached as well (English on one side, Arabic on the other).
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1661,7 +1661,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: عقد صيانة سنوي ينشئ زيارات الصيانة المجدولة للسنة كاملة تلقائياً، وتقرير الخدمة مع صور قبل العمل وبعده وتوقيع العميل. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: عقد صيانة سنوي ينشئ زيارات الصيانة المجدولة للسنة كاملة تلقائياً، وتقرير الخدمة مع صور قبل العمل وبعده وتوقيع العميل. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال. ومرفقة أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها لشركات صيانة التكييف والأعمال الكهروميكانيكية (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1671,7 +1671,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — an AMC contract that creates its planned maintenance visits for the whole year automatically, and the service report with before/after photos and the customer's signature. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you two sample screens — an AMC contract that creates its planned maintenance visits for the whole year automatically, and the service report with before/after photos and the customer's signature. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for AC & MEP maintenance companies is attached as well (English on one side, Arabic on the other).
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1750,7 +1750,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you a sample service report — the one your customer would receive by email after each visit, with bait-station checks, photos and the chemicals used by batch. Restaurants and food businesses find it handy for their inspections. Shall I share it here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you a sample service report — the one your customer would receive by email after each visit, with bait-station checks, photos and the chemicals used by batch. Restaurants and food businesses find it handy for their inspections. Shall I share it here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for pest control companies is attached as well (English on one side, Arabic on the other).
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1760,7 +1760,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم تقرير خدمة نموذجياً، وهو التقرير الذي يصل عميلكم بالبريد الإلكتروني بعد كل زيارة، ويتضمن فحص محطات الطُّعوم والصور والمواد الكيميائية المستخدمة حسب الدفعة. وتجده المطاعم ومنشآت الأغذية مفيداً عند التفتيش. هل أشاركه معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
+قد يفيدكم هذا: يمكنني أن أرسل لكم تقرير خدمة نموذجياً، وهو التقرير الذي يصل عميلكم بالبريد الإلكتروني بعد كل زيارة، ويتضمن فحص محطات الطُّعوم والصور والمواد الكيميائية المستخدمة حسب الدفعة. وتجده المطاعم ومنشآت الأغذية مفيداً عند التفتيش. هل أشاركه معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال. ومرفقة أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها لشركات مكافحة الآفات (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1770,7 +1770,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you a sample service report — the one your customer would receive by email after each visit, with bait-station checks, photos and the chemicals used by batch. Restaurants and food businesses find it handy for their inspections. Shall I share it here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you a sample service report — the one your customer would receive by email after each visit, with bait-station checks, photos and the chemicals used by batch. Restaurants and food businesses find it handy for their inspections. Shall I share it here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for pest control companies is attached as well (English on one side, Arabic on the other).
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -2245,7 +2245,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — hours against the budget for every project and stage, and a site inspection report written on the phone with photos and actions. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you two sample screens — hours against the budget for every project and stage, and a site inspection report written on the phone with photos and actions. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for engineering & design consultancies is attached as well (English on one side, Arabic on the other).
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -2255,7 +2255,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الساعات مقارنةً بالميزانية لكل مشروع ومرحلة، وتقرير تفتيش ميداني يُكتب على الهاتف مع الصور والإجراءات المطلوبة. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الساعات مقارنةً بالميزانية لكل مشروع ومرحلة، وتقرير تفتيش ميداني يُكتب على الهاتف مع الصور والإجراءات المطلوبة. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال. ومرفقة أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها للمكاتب الاستشارية الهندسية ومكاتب التصميم (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2265,7 +2265,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — hours against the budget for every project and stage, and a site inspection report written on the phone with photos and actions. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Something you might find useful: I can send you two sample screens — hours against the budget for every project and stage, and a site inspection report written on the phone with photos and actions. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals. Our one-page flyer on the business portal we build for engineering & design consultancies is attached as well (English on one side, Arabic on the other).
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -3068,7 +3068,7 @@ Of course — I'll send a one-page flyer now. Since every company works a little
 
 بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. ويناسب ذلك عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-→ Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well. Nurseries: send the nursery buyer Q&A sheet (item 20bk, EN or AR PDF). Websites, business portals and other custom systems: send the websites & portals buyer Q&A sheet (item 20bo, EN or AR PDF).
+→ Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well. Nurseries: send the nursery buyer Q&A sheet (item 20bk, EN or AR PDF). Websites, business portals and other custom systems: send the websites & portals buyer Q&A sheet (item 20bo, EN or AR PDF). Business portals: send the industry's portal flyer (items 20bq–20bt) or, for an industry without one, the portal flyers overview sheet.
 
 ### "Not now — maybe next quarter." · «ليس الآن، ربما في الربع القادم.»
 
@@ -3151,6 +3151,7 @@ Before the call:
 - Timesheet / payroll segments (contracting, manpower, cleaning, security, facility): open the payroll time calculator (Global-Link-Payroll-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the hours-saved estimate in the recap; no AED value unless they give an office-hour cost. Attach the buyer Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN.pdf / -AR.pdf, their language) to the recap.
 - Nurseries: open the nursery admin time calculator (Global-Link-Nursery-Admin-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the staff-hours-saved estimate in the recap; no AED value unless they give a staff-hour cost. Attach the nursery buyer Q&A sheet (Global-Link-Nursery-Platform-QA-EN.pdf / -AR.pdf, their language) to the recap.
 - Websites, business portals and other custom systems (all segments not listed above): have the websites & portals buyer Q&A sheet (Global-Link-Websites-and-Portals-QA-EN.pdf / -AR.pdf, their language) ready and attach it to the recap.
+- Business-portal segments with their own flyer (clinics, real estate, AC & MEP, fit-out, car rental, garages, laundry, pest control, events, engineering, trading, security — the Attach column in "What to show, per segment"): have that industry's portal flyer (src/portal-flyers, EN front + AR back) ready and attach it to the recap; any other industry: the portal flyers overview sheet (Global-Link-Portal-Flyers-Overview-EN.pdf / -AR.pdf, their language).
 - Microsoft Teams ready: camera and screen share tested, phone on silent, notifications off, a clean browser with no other client tabs (full checklist in the online demo kit).
 
 | Time | Step | What to do |
@@ -3163,36 +3164,36 @@ Before the call:
 
 ### What to show, per segment
 
-| Segment | Demo path | Proposal template |
-|---|---|---|
-| Nurseries | Parent app (photos, daily report, fee statement) → morning attendance and pick-up → fees and reminders → staff payroll with the WPS file. Start with the nursery admin time calculator (offline HTML, EN / AR): type in THEIR children, nursery days and minutes per report, notice, invoice and observation — an estimate from their own numbers, never a quote. Show the SAMPLE nursery screens (nurseries landing page: dashboard, parent app, class tablet, staff policies); CKA Connect may be named as built by Global Link, but show no real CKA screen and quote no CKA figures. | SYS-NURSERY (+ SYS-APP, CARE) |
-| Contracting companies | Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote. Show the SAMPLE screens (contracting / manpower landing pages, AI timesheet-pack drafts); name UEC only as 'in daily use' — no real UEC screen, no UEC figures. | SYS-HR + AI-DOC (+ SYS-APP) |
-| Manpower supply companies | Client-site timesheet photo → AI reading → client sheet and invoice hours → payroll and WPS file. Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote. This is the flow in daily use at UEC — name UEC only as 'in daily use' and quote no UEC figures (headcount, payroll time); show the sample screens. | SYS-HR + AI-DOC (+ SYS-CPORTAL) |
-| IT companies (customers and partners) | AMC contracts → service tickets with client portal → invoicing and VAT reports. Then the partner model (who sells, who builds, who supports, referral fee). Use the IT desk sample screens. | SYS-OPS (+ SYS-CPORTAL) · partner terms per claude/referral-partners.md |
-| Clinics & medical centres | Staff rota and attendance → licence / visa / Emirates ID expiry reminders → payroll with WPS → sample clinic website (Meadowcare demo) with appointment requests. | SYS-HR + SYS-BOOK + WEB-BUSINESS |
-| Cleaning & facility management | Weekly site timesheet photo → AI reading with flags → payroll and WPS file → site/team schedule and job sheets (cleaning ops sample). Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote. | SYS-HR + AI-DOC (+ SYS-OPS) |
-| Real-estate brokers & property managers | Sample property website (Keystone Bay demo) → enquiry lands in the portal as a lead → tenancy, cheques and rent due dates → automatic reminders. | SYS-PROPERTY + WEB-BUSINESS |
-| Schools & training centres | Registration form → class attendance → fees, invoices and reminders → certificate → student/parent app; then staff HR and payroll. | SYS-TRAINING (+ SYS-APP, WEB-BUSINESS) |
-| Restaurants & cafés | Staff rota per outlet → attendance → health card / visa expiry reminders → payroll with WPS → AI reading of a supplier invoice. Optional: sample restaurant website (Saffron & Salt demo). | SYS-HR + AI-DOC (+ WEB-BUSINESS) |
-| Trading companies | Quotation → delivery note → invoice with VAT → stock movement; AI reading of a supplier invoice / PO into a purchase entry. Then the e-invoicing readiness check. | SYS-OPS or SYS-STOCK + AI-DOC + EINV-CHECK |
-| Auto garages & service workshops | Job card with check-in photos → extra work sent to the customer and approved on WhatsApp → parts and technician hours per job → VAT invoice and service reminder. Use the set-3 garage sample screens. | SYS-OPS + SYS-BOOK (+ WEB-BUSINESS) |
-| Interior fit-out companies | BOQ and approved variations → daily site diary with photos → snag list → handover report; then purchasing against the BOQ and progress billing with retention. Use the set-3 fit-out sample screens. | SYS-OPS (+ SYS-APP) |
-| Events & exhibition companies | Quote and budget per event → run sheet on the crew phone app → supplier bookings and equipment out / back → invoice and budget against actual. Use the set-3 events sample screens. | SYS-OPS (+ SYS-APP) |
-| Security services companies | Roster by site → phone check-in at the post and patrol checkpoints → incident report with photos → licence expiry alerts → payroll with the WPS file. Use the set-3 security sample screens. | SYS-HR + AI-DOC (+ SYS-APP) |
-| Laundry & dry cleaning | Order with tagged items → pickup and delivery run → WhatsApp "ready" message → prices per piece / per kilo and monthly plans → corporate linen statement. Use the set-3 laundry sample screens. | SYS-OPS + SYS-BOOK (+ WEB-BUSINESS) |
-| Car rental companies | Booking → digital contract with check-out photos → return photos and damage check → fines and Salik matched to the contract → deposit refund; then fleet maintenance reminders and the booking website. Use the set-3 car-rental sample screens. | SYS-OPS + SYS-BOOK (+ WEB-BUSINESS) |
-| AC & MEP maintenance companies | AMC contract → planned maintenance work orders created automatically → technician app (photos before / after, customer signature) → asset history and spare parts per van → invoice and AMC renewal reminder. Use the set-4 AC & MEP sample screens. | SYS-OPS (+ SYS-APP, SYS-CPORTAL) |
-| Pest control companies | Contract and visit schedule → technician app (bait-station checks, photos, chemicals by batch from van stock) → service report emailed to the customer → follow-up visit and invoice. Use the set-4 pest-control sample screens. | SYS-OPS (+ SYS-APP) |
-| Travel agencies | Enquiry → quote → booking with supplier cost → AI reading of the supplier invoice → customer payments and balance → margin per booking; then corporate accounts and visa files. Use the set-4 travel sample screens. | SYS-OPS + AI-DOC (+ WEB-BUSINESS) |
-| Pharmacies (independent groups) | Stock by batch and expiry across branches → suggested purchasing → branch transfers → insurance claim tracking → WhatsApp / website delivery orders. Say clearly that dispensing and e-prescriptions stay in the pharmacy's licensed system. Use the set-4 pharmacy sample screens. | SYS-STOCK (+ WEB-SHOP) |
-| Printing & signage companies | Quote → artwork proof approved online by the customer → production board → installation app with photos and sign-off → job costing and invoice. Use the set-4 printing & signage sample screens. | SYS-OPS (+ SYS-CPORTAL) |
-| Accounting & audit firms | Client and engagement → VAT / corporate tax / audit / payroll deadline board → client document portal with access log → timesheets and fees → preparer → reviewer → partner sign-off. Use the set-4 accounting sample screens. | SYS-CPORTAL + SYS-OPS (+ AUTO-ALERTS) |
-| Engineering & design consultancies | Project and stages → timesheets against budget hours → drawing register with revisions and transmittals → site inspection report with photos and RFIs → fees invoiced by stage. Use the set-5 engineering sample screens. | SYS-OPS (+ SYS-QMS, SYS-APP) |
-| Law firms | Matter and client → hearings and deadlines calendar with reminders → documents under the matter with access by role → time entry after a hearing → invoice or retainer statement → client portal. Practice management only: no legal advice, no court-system link. Use the set-5 law-firm sample screens. | SYS-CPORTAL + SYS-OPS (+ AUTO-ALERTS) |
-| Catering companies & central kitchens | Client confirms tomorrow's headcount → production sheets and ingredient lists from recipes → stock by batch and expiry with suggested purchasing → driver app with delivery temperature and signature → food safety checklists on a tablet. No certification is promised. Use the set-5 catering sample screens. | SYS-STOCK + SYS-OPS (+ SYS-APP) |
-| Recruitment agencies | Job order → CV uploaded and read by AI, checked by the consultant → shortlist link sent to the client → interview and offer → joining-documents checklist → placement fee, replacement period and invoice. Mention that candidate consent is recorded. Use the set-5 recruitment sample screens. | SYS-OPS + AI-DOC (+ SYS-CPORTAL) |
-| Furniture & joinery workshops | Quote from drawings → drawings approved online by the client → production board (cutting, assembly, finishing, quality check) → materials and cutting lists → installation app with photos and sign-off → job costing against the quote and stage payments. Use the set-5 furniture & joinery sample screens. | SYS-OPS (+ SYS-APP, SYS-CPORTAL) |
-| Veterinary clinics | Online or WhatsApp booking → today's appointments by vet and room → pet record with allergies and history → treatment notes and medicine issued from stock by batch → WhatsApp vaccination reminder → invoice; grooming and boarding. Use the set-5 veterinary sample screens. | SYS-BOOK + SYS-STOCK (+ AUTO-ALERTS, WEB-BUSINESS) |
+| Segment | Demo path | Proposal template | Attach (day 5 / recap) |
+|---|---|---|---|
+| Nurseries | Parent app (photos, daily report, fee statement) → morning attendance and pick-up → fees and reminders → staff payroll with the WPS file. Start with the nursery admin time calculator (offline HTML, EN / AR): type in THEIR children, nursery days and minutes per report, notice, invoice and observation — an estimate from their own numbers, never a quote. Show the SAMPLE nursery screens (nurseries landing page: dashboard, parent app, class tablet, staff policies); CKA Connect may be named as built by Global Link, but show no real CKA screen and quote no CKA figures. | SYS-NURSERY (+ SYS-APP, CARE) | Nursery platform Q&A sheet (Global-Link-Nursery-Platform-QA-EN / -AR.pdf) |
+| Contracting companies | Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote. Show the SAMPLE screens (contracting / manpower landing pages, AI timesheet-pack drafts); name UEC only as 'in daily use' — no real UEC screen, no UEC figures. | SYS-HR + AI-DOC (+ SYS-APP) | AI timesheet reading Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN / -AR.pdf) |
+| Manpower supply companies | Client-site timesheet photo → AI reading → client sheet and invoice hours → payroll and WPS file. Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote. This is the flow in daily use at UEC — name UEC only as 'in daily use' and quote no UEC figures (headcount, payroll time); show the sample screens. | SYS-HR + AI-DOC (+ SYS-CPORTAL) | AI timesheet reading Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN / -AR.pdf) |
+| IT companies (customers and partners) | AMC contracts → service tickets with client portal → invoicing and VAT reports. Then the partner model (who sells, who builds, who supports, referral fee). Use the IT desk sample screens. | SYS-OPS (+ SYS-CPORTAL) · partner terms per claude/referral-partners.md | service flyer (item 12) |
+| Clinics & medical centres | Staff rota and attendance → licence / visa / Emirates ID expiry reminders → payroll with WPS → sample clinic website (Meadowcare demo) with appointment requests. | SYS-HR + SYS-BOOK + WEB-BUSINESS | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P1 (Global-Link-Portal-Flyer-P1-clinics.pdf, EN front + AR back) |
+| Cleaning & facility management | Weekly site timesheet photo → AI reading with flags → payroll and WPS file → site/team schedule and job sheets (cleaning ops sample). Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote. | SYS-HR + AI-DOC (+ SYS-OPS) | AI timesheet reading Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN / -AR.pdf) |
+| Real-estate brokers & property managers | Sample property website (Keystone Bay demo) → enquiry lands in the portal as a lead → tenancy, cheques and rent due dates → automatic reminders. | SYS-PROPERTY + WEB-BUSINESS | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P2 (Global-Link-Portal-Flyer-P2-real-estate.pdf, EN front + AR back) |
+| Schools & training centres | Registration form → class attendance → fees, invoices and reminders → certificate → student/parent app; then staff HR and payroll. | SYS-TRAINING (+ SYS-APP, WEB-BUSINESS) | service flyer (item 12) |
+| Restaurants & cafés | Staff rota per outlet → attendance → health card / visa expiry reminders → payroll with WPS → AI reading of a supplier invoice. Optional: sample restaurant website (Saffron & Salt demo). | SYS-HR + AI-DOC (+ WEB-BUSINESS) | service flyer (item 12) |
+| Trading companies | Quotation → delivery note → invoice with VAT → stock movement; AI reading of a supplier invoice / PO into a purchase entry. Then the e-invoicing readiness check. | SYS-OPS or SYS-STOCK + AI-DOC + EINV-CHECK | Portal flyer P12 (Global-Link-Portal-Flyer-P12-trading.pdf, EN front + AR back) |
+| Auto garages & service workshops | Job card with check-in photos → extra work sent to the customer and approved on WhatsApp → parts and technician hours per job → VAT invoice and service reminder. Use the set-3 garage sample screens. | SYS-OPS + SYS-BOOK (+ WEB-BUSINESS) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P6 (Global-Link-Portal-Flyer-P6-auto-garages.pdf, EN front + AR back) |
+| Interior fit-out companies | BOQ and approved variations → daily site diary with photos → snag list → handover report; then purchasing against the BOQ and progress billing with retention. Use the set-3 fit-out sample screens. | SYS-OPS (+ SYS-APP) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P4 (Global-Link-Portal-Flyer-P4-interior-fitout.pdf, EN front + AR back) |
+| Events & exhibition companies | Quote and budget per event → run sheet on the crew phone app → supplier bookings and equipment out / back → invoice and budget against actual. Use the set-3 events sample screens. | SYS-OPS (+ SYS-APP) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P9 (Global-Link-Portal-Flyer-P9-events.pdf, EN front + AR back) |
+| Security services companies | Roster by site → phone check-in at the post and patrol checkpoints → incident report with photos → licence expiry alerts → payroll with the WPS file. Use the set-3 security sample screens. | SYS-HR + AI-DOC (+ SYS-APP) | AI timesheet reading Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN / -AR.pdf); Portal flyer P13 (Global-Link-Portal-Flyer-P13-security-services.pdf, EN front + AR back) |
+| Laundry & dry cleaning | Order with tagged items → pickup and delivery run → WhatsApp "ready" message → prices per piece / per kilo and monthly plans → corporate linen statement. Use the set-3 laundry sample screens. | SYS-OPS + SYS-BOOK (+ WEB-BUSINESS) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P7 (Global-Link-Portal-Flyer-P7-laundry.pdf, EN front + AR back) |
+| Car rental companies | Booking → digital contract with check-out photos → return photos and damage check → fines and Salik matched to the contract → deposit refund; then fleet maintenance reminders and the booking website. Use the set-3 car-rental sample screens. | SYS-OPS + SYS-BOOK (+ WEB-BUSINESS) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P5 (Global-Link-Portal-Flyer-P5-car-rental.pdf, EN front + AR back) |
+| AC & MEP maintenance companies | AMC contract → planned maintenance work orders created automatically → technician app (photos before / after, customer signature) → asset history and spare parts per van → invoice and AMC renewal reminder. Use the set-4 AC & MEP sample screens. | SYS-OPS (+ SYS-APP, SYS-CPORTAL) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P3 (Global-Link-Portal-Flyer-P3-ac-mep-maintenance.pdf, EN front + AR back) |
+| Pest control companies | Contract and visit schedule → technician app (bait-station checks, photos, chemicals by batch from van stock) → service report emailed to the customer → follow-up visit and invoice. Use the set-4 pest-control sample screens. | SYS-OPS (+ SYS-APP) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P8 (Global-Link-Portal-Flyer-P8-pest-control.pdf, EN front + AR back) |
+| Travel agencies | Enquiry → quote → booking with supplier cost → AI reading of the supplier invoice → customer payments and balance → margin per booking; then corporate accounts and visa files. Use the set-4 travel sample screens. | SYS-OPS + AI-DOC (+ WEB-BUSINESS) | service flyer (item 12) |
+| Pharmacies (independent groups) | Stock by batch and expiry across branches → suggested purchasing → branch transfers → insurance claim tracking → WhatsApp / website delivery orders. Say clearly that dispensing and e-prescriptions stay in the pharmacy's licensed system. Use the set-4 pharmacy sample screens. | SYS-STOCK (+ WEB-SHOP) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf) |
+| Printing & signage companies | Quote → artwork proof approved online by the customer → production board → installation app with photos and sign-off → job costing and invoice. Use the set-4 printing & signage sample screens. | SYS-OPS (+ SYS-CPORTAL) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf) |
+| Accounting & audit firms | Client and engagement → VAT / corporate tax / audit / payroll deadline board → client document portal with access log → timesheets and fees → preparer → reviewer → partner sign-off. Use the set-4 accounting sample screens. | SYS-CPORTAL + SYS-OPS (+ AUTO-ALERTS) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf) |
+| Engineering & design consultancies | Project and stages → timesheets against budget hours → drawing register with revisions and transmittals → site inspection report with photos and RFIs → fees invoiced by stage. Use the set-5 engineering sample screens. | SYS-OPS (+ SYS-QMS, SYS-APP) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P10 (Global-Link-Portal-Flyer-P10-engineering-consultancies.pdf, EN front + AR back) |
+| Law firms | Matter and client → hearings and deadlines calendar with reminders → documents under the matter with access by role → time entry after a hearing → invoice or retainer statement → client portal. Practice management only: no legal advice, no court-system link. Use the set-5 law-firm sample screens. | SYS-CPORTAL + SYS-OPS (+ AUTO-ALERTS) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf) |
+| Catering companies & central kitchens | Client confirms tomorrow's headcount → production sheets and ingredient lists from recipes → stock by batch and expiry with suggested purchasing → driver app with delivery temperature and signature → food safety checklists on a tablet. No certification is promised. Use the set-5 catering sample screens. | SYS-STOCK + SYS-OPS (+ SYS-APP) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf) |
+| Recruitment agencies | Job order → CV uploaded and read by AI, checked by the consultant → shortlist link sent to the client → interview and offer → joining-documents checklist → placement fee, replacement period and invoice. Mention that candidate consent is recorded. Use the set-5 recruitment sample screens. | SYS-OPS + AI-DOC (+ SYS-CPORTAL) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf) |
+| Furniture & joinery workshops | Quote from drawings → drawings approved online by the client → production board (cutting, assembly, finishing, quality check) → materials and cutting lists → installation app with photos and sign-off → job costing against the quote and stage payments. Use the set-5 furniture & joinery sample screens. | SYS-OPS (+ SYS-APP, SYS-CPORTAL) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf) |
+| Veterinary clinics | Online or WhatsApp booking → today's appointments by vet and room → pet record with allergies and history → treatment notes and medicine issued from stock by batch → WhatsApp vaccination reminder → invoice; grooming and boarding. Use the set-5 veterinary sample screens. | SYS-BOOK + SYS-STOCK (+ AUTO-ALERTS, WEB-BUSINESS) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf) |
 
 ---
 
@@ -3234,6 +3235,7 @@ Before the call:
 
 ## For Abrar to check before use
 
+- v1.12 (24 Dec): day 5 for the 12 segments that have their own business-portal flyer (clinics P1, real estate P2, AC & MEP P3, fit-out P4, car rental P5, garages P6, laundry P7, pest control P8, events P9, engineering P10, trading P12, security P13) also attaches that flyer (A4, English front + Arabic back; items 20bq / 20br / 20bt); the call prep and the "Just send me the details" next move use the flyer or, for other industries, the portal flyers overview sheet. New Attach column in "What to show, per segment". P11 logistics has no outreach segment yet (inbound enquiries / overview only). Check once: the trading and security day-5 messages now carry three items (AI offer, Q&A sheet or e-invoicing check, flyer) — drop the flyer line there if it feels too long.
 - v1.11 (24 Dec): services first (Abrar, 23 Dec 21:34). Day 5 for the 18 segments whose offer is a custom business portal or a website (clinics, real estate, garages, fit-out, events, laundry, car rental, AC & MEP, pest control, pharmacies, printing, accounting, engineering, law, catering, recruitment, joinery, vet) also attaches the company websites & business portals buyer Q&A sheet (item 20bo, 2 A4 pages, EN / AR); sequence C day 2, the "Just send me the details" answer and the call prep use it too. No prices in the sheet (the AED 2,500 line stays only in sequence C day 0). Check once: the sheet's timings (one-page review within a week, larger sites 2–4 weeks, portals a few weeks) and free updates in the first year.
 - v1.10 (23 Dec): day 5 for nurseries also attaches the nursery & school platform buyer Q&A sheet (item 20bk, 2 A4 pages, EN / AR); the "Just send me the details" answer and the nurseries call prep use it too. No prices, no trial offer, no online-payment claim, no product name in the sheet.
 - v1.9 (23 Dec): day 5 for contracting, manpower, cleaning and security also attaches the AI timesheet reading buyer Q&A sheet (item 20bi, 2 A4 pages, EN / AR); the "Just send me the details" answer and the call prep use it too. Answers come from the verified landing-page wording; no prices, no accuracy %, no real figures.
