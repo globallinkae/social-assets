@@ -33,6 +33,19 @@ SERIES = [
   'Hello Global Link, I would like a demo of the maintenance system.', 'مرحباً، أود عرضاً لنظام شركات الصيانة.'),
  ('industry-lp-3', 'interior-fitout',    'P4', 'mep-0050.jpg',          'fitout.jpg',     'fitout-ph.jpg',
   'Hello Global Link, I would like a demo of the fit-out system.', 'مرحباً، أود عرضاً لنظام شركات التشطيبات.'),
+ # part 2 (24 Dec 2026, 20br)
+ ('industry-lp-3', 'car-rental',         'P5', 'kit-carrental-01.jpg',  'carrental.jpg',  'carrental-ph.jpg',
+  'Hello Global Link, I would like a demo of the car rental system.', 'مرحباً، أود عرضاً لنظام تأجير السيارات.'),
+ ('industry-lp-3', 'auto-garages',       'P6', 'kit-garage-04.jpg',     'garage.jpg',     'garage-ph.jpg',
+  'Hello Global Link, I would like a demo of the garage system.', 'مرحباً، أود عرضاً لنظام ورش السيارات.'),
+ ('industry-lp-3', 'laundry',            'P7', 'kit-laundry-01.jpg',    'laundry.jpg',    'laundry-ph.jpg',
+  'Hello Global Link, I would like a demo of the laundry system.', 'مرحباً، أود عرضاً لنظام المغاسل.'),
+ ('industry-lp-4', 'pest-control',       'P8', 'kit-pest-03.jpg',       'pest.jpg',       'pest-ph.jpg',
+  'Hello Global Link, I would like a demo of the pest control system.', 'مرحباً، أود عرضاً لنظام شركات مكافحة الآفات.'),
+ ('industry-lp-3', 'events',             'P9', 'hotel-0049.jpg',        'events.jpg',     'events-ph.jpg',
+  'Hello Global Link, I would like a demo of the events system.', 'مرحباً، أود عرضاً لنظام شركات الفعاليات.'),
+ ('industry-lp-5', 'engineering-consultancies', 'P10', 'construction-0010.jpg', 'eng.jpg', 'eng-ph.jpg',
+  'Hello Global Link, I would like a demo of the consultancy system.', 'مرحباً، أود عرضاً لنظام المكاتب الاستشارية.'),
 ]
 
 F = []
