@@ -1,6 +1,6 @@
-# Global Link · P6 Online demo kit (v1.7, 23 Dec 2026 — two same-day recap versions that carry the buyer Q&A sheet line, EN + AR; v1.6, 23 Dec 2026 — nursery & school platform buyer Q&A sheet in the nursery script, checklist and recap; v1.5, 23 Dec 2026 — AI timesheet reading buyer Q&A sheet in the ai-payroll script, checklist and recap; v1.4, 23 Dec 2026 — nursery admin time calculator in the nursery script; v1.3, 21 Dec 2026 — payroll time calculator in the ai-payroll script; v1.2, 20 Dec 2026 — name sweep: Global Link team sign-off; v1.1, 19 Dec 2026) — all copy, EN + AR.
+# Global Link · P6 Online demo kit (v1.8, 24 Dec 2026 — websites & business portals buyer Q&A sheet in the website script, checklist and a third recap version; services first; v1.7, 23 Dec 2026 — two same-day recap versions that carry the buyer Q&A sheet line, EN + AR; v1.6, 23 Dec 2026 — nursery & school platform buyer Q&A sheet in the nursery script, checklist and recap; v1.5, 23 Dec 2026 — AI timesheet reading buyer Q&A sheet in the ai-payroll script, checklist and recap; v1.4, 23 Dec 2026 — nursery admin time calculator in the nursery script; v1.3, 21 Dec 2026 — payroll time calculator in the ai-payroll script; v1.2, 20 Dec 2026 — name sweep: Global Link team sign-off; v1.1, 19 Dec 2026) — all copy, EN + AR.
 # Online meetings first: the Global Link support team schedules every demo (private Bookings link or Teams invitation from Abrar's calendar); clients never see a public booking page. No prices, no client figures, sample data only.
-V = 'v1.7'
+V = 'v1.8'
 import os, importlib.util
 _spec = importlib.util.spec_from_file_location('sop_content', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'enquiry-sop', 'content.py'))
 _sop = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_sop)  # P8 SOP: staff messages, LINK = {PRIVATE_BOOKING_LINK}
@@ -28,6 +28,7 @@ CHECKLIST = [
         'Sample logins ready and tested (demo nursery / sample portal / demo websites). No real client login anywhere on screen.',
         'Intro deck open (5 screens, EN or AR to match the enquiry language).',
         'Nursery & school platform: nursery admin time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last nursery\'s; the nursery buyer Q&A sheet PDF (EN and AR) ready to attach to the recap.',
+        'Website or business portal: the websites & portals buyer Q&A sheet PDF (EN and AR) ready to attach to the recap.',
         'AI reading + payroll: payroll time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last client\'s; the buyer Q&A sheet PDF (EN and AR) ready to attach to the recap.',
     ]),
     ('10 minutes before', [
@@ -141,7 +142,7 @@ SCRIPTS = [
        note='The public AI reading demo is not uploaded yet (needs Go Ahead + API key). On the call, run the demo locally or show the labelled sample results.'),
 
   dict(code='website', en='Business website', ar='الموقع الإلكتروني للشركات',
-       who='Owners and marketing leads of small and mid-sized UAE companies; inbound website enquiries from ads, forms and WhatsApp. Side service: keep it short and close fast.',
+       who='Owners and marketing leads of small and mid-sized UAE companies; inbound website and business-portal enquiries from ads, forms and WhatsApp. Lead offer since 23 Dec (services first): keep it short and close fast.',
        tabs=['Intro deck (5 screens)', 'Website demo gallery: demo.global-link.ae/websites (fictional companies, EN + AR)',
              'The demo closest to their industry, desktop and phone width', 'Their current website (if any), opened by them or from the booking answer'],
        pain_en=[
@@ -158,7 +159,7 @@ SCRIPTS = [
            ('9–12', 'What every website includes', 'WhatsApp and call buttons, enquiry form, Google Maps, fast loading, Google-friendly pages, English and Arabic, free updates in the first year.'),
            ('12–14', 'How it works', 'Logo, photos (or professional images), services list and contact details from them; we write the English and Arabic text with them; a test link to review; then live.'),
            ('14–17', 'Questions and objections', '"What would stop you from starting this week?"'),
-           ('17–20', 'Close', 'Pick the style, agree the pages, quote within 24 hours (or on the call for a one-page website).'),
+           ('17–20', 'Close', 'Pick the style, agree the pages, quote within 24 hours (or on the call for a one-page website). Say the two-page websites & portals Q&A sheet (their language) comes with the recap, so their partners or managers can read the answers.'),
        ],
        objections=[
            ('"I can make one myself with a website builder."', '«أستطيع إنشاء موقع بنفسي عبر أداة جاهزة.»',
@@ -177,7 +178,7 @@ SCRIPTS = [
        proof='Websites Global Link built and that may be named: LumiTech and Al Ain Community Center. Show their public home pages only if they ask for a real example.',
        close_en='"Which of the two styles do you prefer? Then I will send the quote for {pages} today, and once you approve it we start with your logo and photos. Shall I put you down for a start on {date}?"',
        close_ar='«أيّ الأسلوبين تفضّلون؟ بناءً عليه أرسل لكم اليوم عرض السعر لـ{pages}، وبعد موافقتكم نبدأ بالشعار والصور. هل أحجز لكم موعد بدء يوم {date}؟»',
-       note='Websites are a side service for the next six months: keep the call short and do not discount to win it.'),
+       note='Services first (Abrar, 23 Dec 21:34): company websites, business portals and similar custom systems lead the marketing; the subscription products launch later. Keep the call short and do not discount to win it. For a business-portal enquiry, use this script with the portal sample screens and the websites & portals Q&A sheet; the written proposal follows within 24 hours.'),
 ]
 
 SCRIPT_OPEN_EN = '"Thank you for making time today. We have 20 minutes. I will ask a few questions about how you work, show you only the parts that matter to you, and at the end we decide together whether a trial or a proposal makes sense. Everything you will see uses sample data, so no client\'s real information is on screen. Before we start, let me show you who we are in one minute."'
@@ -200,7 +201,7 @@ MESSAGES = [
   _staff('T1', 'enquiry-link'), _staff('T1b', 'enquiry-slots'), _staff('T2', 'confirm'), _staff('T3', 'reminder'),
   _staff('T4', 'noshow'), _staff('T5', 'weekend'),
   dict(key='thanks', by='abrar', en='Same-day thank-you + recap + next step', ar='شكر في اليوم نفسه + ملخص + الخطوة التالية',
-       when='Within 2 hours of the call, WhatsApp and email. Use their own words for the goal. AI reading + payroll: add the calculator result to {what}, e.g. "your estimate from your own numbers: about {hours} hours a month saved (an estimate, not a quote)". Nursery & school platform: the same with the nursery admin time calculator result ("about {hours} staff hours a month"). AI reading + payroll: attach the buyer Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN.pdf or -AR.pdf, their language) to the email, or send the PDF after the WhatsApp recap. Nursery & school platform: attach the nursery buyer Q&A sheet (Global-Link-Nursery-Platform-QA-EN.pdf or -AR.pdf, their language) the same way. Since v1.7 the two recap versions right after this one already carry the Q&A sheet line: use them for those two products, and this one for websites.',
+       when='Within 2 hours of the call, WhatsApp and email. Use their own words for the goal. AI reading + payroll: add the calculator result to {what}, e.g. "your estimate from your own numbers: about {hours} hours a month saved (an estimate, not a quote)". Nursery & school platform: the same with the nursery admin time calculator result ("about {hours} staff hours a month"). AI reading + payroll: attach the buyer Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN.pdf or -AR.pdf, their language) to the email, or send the PDF after the WhatsApp recap. Nursery & school platform: attach the nursery buyer Q&A sheet (Global-Link-Nursery-Platform-QA-EN.pdf or -AR.pdf, their language) the same way. Since v1.7 the recap versions right after this one already carry the Q&A sheet line: use them for those products (since v1.8 also websites & business portals), and this one when no sheet fits.',
        wa_en=f"""Hello {{name}}, thank you for your time today. A short recap:
 • Your main goal: {{goal}}
 • What we showed: {{what}}
@@ -303,6 +304,11 @@ QA_SHEETS = [
        topic_en='the questions nursery owners ask us most about the platform',
        topic_ar='أكثر الأسئلة التي يطرحها علينا أصحاب الحضانات حول المنصة',
        who_en='your colleagues', who_ar='زملاؤكم'),
+  dict(key='thanks-web', en='Same-day recap · websites & business portals (with the Q&A sheet)', ar='ملخص اليوم نفسه · المواقع الإلكترونية وبوابات الأعمال (مع ورقة الأسئلة)',
+       file_en='Global-Link-Websites-and-Portals-QA-EN.pdf', file_ar='Global-Link-Websites-and-Portals-QA-AR.pdf',
+       topic_en='the questions company owners ask us most about websites and business portals',
+       topic_ar='أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال',
+       who_en='your colleagues', who_ar='زملاؤكم', calc=False),
 ]
 
 def _with_sheet(q):
@@ -315,7 +321,7 @@ def _with_sheet(q):
         assert text.count(marker) == 1, marker
         return text.replace(marker, line + '\n\n' + marker)
     return dict(key=q['key'], by='abrar', en=q['en'], ar=q['ar'],
-        when=f"Same moment and rules as the recap above. Email: attach {q['file_en']} (English) or {q['file_ar']} (Arabic), their language. WhatsApp: send the same PDF as a document straight after the recap. Put the calculator estimate in {{what}} as above.",
+        when=f"Same moment and rules as the recap above. Email: attach {q['file_en']} (English) or {q['file_ar']} (Arabic), their language. WhatsApp: send the same PDF as a document straight after the recap." + (" Put the calculator estimate in {what} as above." if q.get('calc', True) else " No calculator for this product."),
         wa_en=ins(t['wa_en'], 'If I missed anything', wa_en),
         wa_ar=ins(t['wa_ar'], 'إن فاتني أي شيء', wa_ar),
         mail_subj_en="Thank you, {name}: recap of today's demo, Q&A sheet and next step",
@@ -376,6 +382,7 @@ INTRO = {
 }
 
 REVIEW = [
+    'v1.8 (24 Dec 2026): services first (Abrar, 23 Dec 21:34). The website script now covers business-portal enquiries too and uses the company websites & business portals buyer Q&A sheet (item 20bo, 2 A4 pages, EN / AR): ready in the pre-demo checklist, promised at the close, attached to a third same-day recap version (WhatsApp + email, EN + AR). No prices in the sheet; approved client names only. Check once before first use: the sheet\'s timings (one-page review within a week, larger sites 2–4 weeks, portals a few weeks) and free updates in the first year.',
     'v1.7 (23 Dec 2026): two same-day recap versions (WhatsApp + email, EN + AR) for AI reading + payroll and for the nursery & school platform carry one line about the attached two-page buyer Q&A sheet (items 20bi / 20bk), worded as in the sales kit day-5 message. Email: attach the PDF in their language; WhatsApp: send the PDF as a document straight after the recap. The general recap stays for websites. Arabic written and checked by Claude.',
     'v1.6 (23 Dec 2026): the nursery & school platform script uses the nursery buyer Q&A sheet (item 20bk, 2 A4 pages, EN / AR): ready in the pre-demo checklist, promised at the close, attached to the same-day recap. Its answers come only from the checked landing-page, flyer, calculator and demo-kit wording; no prices, no trial offer, no online-payment claim, no hosting location or backup schedule, no product name. Check once before first use: training "about 45 minutes per group" and "we stay with you in the first week".',
     'v1.5 (23 Dec 2026): the AI reading + payroll script uses the buyer Q&A sheet (item 20bi, 2 A4 pages, EN / AR): ready in the pre-demo checklist, promised at the close, attached to the same-day recap. Every answer in it comes from the verified landing-page wording; no prices, no accuracy %, no real figures. Two sentences are new (data flow to the Claude API, cover names first): read them once before first use.',

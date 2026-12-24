@@ -1,4 +1,4 @@
-# Global Link · Enquiry-to-meeting procedure (SOP) · v1.2 · 23 Dec 2026
+# Global Link · Enquiry-to-meeting procedure (SOP) · v1.3 · 23 Dec 2026
 
 **For the Global Link support team member** (info@global-link.ae, Abrar's meetings). Procedure in English; client messages in English and Arabic.
 
@@ -130,22 +130,23 @@ Placeholders: `{name}` `{need}` `{PRIVATE_BOOKING_LINK}` `{size_question}` `{slo
 | Website | Do you have a website today? If yes, please share the link. | هل لديكم موقع إلكتروني حالياً؟ إن وُجد، يُرجى مشاركة الرابط. |
 | Not clear yet | Which part of your work would you like to make easier first? | ما الجزء من عملكم الذي تودّون تسهيله أولاً؟ |
 
-**Buyer Q&A sheets (v1.2)** — two-page sheets, EN + AR, no prices
+**Buyer Q&A sheets (v1.2; websites & portals v1.3)** — two-page sheets, EN + AR, no prices
 
 | Need | Also for | File EN | File AR | `{qa_topic}` EN | `{qa_topic}` AR |
 |---|---|---|---|---|---|
 | AI document reading + payroll | HR & payroll, when they mention paper timesheets or attendance sheets | Global-Link-AI-Timesheet-Reading-QA-EN.pdf | Global-Link-AI-Timesheet-Reading-QA-AR.pdf | the questions companies ask us most about AI timesheet reading | أكثر الأسئلة التي تطرحها علينا الشركات حول قراءة كشوف الدوام بالذكاء الاصطناعي |
 | Nursery platform | schools and training centres asking about the nursery & school platform | Global-Link-Nursery-Platform-QA-EN.pdf | Global-Link-Nursery-Platform-QA-AR.pdf | the questions nursery owners ask us most about the platform | أكثر الأسئلة التي يطرحها علينا أصحاب الحضانات حول المنصة |
+| Company website or business portal (v1.3) | a new or redesigned website, a one-page website, or a custom portal / system for daily operations (not the nursery platform or AI reading) | Global-Link-Websites-and-Portals-QA-EN.pdf | Global-Link-Websites-and-Portals-QA-AR.pdf | the questions company owners ask us most about websites and business portals | أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال |
 
-- Only these two products have a Q&A sheet. Websites, HR & payroll without paper timesheets, and other systems: no sheet — use T1 / T1b / T1c as they are.
+- Three Q&A sheets (since v1.3): AI document reading + payroll, the nursery platform, and company websites & business portals (services first, Abrar 23 Dec). HR & payroll without paper timesheets: no sheet — use T1 / T1b / T1c as they are. One sheet per reply: pick the one that matches the need in the form or message.
 - Send the sheet in the language the client wrote in (EN or AR file). Email: attach the PDF. WhatsApp: send the PDF as a document straight after the message.
 - The sheet is the only attachment staff send before a call: no price list, proposal, client screens or other files (Abrar sends proposals after the demo).
-- Use the files from OneDrive "Work 2026-12 phase 2/20bi AI reading buyer QA sheet/" and "/20bk Nursery platform buyer QA sheet/" — always the newest version there.
+- Use the files from OneDrive "Work 2026-12 phase 2/20bi AI reading buyer QA sheet/" and "/20bk Nursery platform buyer QA sheet/" and "/20bo Websites and portals buyer QA sheet/" — always the newest version there.
 - Log it: in the enquiry log Notes write "QA sheet sent (EN/AR)".
 
 ### QA-ADD · Add-on line · Q&A sheet (for T1, T1b, T1c) · سطر إضافي · ورقة الأسئلة (لرسائل الرد الأولى)
 
-*When:* Only when the need is AI document reading + payroll or the nursery platform. Insert it after the first "Thank you …" paragraph of T1 / T1b (in T1c: before the demo offer). {qa_topic} = the topic for that product (table above).
+*When:* Only when the need is AI document reading + payroll, the nursery platform, or a company website / business portal. Insert it after the first "Thank you …" paragraph of T1 / T1b (in T1c: before the demo offer). {qa_topic} = the topic for that product (table above).
 
 **EN**
 
@@ -485,7 +486,7 @@ Global Link support team · info@global-link.ae · global-link.ae
 
 ### T9 · "Send me the details first" · Q&A sheet + demo offer · «أرسلوا لي التفاصيل أولاً» · ورقة الأسئلة + عرض توضيحي
 
-*When:* A WhatsApp or email enquiry about AI document reading + payroll or the nursery platform that asks for details, a brochure or information before any call. Send the product's Q&A sheet with it (rules above). Other products: T1c. No prices: if they ask for a price, say Abrar sends a written proposal after the demo.
+*When:* A WhatsApp or email enquiry about AI document reading + payroll, the nursery platform, or a company website / business portal that asks for details, a brochure or information before any call. Send the product's Q&A sheet with it (rules above). Other products: T1c. No prices: if they ask for a price, say Abrar sends a written proposal after the demo.
 
 **EN** · Subject: Your enquiry to Global Link — Q&A sheet and a free online demo
 
@@ -579,6 +580,7 @@ Account settings — done by Abrar, or by Claude in his browser only with his OK
 
 ## For Abrar to check before use
 
+- v1.3 (24 Dec 2026): services first (Abrar, 23 Dec 21:34) — the company websites & business portals buyer Q&A sheet (item 20bo) joins the Q&A sheet table: QA-ADD and T9 now also apply to website and business-portal enquiries. Same files and topic wording as the online demo kit v1.8 recap and the sales follow-up kit v1.11. The sheet has no prices: if a client asks for a price, staff still say the written quote / proposal comes from Global Link after the demo.
 - v1.2 (23 Dec 2026): buyer Q&A sheets (items 20bi / 20bk) in the staff replies — add-on line QA-ADD for T1 / T1b / T1c when the need is AI document reading + payroll or the nursery platform, and new T9 for "send me the details first" enquiries (sheet + demo offer, no prices). Same files and topic wording as the online demo kit v1.7 recap. Check: is the support team happy to send the sheet before the call, or only after the demo?
 - v1.1 (20 Dec 2026, name sweep): client messages T1, T1b, T1c, T2 and T7 no longer name Abrar (standing rule 20 Dec: never name him in Global Link material) — they say "with our team" / «مع فريقنا» or "with Global Link". Internal steps for the support team still refer to his calendar.
 - The support team member is unnamed in every message ("Global Link support team"). Give her name and email when ready.

@@ -1,0 +1,10 @@
+# 20bp · Websites & business portals Q&A sheet in the sales kit, the online demo kit and the enquiry SOP (24 Dec 2026)
+
+Follow-up to item 20bo (buyer Q&A sheet, folder "20bo Websites and portals buyer QA sheet/"), for Abrar's 23 Dec 21:34 direction: marketing starts with the services business first (company websites, business portals and similar custom systems). Same method as 20bj / 20bl / 20bn.
+
+- **Global-Link-Sales-Follow-up-Kit-v1.11.pdf**, **Global-Link-Follow-up-Messages-v1.11.xlsx**, sales-follow-up-kit.md, QA-REPORT.md — day 5 for the 18 segments whose offer is a custom business portal or a website (clinics, real estate, garages, fit-out, events, laundry, car rental, AC & MEP, pest control, pharmacies, printing, accounting, engineering, law, catering, recruitment, joinery, vet) adds "I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals." (EN + AR); sequence C (inbound website enquiries) day 2, the "Just send me the details" answer and the call prep send it too. Use instead of v1.10. QA 0 problems / 0 warnings (270 rows).
+- **Global-Link-Online-Demo-Kit-v1.8.pdf** (A4, 18 pages) + online-demo-kit.md + demo-messages.csv — website script (now also for business-portal enquiries): pre-demo checklist line, close step, and a third same-day recap version with the sheet line (WhatsApp + email, EN + AR). Use instead of v1.7.
+- **Global-Link-Enquiry-to-Meeting-SOP-v1.3.pdf** (12 pages) + enquiry-to-meeting-sop.md + sop-messages.csv — the websites & portals sheet joins the Q&A sheet table; QA-ADD and T9 now apply to website and business-portal enquiries too. Use instead of v1.2. Enquiry log unchanged (v1.1).
+
+The Q&A sheet itself is unchanged (folder 20bo). Check before use: read the new Arabic sentence once; the sheet's timings (one-page review within a week, larger sites 2–4 weeks, portals a few weeks) and "first year of updates free". cta-lint 0, name-sweep 0. Nothing sent, nothing uploaded to any website.
+Sources: GitHub globallinkae/social-assets src/sales-kit (v1.11), src/online-demo-kit (v1.8), src/enquiry-sop (v1.3).

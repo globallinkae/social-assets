@@ -28,3 +28,6 @@ The nursery & school platform script uses the nursery buyer Q&A sheet (../nurser
 
 ## v1.7 (23 Dec 2026, item 20bm)
 Two same-day recap versions (WhatsApp + email, EN + AR) that carry one line about the attached buyer Q&A sheet: AI reading + payroll (../ai-reading-faq, 20bi) and nursery & school platform (../nursery-faq, 20bk); built from the general recap in content.py (`QA_SHEETS`, `_with_sheet`). Email: attach the PDF in their language; WhatsApp: send the PDF as a document straight after the recap. The general recap stays for websites. PDF `Global-Link-Online-Demo-Kit-v1.7.pdf` (17 pages; checklist still one page). v1.6 and older PDFs = DO NOT USE.
+
+## v1.8 (24 Dec 2026, item 20bp)
+Services first (Abrar, 23 Dec 21:34). The website script now also covers business-portal enquiries and uses the company websites & business portals buyer Q&A sheet (../services-faq, item 20bo, 2 A4 pages EN / AR): pre-demo checklist line (PDF ready to attach), close step (promise it with the recap), and a third same-day recap version "thanks-web" (WhatsApp + email, EN + AR) that carries the sheet line. Script note and audience line updated from "side service" to the 23 Dec direction. PDF `Global-Link-Online-Demo-Kit-v1.8.pdf` (18 pages; checklist still one page). v1.7 and older PDFs = DO NOT USE.

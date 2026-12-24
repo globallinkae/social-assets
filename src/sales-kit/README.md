@@ -47,3 +47,6 @@ Day 5 of sequence A for contracting, manpower, cleaning and security (timesheet 
 
 ## v1.10 (23 Dec 2026, item 20bl)
 Day 5 of sequence A for nurseries now also attaches the nursery & school platform buyer Q&A sheet (../nursery-faq, item 20bk, EN / AR PDF). The "Just send me the details" next step and the nurseries call-prep line use it too. 270 rows; qa.py 0 problems / 0 warnings. v1.9 PDF / xlsx removed from dist/.
+
+## v1.11 (24 Dec 2026, item 20bp)
+Services first (Abrar, 23 Dec 21:34). Day 5 of sequence A for the 18 segments whose offer is a custom business portal or a website (clinics, real estate, garages, fit-out, events, laundry, car rental, AC & MEP, pest control, pharmacies, printing, accounting, engineering, law, catering, recruitment, joinery, vet) now also attaches the company websites & business portals buyer Q&A sheet (../services-faq, item 20bo, EN / AR PDF). Sequence C day 2, the "Just send me the details" next step and the call prep use it too. 270 rows; qa.py 0 problems / 0 warnings. v1.10 PDF / xlsx removed from dist/.

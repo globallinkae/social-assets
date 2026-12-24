@@ -1,7 +1,7 @@
 """P8 · Enquiry-to-meeting SOP content (EN procedure; client messages EN + AR).
 Shared with the demo kit v1.1 (P6b): import MESSAGES / SLOT_GRID from here."""
 
-V = 'v1.2'
+V = 'v1.3'
 DATE = '23 Dec 2026'
 INFO = 'info@global-link.ae'
 SIGN_EN = 'Global Link support team · info@global-link.ae · global-link.ae'
@@ -132,17 +132,21 @@ QA_SHEETS = [
          file_en='Global-Link-Nursery-Platform-QA-EN.pdf', file_ar='Global-Link-Nursery-Platform-QA-AR.pdf',
          topic_en='the questions nursery owners ask us most about the platform',
          topic_ar='أكثر الأسئلة التي يطرحها علينا أصحاب الحضانات حول المنصة'),
+    dict(need='Company website or business portal (v1.3)', also='a new or redesigned website, a one-page website, or a custom portal / system for daily operations (not the nursery platform or AI reading)',
+         file_en='Global-Link-Websites-and-Portals-QA-EN.pdf', file_ar='Global-Link-Websites-and-Portals-QA-AR.pdf',
+         topic_en='the questions company owners ask us most about websites and business portals',
+         topic_ar='أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال'),
 ]
 QA_RULES = [
-    'Only these two products have a Q&A sheet. Websites, HR & payroll without paper timesheets, and other systems: no sheet — use T1 / T1b / T1c as they are.',
+    'Three Q&A sheets (since v1.3): AI document reading + payroll, the nursery platform, and company websites & business portals (services first, Abrar 23 Dec). HR & payroll without paper timesheets: no sheet — use T1 / T1b / T1c as they are. One sheet per reply: pick the one that matches the need in the form or message.',
     'Send the sheet in the language the client wrote in (EN or AR file). Email: attach the PDF. WhatsApp: send the PDF as a document straight after the message.',
     'The sheet is the only attachment staff send before a call: no price list, proposal, client screens or other files (Abrar sends proposals after the demo).',
-    'Use the files from OneDrive "Work 2026-12 phase 2/20bi AI reading buyer QA sheet/" and "/20bk Nursery platform buyer QA sheet/" — always the newest version there.',
+    'Use the files from OneDrive "Work 2026-12 phase 2/20bi AI reading buyer QA sheet/" and "/20bk Nursery platform buyer QA sheet/" and "/20bo Websites and portals buyer QA sheet/" — always the newest version there.',
     'Log it: in the enquiry log Notes write "QA sheet sent (EN/AR)".',
 ]
 # Add-on line for T1 / T1b / T1c: put it after the "Thank you …" paragraph (form enquiries) or before the demo offer (T1c).
 QA_ADD = dict(code='QA-ADD', en='Add-on line · Q&A sheet (for T1, T1b, T1c)', ar='سطر إضافي · ورقة الأسئلة (لرسائل الرد الأولى)',
-    when='Only when the need is AI document reading + payroll or the nursery platform. Insert it after the first "Thank you …" paragraph of T1 / T1b (in T1c: before the demo offer). {qa_topic} = the topic for that product (table above).',
+    when='Only when the need is AI document reading + payroll, the nursery platform, or a company website / business portal. Insert it after the first "Thank you …" paragraph of T1 / T1b (in T1c: before the demo offer). {qa_topic} = the topic for that product (table above).',
     en_text='We are also sending you a two-page sheet with straight answers to {qa_topic}, so you and your colleagues can read them before the call.',
     ar_text='ونرسل لكم أيضاً ورقة من صفحتين تجيب بوضوح عن {qa_topic}، لتطّلعوا عليها أنتم وزملاؤكم قبل الاتصال.')
 
@@ -201,7 +205,7 @@ MESSAGES = [
          en_text='Hello {name},\n\nJust following up on your enquiry about {need}. Would a free 20-minute online demo on Microsoft Teams be useful? Reply with a day from Monday to Thursday that suits you and our team will send the invitation.\n\n' + SIGN_EN,
          ar_text='مرحباً {name}،\n\nنتابع معكم استفساركم بخصوص {need}. هل يفيدكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم من الإثنين إلى الخميس وسيرسل لكم فريقنا الدعوة.\n\n' + SIGN_AR),
     dict(code='T9', en='"Send me the details first" · Q&A sheet + demo offer', ar='«أرسلوا لي التفاصيل أولاً» · ورقة الأسئلة + عرض توضيحي',
-         when='A WhatsApp or email enquiry about AI document reading + payroll or the nursery platform that asks for details, a brochure or information before any call. Send the product\'s Q&A sheet with it (rules above). Other products: T1c. No prices: if they ask for a price, say Abrar sends a written proposal after the demo.',
+         when='A WhatsApp or email enquiry about AI document reading + payroll, the nursery platform, or a company website / business portal that asks for details, a brochure or information before any call. Send the product\'s Q&A sheet with it (rules above). Other products: T1c. No prices: if they ask for a price, say Abrar sends a written proposal after the demo.',
          subj_en='Your enquiry to Global Link — Q&A sheet and a free online demo', subj_ar='استفساركم لدى جلوبال لينك — ورقة الأسئلة وعرض توضيحي مجاني',
          en_text='Hello {name},\n\nThank you for contacting Global Link about {need}. We are sending you a two-page sheet with straight answers to {qa_topic}, so you and your colleagues can read them too.\n\nThe quickest way to see whether it fits your work is a free 20-minute online demo on Microsoft Teams, with sample data only. Choose a time here: ' + LINK + '\n(or: two times we can offer, UAE time: {slot_1} · {slot_2})\n\n' + SIGN_EN,
          ar_text='مرحباً {name}،\n\nشكراً لتواصلكم مع جلوبال لينك بخصوص {need}. نرسل لكم ورقة من صفحتين تجيب بوضوح عن {qa_topic}، لتطّلعوا عليها أنتم وزملاؤكم.\n\nوأسرع طريقة لمعرفة مدى ملاءمة ذلك لعملكم هي عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، ببيانات نموذجية فقط. اختاروا الموعد المناسب من هنا: ' + LINK + '\n(أو: يمكننا أن نقترح أحد الموعدين بتوقيت الإمارات: {slot_1} · {slot_2})\n\n' + SIGN_AR),
@@ -246,6 +250,7 @@ SETUP = [
 ]
 
 REVIEW = [
+    'v1.3 (24 Dec 2026): services first (Abrar, 23 Dec 21:34) — the company websites & business portals buyer Q&A sheet (item 20bo) joins the Q&A sheet table: QA-ADD and T9 now also apply to website and business-portal enquiries. Same files and topic wording as the online demo kit v1.8 recap and the sales follow-up kit v1.11. The sheet has no prices: if a client asks for a price, staff still say the written quote / proposal comes from Global Link after the demo.',
     'v1.2 (23 Dec 2026): buyer Q&A sheets (items 20bi / 20bk) in the staff replies — add-on line QA-ADD for T1 / T1b / T1c when the need is AI document reading + payroll or the nursery platform, and new T9 for "send me the details first" enquiries (sheet + demo offer, no prices). Same files and topic wording as the online demo kit v1.7 recap. Check: is the support team happy to send the sheet before the call, or only after the demo?',
     'v1.1 (20 Dec 2026, name sweep): client messages T1, T1b, T1c, T2 and T7 no longer name Abrar (standing rule 20 Dec: never name him in Global Link material) — they say "with our team" / «مع فريقنا» or "with Global Link". Internal steps for the support team still refer to his calendar.',
     'The support team member is unnamed in every message ("Global Link support team"). Give her name and email when ready.',

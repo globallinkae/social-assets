@@ -1,4 +1,4 @@
-# Global Link · sales follow-up kit (v1.10 · 23 Dec 2026)
+# Global Link · sales follow-up kit (v1.11 · 24 Dec 2026)
 
 Drafts only. **Nothing has been sent.** Abrar sends every message himself. Sources: GitHub `src/sales-kit/` (content.py).
 
@@ -463,7 +463,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two screens — a sample clinic website with online appointment requests in English and Arabic, and the staff screen that warns 60 days before a licence, visa or Emirates ID expires. Shall I share them here?
+Something you might find useful: I can send you two screens — a sample clinic website with online appointment requests in English and Arabic, and the staff screen that warns 60 days before a licence, visa or Emirates ID expires. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -473,7 +473,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين، الأولى موقع نموذجي لعيادة مع طلب المواعيد عبر الإنترنت بالعربية والإنجليزية، والثانية شاشة الموظفين التي تنبّه قبل 60 يوماً من انتهاء الترخيص أو الإقامة أو الهوية الإماراتية. هل أشاركها معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين، الأولى موقع نموذجي لعيادة مع طلب المواعيد عبر الإنترنت بالعربية والإنجليزية، والثانية شاشة الموظفين التي تنبّه قبل 60 يوماً من انتهاء الترخيص أو الإقامة أو الهوية الإماراتية. هل أشاركها معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -483,7 +483,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two screens — a sample clinic website with online appointment requests in English and Arabic, and the staff screen that warns 60 days before a licence, visa or Emirates ID expires. Shall I share them here?
+Something you might find useful: I can send you two screens — a sample clinic website with online appointment requests in English and Arabic, and the staff screen that warns 60 days before a licence, visa or Emirates ID expires. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -661,7 +661,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you a few screens of a sample property website (listings, filters and enquiry form in English and Arabic) and the portal screen that lists every cheque and rent due date with automatic reminders. Shall I share them here?
+Something you might find useful: I can send you a few screens of a sample property website (listings, filters and enquiry form in English and Arabic) and the portal screen that lists every cheque and rent due date with automatic reminders. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -671,7 +671,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم بعض الشاشات من موقع عقاري نموذجي (قائمة العقارات والتصفية ونموذج الاستفسار بالعربية والإنجليزية)، وشاشة البوابة التي تعرض كل شيك وموعد استحقاق الإيجار مع تذكيرات تلقائية. هل أشاركها معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم بعض الشاشات من موقع عقاري نموذجي (قائمة العقارات والتصفية ونموذج الاستفسار بالعربية والإنجليزية)، وشاشة البوابة التي تعرض كل شيك وموعد استحقاق الإيجار مع تذكيرات تلقائية. هل أشاركها معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -681,7 +681,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you a few screens of a sample property website (listings, filters and enquiry form in English and Arabic) and the portal screen that lists every cheque and rent due date with automatic reminders. Shall I share them here?
+Something you might find useful: I can send you a few screens of a sample property website (listings, filters and enquiry form in English and Arabic) and the portal screen that lists every cheque and rent due date with automatic reminders. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1057,7 +1057,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you three sample screens — a job card with the check-in photos, the WhatsApp message a customer receives to approve extra work, and the profit per car after parts and technician hours. Shall I share them here?
+Something you might find useful: I can send you three sample screens — a job card with the check-in photos, the WhatsApp message a customer receives to approve extra work, and the profit per car after parts and technician hours. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1067,7 +1067,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم ثلاث شاشات نموذجية: بطاقة عمل مع صور استلام السيارة، ورسالة واتساب التي تصل العميل للموافقة على الأعمال الإضافية، وربح كل سيارة بعد احتساب قطع الغيار وساعات الفنيين. هل أشاركها معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم ثلاث شاشات نموذجية: بطاقة عمل مع صور استلام السيارة، ورسالة واتساب التي تصل العميل للموافقة على الأعمال الإضافية، وربح كل سيارة بعد احتساب قطع الغيار وساعات الفنيين. هل أشاركها معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1077,7 +1077,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you three sample screens — a job card with the check-in photos, the WhatsApp message a customer receives to approve extra work, and the profit per car after parts and technician hours. Shall I share them here?
+Something you might find useful: I can send you three sample screens — a job card with the check-in photos, the WhatsApp message a customer receives to approve extra work, and the profit per car after parts and technician hours. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1156,7 +1156,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — the daily site diary with photos, and the snag list that turns into the handover report for the client. Shall I share them here?
+Something you might find useful: I can send you two sample screens — the daily site diary with photos, and the snag list that turns into the handover report for the client. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1166,7 +1166,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: يومية الموقع مع الصور، وقائمة الملاحظات التي تتحول إلى تقرير التسليم للعميل. هل أشاركهما معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: يومية الموقع مع الصور، وقائمة الملاحظات التي تتحول إلى تقرير التسليم للعميل. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1176,7 +1176,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — the daily site diary with photos, and the snag list that turns into the handover report for the client. Shall I share them here?
+Something you might find useful: I can send you two sample screens — the daily site diary with photos, and the snag list that turns into the handover report for the client. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1255,7 +1255,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — one event's budget against actual cost, and the run sheet your crew and freelancers see on their phones. Shall I share them here?
+Something you might find useful: I can send you two sample screens — one event's budget against actual cost, and the run sheet your crew and freelancers see on their phones. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1265,7 +1265,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: ميزانية فعالية واحدة مقارنةً بالتكلفة الفعلية، وجدول التشغيل الذي يراه الطاقم والمتعاونون على هواتفهم. هل أشاركهما معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: ميزانية فعالية واحدة مقارنةً بالتكلفة الفعلية، وجدول التشغيل الذي يراه الطاقم والمتعاونون على هواتفهم. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1275,7 +1275,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — one event's budget against actual cost, and the run sheet your crew and freelancers see on their phones. Shall I share them here?
+Something you might find useful: I can send you two sample screens — one event's budget against actual cost, and the run sheet your crew and freelancers see on their phones. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1453,7 +1453,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — an order with tagged items and the WhatsApp message the customer receives when it is ready, and a monthly statement for a corporate linen account. Shall I share them here?
+Something you might find useful: I can send you two sample screens — an order with tagged items and the WhatsApp message the customer receives when it is ready, and a monthly statement for a corporate linen account. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1463,7 +1463,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: طلب بقطع مرقّمة مع رسالة واتساب التي تصل العميل عند جاهزيته، وكشف حساب شهري لعميل من الشركات (المفارش والبياضات). هل أشاركهما معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: طلب بقطع مرقّمة مع رسالة واتساب التي تصل العميل عند جاهزيته، وكشف حساب شهري لعميل من الشركات (المفارش والبياضات). هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1473,7 +1473,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — an order with tagged items and the WhatsApp message the customer receives when it is ready, and a monthly statement for a corporate linen account. Shall I share them here?
+Something you might find useful: I can send you two sample screens — an order with tagged items and the WhatsApp message the customer receives when it is ready, and a monthly statement for a corporate linen account. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1552,7 +1552,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — the check-out and return photos side by side for one contract, and the list of traffic fines and Salik charges matched to the right contract and customer. Shall I share them here?
+Something you might find useful: I can send you two sample screens — the check-out and return photos side by side for one contract, and the list of traffic fines and Salik charges matched to the right contract and customer. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1562,7 +1562,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: صور تسليم السيارة وإرجاعها جنباً إلى جنب لعقد واحد، وقائمة المخالفات المرورية ورسوم سالك مطابَقةً مع العقد والعميل الصحيحين. هل أشاركهما معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: صور تسليم السيارة وإرجاعها جنباً إلى جنب لعقد واحد، وقائمة المخالفات المرورية ورسوم سالك مطابَقةً مع العقد والعميل الصحيحين. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1572,7 +1572,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — the check-out and return photos side by side for one contract, and the list of traffic fines and Salik charges matched to the right contract and customer. Shall I share them here?
+Something you might find useful: I can send you two sample screens — the check-out and return photos side by side for one contract, and the list of traffic fines and Salik charges matched to the right contract and customer. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1651,7 +1651,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — an AMC contract that creates its planned maintenance visits for the whole year automatically, and the service report with before/after photos and the customer's signature. Shall I share them here?
+Something you might find useful: I can send you two sample screens — an AMC contract that creates its planned maintenance visits for the whole year automatically, and the service report with before/after photos and the customer's signature. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1661,7 +1661,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: عقد صيانة سنوي ينشئ زيارات الصيانة المجدولة للسنة كاملة تلقائياً، وتقرير الخدمة مع صور قبل العمل وبعده وتوقيع العميل. هل أشاركهما معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: عقد صيانة سنوي ينشئ زيارات الصيانة المجدولة للسنة كاملة تلقائياً، وتقرير الخدمة مع صور قبل العمل وبعده وتوقيع العميل. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1671,7 +1671,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — an AMC contract that creates its planned maintenance visits for the whole year automatically, and the service report with before/after photos and the customer's signature. Shall I share them here?
+Something you might find useful: I can send you two sample screens — an AMC contract that creates its planned maintenance visits for the whole year automatically, and the service report with before/after photos and the customer's signature. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1750,7 +1750,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you a sample service report — the one your customer would receive by email after each visit, with bait-station checks, photos and the chemicals used by batch. Restaurants and food businesses find it handy for their inspections. Shall I share it here?
+Something you might find useful: I can send you a sample service report — the one your customer would receive by email after each visit, with bait-station checks, photos and the chemicals used by batch. Restaurants and food businesses find it handy for their inspections. Shall I share it here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1760,7 +1760,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم تقرير خدمة نموذجياً، وهو التقرير الذي يصل عميلكم بالبريد الإلكتروني بعد كل زيارة، ويتضمن فحص محطات الطُّعوم والصور والمواد الكيميائية المستخدمة حسب الدفعة. وتجده المطاعم ومنشآت الأغذية مفيداً عند التفتيش. هل أشاركه معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم تقرير خدمة نموذجياً، وهو التقرير الذي يصل عميلكم بالبريد الإلكتروني بعد كل زيارة، ويتضمن فحص محطات الطُّعوم والصور والمواد الكيميائية المستخدمة حسب الدفعة. وتجده المطاعم ومنشآت الأغذية مفيداً عند التفتيش. هل أشاركه معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1770,7 +1770,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you a sample service report — the one your customer would receive by email after each visit, with bait-station checks, photos and the chemicals used by batch. Restaurants and food businesses find it handy for their inspections. Shall I share it here?
+Something you might find useful: I can send you a sample service report — the one your customer would receive by email after each visit, with bait-station checks, photos and the chemicals used by batch. Restaurants and food businesses find it handy for their inspections. Shall I share it here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -1948,7 +1948,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — the items expiring in the next 90 days across all branches, and the suggested transfers that move slow stock to the branch that sells it. Dispensing and e-prescriptions stay in your licensed system. Shall I share them here?
+Something you might find useful: I can send you two sample screens — the items expiring in the next 90 days across all branches, and the suggested transfers that move slow stock to the branch that sells it. Dispensing and e-prescriptions stay in your licensed system. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -1958,7 +1958,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الأصناف التي تنتهي صلاحيتها خلال الأيام التسعين القادمة في جميع الفروع، والتحويلات المقترحة التي تنقل المخزون بطيء الحركة إلى الفرع الذي يبيعه. ويبقى صرف الأدوية والوصفات الإلكترونية في نظامكم المرخّص. هل أشاركهما معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الأصناف التي تنتهي صلاحيتها خلال الأيام التسعين القادمة في جميع الفروع، والتحويلات المقترحة التي تنقل المخزون بطيء الحركة إلى الفرع الذي يبيعه. ويبقى صرف الأدوية والوصفات الإلكترونية في نظامكم المرخّص. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -1968,7 +1968,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — the items expiring in the next 90 days across all branches, and the suggested transfers that move slow stock to the branch that sells it. Dispensing and e-prescriptions stay in your licensed system. Shall I share them here?
+Something you might find useful: I can send you two sample screens — the items expiring in the next 90 days across all branches, and the suggested transfers that move slow stock to the branch that sells it. Dispensing and e-prescriptions stay in your licensed system. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -2047,7 +2047,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — the page where your customer approves the artwork proof online (so nothing is printed before a written OK), and the cost and profit of one finished job. Shall I share them here?
+Something you might find useful: I can send you two sample screens — the page where your customer approves the artwork proof online (so nothing is printed before a written OK), and the cost and profit of one finished job. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -2057,7 +2057,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الصفحة التي يعتمد منها عميلكم نموذج التصميم عبر الإنترنت (فلا يُطبع شيء قبل موافقة مكتوبة)، وتكلفة عمل منجز وربحه. هل أشاركهما معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الصفحة التي يعتمد منها عميلكم نموذج التصميم عبر الإنترنت (فلا يُطبع شيء قبل موافقة مكتوبة)، وتكلفة عمل منجز وربحه. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2067,7 +2067,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — the page where your customer approves the artwork proof online (so nothing is printed before a written OK), and the cost and profit of one finished job. Shall I share them here?
+Something you might find useful: I can send you two sample screens — the page where your customer approves the artwork proof online (so nothing is printed before a written OK), and the cost and profit of one finished job. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -2146,7 +2146,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — the deadline board that shows every client's VAT, corporate tax and payroll dates in one view, and the client portal where documents are uploaded and every access is logged. Shall I share them here?
+Something you might find useful: I can send you two sample screens — the deadline board that shows every client's VAT, corporate tax and payroll dates in one view, and the client portal where documents are uploaded and every access is logged. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -2156,7 +2156,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: لوحة المواعيد التي تعرض مواعيد ضريبة القيمة المضافة وضريبة الشركات والرواتب لكل عميل في شاشة واحدة، وبوابة العملاء التي تُرفع إليها المستندات ويُسجَّل فيها كل دخول. هل أشاركهما معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: لوحة المواعيد التي تعرض مواعيد ضريبة القيمة المضافة وضريبة الشركات والرواتب لكل عميل في شاشة واحدة، وبوابة العملاء التي تُرفع إليها المستندات ويُسجَّل فيها كل دخول. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2166,7 +2166,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — the deadline board that shows every client's VAT, corporate tax and payroll dates in one view, and the client portal where documents are uploaded and every access is logged. Shall I share them here?
+Something you might find useful: I can send you two sample screens — the deadline board that shows every client's VAT, corporate tax and payroll dates in one view, and the client portal where documents are uploaded and every access is logged. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -2245,7 +2245,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — hours against the budget for every project and stage, and a site inspection report written on the phone with photos and actions. Shall I share them here?
+Something you might find useful: I can send you two sample screens — hours against the budget for every project and stage, and a site inspection report written on the phone with photos and actions. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -2255,7 +2255,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الساعات مقارنةً بالميزانية لكل مشروع ومرحلة، وتقرير تفتيش ميداني يُكتب على الهاتف مع الصور والإجراءات المطلوبة. هل أشاركهما معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الساعات مقارنةً بالميزانية لكل مشروع ومرحلة، وتقرير تفتيش ميداني يُكتب على الهاتف مع الصور والإجراءات المطلوبة. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2265,7 +2265,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — hours against the budget for every project and stage, and a site inspection report written on the phone with photos and actions. Shall I share them here?
+Something you might find useful: I can send you two sample screens — hours against the budget for every project and stage, and a site inspection report written on the phone with photos and actions. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -2344,7 +2344,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — the matters list with every next hearing and deadline, and the phone screen where a lawyer records time and the outcome right after a hearing. Shall I share them here?
+Something you might find useful: I can send you two sample screens — the matters list with every next hearing and deadline, and the phone screen where a lawyer records time and the outcome right after a hearing. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -2354,7 +2354,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: قائمة القضايا مع الجلسة القادمة والمهلة لكل قضية، وشاشة الهاتف التي يسجّل منها المحامي الوقت ونتيجة الجلسة فور انتهائها. هل أشاركهما معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: قائمة القضايا مع الجلسة القادمة والمهلة لكل قضية، وشاشة الهاتف التي يسجّل منها المحامي الوقت ونتيجة الجلسة فور انتهائها. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2364,7 +2364,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — the matters list with every next hearing and deadline, and the phone screen where a lawyer records time and the outcome right after a hearing. Shall I share them here?
+Something you might find useful: I can send you two sample screens — the matters list with every next hearing and deadline, and the phone screen where a lawyer records time and the outcome right after a hearing. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -2443,7 +2443,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — tomorrow's production plan built from the confirmed orders and your recipes, and the driver app that records the delivery temperature and the client's signature. Shall I share them here?
+Something you might find useful: I can send you two sample screens — tomorrow's production plan built from the confirmed orders and your recipes, and the driver app that records the delivery temperature and the client's signature. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -2453,7 +2453,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: خطة إنتاج الغد المبنية على الطلبات المؤكدة ووصفاتكم، وتطبيق السائق الذي يسجّل حرارة الطعام عند التسليم وتوقيع العميل. هل أشاركهما معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: خطة إنتاج الغد المبنية على الطلبات المؤكدة ووصفاتكم، وتطبيق السائق الذي يسجّل حرارة الطعام عند التسليم وتوقيع العميل. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2463,7 +2463,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — tomorrow's production plan built from the confirmed orders and your recipes, and the driver app that records the delivery temperature and the client's signature. Shall I share them here?
+Something you might find useful: I can send you two sample screens — tomorrow's production plan built from the confirmed orders and your recipes, and the driver app that records the delivery temperature and the client's signature. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -2542,7 +2542,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — open jobs with their shortlists, and the shortlist your client opens on the phone to reply "interview" or "reject". Candidate consent is recorded in the system. Shall I share them here?
+Something you might find useful: I can send you two sample screens — open jobs with their shortlists, and the shortlist your client opens on the phone to reply "interview" or "reject". Candidate consent is recorded in the system. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -2552,7 +2552,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الوظائف المفتوحة مع قوائمها المختصرة، والقائمة المختصرة التي يفتحها عميلكم على الهاتف ليرد بطلب مقابلة أو بالرفض. ويسجّل النظام موافقة كل مرشح. هل أشاركهما معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: الوظائف المفتوحة مع قوائمها المختصرة، والقائمة المختصرة التي يفتحها عميلكم على الهاتف ليرد بطلب مقابلة أو بالرفض. ويسجّل النظام موافقة كل مرشح. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2562,7 +2562,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — open jobs with their shortlists, and the shortlist your client opens on the phone to reply "interview" or "reject". Candidate consent is recorded in the system. Shall I share them here?
+Something you might find useful: I can send you two sample screens — open jobs with their shortlists, and the shortlist your client opens on the phone to reply "interview" or "reject". Candidate consent is recorded in the system. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -2641,7 +2641,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — the production board that shows every order by workshop stage, and the installation app where the client signs off on the phone with photos. Shall I share them here?
+Something you might find useful: I can send you two sample screens — the production board that shows every order by workshop stage, and the installation app where the client signs off on the phone with photos. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -2651,7 +2651,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: لوحة الإنتاج التي تعرض كل طلب حسب مرحلة الورشة، وتطبيق التركيب الذي يعتمد منه العميل العمل على الهاتف مع الصور. هل أشاركهما معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: لوحة الإنتاج التي تعرض كل طلب حسب مرحلة الورشة، وتطبيق التركيب الذي يعتمد منه العميل العمل على الهاتف مع الصور. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2661,7 +2661,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — the production board that shows every order by workshop stage, and the installation app where the client signs off on the phone with photos. Shall I share them here?
+Something you might find useful: I can send you two sample screens — the production board that shows every order by workshop stage, and the installation app where the client signs off on the phone with photos. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -2740,7 +2740,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-Something you might find useful: I can send you two sample screens — today's appointments by vet and room, and what the owner sees on the phone: the pet's record and the next vaccination reminder. Shall I share them here?
+Something you might find useful: I can send you two sample screens — today's appointments by vet and room, and what the owner sees on the phone: the pet's record and the next vaccination reminder. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -2750,7 +2750,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: مواعيد اليوم حسب الطبيب والغرفة، وما يراه صاحب الحيوان على هاتفه: سجل حيوانه الأليف وتذكير التطعيم القادم. هل أشاركهما معكم هنا؟
+قد يفيدكم هذا: يمكنني أن أرسل لكم شاشتين نموذجيتين: مواعيد اليوم حسب الطبيب والغرفة، وما يراه صاحب الحيوان على هاتفه: سجل حيوانه الأليف وتذكير التطعيم القادم. هل أشاركهما معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -2760,7 +2760,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-Something you might find useful: I can send you two sample screens — today's appointments by vet and room, and what the owner sees on the phone: the pet's record and the next vaccination reminder. Shall I share them here?
+Something you might find useful: I can send you two sample screens — today's appointments by vet and room, and what the owner sees on the phone: the pet's record and the next vaccination reminder. Shall I share them here? I'll also attach a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -2979,12 +2979,12 @@ Global Link team · +971 50 524 2292 · global-link.ae
 *Goal:* Show examples in their industry.
 
 ```
-Hello {name}, here are a few sample websites we built for businesses like yours (in English and Arabic): {links}. Which style do you like most? From that I can send you a clear quote today.
+Hello {name}, here are a few sample websites we built for businesses like yours (in English and Arabic): {links}. Which style do you like most? From that I can send you a clear quote today. I'm also sending a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 ```
-مرحباً {name}، إليكم بعض المواقع النموذجية التي صممناها لشركات مشابهة لنشاطكم (بالعربية والإنجليزية): {links}. أيّ أسلوب يعجبكم أكثر؟ وبناءً عليه أرسل لكم عرض سعر واضحاً اليوم.
+مرحباً {name}، إليكم بعض المواقع النموذجية التي صممناها لشركات مشابهة لنشاطكم (بالعربية والإنجليزية): {links}. أيّ أسلوب يعجبكم أكثر؟ وبناءً عليه أرسل لكم عرض سعر واضحاً اليوم. وأرسل لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
@@ -3068,7 +3068,7 @@ Of course — I'll send a one-page flyer now. Since every company works a little
 
 بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. ويناسب ذلك عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-→ Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well. Nurseries: send the nursery buyer Q&A sheet (item 20bk, EN or AR PDF).
+→ Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well. Nurseries: send the nursery buyer Q&A sheet (item 20bk, EN or AR PDF). Websites, business portals and other custom systems: send the websites & portals buyer Q&A sheet (item 20bo, EN or AR PDF).
 
 ### "Not now — maybe next quarter." · «ليس الآن، ربما في الربع القادم.»
 
@@ -3150,6 +3150,7 @@ Before the call:
 - Have the matching flyer (item 12) and the proposal template code ready.
 - Timesheet / payroll segments (contracting, manpower, cleaning, security, facility): open the payroll time calculator (Global-Link-Payroll-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the hours-saved estimate in the recap; no AED value unless they give an office-hour cost. Attach the buyer Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN.pdf / -AR.pdf, their language) to the recap.
 - Nurseries: open the nursery admin time calculator (Global-Link-Nursery-Admin-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the staff-hours-saved estimate in the recap; no AED value unless they give a staff-hour cost. Attach the nursery buyer Q&A sheet (Global-Link-Nursery-Platform-QA-EN.pdf / -AR.pdf, their language) to the recap.
+- Websites, business portals and other custom systems (all segments not listed above): have the websites & portals buyer Q&A sheet (Global-Link-Websites-and-Portals-QA-EN.pdf / -AR.pdf, their language) ready and attach it to the recap.
 - Microsoft Teams ready: camera and screen share tested, phone on silent, notifications off, a clean browser with no other client tabs (full checklist in the online demo kit).
 
 | Time | Step | What to do |
@@ -3233,6 +3234,7 @@ Before the call:
 
 ## For Abrar to check before use
 
+- v1.11 (24 Dec): services first (Abrar, 23 Dec 21:34). Day 5 for the 18 segments whose offer is a custom business portal or a website (clinics, real estate, garages, fit-out, events, laundry, car rental, AC & MEP, pest control, pharmacies, printing, accounting, engineering, law, catering, recruitment, joinery, vet) also attaches the company websites & business portals buyer Q&A sheet (item 20bo, 2 A4 pages, EN / AR); sequence C day 2, the "Just send me the details" answer and the call prep use it too. No prices in the sheet (the AED 2,500 line stays only in sequence C day 0). Check once: the sheet's timings (one-page review within a week, larger sites 2–4 weeks, portals a few weeks) and free updates in the first year.
 - v1.10 (23 Dec): day 5 for nurseries also attaches the nursery & school platform buyer Q&A sheet (item 20bk, 2 A4 pages, EN / AR); the "Just send me the details" answer and the nurseries call prep use it too. No prices, no trial offer, no online-payment claim, no product name in the sheet.
 - v1.9 (23 Dec): day 5 for contracting, manpower, cleaning and security also attaches the AI timesheet reading buyer Q&A sheet (item 20bi, 2 A4 pages, EN / AR); the "Just send me the details" answer and the call prep use it too. Answers come from the verified landing-page wording; no prices, no accuracy %, no real figures.
 - v1.8 (23 Dec): the nurseries demo path and the call prep use the nursery admin time calculator (item 20bf) — the nursery's own numbers on screen, estimate only, not a quote. The calculator is not on the website and shows no product name or prices.
