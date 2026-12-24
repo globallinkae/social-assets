@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""QA for the business-portal flyers (item 20bq): run after build.py.
+Checks every built HTML page: no prices / AED, no banned or retired wording, legal name + licence present,
+request-demo CTA present, sample-screen note present, no person named; QR codes (WhatsApp) at version <= 11
+(modules >= 0.4 mm at 29 mm print size). --selftest injects faults that must be caught."""
+import os, re, sys, json, glob
+import qrcode
+D = os.path.dirname(os.path.abspath(__file__)); OUT = D + '/out'
+BANNED = [r'AED', r'درهم', r'\bprices?\b', r'Civic', r'Al Falaj', r'BOOKING', r'Book a', r'احجز', r'[Ff]ounder', r'مؤسس(?!ات|ة)',
+          r'Abrar', r'أبرار', r'International', r'إنترناشيونال', r'UEC', r'CKA', r'Eastwinds', r'trial', r'free trial', r'\d+\s*%']
+MUST = ['Global Link Technology Solutions L.L.C – S.P.C', 'CN-6932282', 'Request a free 20-minute online demo (Microsoft Teams)',
+        'اطلب عرضاً مجانياً لمدة 20 دقيقة عبر Microsoft Teams', 'info@global-link.ae', 'Sample screens with an invented company',
+        'شاشات نموذجية لشركة افتراضية', 'جلوبال لينك لحلول تقنية المعلومات']
+
+def text_of(html):
+    html = re.sub(r'<style>.*?</style>', ' ', html, flags=re.S); html = re.sub(r'<svg.*?</svg>', ' ', html, flags=re.S)
+    return re.sub(r'<[^>]+>', ' ', html)
+
+def check_page(name, html):
+    t = text_of(html); out = []
+    for b in BANNED:
+        for m in re.finditer(b, t): out.append(f'{name}: banned "{m.group(0)}"')
+    for m in MUST:
+        if m not in t: out.append(f'{name}: missing "{m}"')
+    return out
+
+def qr_version(url):
+    q = qrcode.QRCode(border=1); q.add_data(url); q.make(fit=True); return q.version
+
+def run(pages, qrs):
+    probs = []
+    for n, h in pages.items(): probs += check_page(n, h)
+    for slug, urls in qrs.items():
+        for u in urls:
+            if not u.startswith('https://wa.me/971505242292?text='): probs.append(f'{slug}: QR not WhatsApp')
+            v = qr_version(u)
+            if v > 11: probs.append(f'{slug}: QR version {v} > 11')
+    return probs
+
+def selftest(pages, qrs):
+    n, h = next(iter(pages.items()))
+    faults = [h.replace('Fixed quote', 'From AED 9,000'), h.replace('Global Link Technology Solutions L.L.C – S.P.C', 'Global Link International LLC'),
+              h.replace('Request a free 20-minute', 'Book a free 20-minute'), h.replace('Sample screens with an invented company', 'Screens from UEC'),
+              h.replace('<h1>', '<h1>Founder Muhammad Abrar ')]
+    caught = sum(1 for f in faults if check_page('t', f))
+    long_q = {'x': ['https://wa.me/971505242292?text=' + 'x' * 900]}
+    caught += 1 if run({}, long_q) else 0
+    clean = 0 if check_page('t', h) else 1
+    print(f'selftest {caught}/{len(faults) + 1} faults caught, clean page passes: {bool(clean)}')
+    return caught == len(faults) + 1 and clean
+
+if __name__ == '__main__':
+    pages = {os.path.basename(p): open(p, encoding='utf-8').read() for p in sorted(glob.glob(OUT + '/Global-Link-Portal-Flyer-*.html'))}
+    qrs = json.load(open(OUT + '/qr.json'))
+    if '--selftest' in sys.argv: sys.exit(0 if selftest(pages, qrs) else 1)
+    probs = run(pages, qrs)
+    vers = {s: [qr_version(u) for u in us] for s, us in qrs.items()}
+    rep = [f'# Portal flyers QA', f'pages: {len(pages)}', f'QR versions (EN, AR): {vers}', f'problems: {len(probs)}'] + ['- ' + p for p in probs]
+    print('\n'.join(rep))
+    if '--md' in sys.argv: open(sys.argv[sys.argv.index('--md') + 1], 'w').write('\n'.join(rep) + '\n')
+    sys.exit(1 if probs else 0)
