@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""QA for the business-portal flyers (item 20bq): run after build.py.
+"""QA for the business-portal flyers (item 20bq) and the overview sheet (20bs): run after build.py + overview.py.
 Checks every built HTML page: no prices / AED, no banned or retired wording, legal name + licence present,
 request-demo CTA present, sample-screen note present, no person named; QR codes (WhatsApp) at version <= 11
 (modules >= 0.4 mm at 29 mm print size). --selftest injects faults that must be caught."""
@@ -16,11 +16,20 @@ def text_of(html):
     html = re.sub(r'<style>.*?</style>', ' ', html, flags=re.S); html = re.sub(r'<svg.*?</svg>', ' ', html, flags=re.S)
     return re.sub(r'<[^>]+>', ' ', html)
 
+# overview sheet (20bs): no screens, so no sample note; every flyer in SERIES must be listed with its number + tag
+MUST_OV = {'en': ['Global Link Technology Solutions L.L.C – S.P.C', 'CN-6932282', 'Request a free 20-minute online demo (Microsoft Teams)', 'info@global-link.ae'],
+           'ar': ['جلوبال لينك لحلول تقنية المعلومات', 'CN-6932282', 'اطلب عرضاً مجانياً لمدة 20 دقيقة عبر Microsoft Teams', 'info@global-link.ae']}
+
+def ov_must(name):
+    from content import F
+    lang = 'ar' if name.endswith('-AR.html') else 'en'
+    return MUST_OV[lang] + [fl[lang]['tag'] for fl in F] + [fl['num'] for fl in F]
+
 def check_page(name, html):
     t = text_of(html); out = []
     for b in BANNED:
         for m in re.finditer(b, t): out.append(f'{name}: banned "{m.group(0)}"')
-    for m in MUST:
+    for m in (ov_must(name) if 'Overview' in name else MUST):
         if m not in t: out.append(f'{name}: missing "{m}"')
     return out
 
@@ -38,19 +47,28 @@ def run(pages, qrs):
     return probs
 
 def selftest(pages, qrs):
-    n, h = next(iter(pages.items()))
+    n, h = next((k, v) for k, v in pages.items() if 'Overview' not in k)
     faults = [h.replace('Fixed quote', 'From AED 9,000'), h.replace('Global Link Technology Solutions L.L.C – S.P.C', 'Global Link International LLC'),
               h.replace('Request a free 20-minute', 'Book a free 20-minute'), h.replace('Sample screens with an invented company', 'Screens from UEC'),
               h.replace('<h1>', '<h1>Founder Muhammad Abrar ')]
     caught = sum(1 for f in faults if check_page('t', f))
+    ov = {k: v for k, v in pages.items() if 'Overview' in k}
+    if ov:   # overview: a dropped industry and a price must be caught
+        on, oh = next(iter(ov.items()))
+        from content import F
+        faults += ['ov-drop', 'ov-price']
+        caught += 1 if check_page(on, oh.replace(F[-1]['en']['tag'], '').replace(F[-1]['ar']['tag'], '')) else 0
+        caught += 1 if check_page(on, oh.replace('One clear quote', 'From AED 9,000').replace('عرض سعر واحد وواضح', 'ابتداءً من 9,000 درهم')) else 0
+        clean_ov = not check_page(on, oh)
+    else: clean_ov = True
     long_q = {'x': ['https://wa.me/971505242292?text=' + 'x' * 900]}
     caught += 1 if run({}, long_q) else 0
-    clean = 0 if check_page('t', h) else 1
+    clean = (0 if check_page('t', h) else 1) and clean_ov
     print(f'selftest {caught}/{len(faults) + 1} faults caught, clean page passes: {bool(clean)}')
     return caught == len(faults) + 1 and clean
 
 if __name__ == '__main__':
-    pages = {os.path.basename(p): open(p, encoding='utf-8').read() for p in sorted(glob.glob(OUT + '/Global-Link-Portal-Flyer-*.html'))}
+    pages = {os.path.basename(p): open(p, encoding='utf-8').read() for p in sorted(glob.glob(OUT + '/Global-Link-Portal-Flyer*.html'))}
     qrs = json.load(open(OUT + '/qr.json'))
     if '--selftest' in sys.argv: sys.exit(0 if selftest(pages, qrs) else 1)
     probs = run(pages, qrs)

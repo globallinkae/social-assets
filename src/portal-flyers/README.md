@@ -22,6 +22,12 @@ Services first (Abrar, 23 Dec 21:34): one A4 flyer per industry for the custom b
 - **Layout, CTA, QR, legal line** come from `../sales-flyers/build.py` (v1.4 request flow: "Request a free 20-minute online demo
   (Microsoft Teams)", "Our team will confirm a time with you, Monday to Thursday", WhatsApp · website · info@global-link.ae,
   WhatsApp QR with a short pre-filled text per industry, Global Link Technology Solutions L.L.C – S.P.C · Licence CN-6932282).
+- **Overview sheet (20bs, 24 Dec 2026):** dist/Global-Link-Portal-Flyers-Overview-EN.pdf + -AR.pdf — one A4 page each:
+  all industries in `SERIES` (number, Image Library photo, tag, headline, 6 modules from the same landing-page wording),
+  "Every portal includes" (EN + AR, access by role / audit log / daily backups, built around you, fixed quote after a free
+  online demo — wording of the checked services overview), request-demo CTA + WhatsApp QR ("a demo of a business portal"),
+  legal line. Hero photo globallink-0026 (empty office, no person). `python3 overview.py` (after build.py; it adds its QR
+  to out/qr.json). A new line in `SERIES` appears on the sheet too — check it still fits one page (render "free" > 0).
 - **Add an industry:** one line in `SERIES` (content.py) with a landing-page key, a library photo (check for national dress /
   landmarks) and two short WhatsApp texts; then `python3 build.py && python3 qa.py`.
 
@@ -29,7 +35,8 @@ Services first (Abrar, 23 Dec 21:34): one A4 flyer per industry for the custom b
 ```
 pip install qrcode            # + Node Playwright (pre-installed)
 python3 build.py              # out/*.html, dist/*.pdf, out/prev/*.png
-python3 qa.py --selftest      # 6/6
+python3 overview.py           # overview sheet EN + AR
+python3 qa.py --selftest      # 8/8
 python3 qa.py --md dist/QA-REPORT.md
 python3 ../print-qa/qa.py dist/*.pdf   # fonts, A4, QR decode
 ```
@@ -37,3 +44,6 @@ python3 ../print-qa/qa.py dist/*.pdf   # fonts, A4, QR decode
 cta-lint 0, name-sweep 0; all 8 pages reviewed visually.
 24 Dec 2026 (20br, part 2: P5–P10): render 0, qa.py 0 (selftest 6/6), print-qa 0 problems / 2 warnings (P9 events photo
 124 ppi — the library has no higher-resolution events photo yet), cta-lint 0, name-sweep 0; 12 new pages reviewed visually. Not printed, not sent, not uploaded anywhere.
+24 Dec 2026 (20bs, overview sheet EN + AR): render 0 problems (free 13 px AR), qa.py 0 problems (selftest 8/8 incl. dropped
+industry + price on the overview; overview QR versions 7 / 8), print-qa 12 PDFs 0 problems / 2 warnings (P9 as before),
+cta-lint 0, name-sweep 0; both pages reviewed visually. Not printed, not sent, not uploaded anywhere.

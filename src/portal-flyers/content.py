@@ -59,3 +59,27 @@ for src, key, num, photo, wide, phone, wa_en, wa_ar in SERIES:
         assert len(t['mods']) == 6, (key, lang)
         fl[lang] = dict(tag=t['tag'], h1=t['h1'], lead=t['lead'], feats=list(t['mods']), proof=PROOF[lang], note=NOTE[lang])
     F.append(fl)
+
+# ---------------------------------------------------------------- overview sheet (item 20bs, 24 Dec 2026)
+# One A4 page per language listing all flyers in SERIES (tag, headline, 6 modules read from the landing pages above).
+# The "includes" lines reuse the checked services-overview wording (../sales-flyers/content.py OV 'why'); no prices.
+OVERVIEW = {
+ 'en': dict(lbl='Business portals · Overview',
+  h1='A business portal <em>built for your industry.</em>',
+  lead='Your workflow, your forms and your reports in one portal, in English and Arabic. Each industry below has its own one-page flyer (<span class="ltr">P1–P10</span>).',
+  grid_h='Choose your industry', inc_h='Every portal includes',
+  inc=[('English and Arabic', 'Every screen, document and message in both, with proper right-to-left Arabic.'),
+       ('Built around you', 'Your workflow, your forms, your reports, not a generic package.'),
+       ('Your data, protected', 'Access by role, audit log, daily backups; you own your data.'),
+       ('One clear quote', 'A fixed quote in writing, after a free online demo.')],
+  wa='Hello Global Link, I would like a demo of a business portal.'),
+ 'ar': dict(lbl='بوابات الأعمال · نظرة عامة',
+  h1='بوابة أعمال <em>مصممة لقطاعك.</em>',
+  lead='سير عملك ونماذجك وتقاريرك في بوابة واحدة، بالعربية والإنجليزية. لكل قطاع أدناه نشرة خاصة به من صفحة واحدة (<span class="ltr">P1–P10</span>).',
+  grid_h='اختر قطاعك', inc_h='ما تتضمنه كل بوابة',
+  inc=[('العربية والإنجليزية', 'كل شاشة ومستند ورسالة باللغتين، مع عربية صحيحة من اليمين إلى اليسار.'),
+       ('مصممة حول عملك', 'سير عملك ونماذجك وتقاريرك، لا حزمة جاهزة عامة.'),
+       ('بياناتك محمية', 'صلاحيات حسب الدور، وسجل تدقيق، ونسخ احتياطي يومي؛ والبيانات ملك لك.'),
+       ('عرض سعر واحد وواضح', 'عرض سعر ثابت ومكتوب، بعد عرض مجاني عبر الإنترنت.')],
+  wa='مرحباً، أود عرضاً لبوابة أعمال.'),
+}

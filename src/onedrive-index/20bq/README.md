@@ -13,7 +13,10 @@ Services first (23 Dec 21:34 direction). One A4 flyer per industry, English fron
 - Global-Link-Portal-Flyer-P8-pest-control.pdf — pest control
 - Global-Link-Portal-Flyer-P9-events.pdf — events, production & exhibitions
 - Global-Link-Portal-Flyer-P10-engineering-consultancies.pdf — engineering & design consultancies
-- QA-REPORT.md — all 10 flyers: qa.py 0 problems (QR versions 7–10), print-qa 0 problems / 2 warnings (P9 events photo
+- Overview sheet (20bs, 24 Dec 13:00): Global-Link-Portal-Flyers-Overview-EN.pdf + -AR.pdf — one A4 page each listing
+  all 10 industries (P1–P10: photo, headline, 6 modules), what every portal includes, request-demo CTA + WhatsApp QR.
+  Use it as the cover sheet of a flyer pack, or send it first and the industry flyer after the reply.
+- QA-REPORT.md — all 10 flyers + the overview: qa.py 0 problems (QR versions 7–10), print-qa 0 problems / 2 warnings (P9 events photo
   124 ppi, under the 150 ppi print guide — fine on screen and for office printing; swap for a higher-resolution events
   photo before a professional print run)
 
