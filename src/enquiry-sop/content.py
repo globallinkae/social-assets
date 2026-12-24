@@ -2,7 +2,7 @@
 Shared with the demo kit v1.1 (P6b): import MESSAGES / SLOT_GRID from here."""
 
 V = 'v1.3'
-DATE = '23 Dec 2026'
+DATE = '24 Dec 2026'
 INFO = 'info@global-link.ae'
 SIGN_EN = 'Global Link support team · info@global-link.ae · global-link.ae'
 SIGN_AR = 'فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae'

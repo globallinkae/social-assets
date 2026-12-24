@@ -1,4 +1,4 @@
-# Global Link · Enquiry-to-meeting procedure (SOP) · v1.3 · 23 Dec 2026
+# Global Link · Enquiry-to-meeting procedure (SOP) · v1.3 · 24 Dec 2026
 
 **For the Global Link support team member** (info@global-link.ae, Abrar's meetings). Procedure in English; client messages in English and Arabic.
 
