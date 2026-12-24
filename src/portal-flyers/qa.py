@@ -25,8 +25,12 @@ def ov_must(name):
     lang = 'ar' if name.endswith('-AR.html') else 'en'
     return MUST_OV[lang] + [fl[lang]['tag'] for fl in F] + [fl['num'] for fl in F]
 
+# 20bt: the trading page describes the CLIENT's own prices (module wording from the checked landing page), not ours
+ALLOW = ['from your price list', 'supplier prices', 'Stock, prices, customer balance']
+
 def check_page(name, html):
     t = text_of(html); out = []
+    for a in ALLOW: t = t.replace(a, ' ')
     for b in BANNED:
         for m in re.finditer(b, t): out.append(f'{name}: banned "{m.group(0)}"')
     for m in (ov_must(name) if 'Overview' in name else MUST):
@@ -50,7 +54,7 @@ def selftest(pages, qrs):
     n, h = next((k, v) for k, v in pages.items() if 'Overview' not in k)
     faults = [h.replace('Fixed quote', 'From AED 9,000'), h.replace('Global Link Technology Solutions L.L.C – S.P.C', 'Global Link International LLC'),
               h.replace('Request a free 20-minute', 'Book a free 20-minute'), h.replace('Sample screens with an invented company', 'Screens from UEC'),
-              h.replace('<h1>', '<h1>Founder Muhammad Abrar ')]
+              h.replace('<h1>', '<h1>Founder Muhammad Abrar '), h.replace('Fixed quote', 'Our prices start low')]
     caught = sum(1 for f in faults if check_page('t', f))
     ov = {k: v for k, v in pages.items() if 'Overview' in k}
     if ov:   # overview: a dropped industry and a price must be caught

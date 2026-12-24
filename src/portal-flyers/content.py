@@ -46,6 +46,13 @@ SERIES = [
   'Hello Global Link, I would like a demo of the events system.', 'مرحباً، أود عرضاً لنظام شركات الفعاليات.'),
  ('industry-lp-5', 'engineering-consultancies', 'P10', 'construction-0010.jpg', 'eng.jpg', 'eng-ph.jpg',
   'Hello Global Link, I would like a demo of the consultancy system.', 'مرحباً، أود عرضاً لنظام المكاتب الاستشارية.'),
+ # part 3 (24 Dec 2026, 20bt)
+ ('industry-lp-2', 'logistics',          'P11', 'logistics-0010.jpg',   'logistics.jpg',  'logistics-ph.jpg',
+  'Hello Global Link, I would like a demo of the logistics system.', 'مرحباً، أود عرضاً لنظام الخدمات اللوجستية.'),
+ ('industry-lp-2', 'trading',            'P12', 'trading-0006.jpg',     'trading.jpg',    'trading-ph.jpg',
+  'Hello Global Link, I would like a demo of the trading system.', 'مرحباً، أود عرضاً لنظام شركات التجارة والتوزيع.'),
+ ('industry-lp-3', 'security-services',  'P13', 'kit-security-01.jpg',  'security.jpg',   'security-ph.jpg',
+  'Hello Global Link, I would like a demo of the security guarding system.', 'مرحباً، أود عرضاً لنظام شركات الحراسة الأمنية.'),
 ]
 
 F = []
@@ -66,20 +73,22 @@ for src, key, num, photo, wide, phone, wa_en, wa_ar in SERIES:
 OVERVIEW = {
  'en': dict(lbl='Business portals · Overview',
   h1='A business portal <em>built for your industry.</em>',
-  lead='Your workflow, your forms and your reports in one portal, in English and Arabic. Each industry below has its own one-page flyer (<span class="ltr">P1–P10</span>).',
+  lead='Your workflow, your forms and your reports in one portal, in English and Arabic. Each industry below has its own one-page flyer (<span class="ltr">{RANGE}</span>).',
   grid_h='Choose your industry', inc_h='Every portal includes',
   inc=[('English and Arabic', 'Every screen, document and message in both, with proper right-to-left Arabic.'),
        ('Built around you', 'Your workflow, your forms, your reports, not a generic package.'),
        ('Your data, protected', 'Access by role, audit log, daily backups; you own your data.'),
        ('One clear quote', 'A fixed quote in writing, after a free online demo.')],
+  more=('Another industry?', 'Tell us how you work and we will show you a portal built around it, in a free online demo.'),
   wa='Hello Global Link, I would like a demo of a business portal.'),
  'ar': dict(lbl='بوابات الأعمال · نظرة عامة',
   h1='بوابة أعمال <em>مصممة لقطاعك.</em>',
-  lead='سير عملك ونماذجك وتقاريرك في بوابة واحدة، بالعربية والإنجليزية. لكل قطاع أدناه نشرة خاصة به من صفحة واحدة (<span class="ltr">P1–P10</span>).',
+  lead='سير عملك ونماذجك وتقاريرك في بوابة واحدة، بالعربية والإنجليزية. لكل قطاع أدناه نشرة خاصة به من صفحة واحدة (<span class="ltr">{RANGE}</span>).',
   grid_h='اختر قطاعك', inc_h='ما تتضمنه كل بوابة',
   inc=[('العربية والإنجليزية', 'كل شاشة ومستند ورسالة باللغتين، مع عربية صحيحة من اليمين إلى اليسار.'),
        ('مصممة حول عملك', 'سير عملك ونماذجك وتقاريرك، لا حزمة جاهزة عامة.'),
        ('بياناتك محمية', 'صلاحيات حسب الدور، وسجل تدقيق، ونسخ احتياطي يومي؛ والبيانات ملك لك.'),
        ('عرض سعر واحد وواضح', 'عرض سعر ثابت ومكتوب، بعد عرض مجاني عبر الإنترنت.')],
+  more=('قطاع آخر؟', 'أخبرونا كيف تعملون، وسنعرض لكم بوابة مصممة حول عملكم في عرض مجاني عبر الإنترنت.'),
   wa='مرحباً، أود عرضاً لبوابة أعمال.'),
 }

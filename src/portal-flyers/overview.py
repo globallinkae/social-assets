@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Business-portal flyers overview sheet (item 20bs, 24 Dec 2026): one A4 page EN + one A4 page AR listing every
-industry flyer in content.SERIES (P1–P10) with its tag, headline and 6 modules (read from the checked landing pages),
+industry flyer in content.SERIES (P1–P13 since 20bt) with its tag, headline and 6 modules (read from the checked landing pages),
 'every portal includes' lines, the request-demo CTA band, WhatsApp QR and legal line from ../sales-flyers/build.py.
 Run after build.py (or alone): python3 overview.py → out/Global-Link-Portal-Flyers-Overview-EN/AR.html + dist/*.pdf"""
 import os, sys, shutil, subprocess, json, copy, re
@@ -46,6 +46,20 @@ CSS2 = """
 .inc b{display:block;font-size:11.4px;color:var(--ink);margin-bottom:2px}
 .inc span{font-size:9.6px;color:var(--mu);line-height:1.42;display:block}
 [dir=rtl] .inc b{font-weight:700;font-size:11.8px}[dir=rtl] .inc span{font-size:10px;line-height:1.55}
+
+/* 20bt: 13 industries -> 3 compact columns, thumb on top-left, closing card spans the free cells */
+.ig.c3{grid-template-columns:1fr 1fr 1fr;gap:6px}
+.ig.c3 .ic{min-height:0;padding:6px;gap:6px}
+.ig.c3 .ic .th{width:13mm;height:13mm;align-self:flex-start}
+.ig.c3 .ic .th i{top:auto;bottom:2px;left:2px;font-size:8.4px;padding:1px 4px}
+[dir=rtl] .ig.c3 .ic .th i{left:auto;right:2px}
+.ig.c3 .ic b{font-size:10.8px}[dir=rtl] .ig.c3 .ic b{font-size:11.2px}
+.ig.c3 .ic .hl{font-size:9.2px}[dir=rtl] .ig.c3 .ic .hl{font-size:9.6px;line-height:1.4}
+.ig.c3 .ic .md{font-size:8.6px;line-height:1.35}[dir=rtl] .ig.c3 .ic .md{font-size:9px;line-height:1.45}
+.pov:has(.ig.c3) .hero{height:53mm}
+.pov:has(.ig.c3) .body{gap:4mm;padding-top:5mm}
+.ic.more{background:var(--bg);border-style:dashed;justify-content:center;align-items:center;text-align:center}
+.ic.more b{color:var(--pur)}
 """
 
 def page(lang):
@@ -55,11 +69,17 @@ def page(lang):
         f'<div class="ic"><div class="th" style="background-image:url(img/{fl["photo"]})"><i class="ltr">{fl["num"]}</i></div>'
         f'<div class="tt"><b>{fl[lang]["tag"]}</b><div class="hl">{fl[lang]["h1"]}</div>'
         f'<div class="md">{sep.join(m[0] for m in fl[lang]["feats"])}</div></div></div>' for fl in F)
+    cols = 3 if len(F) > 10 else 2
+    spare = (-len(F)) % cols
+    if spare:   # closing card in the empty cells of the last row (wording from OVERVIEW 'more')
+        mh, mp = o['more']
+        cards += f'<div class="ic more" style="grid-column:span {spare}"><div class="tt"><b>{mh}</b><div class="md">{mp}</div></div></div>'
+    rng = f'{F[0]["num"]}–{F[-1]["num"]}'
     inc = ''.join(f'<div><b>{a}</b><span>{b}</span></div>' for a, b in o['inc'])
     return f'''<section class="pg pov"{d}>{ns['topbar'](lang, o['lbl'])}
 <div class="hero"><div class="ph" style="background-image:url(img/{HERO})"></div><div class="sh"></div>
-<div class="tx"><h1>{o['h1']}</h1><p class="lead">{o['lead']}</p></div></div>
-<div class="body"><div><h2>{o['grid_h']}</h2><div class="ig">{cards}</div></div>
+<div class="tx"><h1>{o['h1']}</h1><p class="lead">{o['lead'].replace('{RANGE}', rng)}</p></div></div>
+<div class="body"><div><h2>{o['grid_h']}</h2><div class="ig{' c3' if cols == 3 else ''}">{cards}</div></div>
 <div><h2>{o['inc_h']}</h2><div class="inc">{inc}</div></div></div>
 {ns['cta'](lang, c['cta_h'], c['cta_p'], ns['wa_url'](o['wa']))}</section>'''
 

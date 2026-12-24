@@ -14,6 +14,9 @@ Services first (Abrar, 23 Dec 21:34): one A4 flyer per industry for the custom b
 | dist/Global-Link-Portal-Flyer-P8-pest-control.pdf | Pest control | kit-pest-03 | industry-lp-4 pest / -ph |
 | dist/Global-Link-Portal-Flyer-P9-events.pdf | Events, production & exhibitions | hotel-0049 (124 ppi) | industry-lp-3 events / -ph |
 | dist/Global-Link-Portal-Flyer-P10-engineering-consultancies.pdf | Engineering & design consultancies | construction-0010 | industry-lp-5 eng / -ph |
+| dist/Global-Link-Portal-Flyer-P11-logistics.pdf | Logistics & transport | logistics-0010 | industry-lp-2 logistics / -ph |
+| dist/Global-Link-Portal-Flyer-P12-trading.pdf | Trading & distribution | trading-0006 (no person, no skyline) | industry-lp-2 trading / -ph |
+| dist/Global-Link-Portal-Flyer-P13-security-services.pdf | Security guarding services | kit-security-01 | industry-lp-3 security / -ph |
 
 - **Wording:** tag, headline, lead and the 6 modules are read at build time from the checked industry landing pages
   (`../industry-lp*/content.py`, Arabic reviewed in 20z / 20al), so flyer and page always match. Proof boxes (no counts, no
@@ -47,3 +50,10 @@ cta-lint 0, name-sweep 0; all 8 pages reviewed visually.
 24 Dec 2026 (20bs, overview sheet EN + AR): render 0 problems (free 13 px AR), qa.py 0 problems (selftest 8/8 incl. dropped
 industry + price on the overview; overview QR versions 7 / 8), print-qa 12 PDFs 0 problems / 2 warnings (P9 as before),
 cta-lint 0, name-sweep 0; both pages reviewed visually. Not printed, not sent, not uploaded anywhere.
+24 Dec 2026 (20bt, part 3: P11 logistics, P12 trading, P13 security guarding + overview v2 with 13 industries): flyers render 0
+problems (tightest page 2 px, P6/P8 as before); overview now a 3-column compact grid when SERIES > 10 (hero 53 mm, closing
+card "Another industry?" / «قطاع آخر؟» in the empty cells), range P1–P13 in the lead read from SERIES; render free 12 px EN /
+46 px AR. qa.py 0 problems (selftest 9/9: new fault "Our prices start low"; ALLOW list for the trading page's own wording
+"from your price list" / "supplier prices" / "Stock, prices, customer balance" — the client's prices, not ours); QR versions
+7–10 (logistics AR text shortened from version 11 to 10); print-qa 15 PDFs 0 problems / 2 warnings (P9 as before); cta-lint 0;
+name-sweep 0; the 6 new pages + both overview pages reviewed visually. Not printed, not sent, not uploaded anywhere public.
