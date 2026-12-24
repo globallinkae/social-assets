@@ -42,6 +42,10 @@ md += ['**Buyer Q&A sheets (v1.2; websites & portals v1.3)** — two-page sheets
 md += [f"| {q['need']} | {q['also']} | {q['file_en']} | {q['file_ar']} | {q['topic_en']} | {q['topic_ar']} |" for q in QA_SHEETS]
 md += [''] + [f'- {r}' for r in QA_RULES] + ['']
 md += [f'### {QA_ADD["code"]} · {QA_ADD["en"]} · {QA_ADD["ar"]}', '', f'*When:* {QA_ADD["when"]}', '', '**EN**', '', '```', QA_ADD['en_text'], '```', '', '**AR**', '', '```', QA_ADD['ar_text'], '```', '']
+md += ['**Business-portal flyers by industry (v1.4)** — one A4 page each, English front + Arabic back; other industries: the overview sheet (`' + PORTAL_OVERVIEW_EN + '` / `' + PORTAL_OVERVIEW_AR + '`)', '', '| No. | Industry | القطاع | File |', '|---|---|---|---|']
+md += [f'| {n} | {e} | {a} | {f} |' for n, e, a, f in PORTAL_FLYERS] + [''] + [f'- {r}' for r in FLYER_RULES] + ['']
+for X in (FLYER_ADD, FLYER_ADD_O):
+    md += [f'### {X["code"]} · {X["en"]} · {X["ar"]}', '', f'*When:* {X["when"]}', '', '**EN**', '', '```', X['en_text'], '```', '', '**AR**', '', '```', X['ar_text'], '```', '']
 for m in MESSAGES:
     md += [f'### {m["code"]} · {m["en"]} · {m["ar"]}', '', f'*When:* {m["when"]}', '', f'**EN** · Subject: {m["subj_en"]}', '', '```', m['en_text'], '```', '',
            f'**AR** · الموضوع: {m["subj_ar"]}', '', '```', m['ar_text'], '```', '']
@@ -60,6 +64,8 @@ with open(DIST + '/sop-messages.csv', 'w', newline='', encoding='utf-8-sig') as 
     for m in MESSAGES:
         w.writerow([m['code'], m['en'], m['when'], 'EN', m['subj_en'], m['en_text']]); w.writerow([m['code'], m['en'], m['when'], 'AR', m['subj_ar'], m['ar_text']])
     w.writerow([QA_ADD['code'], QA_ADD['en'], QA_ADD['when'], 'EN', '', QA_ADD['en_text']]); w.writerow([QA_ADD['code'], QA_ADD['en'], QA_ADD['when'], 'AR', '', QA_ADD['ar_text']])
+    for X in (FLYER_ADD, FLYER_ADD_O):
+        w.writerow([X['code'], X['en'], X['when'], 'EN', '', X['en_text']]); w.writerow([X['code'], X['en'], X['when'], 'AR', '', X['ar_text']])
     for c, n, t in ABRAR_MSGS: w.writerow([c, n, 'To Abrar, direct chat only', 'EN', '', t])
 
 # ================================================================ xlsx log
@@ -211,6 +217,12 @@ h.append("<h3>Buyer Q&amp;A sheets (v1.2; websites &amp; portals v1.3)</h3><tabl
 h.append("<ul class=r>" + ''.join(f'<li>{E(r)}</li>' for r in QA_RULES) + "</ul>")
 h.append(f"<div class=mhd><b><i>{QA_ADD['code']}</i>{E(QA_ADD['en'])}</b><span>{E(QA_ADD['ar'])}</span></div><div class=when>{E(QA_ADD['when'])}</div>")
 h.append(f"<div class=pair><div class=msg><div class=k>EN · line to insert</div>{EB(QA_ADD['en_text'])}</div><div class='msg ar'><div class=k>عربي · السطر المضاف</div>{EB(QA_ADD['ar_text'])}</div></div>")
+h.append("<h3>Business-portal flyers by industry (v1.4)</h3><p class=lead>One A4 page each, English front + Arabic back. Any other industry: the overview sheet " + E(PORTAL_OVERVIEW_EN) + " / " + E(PORTAL_OVERVIEW_AR) + " (their language).</p><table style='table-layout:fixed;width:100%'><colgroup><col style='width:7%'><col style='width:30%'><col style='width:25%'><col style='width:38%'></colgroup><tr><th>No.</th><th>Industry</th><th style='text-align:right'>القطاع</th><th>File</th></tr>" +
+         ''.join(f"<tr><td class=s>{n}</td><td>{E(e)}</td><td class=ar>{E(a)}</td><td style='font-size:8px'>{E(f)}</td></tr>" for n, e, a, f in PORTAL_FLYERS) + "</table>")
+h.append("<ul class=r>" + ''.join(f'<li>{E(r)}</li>' for r in FLYER_RULES) + "</ul>")
+for X in (FLYER_ADD, FLYER_ADD_O):
+    h.append(f"<div class=mhd><b><i>{X['code']}</i>{E(X['en'])}</b><span>{E(X['ar'])}</span></div><div class=when>{E(X['when'])}</div>")
+    h.append(f"<div class=pair><div class=msg><div class=k>EN · line to insert</div>{EB(X['en_text'])}</div><div class='msg ar'><div class=k>عربي · السطر المضاف</div>{EB(X['ar_text'])}</div></div>")
 for i, m in enumerate(MESSAGES):
     if i in (): h.append("<div class=sec></div>")
     h.append(f"<div class=mhd><b><i>{m['code']}</i>{E(m['en'])}</b><span>{E(m['ar'])}</span></div><div class=when>{E(m['when'])}</div>")

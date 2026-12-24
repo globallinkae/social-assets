@@ -1,6 +1,6 @@
-# Global Link · P6 Online demo kit (v1.8, 24 Dec 2026 — websites & business portals buyer Q&A sheet in the website script, checklist and a third recap version; services first; v1.7, 23 Dec 2026 — two same-day recap versions that carry the buyer Q&A sheet line, EN + AR; v1.6, 23 Dec 2026 — nursery & school platform buyer Q&A sheet in the nursery script, checklist and recap; v1.5, 23 Dec 2026 — AI timesheet reading buyer Q&A sheet in the ai-payroll script, checklist and recap; v1.4, 23 Dec 2026 — nursery admin time calculator in the nursery script; v1.3, 21 Dec 2026 — payroll time calculator in the ai-payroll script; v1.2, 20 Dec 2026 — name sweep: Global Link team sign-off; v1.1, 19 Dec 2026) — all copy, EN + AR.
+# Global Link · P6 Online demo kit (v1.9, 24 Dec 2026 — business-portal flyers (P1–P13 + overview) in the website & portal checklist, close and two portal recap versions; v1.8, 24 Dec 2026 — websites & business portals buyer Q&A sheet in the website script, checklist and a third recap version; services first; v1.7, 23 Dec 2026 — two same-day recap versions that carry the buyer Q&A sheet line, EN + AR; v1.6, 23 Dec 2026 — nursery & school platform buyer Q&A sheet in the nursery script, checklist and recap; v1.5, 23 Dec 2026 — AI timesheet reading buyer Q&A sheet in the ai-payroll script, checklist and recap; v1.4, 23 Dec 2026 — nursery admin time calculator in the nursery script; v1.3, 21 Dec 2026 — payroll time calculator in the ai-payroll script; v1.2, 20 Dec 2026 — name sweep: Global Link team sign-off; v1.1, 19 Dec 2026) — all copy, EN + AR.
 # Online meetings first: the Global Link support team schedules every demo (private Bookings link or Teams invitation from Abrar's calendar); clients never see a public booking page. No prices, no client figures, sample data only.
-V = 'v1.8'
+V = 'v1.9'
 import os, importlib.util
 _spec = importlib.util.spec_from_file_location('sop_content', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'enquiry-sop', 'content.py'))
 _sop = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_sop)  # P8 SOP: staff messages, LINK = {PRIVATE_BOOKING_LINK}
@@ -28,7 +28,7 @@ CHECKLIST = [
         'Sample logins ready and tested (demo nursery / sample portal / demo websites). No real client login anywhere on screen.',
         'Intro deck open (5 screens, EN or AR to match the enquiry language).',
         'Nursery & school platform: nursery admin time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last nursery\'s; the nursery buyer Q&A sheet PDF (EN and AR) ready to attach to the recap.',
-        'Website or business portal: the websites & portals buyer Q&A sheet PDF (EN and AR) ready to attach to the recap.',
+        'Website or business portal: the websites & portals buyer Q&A sheet PDF (EN and AR) ready to attach to the recap. Business portal: also the industry\'s one-page portal flyer (P1–P13, English front + Arabic back) or, for any other industry, the portal flyers overview sheet in their language (table in the enquiry SOP v1.4).',
         'AI reading + payroll: payroll time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last client\'s; the buyer Q&A sheet PDF (EN and AR) ready to attach to the recap.',
     ]),
     ('10 minutes before', [
@@ -159,7 +159,7 @@ SCRIPTS = [
            ('9–12', 'What every website includes', 'WhatsApp and call buttons, enquiry form, Google Maps, fast loading, Google-friendly pages, English and Arabic, free updates in the first year.'),
            ('12–14', 'How it works', 'Logo, photos (or professional images), services list and contact details from them; we write the English and Arabic text with them; a test link to review; then live.'),
            ('14–17', 'Questions and objections', '"What would stop you from starting this week?"'),
-           ('17–20', 'Close', 'Pick the style, agree the pages, quote within 24 hours (or on the call for a one-page website). Say the two-page websites & portals Q&A sheet (their language) comes with the recap, so their partners or managers can read the answers.'),
+           ('17–20', 'Close', 'Pick the style, agree the pages, quote within 24 hours (or on the call for a one-page website). Say the two-page websites & portals Q&A sheet (their language) comes with the recap, so their partners or managers can read the answers. Business portal: say their industry\'s one-page portal flyer comes with it too (or the overview sheet).'),
        ],
        objections=[
            ('"I can make one myself with a website builder."', '«أستطيع إنشاء موقع بنفسي عبر أداة جاهزة.»',
@@ -331,6 +331,39 @@ def _with_sheet(q):
 
 MESSAGES[7:7] = [_with_sheet(q) for q in QA_SHEETS]
 
+# v1.9 (24 Dec 2026, item 20bv): two business-portal recap versions = the websites & portals recap + one line about the
+# attached portal flyer (items 20bq / 20br / 20bt). Files and industry table: src/enquiry-sop/content.py PORTAL_FLYERS (SOP v1.4).
+PORTAL_FLYERS, PORTAL_OVERVIEW_EN, PORTAL_OVERVIEW_AR = _sop.PORTAL_FLYERS, _sop.PORTAL_OVERVIEW_EN, _sop.PORTAL_OVERVIEW_AR
+PORTAL_RECAPS = [
+  dict(key='thanks-portal', en='Same-day recap · business portal, flyer industry (Q&A sheet + industry flyer)', ar='ملخص اليوم نفسه · بوابة أعمال لقطاع له نشرة (ورقة الأسئلة + نشرة القطاع)',
+       files='the industry flyer from the table in the enquiry SOP v1.4 (Global-Link-Portal-Flyer-P1…P13-….pdf, one file: English front + Arabic back)',
+       wa_en="I'm also sending our one-page flyer on the business portal we build for your industry (English on one side, Arabic on the other).",
+       wa_ar='وسأرسل لكم أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها لقطاعكم (بالإنجليزية على وجه وبالعربية على الوجه الآخر).',
+       ml_en='I have also attached our one-page flyer on the business portal we build for your industry (English on one side, Arabic on the other).',
+       ml_ar='وأرفقتُ أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها لقطاعكم (بالإنجليزية على وجه وبالعربية على الوجه الآخر).'),
+  dict(key='thanks-portal-o', en='Same-day recap · business portal, other industry (Q&A sheet + overview sheet)', ar='ملخص اليوم نفسه · بوابة أعمال لقطاع آخر (ورقة الأسئلة + صفحة بوابات الأعمال)',
+       files=f'the portal flyers overview sheet in their language ({PORTAL_OVERVIEW_EN} or {PORTAL_OVERVIEW_AR})',
+       wa_en="I'm also sending a one-page overview of the business portals we build for different industries, so you can see what a portal for your work could include.",
+       wa_ar='وسأرسل لكم أيضاً صفحة واحدة تعرض بوابات الأعمال التي نبنيها لمختلف القطاعات، لتروا ما يمكن أن تتضمنه بوابة تناسب عملكم.',
+       ml_en='I have also attached a one-page overview of the business portals we build for different industries, so you can see what a portal for your work could include.',
+       ml_ar='وأرفقتُ أيضاً صفحة واحدة تعرض بوابات الأعمال التي نبنيها لمختلف القطاعات، لتروا ما يمكن أن تتضمنه بوابة تناسب عملكم.'),
+]
+def _with_flyer(r):
+    i = [m['key'] for m in MESSAGES].index('thanks-web'); t = MESSAGES[i]
+    def ins(text, marker, line):
+        assert text.count(marker) == 1, marker
+        return text.replace(marker, line + '\n\n' + marker)
+    return dict(key=r['key'], by='abrar', en=r['en'], ar=r['ar'],
+        when=f"Business-portal demos (services first). Same moment and rules as the websites & portals recap above, plus {r['files']}. Email: attach the Q&A sheet first, then the flyer. WhatsApp: send both PDFs as documents straight after the recap, Q&A sheet first. No calculator for this product.",
+        wa_en=ins(t['wa_en'], 'If I missed anything', r['wa_en']),
+        wa_ar=ins(t['wa_ar'], 'إن فاتني أي شيء', r['wa_ar']),
+        mail_subj_en="Thank you, {name}: recap of today's demo, Q&A sheet, portal flyer and next step",
+        mail_subj_ar='شكراً لكم: ملخص العرض التوضيحي اليوم وورقة الأسئلة ونشرة بوابة الأعمال والخطوة التالية',
+        mail_en=ins(t['mail_en'], 'If anyone else at', r['ml_en']),
+        mail_ar=ins(t['mail_ar'], 'وإن رغب أي شخص آخر', r['ml_ar']))
+_i = [m['key'] for m in MESSAGES].index('thanks-web') + 1
+MESSAGES[_i:_i] = [_with_flyer(r) for r in PORTAL_RECAPS]
+
 # ---------------------------------------------------------------- intro deck (5 screens)
 INTRO = {
  'en': dict(
@@ -382,6 +415,7 @@ INTRO = {
 }
 
 REVIEW = [
+    'v1.9 (24 Dec 2026, item 20bv): business-portal demos (services first) now send the industry\'s one-page portal flyer (P1–P13, A4, English front + Arabic back; items 20bq / 20br / 20bt) or, for any other industry, the portal flyers overview sheet (EN or AR) with the recap: pre-demo checklist line, website & portal script close, two new same-day recap versions (WhatsApp + email, EN + AR) built from the websites & portals recap with one extra line. Industry table and files shared with the enquiry SOP v1.4 and the sales follow-up kit v1.12. Arabic written and checked by Claude. Check once: two PDFs after a WhatsApp recap — fine, or send only the flyer on WhatsApp?',
     'v1.8 (24 Dec 2026): services first (Abrar, 23 Dec 21:34). The website script now covers business-portal enquiries too and uses the company websites & business portals buyer Q&A sheet (item 20bo, 2 A4 pages, EN / AR): ready in the pre-demo checklist, promised at the close, attached to a third same-day recap version (WhatsApp + email, EN + AR). No prices in the sheet; approved client names only. Check once before first use: the sheet\'s timings (one-page review within a week, larger sites 2–4 weeks, portals a few weeks) and free updates in the first year.',
     'v1.7 (23 Dec 2026): two same-day recap versions (WhatsApp + email, EN + AR) for AI reading + payroll and for the nursery & school platform carry one line about the attached two-page buyer Q&A sheet (items 20bi / 20bk), worded as in the sales kit day-5 message. Email: attach the PDF in their language; WhatsApp: send the PDF as a document straight after the recap. The general recap stays for websites. Arabic written and checked by Claude.',
     'v1.6 (23 Dec 2026): the nursery & school platform script uses the nursery buyer Q&A sheet (item 20bk, 2 A4 pages, EN / AR): ready in the pre-demo checklist, promised at the close, attached to the same-day recap. Its answers come only from the checked landing-page, flyer, calculator and demo-kit wording; no prices, no trial offer, no online-payment claim, no hosting location or backup schedule, no product name. Check once before first use: training "about 45 minutes per group" and "we stay with you in the first week".',

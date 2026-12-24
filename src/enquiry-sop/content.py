@@ -1,7 +1,7 @@
 """P8 · Enquiry-to-meeting SOP content (EN procedure; client messages EN + AR).
 Shared with the demo kit v1.1 (P6b): import MESSAGES / SLOT_GRID from here."""
 
-V = 'v1.3'
+V = 'v1.4'
 DATE = '24 Dec 2026'
 INFO = 'info@global-link.ae'
 SIGN_EN = 'Global Link support team · info@global-link.ae · global-link.ae'
@@ -32,7 +32,7 @@ TARGETS = [
 STEPS = [
     ('1', 'Read', 'Open the enquiry. Form enquiries already carry the answers. Check: real client (not a job seeker, supplier or spam)? Which service? Online demo or office visit? Which language? An existing client with a problem → tell Abrar at once, no demo.'),
     ('2', 'Log it', 'Add a row in the enquiry log with the form details. Status "New". Next reference ENQ-YYMMDD-NN.'),
-    ('3', 'Reply and confirm', 'In the client\'s language (Arabic if they wrote in Arabic). Form enquiry → T1 (Route A, Bookings link) or T1b (Route B, 2 slots near their preferred time). WhatsApp / email without the form → T1c (short qualifying questions + link or slots). Saturday/Sunday → T5 only. Need = AI document reading + payroll, Nursery platform, or a company website / business portal → add the Q&A sheet line (QA-ADD) and send that product\'s two-page Q&A sheet in their language. Asked for "details / a brochure first" → T9. Status → "Replied".'),
+    ('3', 'Reply and confirm', 'In the client\'s language (Arabic if they wrote in Arabic). Form enquiry → T1 (Route A, Bookings link) or T1b (Route B, 2 slots near their preferred time). WhatsApp / email without the form → T1c (short qualifying questions + link or slots). Saturday/Sunday → T5 only. Need = AI document reading + payroll, Nursery platform, or a company website / business portal → add the Q&A sheet line (QA-ADD) and send that product\'s two-page Q&A sheet in their language. Business portal for one of the 13 flyer industries → also add FLYER-ADD and send that industry\'s one-page portal flyer (any other industry: FLYER-ADD-O + the portal flyers overview sheet in their language). Asked for "details / a brochure first" → T9. Status → "Replied".'),
     ('4A', 'Route A · Bookings (first choice)', 'The private link shows only Abrar\'s free slots Mon–Thu 10:00–15:00. When the client picks one, Bookings creates the Teams link, sends their confirmation and reminders, and puts the meeting in Abrar\'s calendar. You get a notification: check the entry, status → "Call booked".'),
     ('4B', 'Route B · manual (fallback)', 'Check Abrar\'s calendar (rules below). Offer 2 free slots on 2 different days and hold them as "Tentative · hold — {company}". When they pick one: turn the hold into a Teams meeting from Abrar\'s calendar, add the client\'s email, paste the T2 text, send; delete the other hold; send T2 on WhatsApp too. Status → "Call booked".'),
     ('5', 'Office visit asked', 'Never confirm a visit yourself. Send T7, ask Abrar (U1), wait for his answer.'),
@@ -140,7 +140,7 @@ QA_SHEETS = [
 QA_RULES = [
     'Three Q&A sheets (since v1.3): AI document reading + payroll, the nursery platform, and company websites & business portals (services first, Abrar 23 Dec). HR & payroll without paper timesheets: no sheet — use T1 / T1b / T1c as they are. One sheet per reply: pick the one that matches the need in the form or message.',
     'Send the sheet in the language the client wrote in (EN or AR file). Email: attach the PDF. WhatsApp: send the PDF as a document straight after the message.',
-    'The sheet is the only attachment staff send before a call: no price list, proposal, client screens or other files (Abrar sends proposals after the demo).',
+    'The Q&A sheet (and, for a business-portal enquiry since v1.4, one portal flyer — table below) are the only attachments staff send before a call: no price list, proposal, client screens or other files (Abrar sends proposals after the demo).',
     'Use the files from OneDrive "Work 2026-12 phase 2/20bi AI reading buyer QA sheet/" and "/20bk Nursery platform buyer QA sheet/" and "/20bo Websites and portals buyer QA sheet/" — always the newest version there.',
     'Log it: in the enquiry log Notes write "QA sheet sent (EN/AR)".',
 ]
@@ -149,6 +149,41 @@ QA_ADD = dict(code='QA-ADD', en='Add-on line · Q&A sheet (for T1, T1b, T1c)', a
     when='Only when the need is AI document reading + payroll, the nursery platform, or a company website / business portal. Insert it after the first "Thank you …" paragraph of T1 / T1b (in T1c: before the demo offer). {qa_topic} = the topic for that product (table above).',
     en_text='We are also sending you a two-page sheet with straight answers to {qa_topic}, so you and your colleagues can read them before the call.',
     ar_text='ونرسل لكم أيضاً ورقة من صفحتين تجيب بوضوح عن {qa_topic}، لتطّلعوا عليها أنتم وزملاؤكم قبل الاتصال.')
+
+# ---------------------------------------------------------------- v1.4: business-portal flyers (items 20bq / 20br / 20bt, src/portal-flyers/dist)
+# One A4 flyer per industry (English front, Arabic back) + an overview sheet (one page, EN or AR file) for every other industry.
+# Same files as the sales follow-up kit v1.12 (src/sales-kit/content.py PORTAL_FLYERS). Shared with the online demo kit v1.9.
+PORTAL_FLYERS = [  # (number, industry EN, industry AR, file)
+    ('P1', 'Clinics', 'العيادات', 'Global-Link-Portal-Flyer-P1-clinics.pdf'),
+    ('P2', 'Real estate & property management', 'العقارات وإدارة الأملاك', 'Global-Link-Portal-Flyer-P2-real-estate.pdf'),
+    ('P3', 'AC & MEP maintenance', 'صيانة التكييف والأعمال الكهروميكانيكية', 'Global-Link-Portal-Flyer-P3-ac-mep-maintenance.pdf'),
+    ('P4', 'Interior fit-out', 'التشطيبات الداخلية', 'Global-Link-Portal-Flyer-P4-interior-fitout.pdf'),
+    ('P5', 'Car rental', 'تأجير السيارات', 'Global-Link-Portal-Flyer-P5-car-rental.pdf'),
+    ('P6', 'Garages & auto workshops', 'ورش السيارات', 'Global-Link-Portal-Flyer-P6-auto-garages.pdf'),
+    ('P7', 'Laundry', 'المغاسل', 'Global-Link-Portal-Flyer-P7-laundry.pdf'),
+    ('P8', 'Pest control', 'مكافحة الآفات', 'Global-Link-Portal-Flyer-P8-pest-control.pdf'),
+    ('P9', 'Events & exhibitions', 'الفعاليات والمعارض', 'Global-Link-Portal-Flyer-P9-events.pdf'),
+    ('P10', 'Engineering consultancies', 'المكاتب الهندسية الاستشارية', 'Global-Link-Portal-Flyer-P10-engineering-consultancies.pdf'),
+    ('P11', 'Logistics & transport', 'الخدمات اللوجستية والنقل', 'Global-Link-Portal-Flyer-P11-logistics.pdf'),
+    ('P12', 'Trading & distribution', 'التجارة والتوزيع', 'Global-Link-Portal-Flyer-P12-trading.pdf'),
+    ('P13', 'Security guarding', 'الحراسة الأمنية', 'Global-Link-Portal-Flyer-P13-security-services.pdf'),
+]
+PORTAL_OVERVIEW_EN, PORTAL_OVERVIEW_AR = 'Global-Link-Portal-Flyers-Overview-EN.pdf', 'Global-Link-Portal-Flyers-Overview-AR.pdf'
+FLYER_RULES = [
+    'Only for a business-portal enquiry (a custom portal / system for daily operations). Not for a website-only enquiry, the nursery platform or AI reading.',
+    'Industry in the table → send that industry\'s flyer (one A4 page: English on the front, Arabic on the back) and use FLYER-ADD. Any other industry → send the overview sheet in their language (EN or AR file) and use FLYER-ADD-O.',
+    'Send it with the websites & portals Q&A sheet (QA-ADD or T9): Q&A sheet first, flyer second. Email: attach both PDFs. WhatsApp: send both PDFs as documents straight after the message.',
+    'Use the files from OneDrive "Work 2026-12 phase 2/20bq Business portal flyers per industry/" — always the newest version there.',
+    'Log it: in the enquiry log Notes write "Portal flyer P… sent" (or "Portal overview sent").',
+]
+FLYER_ADD = dict(code='FLYER-ADD', en='Add-on line · industry portal flyer (after QA-ADD, or in T9)', ar='سطر إضافي · نشرة بوابة الأعمال للقطاع',
+    when='Business-portal enquiry from one of the 13 industries in the table. Put it straight after the QA-ADD line (T1 / T1b / T1c) or after the Q&A sheet sentence in T9.',
+    en_text='We have also attached our one-page flyer on the business portal we build for your industry (English on one side, Arabic on the other).',
+    ar_text='وأرفقنا أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها لقطاعكم (بالإنجليزية على وجه وبالعربية على الوجه الآخر).')
+FLYER_ADD_O = dict(code='FLYER-ADD-O', en='Add-on line · portal flyers overview (other industries)', ar='سطر إضافي · صفحة بوابات الأعمال لمختلف القطاعات',
+    when='Business-portal enquiry from an industry NOT in the table. Same place as FLYER-ADD. Send the overview sheet in their language.',
+    en_text='We have also attached a one-page overview of the business portals we build for different industries, so you can see what a portal for your work could include.',
+    ar_text='وأرفقنا أيضاً صفحة واحدة تعرض بوابات الأعمال التي نبنيها لمختلف القطاعات، لتروا ما يمكن أن تتضمنه بوابة تناسب عملكم.')
 
 # ---------------------------------------------------------------- client messages (EN + AR)
 # Each: code, name EN, name AR, when, subject EN, subject AR, text EN, text AR. Same text for WhatsApp and email
@@ -205,7 +240,7 @@ MESSAGES = [
          en_text='Hello {name},\n\nJust following up on your enquiry about {need}. Would a free 20-minute online demo on Microsoft Teams be useful? Reply with a day from Monday to Thursday that suits you and our team will send the invitation.\n\n' + SIGN_EN,
          ar_text='مرحباً {name}،\n\nنتابع معكم استفساركم بخصوص {need}. هل يفيدكم عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams؟ أخبرونا بيوم يناسبكم من الإثنين إلى الخميس وسيرسل لكم فريقنا الدعوة.\n\n' + SIGN_AR),
     dict(code='T9', en='"Send me the details first" · Q&A sheet + demo offer', ar='«أرسلوا لي التفاصيل أولاً» · ورقة الأسئلة + عرض توضيحي',
-         when='A WhatsApp or email enquiry about AI document reading + payroll, the nursery platform, or a company website / business portal that asks for details, a brochure or information before any call. Send the product\'s Q&A sheet with it (rules above). Other products: T1c. No prices: if they ask for a price, say Abrar sends a written proposal after the demo.',
+         when='A WhatsApp or email enquiry about AI document reading + payroll, the nursery platform, or a company website / business portal that asks for details, a brochure or information before any call. Send the product\'s Q&A sheet with it (rules above); business portal: add FLYER-ADD (or FLYER-ADD-O) after the Q&A sheet sentence and attach the flyer too (v1.4). Other products: T1c. No prices: if they ask for a price, say Abrar sends a written proposal after the demo.',
          subj_en='Your enquiry to Global Link — Q&A sheet and a free online demo', subj_ar='استفساركم لدى جلوبال لينك — ورقة الأسئلة وعرض توضيحي مجاني',
          en_text='Hello {name},\n\nThank you for contacting Global Link about {need}. We are sending you a two-page sheet with straight answers to {qa_topic}, so you and your colleagues can read them too.\n\nThe quickest way to see whether it fits your work is a free 20-minute online demo on Microsoft Teams, with sample data only. Choose a time here: ' + LINK + '\n(or: two times we can offer, UAE time: {slot_1} · {slot_2})\n\n' + SIGN_EN,
          ar_text='مرحباً {name}،\n\nشكراً لتواصلكم مع جلوبال لينك بخصوص {need}. نرسل لكم ورقة من صفحتين تجيب بوضوح عن {qa_topic}، لتطّلعوا عليها أنتم وزملاؤكم.\n\nوأسرع طريقة لمعرفة مدى ملاءمة ذلك لعملكم هي عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، ببيانات نموذجية فقط. اختاروا الموعد المناسب من هنا: ' + LINK + '\n(أو: يمكننا أن نقترح أحد الموعدين بتوقيت الإمارات: {slot_1} · {slot_2})\n\n' + SIGN_AR),
@@ -250,6 +285,7 @@ SETUP = [
 ]
 
 REVIEW = [
+    'v1.4 (24 Dec 2026, item 20bv): services first — the 13 business-portal flyers (items 20bq / 20br / 20bt, one A4 page, English front + Arabic back) and the portal flyers overview sheet (EN or AR) join the staff replies: new table by industry, add-on lines FLYER-ADD (industry flyer) and FLYER-ADD-O (overview) after QA-ADD or in T9, step 3 and the attachment rule updated. Same files as the sales follow-up kit v1.12 and the online demo kit v1.9 recap. Check once: is two attachments before the call (Q&A sheet + flyer) too much for WhatsApp? If yes, send only the flyer by WhatsApp and both by email.',
     'v1.3 (24 Dec 2026): services first (Abrar, 23 Dec 21:34) — the company websites & business portals buyer Q&A sheet (item 20bo) joins the Q&A sheet table: QA-ADD and T9 now also apply to website and business-portal enquiries. Same files and topic wording as the online demo kit v1.8 recap and the sales follow-up kit v1.11. The sheet has no prices: if a client asks for a price, staff still say the written quote / proposal comes from Global Link after the demo.',
     'v1.2 (23 Dec 2026): buyer Q&A sheets (items 20bi / 20bk) in the staff replies — add-on line QA-ADD for T1 / T1b / T1c when the need is AI document reading + payroll or the nursery platform, and new T9 for "send me the details first" enquiries (sheet + demo offer, no prices). Same files and topic wording as the online demo kit v1.7 recap. Check: is the support team happy to send the sheet before the call, or only after the demo?',
     'v1.1 (20 Dec 2026, name sweep): client messages T1, T1b, T1c, T2 and T7 no longer name Abrar (standing rule 20 Dec: never name him in Global Link material) — they say "with our team" / «مع فريقنا» or "with Global Link". Internal steps for the support team still refer to his calendar.',

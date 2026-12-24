@@ -1,4 +1,4 @@
-# Global Link · Online demo kit (v1.8 · 19 Dec 2026)
+# Global Link · Online demo kit (v1.9 · 19 Dec 2026)
 
 Drafts only. **Nothing has been sent and nothing is live.** Abrar runs every call. Before the call the Global Link support team sends the scheduling messages (P8 SOP); after the call Abrar sends the recap and follow-ups himself.
 Every call to action: **"Request a free 20-minute online demo (Microsoft Teams) — our team will confirm a time with you, Monday to Thursday."** No public booking page; `{PRIVATE_BOOKING_LINK}` only in the support team's reply to a confirmed enquiry.
@@ -24,7 +24,7 @@ Sources: GitHub `src/online-demo-kit/` (content.py, build.py). PDF + intro scree
 - [ ] Sample logins ready and tested (demo nursery / sample portal / demo websites). No real client login anywhere on screen.
 - [ ] Intro deck open (5 screens, EN or AR to match the enquiry language).
 - [ ] Nursery & school platform: nursery admin time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last nursery's; the nursery buyer Q&A sheet PDF (EN and AR) ready to attach to the recap.
-- [ ] Website or business portal: the websites & portals buyer Q&A sheet PDF (EN and AR) ready to attach to the recap.
+- [ ] Website or business portal: the websites & portals buyer Q&A sheet PDF (EN and AR) ready to attach to the recap. Business portal: also the industry's one-page portal flyer (P1–P13, English front + Arabic back) or, for any other industry, the portal flyers overview sheet in their language (table in the enquiry SOP v1.4).
 - [ ] AI reading + payroll: payroll time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last client's; the buyer Q&A sheet PDF (EN and AR) ready to attach to the recap.
 
 **10 minutes before**
@@ -211,7 +211,7 @@ AR: «أمران لهذا الأسبوع: أرسلوا لي اليوم أحد ك
 | 9–12 | What every website includes | WhatsApp and call buttons, enquiry form, Google Maps, fast loading, Google-friendly pages, English and Arabic, free updates in the first year. |
 | 12–14 | How it works | Logo, photos (or professional images), services list and contact details from them; we write the English and Arabic text with them; a test link to review; then live. |
 | 14–17 | Questions and objections | "What would stop you from starting this week?" |
-| 17–20 | Close | Pick the style, agree the pages, quote within 24 hours (or on the call for a one-page website). Say the two-page websites & portals Q&A sheet (their language) comes with the recap, so their partners or managers can read the answers. |
+| 17–20 | Close | Pick the style, agree the pages, quote within 24 hours (or on the call for a one-page website). Say the two-page websites & portals Q&A sheet (their language) comes with the recap, so their partners or managers can read the answers. Business portal: say their industry's one-page portal flyer comes with it too (or the overview sheet). |
 
 *Proof:* Websites Global Link built and that may be named: LumiTech and Al Ain Community Center. Show their public home pages only if they ask for a real example.
 
@@ -740,6 +740,170 @@ Global Link Technology Solutions, Abu Dhabi
 ‎+971 50 524 2292‎ · info@global-link.ae · global-link.ae
 ```
 
+### Same-day recap · business portal, flyer industry (Q&A sheet + industry flyer) · ملخص اليوم نفسه · بوابة أعمال لقطاع له نشرة (ورقة الأسئلة + نشرة القطاع) · Abrar
+
+*When:* Business-portal demos (services first). Same moment and rules as the websites & portals recap above, plus the industry flyer from the table in the enquiry SOP v1.4 (Global-Link-Portal-Flyer-P1…P13-….pdf, one file: English front + Arabic back). Email: attach the Q&A sheet first, then the flyer. WhatsApp: send both PDFs as documents straight after the recap, Q&A sheet first. No calculator for this product.
+
+**WhatsApp · EN**
+
+```
+Hello {name}, thank you for your time today. A short recap:
+• Your main goal: {goal}
+• What we showed: {what}
+• Next step: {next_step} by {proposal_date}.
+
+I'm sending a two-page sheet right after this message, with straight answers to the questions company owners ask us most about websites and business portals, so your colleagues can read them too.
+
+I'm also sending our one-page flyer on the business portal we build for your industry (English on one side, Arabic on the other).
+
+If I missed anything, just reply here.
+Global Link team · +971 50 524 2292 · global-link.ae
+```
+
+**WhatsApp · AR**
+
+```
+مرحباً {name}، شكراً لوقتكم اليوم. وهذا ملخص قصير:
+• هدفكم الرئيسي: {goal}
+• ما عرضناه: {what}
+• الخطوة التالية: {next_step} في موعد أقصاه {proposal_date}.
+
+وسأرسل لكم بعد هذه الرسالة مباشرةً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال، ليطّلع عليها زملاؤكم أيضاً.
+
+وسأرسل لكم أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها لقطاعكم (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
+
+إن فاتني أي شيء، يكفي الرد هنا.
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Email · EN** · Subject: Thank you, {name}: recap of today's demo, Q&A sheet, portal flyer and next step
+
+```
+Dear {name},
+
+Thank you for your time today. To recap what we agreed:
+
+Your main goal: {goal}
+What we showed: {what}
+Next step: {next_step} by {proposal_date}.
+
+I have attached a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals, so your colleagues can read them too.
+
+I have also attached our one-page flyer on the business portal we build for your industry (English on one side, Arabic on the other).
+
+If anyone else at {company} should see the demo, just reply and our team will arrange a time with them (Monday to Thursday).
+
+Kind regards,
+Global Link team
+Global Link Technology Solutions, Abu Dhabi
++971 50 524 2292 · info@global-link.ae · global-link.ae
+```
+
+**Email · AR** · الموضوع: شكراً لكم: ملخص العرض التوضيحي اليوم وورقة الأسئلة ونشرة بوابة الأعمال والخطوة التالية
+
+```
+السادة {name} المحترمون،
+
+شكراً لوقتكم اليوم. وتلخيصاً لما اتفقنا عليه:
+
+هدفكم الرئيسي: {goal}
+ما عرضناه: {what}
+الخطوة التالية: {next_step} في موعد أقصاه {proposal_date}.
+
+وقد أرفقتُ لكم ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال، ليطّلع عليها زملاؤكم أيضاً.
+
+وأرفقتُ أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها لقطاعكم (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
+
+وإن رغب أي شخص آخر في {company} في مشاهدة العرض، يكفي الرد وسيرتّب فريقنا معه موعداً مناسباً (من الإثنين إلى الخميس).
+
+مع أطيب التحيات،
+فريق جلوبال لينك
+جلوبال لينك لحلول تقنية المعلومات، أبوظبي
+‎+971 50 524 2292‎ · info@global-link.ae · global-link.ae
+```
+
+### Same-day recap · business portal, other industry (Q&A sheet + overview sheet) · ملخص اليوم نفسه · بوابة أعمال لقطاع آخر (ورقة الأسئلة + صفحة بوابات الأعمال) · Abrar
+
+*When:* Business-portal demos (services first). Same moment and rules as the websites & portals recap above, plus the portal flyers overview sheet in their language (Global-Link-Portal-Flyers-Overview-EN.pdf or Global-Link-Portal-Flyers-Overview-AR.pdf). Email: attach the Q&A sheet first, then the flyer. WhatsApp: send both PDFs as documents straight after the recap, Q&A sheet first. No calculator for this product.
+
+**WhatsApp · EN**
+
+```
+Hello {name}, thank you for your time today. A short recap:
+• Your main goal: {goal}
+• What we showed: {what}
+• Next step: {next_step} by {proposal_date}.
+
+I'm sending a two-page sheet right after this message, with straight answers to the questions company owners ask us most about websites and business portals, so your colleagues can read them too.
+
+I'm also sending a one-page overview of the business portals we build for different industries, so you can see what a portal for your work could include.
+
+If I missed anything, just reply here.
+Global Link team · +971 50 524 2292 · global-link.ae
+```
+
+**WhatsApp · AR**
+
+```
+مرحباً {name}، شكراً لوقتكم اليوم. وهذا ملخص قصير:
+• هدفكم الرئيسي: {goal}
+• ما عرضناه: {what}
+• الخطوة التالية: {next_step} في موعد أقصاه {proposal_date}.
+
+وسأرسل لكم بعد هذه الرسالة مباشرةً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال، ليطّلع عليها زملاؤكم أيضاً.
+
+وسأرسل لكم أيضاً صفحة واحدة تعرض بوابات الأعمال التي نبنيها لمختلف القطاعات، لتروا ما يمكن أن تتضمنه بوابة تناسب عملكم.
+
+إن فاتني أي شيء، يكفي الرد هنا.
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Email · EN** · Subject: Thank you, {name}: recap of today's demo, Q&A sheet, portal flyer and next step
+
+```
+Dear {name},
+
+Thank you for your time today. To recap what we agreed:
+
+Your main goal: {goal}
+What we showed: {what}
+Next step: {next_step} by {proposal_date}.
+
+I have attached a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals, so your colleagues can read them too.
+
+I have also attached a one-page overview of the business portals we build for different industries, so you can see what a portal for your work could include.
+
+If anyone else at {company} should see the demo, just reply and our team will arrange a time with them (Monday to Thursday).
+
+Kind regards,
+Global Link team
+Global Link Technology Solutions, Abu Dhabi
++971 50 524 2292 · info@global-link.ae · global-link.ae
+```
+
+**Email · AR** · الموضوع: شكراً لكم: ملخص العرض التوضيحي اليوم وورقة الأسئلة ونشرة بوابة الأعمال والخطوة التالية
+
+```
+السادة {name} المحترمون،
+
+شكراً لوقتكم اليوم. وتلخيصاً لما اتفقنا عليه:
+
+هدفكم الرئيسي: {goal}
+ما عرضناه: {what}
+الخطوة التالية: {next_step} في موعد أقصاه {proposal_date}.
+
+وقد أرفقتُ لكم ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال، ليطّلع عليها زملاؤكم أيضاً.
+
+وأرفقتُ أيضاً صفحة واحدة تعرض بوابات الأعمال التي نبنيها لمختلف القطاعات، لتروا ما يمكن أن تتضمنه بوابة تناسب عملكم.
+
+وإن رغب أي شخص آخر في {company} في مشاهدة العرض، يكفي الرد وسيرتّب فريقنا معه موعداً مناسباً (من الإثنين إلى الخميس).
+
+مع أطيب التحيات،
+فريق جلوبال لينك
+جلوبال لينك لحلول تقنية المعلومات، أبوظبي
+‎+971 50 524 2292‎ · info@global-link.ae · global-link.ae
+```
+
 ### Proposal follow-up · day 2 · متابعة العرض · اليوم الثاني · Abrar
 
 *When:* Two working days after the proposal was sent. Offer a short walk-through with whoever decides.
@@ -854,6 +1018,7 @@ Files: `Global-Link-Intro-EN.pdf` / `-AR.pdf` (16:9, 5 pages) and `intro-en-1..5
 
 ## For Abrar to check before use
 
+- v1.9 (24 Dec 2026, item 20bv): business-portal demos (services first) now send the industry's one-page portal flyer (P1–P13, A4, English front + Arabic back; items 20bq / 20br / 20bt) or, for any other industry, the portal flyers overview sheet (EN or AR) with the recap: pre-demo checklist line, website & portal script close, two new same-day recap versions (WhatsApp + email, EN + AR) built from the websites & portals recap with one extra line. Industry table and files shared with the enquiry SOP v1.4 and the sales follow-up kit v1.12. Arabic written and checked by Claude. Check once: two PDFs after a WhatsApp recap — fine, or send only the flyer on WhatsApp?
 - v1.8 (24 Dec 2026): services first (Abrar, 23 Dec 21:34). The website script now covers business-portal enquiries too and uses the company websites & business portals buyer Q&A sheet (item 20bo, 2 A4 pages, EN / AR): ready in the pre-demo checklist, promised at the close, attached to a third same-day recap version (WhatsApp + email, EN + AR). No prices in the sheet; approved client names only. Check once before first use: the sheet's timings (one-page review within a week, larger sites 2–4 weeks, portals a few weeks) and free updates in the first year.
 - v1.7 (23 Dec 2026): two same-day recap versions (WhatsApp + email, EN + AR) for AI reading + payroll and for the nursery & school platform carry one line about the attached two-page buyer Q&A sheet (items 20bi / 20bk), worded as in the sales kit day-5 message. Email: attach the PDF in their language; WhatsApp: send the PDF as a document straight after the recap. The general recap stays for websites. Arabic written and checked by Claude.
 - v1.6 (23 Dec 2026): the nursery & school platform script uses the nursery buyer Q&A sheet (item 20bk, 2 A4 pages, EN / AR): ready in the pre-demo checklist, promised at the close, attached to the same-day recap. Its answers come only from the checked landing-page, flyer, calculator and demo-kit wording; no prices, no trial offer, no online-payment claim, no hosting location or backup schedule, no product name. Check once before first use: training "about 45 minutes per group" and "we stay with you in the first week".
