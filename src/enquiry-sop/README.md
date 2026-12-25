@@ -15,3 +15,6 @@ v1.3 (24 Dec 2026, item 20bp): services first (Abrar, 23 Dec 21:34) — the comp
 
 ## v1.4 (24 Dec 2026, item 20bv)
 Business-portal flyers in the staff replies: table of the 13 industry flyers (P1–P13, EN + AR industry names, file) + the overview sheet for other industries (`PORTAL_FLYERS`, `PORTAL_OVERVIEW_EN/AR`, `FLYER_RULES`), add-on lines FLYER-ADD (industry flyer) and FLYER-ADD-O (overview) after QA-ADD or in T9, step 3 and the attachment rule updated. Shared with the online demo kit v1.9 (`qa_flyers.py` there checks both). PDF `Global-Link-Enquiry-to-Meeting-SOP-v1.4.pdf` (13 pages). v1.3 = OLD.
+
+## v1.5 (25 Dec 2026, item 20by)
+Company-website flyers in the staff replies: table of the 12 website flyers (W1–W12, ../website-flyers/dist, EN + AR industry names, file) + the website overview sheet for other industries (`WEBSITE_FLYERS`, `WEBSITE_OVERVIEW_EN/AR`, `WEB_FLYER_RULES`), add-on lines WEB-FLYER-ADD and WEB-FLYER-ADD-O after QA-ADD or in T9, step 3, T9 and the attachment rule updated (one flyer per reply). Shared with the online demo kit v1.10 (`qa_flyers.py` there checks both). PDF `Global-Link-Enquiry-to-Meeting-SOP-v1.5.pdf` (13 pages). v1.4 = OLD.

@@ -1,4 +1,5 @@
 """v1.9 / SOP v1.4 check (item 20bv): portal flyers in the demo kit recaps and the enquiry SOP.
+v1.10 / SOP v1.5 (item 20by): also the company-website flyers W1–W12 + overview.
 python3 qa_flyers.py [--selftest]  → prints problems; exit 1 if any."""
 import os, sys, csv, importlib.util, copy
 D = os.path.dirname(os.path.abspath(__file__))
@@ -6,6 +7,7 @@ def load(name, path):
     sp = importlib.util.spec_from_file_location(name, path); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); return m
 kit = load('kit', D + '/content.py'); sop = load('sop2', D + '/../enquiry-sop/content.py'); sk = load('sk', D + '/../sales-kit/content.py')
 FD = D + '/../portal-flyers/dist/'
+WD = D + '/../website-flyers/dist/'
 
 def check(kit_msgs, sop_mod):
     p = []
@@ -29,16 +31,40 @@ def check(kit_msgs, sop_mod):
     for bad in ('{BOOKING_URL}', 'Book a time', 'Muhammad Abrar', 'founder', 'محمد أبرار', 'AED ', 'درهم'):
         if bad in repr([m for m in kit_msgs if m['key'].startswith('thanks-portal')]) + repr(sop_mod.FLYER_ADD) + repr(sop_mod.FLYER_ADD_O):
             p.append('retired / not allowed wording: ' + bad)
+    wfiles = [f for _, _, _, f in sop_mod.WEBSITE_FLYERS]
+    if len(wfiles) != 12 or len(set(wfiles)) != 12: p.append('SOP WEBSITE_FLYERS must list 12 different files')
+    for f in wfiles + [sop_mod.WEBSITE_OVERVIEW_EN, sop_mod.WEBSITE_OVERVIEW_AR]:
+        if not os.path.exists(WD + f): p.append('file missing in website-flyers/dist: ' + f)
+    if not {fn for _, fn in sk.WEBSITE_FLYERS.values()} <= set(wfiles): p.append('sales kit website flyer not in the SOP table')
+    for n, e, a, f in sop_mod.WEBSITE_FLYERS:
+        if not any('\u0600' <= c <= '\u06ff' for c in a): p.append(f'{n}: Arabic industry name missing')
+        if f'-{n}-' not in f: p.append(f'{n}: number does not match file {f}')
+    for r in kit.WEB_RECAPS:
+        m = byk.get(r['key'])
+        if not m: p.append('recap missing: ' + r['key']); continue
+        for fld, line in (('wa_en', r['wa_en']), ('wa_ar', r['wa_ar']), ('mail_en', r['ml_en']), ('mail_ar', r['ml_ar'])):
+            if m[fld].count(line) != 1: p.append(f"{r['key']} {fld}: website flyer line not exactly once")
+        if 'portal flyer' in m['mail_subj_en'] or 'Business-portal' in m['when']: p.append(f"{r['key']}: portal wording left in a website recap")
+        if any(x['wa_en'] in m['wa_en'] for x in kit.PORTAL_RECAPS): p.append(f"{r['key']}: portal flyer line in a website recap (one flyer only)")
+    for X in (sop_mod.WEB_FLYER_ADD, sop_mod.WEB_FLYER_ADD_O):
+        if not X['en_text'] or not any('\u0600' <= c <= '\u06ff' for c in X['ar_text']): p.append(X['code'] + ': EN/AR text missing')
+    for bad in ('{BOOKING_URL}', 'Book a time', 'Muhammad Abrar', 'founder', 'محمد أبرار', 'AED ', 'درهم'):
+        if bad in repr([m for m in kit_msgs if m['key'].startswith('thanks-web-')]) + repr(sop_mod.WEB_FLYER_ADD) + repr(sop_mod.WEB_FLYER_ADD_O):
+            p.append('retired / not allowed wording (website): ' + bad)
     csvt = open(D + '/../enquiry-sop/dist/sop-messages.csv', encoding='utf-8-sig').read()
     if 'FLYER-ADD-O' not in csvt: p.append('SOP csv missing FLYER-ADD-O (rebuild?)')
+    if 'WEB-FLYER-ADD-O' not in csvt: p.append('SOP csv missing WEB-FLYER-ADD-O (rebuild?)')
     return p
 
 if '--selftest' in sys.argv:
     caught = 0
     m2 = copy.deepcopy(kit.MESSAGES); [m.update(wa_ar=m['wa_ar'].replace(kit.PORTAL_RECAPS[0]['wa_ar'], '')) for m in m2 if m['key'] == 'thanks-portal']; caught += bool(check(m2, sop))
     m3 = [m for m in copy.deepcopy(kit.MESSAGES) if m['key'] != 'thanks-portal-o']; caught += bool(check(m3, sop))
-    import types; s4 = types.SimpleNamespace(**{k: getattr(sop, k) for k in ('PORTAL_FLYERS', 'PORTAL_OVERVIEW_EN', 'PORTAL_OVERVIEW_AR', 'FLYER_ADD', 'FLYER_ADD_O')}); s4.PORTAL_FLYERS = sop.PORTAL_FLYERS[:-1] + [('P13', 'x', 'y', 'Global-Link-Portal-Flyer-P13-missing.pdf')]; caught += bool(check(kit.MESSAGES, s4))
+    import types; s4 = types.SimpleNamespace(**{k: getattr(sop, k) for k in ('PORTAL_FLYERS', 'PORTAL_OVERVIEW_EN', 'PORTAL_OVERVIEW_AR', 'FLYER_ADD', 'FLYER_ADD_O', 'WEBSITE_FLYERS', 'WEBSITE_OVERVIEW_EN', 'WEBSITE_OVERVIEW_AR', 'WEB_FLYER_ADD', 'WEB_FLYER_ADD_O')}); s4.PORTAL_FLYERS = sop.PORTAL_FLYERS[:-1] + [('P13', 'x', 'y', 'Global-Link-Portal-Flyer-P13-missing.pdf')]; caught += bool(check(kit.MESSAGES, s4))
     m5 = copy.deepcopy(kit.MESSAGES); [m.update(wa_en=m['wa_en'] + ' founder') for m in m5 if m['key'] == 'thanks-portal']; caught += bool(check(m5, sop))
-    print(f'selftest {caught}/4 faults caught'); sys.exit(0 if caught == 4 else 1)
+    m6 = copy.deepcopy(kit.MESSAGES); [m.update(mail_ar=m['mail_ar'].replace(kit.WEB_RECAPS[0]['ml_ar'], '')) for m in m6 if m['key'] == 'thanks-web-w']; caught += bool(check(m6, sop))
+    s7 = types.SimpleNamespace(**vars(s4)); s7.PORTAL_FLYERS = sop.PORTAL_FLYERS; s7.WEBSITE_FLYERS = sop.WEBSITE_FLYERS[:-1] + [('W12', 'x', 'y', 'Global-Link-Website-Flyer-W12-missing.pdf')]; caught += bool(check(kit.MESSAGES, s7))
+    m8 = copy.deepcopy(kit.MESSAGES); [m.update(wa_en=m['wa_en'] + ' ' + kit.PORTAL_RECAPS[0]['wa_en']) for m in m8 if m['key'] == 'thanks-web-o']; caught += bool(check(m8, sop))
+    print(f'selftest {caught}/7 faults caught'); sys.exit(0 if caught == 7 else 1)
 probs = check(kit.MESSAGES, sop)
 print(f'qa_flyers: {len(probs)} problems'); [print(' -', x) for x in probs]; sys.exit(1 if probs else 0)
