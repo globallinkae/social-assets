@@ -1,8 +1,8 @@
 """P8 · Enquiry-to-meeting SOP content (EN procedure; client messages EN + AR).
 Shared with the demo kit v1.1 (P6b): import MESSAGES / SLOT_GRID from here."""
 
-V = 'v1.6'
-DATE = '25 Dec 2026'
+V = 'v1.7'
+DATE = '26 Dec 2026'
 INFO = 'info@global-link.ae'
 SIGN_EN = 'Global Link support team · info@global-link.ae · global-link.ae'
 SIGN_AR = 'فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae'
@@ -173,13 +173,16 @@ PORTAL_FLYERS = [  # (number, industry EN, industry AR, file)
     ('P11', 'Logistics & transport', 'الخدمات اللوجستية والنقل', 'Global-Link-Portal-Flyer-P11-logistics.pdf'),
     ('P12', 'Trading & distribution', 'التجارة والتوزيع', 'Global-Link-Portal-Flyer-P12-trading.pdf'),
     ('P13', 'Security guarding', 'الحراسة الأمنية', 'Global-Link-Portal-Flyer-P13-security-services.pdf'),
+    # v1.7 (26 Dec 2026, item 20cd): P14 schools & training centres (item 20cc), same file as sales kit v1.15 day 5.
+    ('P14', 'Schools & training centres', 'المدارس ومراكز التدريب', 'Global-Link-Portal-Flyer-P14-schools-training.pdf'),
 ]
 PORTAL_OVERVIEW_EN, PORTAL_OVERVIEW_AR = 'Global-Link-Portal-Flyers-Overview-EN.pdf', 'Global-Link-Portal-Flyers-Overview-AR.pdf'
 FLYER_RULES = [
     'Only for a business-portal enquiry (a custom portal / system for daily operations). Not for a website-only enquiry, the nursery platform or AI reading.',
     'Industry in the table → send that industry\'s flyer (one A4 page: English on the front, Arabic on the back) and use FLYER-ADD. Any other industry → send the overview sheet in their language (EN or AR file) and use FLYER-ADD-O.',
+    'Training centres, institutes and private schools asking for a system (enrolment, attendance, fees, certificates) — since v1.7: send flyer P14 together with the schools & training centres Q&A sheet (not the websites & portals sheet), FLYER-ADD as usual. Nurseries: the nursery Q&A sheet only, no portal flyer.',
     'Send it with the websites & portals Q&A sheet (QA-ADD or T9): Q&A sheet first, flyer second. Email: attach both PDFs. WhatsApp: send both PDFs as documents straight after the message.',
-    'Use the files from OneDrive "Work 2026-12 phase 2/20bq Business portal flyers per industry/" — always the newest version there.',
+    'Use the files from OneDrive "Work 2026-12 phase 2/20bq Business portal flyers per industry/" (P1–P13) and "/20cc Portal flyer schools and training centres/" (P14 and the overview sheet v3, 14 industries — the overview in 20bq / 20bt is old) — always the newest version there.',
     'Log it: in the enquiry log Notes write "Portal flyer P… sent" (or "Portal overview sent").',
 ]
 # ---------------------------------------------------------------- v1.5: company-website flyers (item 20bw, src/website-flyers/dist)
@@ -218,7 +221,7 @@ WEB_FLYER_ADD_O = dict(code='WEB-FLYER-ADD-O', en='Add-on line · website flyers
     en_text='We have also attached a one-page overview of the bilingual company websites we build for different industries, so you can see the style and what a website for your company could include.',
     ar_text='وأرفقنا أيضاً صفحة واحدة تعرض المواقع الإلكترونية ثنائية اللغة التي نبنيها للشركات في قطاعات مختلفة، لتروا أسلوبنا وما يمكن أن يتضمنه موقع شركتكم.')
 FLYER_ADD = dict(code='FLYER-ADD', en='Add-on line · industry portal flyer (after QA-ADD, or in T9)', ar='سطر إضافي · نشرة بوابة الأعمال للقطاع',
-    when='Business-portal enquiry from one of the 13 industries in the table. Put it straight after the QA-ADD line (T1 / T1b / T1c) or after the Q&A sheet sentence in T9.',
+    when='Business-portal enquiry from one of the 14 industries in the table (P14 schools & training centres since v1.7). Put it straight after the QA-ADD line (T1 / T1b / T1c) or after the Q&A sheet sentence in T9.',
     en_text='We have also attached our one-page flyer on the business portal we build for your industry (English on one side, Arabic on the other).',
     ar_text='وأرفقنا أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها لقطاعكم (بالإنجليزية على وجه وبالعربية على الوجه الآخر).')
 FLYER_ADD_O = dict(code='FLYER-ADD-O', en='Add-on line · portal flyers overview (other industries)', ar='سطر إضافي · صفحة بوابات الأعمال لمختلف القطاعات',
@@ -326,6 +329,7 @@ SETUP = [
 ]
 
 REVIEW = [
+    'v1.7 (26 Dec 2026, item 20cd): the business-portal flyer table gets P14 schools & training centres (item 20cc, one A4 page, English front + Arabic back; paying online left out as in the Q&A sheet) — now 14 industries. New flyer rule: a training centre / institute / private school asking for a system gets flyer P14 together with the schools & training centres Q&A sheet (not the websites & portals sheet), FLYER-ADD as usual; nurseries keep the nursery sheet and get no portal flyer. FLYER-ADD "when" line updated. Same file as the sales follow-up kit v1.15 day 5 and the online demo kit v1.12 schools recap. Check once: a school enquiry now gets two PDFs (Q&A sheet + flyer), like other portal enquiries.',
     'v1.6 (25 Dec 2026, item 20cb): a fourth buyer Q&A sheet — schools & training centres (item 20bz, 2 A4 pages, EN / AR, no prices, no paying-online claim, no named regulator) — for training centres, institutes, language / test-prep centres and private schools: Q&A sheet table row, rules, step 3, QA-ADD and T9 "when" lines; the nursery sheet is now for nurseries only. Same topic wording as the sales follow-up kit v1.14 and the online demo kit v1.11 recap thanks-school. Check once (from 20bz): the sheet says enquiries from the website, calls and WhatsApp are kept in one place — confirm the enquiry list is part of the build you offer.',
     'v1.5 (25 Dec 2026, item 20by): services first — the 12 company-website flyers (item 20bw, W1–W12, one A4 page, English front + Arabic back, sample sites of fictional companies from the demo set) and the website flyers overview sheet (EN or AR) join the staff replies to website enquiries: new table by industry, add-on lines WEB-FLYER-ADD (industry flyer) and WEB-FLYER-ADD-O (overview) after QA-ADD or in T9, step 3 and the attachment rule updated; one flyer per reply (portal OR website). Same files as the sales follow-up kit v1.13 and the online demo kit v1.10 recap. Arabic written and checked by Claude.',
     'v1.4 (24 Dec 2026, item 20bv): services first — the 13 business-portal flyers (items 20bq / 20br / 20bt, one A4 page, English front + Arabic back) and the portal flyers overview sheet (EN or AR) join the staff replies: new table by industry, add-on lines FLYER-ADD (industry flyer) and FLYER-ADD-O (overview) after QA-ADD or in T9, step 3 and the attachment rule updated. Same files as the sales follow-up kit v1.12 and the online demo kit v1.9 recap. Check once: is two attachments before the call (Q&A sheet + flyer) too much for WhatsApp? If yes, send only the flyer by WhatsApp and both by email.',

@@ -40,3 +40,6 @@ Services first: company-website demos also send the industry's one-page website 
 
 ## v1.11 (25 Dec 2026, item 20cb)
 Training centres, institutes and schools get the schools & training centres buyer Q&A sheet (../schools-faq, item 20bz, 2 A4 pages EN / AR) instead of the nursery sheet: pre-demo checklist (nursery & school line, still one page), nursery & school script close, general recap note, new same-day recap version `thanks-school` in `QA_SHEETS` (no calculator). Topic wording identical to the sales kit v1.14 day 5 and the SOP v1.6 row. Check: `python3 qa_flyers.py` (0 problems; `--selftest` 9/9). PDF `Global-Link-Online-Demo-Kit-v1.11.pdf`. v1.10 and older PDFs = DO NOT USE.
+
+## v1.12 (26 Dec 2026, item 20cd)
+Schools & training centres demos also send portal flyer P14 (../portal-flyers, item 20cc): pre-demo checklist nursery & school line (still one page), nursery & school script close, recap `thanks-school` gets one more line (WhatsApp + email, EN + AR; `SCHOOL_FLYER`, file taken from the SOP v1.7 table) and the flyer goes after the Q&A sheet. Portal flyer range P1–P14. `python3 qa_flyers.py` 0 problems; `--selftest` 11/11 (new: AR flyer line removed from thanks-school, P14 row removed from the SOP table). PDF `Global-Link-Online-Demo-Kit-v1.12.pdf` (24 pages); v1.11 = DO NOT USE.

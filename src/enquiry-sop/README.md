@@ -21,3 +21,6 @@ Company-website flyers in the staff replies: table of the 12 website flyers (W1�
 
 ## v1.6 (25 Dec 2026, item 20cb)
 Fourth buyer Q&A sheet in the staff replies: schools & training centres (../schools-faq, item 20bz) — row in `QA_SHEETS`, `QA_RULES` (four sheets, OneDrive folder 20bz), step 3, QA-ADD and T9 "when"; the nursery sheet is for nurseries only. Same topic wording as the sales kit v1.14 and the demo kit v1.11 (`thanks-school`). PDF `Global-Link-Enquiry-to-Meeting-SOP-v1.6.pdf`; v1.5 = DO NOT USE.
+
+## v1.7 (26 Dec 2026, item 20cd)
+Business-portal flyer table: P14 schools & training centres (../portal-flyers, item 20cc) — 14 industries. New `FLYER_RULES` line: training centres / institutes / private schools asking for a system get flyer P14 with the schools & training centres Q&A sheet (not the websites & portals sheet); nurseries: nursery sheet only, no portal flyer. FLYER-ADD "when" and the OneDrive file rule (20bq for P1–P13, 20cc for P14 + overview v3) updated. PDF `Global-Link-Enquiry-to-Meeting-SOP-v1.7.pdf` (14 pages); v1.6 = DO NOT USE.

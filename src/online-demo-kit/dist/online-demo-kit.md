@@ -1,4 +1,4 @@
-# Global Link · Online demo kit (v1.11 · 19 Dec 2026)
+# Global Link · Online demo kit (v1.12 · 19 Dec 2026)
 
 Drafts only. **Nothing has been sent and nothing is live.** Abrar runs every call. Before the call the Global Link support team sends the scheduling messages (P8 SOP); after the call Abrar sends the recap and follow-ups himself.
 Every call to action: **"Request a free 20-minute online demo (Microsoft Teams) — our team will confirm a time with you, Monday to Thursday."** No public booking page; `{PRIVATE_BOOKING_LINK}` only in the support team's reply to a confirmed enquiry.
@@ -23,8 +23,8 @@ Sources: GitHub `src/online-demo-kit/` (content.py, build.py). PDF + intro scree
 - [ ] Open the demo tabs in a separate browser profile used only for demos (no client bookmarks, no saved passwords showing).
 - [ ] Sample logins ready and tested (demo nursery / sample portal / demo websites). No real client login anywhere on screen.
 - [ ] Intro deck open (5 screens, EN or AR to match the enquiry language).
-- [ ] Nursery & school platform: nursery admin time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last nursery's; the nursery buyer Q&A sheet PDF (EN and AR) ready to attach to the recap. Training centres, institutes and schools: the schools & training centres Q&A sheet PDF (EN and AR) instead of the nursery sheet, and no calculator.
-- [ ] Website or business portal: the websites & portals buyer Q&A sheet PDF (EN and AR) ready to attach to the recap. Business portal: also the industry's one-page portal flyer (P1–P13, English front + Arabic back) or, for any other industry, the portal flyers overview sheet in their language (table in the enquiry SOP v1.4). Company website: the industry's one-page website flyer (W1–W12) or the website flyers overview sheet (table in the enquiry SOP v1.5) — one flyer only, never both.
+- [ ] Nursery & school platform: nursery admin time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last nursery's; the nursery buyer Q&A sheet PDF (EN and AR) ready to attach to the recap. Training centres, institutes and schools: the schools & training centres Q&A sheet PDF (EN and AR) instead of the nursery sheet, plus the schools & training centres portal flyer P14 (one file, English front + Arabic back), and no calculator.
+- [ ] Website or business portal: the websites & portals buyer Q&A sheet PDF (EN and AR) ready to attach to the recap. Business portal: also the industry's one-page portal flyer (P1–P14, English front + Arabic back) or, for any other industry, the portal flyers overview sheet in their language (table in the enquiry SOP v1.7). Company website: the industry's one-page website flyer (W1–W12) or the website flyers overview sheet (table in the enquiry SOP v1.5) — one flyer only, never both.
 - [ ] AI reading + payroll: payroll time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last client's; the buyer Q&A sheet PDF (EN and AR) ready to attach to the recap.
 
 **10 minutes before**
@@ -90,7 +90,7 @@ Then share the 5-screen intro (1 minute) and stop sharing before the questions.
 | 11–13 | Office view | Today at a glance: children in, reports sent, fees overdue. Fee reminders go out on their own; invoices and receipts in English and Arabic. |
 | 13–14 | Staff, if relevant | Leave, staff attendance, payslips and the WPS file in the same platform (Staff, HR & payroll module). |
 | 14–17 | Questions and objections | Ask: "What would stop this from working in your nursery?" Use the answers below. |
-| 17–20 | Close | Agree the trial or the proposal, the date, and who joins the next call. Say the two-page Q&A sheet (their language) comes with the recap, so the owner and the other managers can read the answers (training centres and schools: the schools & training centres sheet, recap thanks-school). Reload the calculator (back to the example numbers) before you stop sharing. |
+| 17–20 | Close | Agree the trial or the proposal, the date, and who joins the next call. Say the two-page Q&A sheet (their language) comes with the recap, so the owner and the other managers can read the answers (training centres and schools: the schools & training centres sheet and portal flyer P14, recap thanks-school). Reload the calculator (back to the example numbers) before you stop sharing. |
 
 *Proof:* CKA Connect is the nursery platform Global Link built and runs for a UAE nursery. Name it; show no CKA screen and quote no CKA figures.
 
@@ -742,7 +742,7 @@ Global Link Technology Solutions, Abu Dhabi
 
 ### Same-day recap · business portal, flyer industry (Q&A sheet + industry flyer) · ملخص اليوم نفسه · بوابة أعمال لقطاع له نشرة (ورقة الأسئلة + نشرة القطاع) · Abrar
 
-*When:* Business-portal demos (services first). Same moment and rules as the websites & portals recap above, plus the industry flyer from the table in the enquiry SOP v1.4 (Global-Link-Portal-Flyer-P1…P13-….pdf, one file: English front + Arabic back). Email: attach the Q&A sheet first, then the flyer. WhatsApp: send both PDFs as documents straight after the recap, Q&A sheet first. No calculator for this product.
+*When:* Business-portal demos (services first). Same moment and rules as the websites & portals recap above, plus the industry flyer from the table in the enquiry SOP v1.4 (Global-Link-Portal-Flyer-P1…P14-….pdf, one file: English front + Arabic back). Email: attach the Q&A sheet first, then the flyer. WhatsApp: send both PDFs as documents straight after the recap, Q&A sheet first. No calculator for this product.
 
 **WhatsApp · EN**
 
@@ -1068,9 +1068,9 @@ Global Link Technology Solutions, Abu Dhabi
 ‎+971 50 524 2292‎ · info@global-link.ae · global-link.ae
 ```
 
-### Same-day recap · schools & training centres (with the Q&A sheet) · ملخص اليوم نفسه · المدارس ومراكز التدريب (مع ورقة الأسئلة) · Abrar
+### Same-day recap · schools & training centres (Q&A sheet + portal flyer P14) · ملخص اليوم نفسه · المدارس ومراكز التدريب (مع ورقة الأسئلة ونشرة القطاع) · Abrar
 
-*When:* Same moment and rules as the recap above. Email: attach Global-Link-Schools-and-Training-Centres-QA-EN.pdf (English) or Global-Link-Schools-and-Training-Centres-QA-AR.pdf (Arabic), their language. WhatsApp: send the same PDF as a document straight after the recap. No calculator for this product.
+*When:* Same moment and rules as the recap above. Email: attach Global-Link-Schools-and-Training-Centres-QA-EN.pdf (English) or Global-Link-Schools-and-Training-Centres-QA-AR.pdf (Arabic), their language. WhatsApp: send the same PDF as a document straight after the recap. Then the schools & training centres portal flyer Global-Link-Portal-Flyer-P14-schools-training.pdf (one file: English front + Arabic back) — email: attach it after the Q&A sheet; WhatsApp: send it as a second document. No calculator for this product.
 
 **WhatsApp · EN**
 
@@ -1081,6 +1081,8 @@ Hello {name}, thank you for your time today. A short recap:
 • Next step: {next_step} by {proposal_date}.
 
 I'm sending a two-page sheet right after this message, with straight answers to the questions training centres and schools ask us most before they move enrolment, attendance, fees and certificates into one system, so your colleagues can read them too.
+
+I'm also sending our one-page flyer on the system we build for training centres and schools (English on one side, Arabic on the other).
 
 If I missed anything, just reply here.
 Global Link team · +971 50 524 2292 · global-link.ae
@@ -1096,11 +1098,13 @@ Global Link team · +971 50 524 2292 · global-link.ae
 
 وسأرسل لكم بعد هذه الرسالة مباشرةً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي تطرحها علينا مراكز التدريب والمدارس قبل نقل التسجيل والحضور والرسوم والشهادات إلى نظام واحد، ليطّلع عليها زملاؤكم أيضاً.
 
+وسأرسل لكم أيضاً نشرة من صفحة واحدة عن النظام الذي نبنيه لمراكز التدريب والمدارس (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
+
 إن فاتني أي شيء، يكفي الرد هنا.
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
-**Email · EN** · Subject: Thank you, {name}: recap of today's demo, Q&A sheet and next step
+**Email · EN** · Subject: Thank you, {name}: recap of today's demo, Q&A sheet, flyer and next step
 
 ```
 Dear {name},
@@ -1113,6 +1117,8 @@ Next step: {next_step} by {proposal_date}.
 
 I have attached a two-page sheet with straight answers to the questions training centres and schools ask us most before they move enrolment, attendance, fees and certificates into one system, so your colleagues can read them too.
 
+I have also attached our one-page flyer on the system we build for training centres and schools (English on one side, Arabic on the other).
+
 If anyone else at {company} should see the demo, just reply and our team will arrange a time with them (Monday to Thursday).
 
 Kind regards,
@@ -1121,7 +1127,7 @@ Global Link Technology Solutions, Abu Dhabi
 +971 50 524 2292 · info@global-link.ae · global-link.ae
 ```
 
-**Email · AR** · الموضوع: شكراً لكم: ملخص العرض التوضيحي اليوم وورقة الأسئلة والخطوة التالية
+**Email · AR** · الموضوع: شكراً لكم: ملخص العرض التوضيحي اليوم وورقة الأسئلة والنشرة والخطوة التالية
 
 ```
 السادة {name} المحترمون،
@@ -1133,6 +1139,8 @@ Global Link Technology Solutions, Abu Dhabi
 الخطوة التالية: {next_step} في موعد أقصاه {proposal_date}.
 
 وقد أرفقتُ لكم ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي تطرحها علينا مراكز التدريب والمدارس قبل نقل التسجيل والحضور والرسوم والشهادات إلى نظام واحد، ليطّلع عليها زملاؤكم أيضاً.
+
+وأرفقتُ أيضاً نشرة من صفحة واحدة عن النظام الذي نبنيه لمراكز التدريب والمدارس (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
 
 وإن رغب أي شخص آخر في {company} في مشاهدة العرض، يكفي الرد وسيرتّب فريقنا معه موعداً مناسباً (من الإثنين إلى الخميس).
 
@@ -1256,6 +1264,7 @@ Files: `Global-Link-Intro-EN.pdf` / `-AR.pdf` (16:9, 5 pages) and `intro-en-1..5
 
 ## For Abrar to check before use
 
+- v1.12 (26 Dec 2026, item 20cd): training centres, institutes and schools also get the schools & training centres portal flyer P14 (item 20cc, A4, English front + Arabic back; paying online left out as in the Q&A sheet): pre-demo checklist nursery & school line (still one page), nursery & school script close, and the schools recap thanks-school now carries one more line (WhatsApp + email, EN + AR) and sends the flyer after the Q&A sheet. Portal flyer range P1–P14, table in the enquiry SOP v1.7; same file as the sales follow-up kit v1.15 day 5. Arabic written and checked by Claude.
 - v1.11 (25 Dec 2026, item 20cb): training centres, institutes and schools now get their own two-page buyer Q&A sheet (item 20bz, A4, EN / AR, no prices, no paying-online claim, no named regulator) instead of the nursery sheet: pre-demo checklist (nursery & school line), nursery & school script close, new same-day recap version thanks-school (WhatsApp + email, EN + AR, no calculator). Topic wording identical to the sales follow-up kit v1.14 day 5 and the enquiry SOP v1.6. Check once (from 20bz): the sheet says enquiries from the website, calls and WhatsApp are kept in one place — confirm the enquiry list is part of the build you offer.
 - v1.10 (25 Dec 2026, item 20by): company-website demos (services first) now send the industry's one-page website flyer (W1–W12, A4, English front + Arabic back, sample sites of fictional companies from the demo set; item 20bw) or, for any other industry, the website flyers overview sheet (EN or AR) with the recap: pre-demo checklist line, website script close, two new same-day recap versions (WhatsApp + email, EN + AR) built from the websites & portals recap with one extra line. One flyer per recap: portal OR website. Industry table and files shared with the enquiry SOP v1.5 and the sales follow-up kit v1.13. Arabic written and checked by Claude.
 - v1.9 (24 Dec 2026, item 20bv): business-portal demos (services first) now send the industry's one-page portal flyer (P1–P13, A4, English front + Arabic back; items 20bq / 20br / 20bt) or, for any other industry, the portal flyers overview sheet (EN or AR) with the recap: pre-demo checklist line, website & portal script close, two new same-day recap versions (WhatsApp + email, EN + AR) built from the websites & portals recap with one extra line. Industry table and files shared with the enquiry SOP v1.4 and the sales follow-up kit v1.12. Arabic written and checked by Claude. Check once: two PDFs after a WhatsApp recap — fine, or send only the flyer on WhatsApp?

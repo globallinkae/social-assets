@@ -1,6 +1,7 @@
 """v1.9 / SOP v1.4 check (item 20bv): portal flyers in the demo kit recaps and the enquiry SOP.
 v1.10 / SOP v1.5 (item 20by): also the company-website flyers W1–W12 + overview.
 v1.11 / SOP v1.6 (item 20cb): also the schools & training centres buyer Q&A sheet (recap thanks-school, SOP table row).
+v1.12 / SOP v1.7 (item 20cd): portal flyer P14 schools & training centres — 14 files in the SOP table, flyer line in thanks-school.
 python3 qa_flyers.py [--selftest]  → prints problems; exit 1 if any."""
 import os, sys, csv, importlib.util, copy
 D = os.path.dirname(os.path.abspath(__file__))
@@ -13,7 +14,7 @@ WD = D + '/../website-flyers/dist/'
 def check(kit_msgs, sop_mod):
     p = []
     files = [f for _, _, _, f in sop_mod.PORTAL_FLYERS]
-    if len(files) != 13 or len(set(files)) != 13: p.append('SOP PORTAL_FLYERS must list 13 different files')
+    if len(files) != 14 or len(set(files)) != 14: p.append('SOP PORTAL_FLYERS must list 14 different files')
     for f in files + [sop_mod.PORTAL_OVERVIEW_EN, sop_mod.PORTAL_OVERVIEW_AR]:
         if not os.path.exists(FD + f): p.append('file missing in portal-flyers/dist: ' + f)
     if not {fn for _, fn in sk.PORTAL_FLYERS.values()} <= set(files): p.append('sales kit flyer not in the SOP table')
@@ -67,6 +68,11 @@ def check(kit_msgs, sop_mod):
             if q['topic_ar'] not in m['wa_ar'] or q['topic_ar'] not in m['mail_ar']: p.append('thanks-school: AR topic differs from the SOP')
             if 'calculator estimate' in m['when']: p.append('thanks-school: calculator line (no calculator for schools)')
             if any(x in repr(m) for x in ('{BOOKING_URL}', 'Book a time', 'Muhammad Abrar', 'founder', 'محمد أبرار', 'AED ', 'درهم')): p.append('thanks-school: retired / not allowed wording')
+            F = kit.SCHOOL_FLYER  # v1.12: P14 flyer line exactly once in all four texts, file in the SOP table and the sales kit
+            for fld, line in (('wa_en', F['wa_en']), ('wa_ar', F['wa_ar']), ('mail_en', F['ml_en']), ('mail_ar', F['ml_ar'])):
+                if m[fld].count(line) != 1: p.append(f'thanks-school {fld}: P14 flyer line not exactly once')
+            if F['file'] not in m['when'] or F['file'] not in files: p.append('thanks-school: P14 file not in the when line / SOP table')
+            if sk.PORTAL_FLYERS.get('schools', ('', ''))[1] != F['file']: p.append('sales kit schools day 5: P14 flyer differs')
         sk_school = [x for x in sk.SEG if x['key'] == 'schools'][0]
         if q['topic_ar'].replace('أكثر ', '', 1) not in sk_school['d5_ar']: p.append('schools topic (AR) differs from the sales kit day 5')
     if 'schools & training centres Q&A sheet' not in ' '.join(l for _, ls in kit.CHECKLIST for l in ls): p.append('pre-demo checklist: schools sheet missing')
@@ -86,6 +92,8 @@ if '--selftest' in sys.argv:
     m8 = copy.deepcopy(kit.MESSAGES); [m.update(wa_en=m['wa_en'] + ' ' + kit.PORTAL_RECAPS[0]['wa_en']) for m in m8 if m['key'] == 'thanks-web-o']; caught += bool(check(m8, sop))
     m9 = copy.deepcopy(kit.MESSAGES); [m.update(wa_ar=m['wa_ar'].replace('مراكز التدريب والمدارس', 'الحضانات')) for m in m9 if m['key'] == 'thanks-school']; caught += bool(check(m9, sop))
     s10 = types.SimpleNamespace(**vars(s4)); s10.PORTAL_FLYERS = sop.PORTAL_FLYERS; s10.QA_SHEETS = sop.QA_SHEETS[:-1]; caught += bool(check(kit.MESSAGES, s10))
-    print(f'selftest {caught}/9 faults caught'); sys.exit(0 if caught == 9 else 1)
+    m11 = copy.deepcopy(kit.MESSAGES); [m.update(wa_ar=m['wa_ar'].replace(kit.SCHOOL_FLYER['wa_ar'], '')) for m in m11 if m['key'] == 'thanks-school']; caught += bool(check(m11, sop))
+    s12 = types.SimpleNamespace(**vars(s4)); s12.PORTAL_FLYERS = sop.PORTAL_FLYERS[:-1]; caught += bool(check(kit.MESSAGES, s12))
+    print(f'selftest {caught}/11 faults caught'); sys.exit(0 if caught == 11 else 1)
 probs = check(kit.MESSAGES, sop)
 print(f'qa_flyers: {len(probs)} problems'); [print(' -', x) for x in probs]; sys.exit(1 if probs else 0)

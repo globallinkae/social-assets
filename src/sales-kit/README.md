@@ -66,3 +66,7 @@ Services first (Abrar, 23 Dec 21:34). Day 5 of sequence A for the 18 segments wh
 ## v1.14 (25 Dec 2026, item 20ca)
 - Day 5 of sequence A for "Schools & training centres" (set 2) now also attaches the schools & training centres buyer Q&A sheet (../schools-faq, item 20bz, 2 A4 pages, EN / AR PDF), EN + AR line. The "Just send me the details" next step and a new schools call-prep line (sample training-institute screens only) use it too; Attach column / Attachments sheet list it. Nurseries keep the nursery sheet.
 - qa.py: the sheet files must exist in ../schools-faq/dist; the day-5 line must be in EN and AR exactly for schools; send-details and call prep must name it (fault tests: AR line changed → caught; AR PDF missing → caught). 0 problems / 0 warnings, 270 rows. v1.13 PDF / xlsx removed from dist/.
+
+## v1.15 (26 Dec 2026, item 20cd)
+- Day 5 of sequence A for "Schools & training centres" now also attaches the business-portal flyer P14 for schools & training centres (../portal-flyers, item 20cc, A4 English front + Arabic back), EN + AR line — `PORTAL_FLYERS["schools"]`. Call prep and the "Just send me the details" next move name it; Attach column / Attachments sheet list it. Day 5 for schools now carries three items (walk-through, Q&A sheet, flyer), like trading and security.
+- qa.py (existing flyer checks): 0 problems / 0 warnings, 270 rows, longest schools day-5 WhatsApp 651 chars; fault test: P14 file missing → caught. v1.14 PDF / xlsx removed from dist/.

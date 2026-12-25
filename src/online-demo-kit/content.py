@@ -1,6 +1,6 @@
-# Global Link · P6 Online demo kit (v1.11, 25 Dec 2026 — schools & training centres buyer Q&A sheet in the nursery & school checklist, close and a schools recap version; v1.10, 25 Dec 2026 — company-website flyers (W1–W12 + overview) in the website checklist, close and two website recap versions; v1.9, 24 Dec 2026 — business-portal flyers (P1–P13 + overview) in the website & portal checklist, close and two portal recap versions; v1.8, 24 Dec 2026 — websites & business portals buyer Q&A sheet in the website script, checklist and a third recap version; services first; v1.7, 23 Dec 2026 — two same-day recap versions that carry the buyer Q&A sheet line, EN + AR; v1.6, 23 Dec 2026 — nursery & school platform buyer Q&A sheet in the nursery script, checklist and recap; v1.5, 23 Dec 2026 — AI timesheet reading buyer Q&A sheet in the ai-payroll script, checklist and recap; v1.4, 23 Dec 2026 — nursery admin time calculator in the nursery script; v1.3, 21 Dec 2026 — payroll time calculator in the ai-payroll script; v1.2, 20 Dec 2026 — name sweep: Global Link team sign-off; v1.1, 19 Dec 2026) — all copy, EN + AR.
+# Global Link · P6 Online demo kit (v1.12, 26 Dec 2026 — schools & training centres portal flyer P14 in the schools checklist line, close and recap thanks-school; v1.11, 25 Dec 2026 — schools & training centres buyer Q&A sheet in the nursery & school checklist, close and a schools recap version; v1.10, 25 Dec 2026 — company-website flyers (W1–W12 + overview) in the website checklist, close and two website recap versions; v1.9, 24 Dec 2026 — business-portal flyers (P1–P13 + overview) in the website & portal checklist, close and two portal recap versions; v1.8, 24 Dec 2026 — websites & business portals buyer Q&A sheet in the website script, checklist and a third recap version; services first; v1.7, 23 Dec 2026 — two same-day recap versions that carry the buyer Q&A sheet line, EN + AR; v1.6, 23 Dec 2026 — nursery & school platform buyer Q&A sheet in the nursery script, checklist and recap; v1.5, 23 Dec 2026 — AI timesheet reading buyer Q&A sheet in the ai-payroll script, checklist and recap; v1.4, 23 Dec 2026 — nursery admin time calculator in the nursery script; v1.3, 21 Dec 2026 — payroll time calculator in the ai-payroll script; v1.2, 20 Dec 2026 — name sweep: Global Link team sign-off; v1.1, 19 Dec 2026) — all copy, EN + AR.
 # Online meetings first: the Global Link support team schedules every demo (private Bookings link or Teams invitation from Abrar's calendar); clients never see a public booking page. No prices, no client figures, sample data only.
-V = 'v1.11'
+V = 'v1.12'
 import os, importlib.util
 _spec = importlib.util.spec_from_file_location('sop_content', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'enquiry-sop', 'content.py'))
 _sop = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_sop)  # P8 SOP: staff messages, LINK = {PRIVATE_BOOKING_LINK}
@@ -27,8 +27,8 @@ CHECKLIST = [
         'Open the demo tabs in a separate browser profile used only for demos (no client bookmarks, no saved passwords showing).',
         'Sample logins ready and tested (demo nursery / sample portal / demo websites). No real client login anywhere on screen.',
         'Intro deck open (5 screens, EN or AR to match the enquiry language).',
-        'Nursery & school platform: nursery admin time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last nursery\'s; the nursery buyer Q&A sheet PDF (EN and AR) ready to attach to the recap. Training centres, institutes and schools: the schools & training centres Q&A sheet PDF (EN and AR) instead of the nursery sheet, and no calculator.',
-        'Website or business portal: the websites & portals buyer Q&A sheet PDF (EN and AR) ready to attach to the recap. Business portal: also the industry\'s one-page portal flyer (P1–P13, English front + Arabic back) or, for any other industry, the portal flyers overview sheet in their language (table in the enquiry SOP v1.4). Company website: the industry\'s one-page website flyer (W1–W12) or the website flyers overview sheet (table in the enquiry SOP v1.5) — one flyer only, never both.',
+        'Nursery & school platform: nursery admin time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last nursery\'s; the nursery buyer Q&A sheet PDF (EN and AR) ready to attach to the recap. Training centres, institutes and schools: the schools & training centres Q&A sheet PDF (EN and AR) instead of the nursery sheet, plus the schools & training centres portal flyer P14 (one file, English front + Arabic back), and no calculator.',
+        'Website or business portal: the websites & portals buyer Q&A sheet PDF (EN and AR) ready to attach to the recap. Business portal: also the industry\'s one-page portal flyer (P1–P14, English front + Arabic back) or, for any other industry, the portal flyers overview sheet in their language (table in the enquiry SOP v1.7). Company website: the industry\'s one-page website flyer (W1–W12) or the website flyers overview sheet (table in the enquiry SOP v1.5) — one flyer only, never both.',
         'AI reading + payroll: payroll time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last client\'s; the buyer Q&A sheet PDF (EN and AR) ready to attach to the recap.',
     ]),
     ('10 minutes before', [
@@ -74,7 +74,7 @@ SCRIPTS = [
            ('11–13', 'Office view', 'Today at a glance: children in, reports sent, fees overdue. Fee reminders go out on their own; invoices and receipts in English and Arabic.'),
            ('13–14', 'Staff, if relevant', 'Leave, staff attendance, payslips and the WPS file in the same platform (Staff, HR & payroll module).'),
            ('14–17', 'Questions and objections', 'Ask: "What would stop this from working in your nursery?" Use the answers below.'),
-           ('17–20', 'Close', 'Agree the trial or the proposal, the date, and who joins the next call. Say the two-page Q&A sheet (their language) comes with the recap, so the owner and the other managers can read the answers (training centres and schools: the schools & training centres sheet, recap thanks-school). Reload the calculator (back to the example numbers) before you stop sharing.'),
+           ('17–20', 'Close', 'Agree the trial or the proposal, the date, and who joins the next call. Say the two-page Q&A sheet (their language) comes with the recap, so the owner and the other managers can read the answers (training centres and schools: the schools & training centres sheet and portal flyer P14, recap thanks-school). Reload the calculator (back to the example numbers) before you stop sharing.'),
        ],
        objections=[
            ('"Our parents already use WhatsApp."', '«أولياء الأمور يستخدمون واتساب بالفعل.»',
@@ -343,7 +343,7 @@ MESSAGES[7:7] = [_with_sheet(q) for q in QA_SHEETS]
 PORTAL_FLYERS, PORTAL_OVERVIEW_EN, PORTAL_OVERVIEW_AR = _sop.PORTAL_FLYERS, _sop.PORTAL_OVERVIEW_EN, _sop.PORTAL_OVERVIEW_AR
 PORTAL_RECAPS = [
   dict(key='thanks-portal', en='Same-day recap · business portal, flyer industry (Q&A sheet + industry flyer)', ar='ملخص اليوم نفسه · بوابة أعمال لقطاع له نشرة (ورقة الأسئلة + نشرة القطاع)',
-       files='the industry flyer from the table in the enquiry SOP v1.4 (Global-Link-Portal-Flyer-P1…P13-….pdf, one file: English front + Arabic back)',
+       files='the industry flyer from the table in the enquiry SOP v1.4 (Global-Link-Portal-Flyer-P1…P14-….pdf, one file: English front + Arabic back)',
        wa_en="I'm also sending our one-page flyer on the business portal we build for your industry (English on one side, Arabic on the other).",
        wa_ar='وسأرسل لكم أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها لقطاعكم (بالإنجليزية على وجه وبالعربية على الوجه الآخر).',
        ml_en='I have also attached our one-page flyer on the business portal we build for your industry (English on one side, Arabic on the other).',
@@ -397,6 +397,29 @@ def _with_web_flyer(r):
 _i = [m['key'] for m in MESSAGES].index('thanks-portal-o') + 1
 MESSAGES[_i:_i] = [_with_web_flyer(r) for r in WEB_RECAPS]
 
+# v1.12 (26 Dec 2026, item 20cd): the schools recap also carries the schools & training centres portal flyer P14 (item 20cc,
+# src/portal-flyers/dist, A4 English front + Arabic back) — same file as the enquiry SOP v1.7 table and sales kit v1.15 day 5.
+SCHOOL_FLYER = dict(file=[f for n, _, _, f in _sop.PORTAL_FLYERS if n == 'P14'][0],
+    wa_en="I'm also sending our one-page flyer on the system we build for training centres and schools (English on one side, Arabic on the other).",
+    wa_ar='وسأرسل لكم أيضاً نشرة من صفحة واحدة عن النظام الذي نبنيه لمراكز التدريب والمدارس (بالإنجليزية على وجه وبالعربية على الوجه الآخر).',
+    ml_en='I have also attached our one-page flyer on the system we build for training centres and schools (English on one side, Arabic on the other).',
+    ml_ar='وأرفقتُ أيضاً نشرة من صفحة واحدة عن النظام الذي نبنيه لمراكز التدريب والمدارس (بالإنجليزية على وجه وبالعربية على الوجه الآخر).')
+def _add_school_flyer(m):
+    def ins(text, marker, line):
+        assert text.count(marker) == 1, marker
+        return text.replace(marker, line + '\n\n' + marker)
+    m['en'] = 'Same-day recap · schools & training centres (Q&A sheet + portal flyer P14)'
+    m['ar'] = 'ملخص اليوم نفسه · المدارس ومراكز التدريب (مع ورقة الأسئلة ونشرة القطاع)'
+    m['when'] = m['when'].replace(' No calculator for this product.', f" Then the schools & training centres portal flyer {SCHOOL_FLYER['file']} (one file: English front + Arabic back) — email: attach it after the Q&A sheet; WhatsApp: send it as a second document. No calculator for this product.")
+    m['wa_en'] = ins(m['wa_en'], 'If I missed anything', SCHOOL_FLYER['wa_en'])
+    m['wa_ar'] = ins(m['wa_ar'], 'إن فاتني أي شيء', SCHOOL_FLYER['wa_ar'])
+    m['mail_en'] = ins(m['mail_en'], 'If anyone else at', SCHOOL_FLYER['ml_en'])
+    m['mail_ar'] = ins(m['mail_ar'], 'وإن رغب أي شخص آخر', SCHOOL_FLYER['ml_ar'])
+    m['mail_subj_en'] = "Thank you, {name}: recap of today's demo, Q&A sheet, flyer and next step"
+    m['mail_subj_ar'] = 'شكراً لكم: ملخص العرض التوضيحي اليوم وورقة الأسئلة والنشرة والخطوة التالية'
+    return m
+[_add_school_flyer(m) for m in MESSAGES if m['key'] == 'thanks-school']
+
 # ---------------------------------------------------------------- intro deck (5 screens)
 INTRO = {
  'en': dict(
@@ -448,6 +471,7 @@ INTRO = {
 }
 
 REVIEW = [
+    'v1.12 (26 Dec 2026, item 20cd): training centres, institutes and schools also get the schools & training centres portal flyer P14 (item 20cc, A4, English front + Arabic back; paying online left out as in the Q&A sheet): pre-demo checklist nursery & school line (still one page), nursery & school script close, and the schools recap thanks-school now carries one more line (WhatsApp + email, EN + AR) and sends the flyer after the Q&A sheet. Portal flyer range P1–P14, table in the enquiry SOP v1.7; same file as the sales follow-up kit v1.15 day 5. Arabic written and checked by Claude.',
     'v1.11 (25 Dec 2026, item 20cb): training centres, institutes and schools now get their own two-page buyer Q&A sheet (item 20bz, A4, EN / AR, no prices, no paying-online claim, no named regulator) instead of the nursery sheet: pre-demo checklist (nursery & school line), nursery & school script close, new same-day recap version thanks-school (WhatsApp + email, EN + AR, no calculator). Topic wording identical to the sales follow-up kit v1.14 day 5 and the enquiry SOP v1.6. Check once (from 20bz): the sheet says enquiries from the website, calls and WhatsApp are kept in one place — confirm the enquiry list is part of the build you offer.',
     'v1.10 (25 Dec 2026, item 20by): company-website demos (services first) now send the industry\'s one-page website flyer (W1–W12, A4, English front + Arabic back, sample sites of fictional companies from the demo set; item 20bw) or, for any other industry, the website flyers overview sheet (EN or AR) with the recap: pre-demo checklist line, website script close, two new same-day recap versions (WhatsApp + email, EN + AR) built from the websites & portals recap with one extra line. One flyer per recap: portal OR website. Industry table and files shared with the enquiry SOP v1.5 and the sales follow-up kit v1.13. Arabic written and checked by Claude.',
     'v1.9 (24 Dec 2026, item 20bv): business-portal demos (services first) now send the industry\'s one-page portal flyer (P1–P13, A4, English front + Arabic back; items 20bq / 20br / 20bt) or, for any other industry, the portal flyers overview sheet (EN or AR) with the recap: pre-demo checklist line, website & portal script close, two new same-day recap versions (WhatsApp + email, EN + AR) built from the websites & portals recap with one extra line. Industry table and files shared with the enquiry SOP v1.4 and the sales follow-up kit v1.12. Arabic written and checked by Claude. Check once: two PDFs after a WhatsApp recap — fine, or send only the flyer on WhatsApp?',
