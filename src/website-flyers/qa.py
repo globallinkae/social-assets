@@ -43,7 +43,7 @@ def shot_lang(name, html):
     return out
 
 def check_page(name, html):
-    t = text_of(html); out = shot_lang(name, html)
+    t = text_of(html); out = [] if 'Overview' in name else shot_lang(name, html)
     for a in ALLOW: t = t.replace(a, ' ')
     for b in BANNED:
         for m in re.finditer(b, t): out.append(f'{name}: banned "{m.group(0)}"')

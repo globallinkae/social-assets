@@ -12,22 +12,34 @@ request flow) and the business-portal flyers (`../portal-flyers`).
 | dist/Global-Link-Website-Flyer-W4-real-estate.pdf | Real estate | realestate-0009 (145 ppi) | Keystone Bay Properties |
 | dist/Global-Link-Website-Flyer-W5-restaurants-cafes.pdf | Restaurants & cafés | restaurant-0003 | Saffron & Salt |
 | dist/Global-Link-Website-Flyer-W6-cleaning-facility-services.pdf | Cleaning & facility services | cleaning-0014 | Brightway Facility Services |
+| dist/Global-Link-Website-Flyer-W7-salon-spa.pdf | Salons & spas | salon-0031 | Amberleaf Salon & Spa |
+| dist/Global-Link-Website-Flyer-W8-gym-fitness.pdf | Gyms & fitness clubs | gym-0003 | Ironpeak Fitness Club |
+| dist/Global-Link-Website-Flyer-W9-logistics.pdf | Logistics | logistics-0014 | Northgate Logistics |
+| dist/Global-Link-Website-Flyer-W10-trading.pdf | Trading | trading-0030 | Crestmark General Trading |
+| dist/Global-Link-Website-Flyer-W11-it-companies.pdf | IT companies | it-0007 (145 ppi) | Bluecircuit IT Solutions |
+| dist/Global-Link-Website-Flyer-W12-marine-services.pdf | Marine services | marine-0040 | Harbourline Marine Services |
+| dist/Global-Link-Website-Flyers-Overview-EN.pdf / -AR.pdf | Overview sheet: W1–W12 (photo, tag, headline, 3 industry lines) + "every website includes" | globallink-0026 (no person) | — |
 
 - **Screens:** `shots.js` renders each demo home page (desktop 1400×875 + phone 600×1300) from `../website-demos/out`;
   the English page shows the English site, the Arabic page the Arabic one. Hero photos differ from the demo's own hero.
 - **Wording:** tag, headline, lead and 3 industry lines per flyer (EN + AR, written for 20bw, Arabic checked by Claude) +
   3 common lines from flyer 02 (business website). Proof: EN + AR / 2–4 weeks / fixed quote after a free online demo.
   No prices, no client names or screens, no person named.
-- Part 2 (next run): salon & spa, gym, logistics, trading, IT company, marine services (sites_c / sites_d) + an overview sheet.
+- Part 2 (25 Dec, later run): W7–W12 from sites_c / sites_d + overview sheet (`overview.py`, copied from ../portal-flyers; 12 cards in 2 columns).
 
 ## Build and check
 ```
 pip install qrcode
 (cd ../website-demos && python3 build.py && python3 -m http.server 8731 -d out &)
 node shots.js http://localhost:8731 <demo slugs…>
-python3 build.py && python3 qa.py --selftest && python3 qa.py --md dist/QA-REPORT.md
+python3 build.py && python3 overview.py && python3 qa.py --selftest && python3 qa.py --md dist/QA-REPORT.md
 python3 ../print-qa/qa.py dist/*.pdf
 ```
 25 Dec 2026: render 0 problems (free 33 px EN / 24 px AR), qa.py 0 problems (selftest 9/9 incl. wrong-language screen and a
 client name), QR versions 7–10, print-qa 6 PDFs 0 problems / 2 warnings (W4 photo 145 ppi), cta-lint 0, name-sweep 0; all
 12 pages reviewed visually. Not printed, not sent, not uploaded anywhere public.
+
+25 Dec 2026 (part 2): W7–W12 + overview EN/AR — render 0 problems, qa.py 14 pages 0 problems (selftest 11/11, incl. a dropped
+industry and a price on the overview), QR versions 7–11, print-qa 14 PDFs 0 problems / 4 warnings (W4 + W11 photos 145 ppi),
+cta-lint 0, name-sweep 0; W7, W8, W10, W11, W12 and both overview pages reviewed visually. "trial" stays banned, so the gym
+flyer asks for a tour / membership call.
