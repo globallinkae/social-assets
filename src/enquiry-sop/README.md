@@ -18,3 +18,6 @@ Business-portal flyers in the staff replies: table of the 13 industry flyers (P1
 
 ## v1.5 (25 Dec 2026, item 20by)
 Company-website flyers in the staff replies: table of the 12 website flyers (W1–W12, ../website-flyers/dist, EN + AR industry names, file) + the website overview sheet for other industries (`WEBSITE_FLYERS`, `WEBSITE_OVERVIEW_EN/AR`, `WEB_FLYER_RULES`), add-on lines WEB-FLYER-ADD and WEB-FLYER-ADD-O after QA-ADD or in T9, step 3, T9 and the attachment rule updated (one flyer per reply). Shared with the online demo kit v1.10 (`qa_flyers.py` there checks both). PDF `Global-Link-Enquiry-to-Meeting-SOP-v1.5.pdf` (13 pages). v1.4 = OLD.
+
+## v1.6 (25 Dec 2026, item 20cb)
+Fourth buyer Q&A sheet in the staff replies: schools & training centres (../schools-faq, item 20bz) — row in `QA_SHEETS`, `QA_RULES` (four sheets, OneDrive folder 20bz), step 3, QA-ADD and T9 "when"; the nursery sheet is for nurseries only. Same topic wording as the sales kit v1.14 and the demo kit v1.11 (`thanks-school`). PDF `Global-Link-Enquiry-to-Meeting-SOP-v1.6.pdf`; v1.5 = DO NOT USE.

@@ -38,7 +38,7 @@ md += ['', '## Client messages (WhatsApp + email, EN + AR)', '',
        'Same text for WhatsApp and email. For email, start with "Dear {name}," and end with the email signature. Reply in the language the client wrote in.', '',
        'Placeholders: `{name}` `{need}` `{PRIVATE_BOOKING_LINK}` `{size_question}` `{slot_1}` `{slot_2}` `{day}` `{date}` `{time}` `{teams_link}` `{qa_topic}`. Write slots like "Tuesday 23 December, 11:30".', '',
        '**`{size_question}` by need**', '', '| Need | EN | AR |', '|---|---|---|'] + [f'| {a} | {b} | {c} |' for a, b, c in SIZE_Q] + ['']
-md += ['**Buyer Q&A sheets (v1.2; websites & portals v1.3)** — two-page sheets, EN + AR, no prices', '', '| Need | Also for | File EN | File AR | `{qa_topic}` EN | `{qa_topic}` AR |', '|---|---|---|---|---|---|']
+md += ['**Buyer Q&A sheets (v1.2; websites & portals v1.3; schools & training centres v1.6)** — two-page sheets, EN + AR, no prices', '', '| Need | Also for | File EN | File AR | `{qa_topic}` EN | `{qa_topic}` AR |', '|---|---|---|---|---|---|']
 md += [f"| {q['need']} | {q['also']} | {q['file_en']} | {q['file_ar']} | {q['topic_en']} | {q['topic_ar']} |" for q in QA_SHEETS]
 md += [''] + [f'- {r}' for r in QA_RULES] + ['']
 md += [f'### {QA_ADD["code"]} · {QA_ADD["en"]} · {QA_ADD["ar"]}', '', f'*When:* {QA_ADD["when"]}', '', '**EN**', '', '```', QA_ADD['en_text'], '```', '', '**AR**', '', '```', QA_ADD['ar_text'], '```', '']
@@ -215,7 +215,7 @@ h.append("<h3>Enquiry log (Global-Link-Enquiry-Log-v1.1.xlsx)</h3><p class=lead>
 h.append("<div class=sec><h2>Client messages · WhatsApp and email · EN + AR</h2><p class=lead>Same text for WhatsApp and email. For email, start with \"Dear {name},\" and end with the email signature. Reply in the language the client wrote in. Write slots like \"Tuesday 23 December, 11:30\" / «الثلاثاء 23 ديسمبر، الساعة 11:30».</p>")
 h.append("<table><tr><th>Need</th><th><code>{size_question}</code> · EN</th><th style='text-align:right'>AR</th></tr>" +
          ''.join(f"<tr><td class=s>{E(a)}</td><td>{E(b)}</td><td class=ar>{E(c)}</td></tr>" for a, b, c in SIZE_Q) + "</table>")
-h.append("<h3>Buyer Q&amp;A sheets (v1.2; websites &amp; portals v1.3)</h3><table style='table-layout:fixed;width:100%'><colgroup><col style='width:27%'><col style='width:29%'><col style='width:22%'><col style='width:22%'></colgroup><tr><th>Need</th><th>Files (EN / AR)</th><th><code>{qa_topic}</code> · EN</th><th style='text-align:right'>AR</th></tr>" +
+h.append("<h3>Buyer Q&amp;A sheets (v1.2; websites &amp; portals v1.3; schools &amp; training centres v1.6)</h3><table style='table-layout:fixed;width:100%'><colgroup><col style='width:27%'><col style='width:29%'><col style='width:22%'><col style='width:22%'></colgroup><tr><th>Need</th><th>Files (EN / AR)</th><th><code>{qa_topic}</code> · EN</th><th style='text-align:right'>AR</th></tr>" +
          ''.join(f"<tr><td class=s style='white-space:normal'>{E(q['need'])}<br><span style='font-weight:400;white-space:normal;display:block'>also: {E(q['also'])}</span></td><td style='font-size:8px;white-space:nowrap'>{E(q['file_en'])}<br>{E(q['file_ar'])}</td><td style='width:22%'>{E(q['topic_en'])}</td><td class=ar style='width:24%'>{E(q['topic_ar'])}</td></tr>" for q in QA_SHEETS) + "</table>")
 h.append("<ul class=r>" + ''.join(f'<li>{E(r)}</li>' for r in QA_RULES) + "</ul>")
 h.append(f"<div class=mhd><b><i>{QA_ADD['code']}</i>{E(QA_ADD['en'])}</b><span>{E(QA_ADD['ar'])}</span></div><div class=when>{E(QA_ADD['when'])}</div>")
