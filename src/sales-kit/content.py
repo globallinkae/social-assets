@@ -4,7 +4,7 @@ All copy in one place (EN + AR). Drafts only: nothing here has been sent to anyo
 No prospect data in this file (the repo is public). No prices except "One-page website from AED 2,500".
 Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Global Link team (20 Dec rule: Abrar is never named in Global Link material)."""
 
-VERSION = "v1.12 · 24 Dec 2026"
+VERSION = "v1.13 · 25 Dec 2026"
 SIGN_EN = "Global Link team · +971 50 524 2292 · global-link.ae"
 SIGN_AR = "فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
 EMAIL_SIGN = "Kind regards,\nGlobal Link team\nGlobal Link Technology Solutions, Abu Dhabi\n+971 50 524 2292 · info@global-link.ae · global-link.ae\nOnline demos Monday to Thursday"
@@ -324,6 +324,43 @@ for _s in SEG:
         _s["attach"].append(f"Portal flyer {num} ({fn}, EN front + AR back)")
 assert sum(_s["key"] in PORTAL_FLYERS for _s in SEG) == len(PORTAL_FLYERS)
 
+# v1.13 (25 Dec 2026, item 20bx): company-website flyers per industry (item 20bw, src/website-flyers/dist, A4 English front +
+# Arabic back; overview sheet W1-W12 per language). Day 5 attaches one only where a website is part of the segment's offer
+# and no portal flyer is already attached: restaurants & cafés (W5, template WEB-BUSINESS) and IT companies (the overview,
+# as partner material for their own clients). Segments with a matching flyer but a different day-5 offer (nurseries W1,
+# contracting W2, clinics W3, real estate W4, cleaning W6, trading W10) keep it "on request" in the Attach column / call prep.
+# Sequence C (inbound website enquiries) day 2 attaches the industry flyer or, for other industries, the overview.
+WEBSITE_FLYERS = {  # segment key -> flyer number, file in ../website-flyers/dist
+    "nurseries": ("W1", "Global-Link-Website-Flyer-W1-nurseries.pdf"),
+    "contracting": ("W2", "Global-Link-Website-Flyer-W2-contracting.pdf"),
+    "clinics": ("W3", "Global-Link-Website-Flyer-W3-clinics.pdf"),
+    "realestate": ("W4", "Global-Link-Website-Flyer-W4-real-estate.pdf"),
+    "restaurants": ("W5", "Global-Link-Website-Flyer-W5-restaurants-cafes.pdf"),
+    "cleaning": ("W6", "Global-Link-Website-Flyer-W6-cleaning-facility-services.pdf"),
+    "trading": ("W10", "Global-Link-Website-Flyer-W10-trading.pdf"),
+    "it": ("W11", "Global-Link-Website-Flyer-W11-it-companies.pdf"),
+}
+WEBSITE_OVERVIEW_EN, WEBSITE_OVERVIEW_AR = "Global-Link-Website-Flyers-Overview-EN.pdf", "Global-Link-Website-Flyers-Overview-AR.pdf"
+WEB_FLYER_D5 = {  # segment key -> (EN line, AR line) added to day 5
+    "restaurants": ("Our one-page flyer on the company websites we build for restaurants and cafés is attached as well (English on one side, Arabic on the other).",
+                    "ومرفقة أيضاً نشرة من صفحة واحدة عن المواقع الإلكترونية التي نبنيها للمطاعم والمقاهي (بالإنجليزية على وجه وبالعربية على الوجه الآخر)."),
+    "it": ("I'll also attach a one-page overview of the bilingual company websites we build for different industries, useful when your clients ask for a website.",
+           "وسأرفق لكم أيضاً صفحة واحدة تعرض المواقع الإلكترونية ثنائية اللغة التي نبنيها للشركات في قطاعات مختلفة، وهي مفيدة عندما يطلب عملاؤكم موقعاً إلكترونياً."),
+}
+for _s in SEG:
+    if _s["key"] in WEB_FLYER_D5:
+        _en, _ar = WEB_FLYER_D5[_s["key"]]
+        _s["d5_en"] = _s["d5_en"] + " " + _en
+        _s["d5_ar"] = _s["d5_ar"] + " " + _ar
+    if _s["key"] == "it":
+        _s["attach"].append(f"Website flyers overview ({WEBSITE_OVERVIEW_EN[:-7]}-EN / -AR.pdf, their language) — day 5, for their clients")
+    elif _s["key"] in WEBSITE_FLYERS:
+        num, fn = WEBSITE_FLYERS[_s["key"]]
+        _s["web_flyer"] = fn
+        _s["attach"].append(f"Website flyer {num} ({fn}, EN front + AR back)" + (" — day 5" if _s["key"] in WEB_FLYER_D5 else " — on request, when they ask about a website"))
+assert sum(_s["key"] in WEB_FLYER_D5 for _s in SEG) == len(WEB_FLYER_D5)
+assert sum(_s["key"] in WEBSITE_FLYERS for _s in SEG) == len(WEBSITE_FLYERS)
+
 # ---------------------------------------------------------------- sequence A (no reply to the first message)
 SEQ_A = dict(
     title_en="Sequence A · first message had no reply", title_ar="المتابعة (أ) · لم يصل رد على الرسالة الأولى",
@@ -364,9 +401,9 @@ SEQ_C = [
     dict(day="Within 2 working hours (support team)", goal="Reply fast; one question only if the form did not carry it; offer the online demo.",
          en="Hello {name}, thank you for contacting Global Link about a website. To suggest the right option, could you tell us what your business does and whether you have a website today (link)? (If you used our enquiry form, we already have this.) Our one-page websites start from AED 2,500, in English and Arabic. We can also show you examples in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.\n" + SIGN_EN,
          ar="مرحباً {name}، شكراً لتواصلكم مع جلوبال لينك بخصوص الموقع الإلكتروني. حتى نقترح عليكم الخيار المناسب، هل يمكنكم إخبارنا بنشاط شركتكم، وهل لديكم موقع حالياً (الرابط)؟ (إن استخدمتم نموذج الاستفسار، فهذه المعلومات لدينا بالفعل.) تبدأ مواقع الصفحة الواحدة لدينا من 2,500 درهم، بالعربية والإنجليزية. ويمكننا أيضاً أن نريكم أمثلة في عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.\n" + SIGN_AR),
-    dict(day="Day 2", goal="Show examples in their industry.",
-         en="Hello {name}, here are a few sample websites we built for businesses like yours (in English and Arabic): {links}. Which style do you like most? From that I can send you a clear quote today. I'm also sending a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.\n" + SIGN_EN,
-         ar="مرحباً {name}، إليكم بعض المواقع النموذجية التي صممناها لشركات مشابهة لنشاطكم (بالعربية والإنجليزية): {links}. أيّ أسلوب يعجبكم أكثر؟ وبناءً عليه أرسل لكم عرض سعر واضحاً اليوم. وأرسل لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.\n" + SIGN_AR),
+    dict(day="Day 2", goal="Show examples in their industry. Attach the website flyer for their industry (src/website-flyers W1–W12, EN front + AR back) or, for other industries, the website flyers overview in their language.",
+         en="Hello {name}, here are a few sample websites we built for businesses like yours (in English and Arabic): {links}. Which style do you like most? From that I can send you a clear quote today. I'm also sending a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals, and a one-page flyer with website examples for businesses like yours.\n" + SIGN_EN,
+         ar="مرحباً {name}، إليكم بعض المواقع النموذجية التي صممناها لشركات مشابهة لنشاطكم (بالعربية والإنجليزية): {links}. أيّ أسلوب يعجبكم أكثر؟ وبناءً عليه أرسل لكم عرض سعر واضحاً اليوم. وأرسل لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال، ونشرة من صفحة واحدة فيها أمثلة لمواقع شركات مشابهة لنشاطكم.\n" + SIGN_AR),
     dict(day="Day 5", goal="Remove effort: list what we need from them.",
          en="Hello {name}, to make it easy: all we need to start is your logo, a few photos (or we use professional images), your services list and contact details. We write the English and Arabic text with you. Most one-page websites are ready within a week. Shall I send the quote?\n" + SIGN_EN,
          ar="مرحباً {name}، لتسهيل الأمر: كل ما نحتاجه للبدء هو شعاركم، وبعض الصور (أو نستخدم صوراً احترافية)، وقائمة خدماتكم، وبيانات التواصل. ونكتب النصوص بالعربية والإنجليزية معكم. معظم مواقع الصفحة الواحدة تكون جاهزة خلال أسبوع. هل أرسل لكم عرض السعر؟\n" + SIGN_AR),
@@ -400,7 +437,7 @@ OBJ = [
     dict(q_en="\"Just send me the details.\"", q_ar="«أرسل لي التفاصيل فقط.»",
          a_en="Of course — I'll send a one-page flyer now. Since every company works a little differently, the most useful next step is a 20-minute look at your own process; then the proposal fits you instead of being general. A free 20-minute online demo on Microsoft Teams works well for this — reply with a day that suits you (Monday to Thursday) and our team will send the invite.",
          a_ar="بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. ويناسب ذلك عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.",
-         next_en="Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well. Nurseries: send the nursery buyer Q&A sheet (item 20bk, EN or AR PDF). Websites, business portals and other custom systems: send the websites & portals buyer Q&A sheet (item 20bo, EN or AR PDF). Business portals: send the industry's portal flyer (items 20bq–20bt) or, for an industry without one, the portal flyers overview sheet."),
+         next_en="Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well. Nurseries: send the nursery buyer Q&A sheet (item 20bk, EN or AR PDF). Websites, business portals and other custom systems: send the websites & portals buyer Q&A sheet (item 20bo, EN or AR PDF). Business portals: send the industry's portal flyer (items 20bq–20bt) or, for an industry without one, the portal flyers overview sheet. Company websites: send the industry's website flyer (item 20bw, W1–W12) or the website flyers overview sheet."),
     dict(q_en="\"Not now — maybe next quarter.\"", q_ar="«ليس الآن، ربما في الربع القادم.»",
          a_en="Understood. Systems like this usually take a few weeks to set up, so if you'd like it running by then, it helps to see the demo now and plan calmly. If not, I'll note it and get back to you in the month you prefer — which month suits you?",
          a_ar="مفهوم. إعداد مثل هذه الأنظمة يستغرق عادةً بضعة أسابيع، فإذا رغبتم أن يكون جاهزاً بحلول ذلك الوقت، فمن المفيد مشاهدة العرض الآن والتخطيط بهدوء. وإن لم يكن ذلك مناسباً، سأدوّن ذلك وأتواصل معكم في الشهر الذي تفضّلونه. أيّ شهر يناسبكم؟",
@@ -459,6 +496,7 @@ SCRIPT_PREP = [
     "Nurseries: open the nursery admin time calculator (Global-Link-Nursery-Admin-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the staff-hours-saved estimate in the recap; no AED value unless they give a staff-hour cost. Attach the nursery buyer Q&A sheet (Global-Link-Nursery-Platform-QA-EN.pdf / -AR.pdf, their language) to the recap.",
     "Websites, business portals and other custom systems (all segments not listed above): have the websites & portals buyer Q&A sheet (Global-Link-Websites-and-Portals-QA-EN.pdf / -AR.pdf, their language) ready and attach it to the recap.",
     "Business-portal segments with their own flyer (clinics, real estate, AC & MEP, fit-out, car rental, garages, laundry, pest control, events, engineering, trading, security — the Attach column in \"What to show, per segment\"): have that industry's portal flyer (src/portal-flyers, EN front + AR back) ready and attach it to the recap; any other industry: the portal flyers overview sheet (Global-Link-Portal-Flyers-Overview-EN.pdf / -AR.pdf, their language).",
+    "Company websites (sequence C enquiries, restaurants, IT partners, or any segment that asks about a website): have the industry's website flyer ready (src/website-flyers W1–W12, EN front + AR back: nurseries, contracting, clinics, real estate, restaurants, cleaning, salons, gyms, logistics, trading, IT, marine) and attach it to the recap; any other industry: the website flyers overview sheet (Global-Link-Website-Flyers-Overview-EN.pdf / -AR.pdf, their language).",
     "Microsoft Teams ready: camera and screen share tested, phone on silent, notifications off, a clean browser with no other client tabs (full checklist in the online demo kit).",
 ]
 
@@ -494,6 +532,7 @@ CLOSE = [
 ]
 
 REVIEW = [
+    "v1.13 (25 Dec): company-website flyers per industry (item 20bw). Day 5 for restaurants & cafés attaches website flyer W5 and day 5 for IT companies attaches the website flyers overview (for their clients, partner angle); sequence C day 2 attaches the website flyer for their industry or the overview; call prep and the \"Just send me the details\" next move use them too. Nurseries, contracting, clinics, real estate, cleaning and trading have a website flyer \"on request\" in the Attach column (their day 5 stays on the main offer). Check once: restaurants day 5 now offers the AI invoice read and a website flyer — drop the flyer line if you prefer one topic per message.",
     "v1.12 (24 Dec): day 5 for the 12 segments that have their own business-portal flyer (clinics P1, real estate P2, AC & MEP P3, fit-out P4, car rental P5, garages P6, laundry P7, pest control P8, events P9, engineering P10, trading P12, security P13) also attaches that flyer (A4, English front + Arabic back; items 20bq / 20br / 20bt); the call prep and the \"Just send me the details\" next move use the flyer or, for other industries, the portal flyers overview sheet. New Attach column in \"What to show, per segment\". P11 logistics has no outreach segment yet (inbound enquiries / overview only). Check once: the trading and security day-5 messages now carry three items (AI offer, Q&A sheet or e-invoicing check, flyer) — drop the flyer line there if it feels too long.",
     "v1.11 (24 Dec): services first (Abrar, 23 Dec 21:34). Day 5 for the 18 segments whose offer is a custom business portal or a website (clinics, real estate, garages, fit-out, events, laundry, car rental, AC & MEP, pest control, pharmacies, printing, accounting, engineering, law, catering, recruitment, joinery, vet) also attaches the company websites & business portals buyer Q&A sheet (item 20bo, 2 A4 pages, EN / AR); sequence C day 2, the \"Just send me the details\" answer and the call prep use it too. No prices in the sheet (the AED 2,500 line stays only in sequence C day 0). Check once: the sheet's timings (one-page review within a week, larger sites 2–4 weeks, portals a few weeks) and free updates in the first year.",
     "v1.10 (23 Dec): day 5 for nurseries also attaches the nursery & school platform buyer Q&A sheet (item 20bk, 2 A4 pages, EN / AR); the \"Just send me the details\" answer and the nurseries call prep use it too. No prices, no trial offer, no online-payment claim, no product name in the sheet.",

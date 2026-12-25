@@ -121,7 +121,7 @@ sheet('Objections', ['Objection (EN)', 'Objection (AR)', 'Answer (EN)', 'Answer 
 sheet('Discovery', ['Group', 'Question (EN)', 'Question (AR)'], [(g, e, a) for g, qs in DISC for e, a in qs], [20, 60, 60], rtl_cols=(2,))
 sheet('Demo script', ['Time', 'Step', 'What to do', 'Arabic line'], [('Before', 'Prepare', '\n'.join('• ' + x for x in SCRIPT_PREP), '')] + list(SCRIPT) +
       [('', 'Show: ' + s['en'], s['demo'] + '\nTemplate: ' + s['tpl'], '') for s in SEG], [12, 30, 80, 50], rtl_cols=(3,))
-sheet('Attachments', ['Segment', 'Attach on day 5 and with the recap', 'Portal flyer file (../portal-flyers/dist)'], [(s['en'], '\n'.join(s['attach']) or 'service flyer (item 12)', s.get('flyer', 'overview: ' + PORTAL_OVERVIEW_EN + ' / ' + PORTAL_OVERVIEW_AR)) for s in SEG], [30, 70, 60])
+sheet('Attachments', ['Segment', 'Attach on day 5 and with the recap', 'Portal flyer file (../portal-flyers/dist)', 'Website flyer file (../website-flyers/dist)'], [(s['en'], '\n'.join(s['attach']) or 'service flyer (item 12)', s.get('flyer', 'overview: ' + PORTAL_OVERVIEW_EN + ' / ' + PORTAL_OVERVIEW_AR), s.get('web_flyer', 'overview: ' + WEBSITE_OVERVIEW_EN + ' / ' + WEBSITE_OVERVIEW_AR)) for s in SEG], [30, 70, 50, 50])
 sheet('Close checklist', ['Stage', 'Check', 'Done'], [(g, x, '') for g, items in CLOSE for x in items], [22, 90, 8])
 sheet('Check before use', ['For Abrar to check'], [(x,) for x in REVIEW], [120])
 wb.save(DIST + f'/Global-Link-Follow-up-Messages-{V}.xlsx')

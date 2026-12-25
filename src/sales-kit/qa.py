@@ -61,6 +61,17 @@ for f in (PORTAL_OVERVIEW_EN, PORTAL_OVERVIEW_AR):
 for s in SEG:
     has_en, has_ar = 'business portal we build for' in s['d5_en'], 'بوابة الأعمال التي نبنيها' in s['d5_ar']
     if (s['key'] in PORTAL_FLYERS) != has_en or has_en != has_ar: problems.append(f"segment {s['key']}: portal flyer line EN {has_en} / AR {has_ar}, flyer {s['key'] in PORTAL_FLYERS}")
+# v1.13: website flyers (../website-flyers/dist) must exist; the day-5 website line is in EN and AR exactly for WEB_FLYER_D5
+for k, (num, fn) in WEBSITE_FLYERS.items():
+    if not os.path.exists(D + '/../website-flyers/dist/' + fn): problems.append(f"website flyer {num} missing: {fn}")
+for f in (WEBSITE_OVERVIEW_EN, WEBSITE_OVERVIEW_AR):
+    if not os.path.exists(D + '/../website-flyers/dist/' + f): problems.append(f"website flyers overview missing: {f}")
+for s in SEG:
+    has_en = 'company websites we build' in s['d5_en'] or 'bilingual company websites we build' in s['d5_en']
+    has_ar = 'المواقع الإلكترونية التي نبنيها' in s['d5_ar'] or 'المواقع الإلكترونية ثنائية اللغة التي نبنيها' in s['d5_ar']
+    if (s['key'] in WEB_FLYER_D5) != has_en or has_en != has_ar: problems.append(f"segment {s['key']}: website flyer line EN {has_en} / AR {has_ar}, day-5 flyer {s['key'] in WEB_FLYER_D5}")
+_c2 = [m for m in SEQ_C if m['day'] == 'Day 2'][0]
+if 'website examples for businesses like yours' not in _c2['en'] or 'أمثلة لمواقع شركات مشابهة' not in _c2['ar']: problems.append("sequence C day 2: website flyer line missing (EN or AR)")
 for s in SEG:
     for k in need:
         if not s.get(k): problems.append(f"segment {s.get('key')}: missing {k}")

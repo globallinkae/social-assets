@@ -55,3 +55,10 @@ Services first (Abrar, 23 Dec 21:34). Day 5 of sequence A for the 18 segments wh
 - Day 5 for the 12 segments that have their own business-portal flyer (../portal-flyers, items 20bq / 20br / 20bt: clinics P1, real estate P2, AC & MEP P3, fit-out P4, car rental P5, garages P6, laundry P7, pest control P8, events P9, engineering P10, trading P12, security P13) also attaches that flyer (A4, English front + Arabic back), EN + AR line. Call prep and the "Just send me the details" next move use the flyer, or the portal flyers overview sheet for other industries.
 - New **Attach** column in "What to show, per segment" (PDF + md) and an **Attachments** sheet in the xlsx: every Q&A sheet and flyer per segment.
 - qa.py: flyer files must exist in ../portal-flyers/dist, flyer line present in EN and AR exactly for the flyer segments (fault tests: AR line removed → 12 problems; P7 file missing → caught). 0 problems / 0 warnings, 270 rows.
+
+## v1.13 (25 Dec 2026, item 20bx)
+- Company-website flyers per industry (../website-flyers, item 20bw: W1–W12, A4 English front + Arabic back, plus an overview sheet per language).
+- Day 5: restaurants & cafés also attach website flyer W5; IT companies attach the website flyers overview (for their own clients, partner angle). EN + AR line.
+- Sequence C day 2 (inbound website enquiries) sends the website flyer for their industry, or the overview for other industries; call prep and the "Just send me the details" next move use them too.
+- Nurseries W1, contracting W2, clinics W3, real estate W4, cleaning W6 and trading W10 have the flyer "on request" in the Attach column (day 5 stays on the main offer). Attachments sheet: new "Website flyer file" column.
+- qa.py: website flyer files must exist; the day-5 line is present in EN and AR exactly for the day-5 segments; sequence C day 2 carries the flyer line (fault tests: AR line removed and W2 file missing → both caught). 0 problems / 0 warnings, 270 rows. v1.12 PDF / xlsx removed from dist/.

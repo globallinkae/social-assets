@@ -1,4 +1,4 @@
-# Global Link · sales follow-up kit (v1.12 · 24 Dec 2026)
+# Global Link · sales follow-up kit (v1.13 · 25 Dec 2026)
 
 Drafts only. **Nothing has been sent.** Abrar sends every message himself. Sources: GitHub `src/sales-kit/` (content.py).
 
@@ -364,7 +364,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-One practical idea: many of your clients ask for HR, payroll or a bilingual portal, which is outside what most IT companies build. We can be your software partner for those requests — you keep the client relationship, we build and support the system, and we pay a referral fee for every signed project. Would a 20-minute call to compare notes be useful?
+One practical idea: many of your clients ask for HR, payroll or a bilingual portal, which is outside what most IT companies build. We can be your software partner for those requests — you keep the client relationship, we build and support the system, and we pay a referral fee for every signed project. Would a 20-minute call to compare notes be useful? I'll also attach a one-page overview of the bilingual company websites we build for different industries, useful when your clients ask for a website.
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -374,7 +374,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-فكرة عملية: كثير من عملائكم يطلبون أنظمة للموارد البشرية والرواتب أو بوابات ثنائية اللغة، وهي خارج ما تبنيه معظم شركات تقنية المعلومات. يمكننا أن نكون شريككم البرمجي لهذه الطلبات: تبقى العلاقة مع العميل لديكم، ونحن نبني النظام وندعمه، وندفع عمولة إحالة عن كل مشروع يتم توقيعه. هل تفيدكم مكالمة لمدة 20 دقيقة لتبادل الأفكار؟
+فكرة عملية: كثير من عملائكم يطلبون أنظمة للموارد البشرية والرواتب أو بوابات ثنائية اللغة، وهي خارج ما تبنيه معظم شركات تقنية المعلومات. يمكننا أن نكون شريككم البرمجي لهذه الطلبات: تبقى العلاقة مع العميل لديكم، ونحن نبني النظام وندعمه، وندفع عمولة إحالة عن كل مشروع يتم توقيعه. هل تفيدكم مكالمة لمدة 20 دقيقة لتبادل الأفكار؟ وسأرفق لكم أيضاً صفحة واحدة تعرض المواقع الإلكترونية ثنائية اللغة التي نبنيها للشركات في قطاعات مختلفة، وهي مفيدة عندما يطلب عملاؤكم موقعاً إلكترونياً.
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -384,7 +384,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-One practical idea: many of your clients ask for HR, payroll or a bilingual portal, which is outside what most IT companies build. We can be your software partner for those requests — you keep the client relationship, we build and support the system, and we pay a referral fee for every signed project. Would a 20-minute call to compare notes be useful?
+One practical idea: many of your clients ask for HR, payroll or a bilingual portal, which is outside what most IT companies build. We can be your software partner for those requests — you keep the client relationship, we build and support the system, and we pay a referral fee for every signed project. Would a 20-minute call to compare notes be useful? I'll also attach a one-page overview of the bilingual company websites we build for different industries, useful when your clients ask for a website.
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -859,7 +859,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Hello {company} team,
 
-A quick offer: send me a photo of one supplier invoice (you can cover the prices) and I'll send back, the same day, what our AI reads from it — supplier, items, quantities and totals — ready for your accounts without typing. No cost and no commitment.
+A quick offer: send me a photo of one supplier invoice (you can cover the prices) and I'll send back, the same day, what our AI reads from it — supplier, items, quantities and totals — ready for your accounts without typing. No cost and no commitment. Our one-page flyer on the company websites we build for restaurants and cafés is attached as well (English on one side, Arabic on the other).
 
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
@@ -869,7 +869,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً فريق {company}،
 
-عرض سريع: أرسلوا لي صورة لفاتورة واحدة من أحد الموردين (يمكنكم إخفاء الأسعار)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منها: اسم المورد والأصناف والكميات والإجماليات، جاهزة لحساباتكم دون إدخال يدوي. دون أي تكلفة أو التزام.
+عرض سريع: أرسلوا لي صورة لفاتورة واحدة من أحد الموردين (يمكنكم إخفاء الأسعار)، وسأرسل لكم في اليوم نفسه ما يقرؤه الذكاء الاصطناعي منها: اسم المورد والأصناف والكميات والإجماليات، جاهزة لحساباتكم دون إدخال يدوي. دون أي تكلفة أو التزام. ومرفقة أيضاً نشرة من صفحة واحدة عن المواقع الإلكترونية التي نبنيها للمطاعم والمقاهي (بالإنجليزية على وجه وبالعربية على الوجه الآخر).
 
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
@@ -879,7 +879,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 Dear {company} team,
 
-A quick offer: send me a photo of one supplier invoice (you can cover the prices) and I'll send back, the same day, what our AI reads from it — supplier, items, quantities and totals — ready for your accounts without typing. No cost and no commitment.
+A quick offer: send me a photo of one supplier invoice (you can cover the prices) and I'll send back, the same day, what our AI reads from it — supplier, items, quantities and totals — ready for your accounts without typing. No cost and no commitment. Our one-page flyer on the company websites we build for restaurants and cafés is attached as well (English on one side, Arabic on the other).
 
 If it's easier, we can show you in a free 20-minute online demo on Microsoft Teams — reply with a day that suits you (Monday to Thursday) and our team will send the invite.
 
@@ -2976,15 +2976,15 @@ Global Link team · +971 50 524 2292 · global-link.ae
 
 ### C · Day 2
 
-*Goal:* Show examples in their industry.
+*Goal:* Show examples in their industry. Attach the website flyer for their industry (src/website-flyers W1–W12, EN front + AR back) or, for other industries, the website flyers overview in their language.
 
 ```
-Hello {name}, here are a few sample websites we built for businesses like yours (in English and Arabic): {links}. Which style do you like most? From that I can send you a clear quote today. I'm also sending a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals.
+Hello {name}, here are a few sample websites we built for businesses like yours (in English and Arabic): {links}. Which style do you like most? From that I can send you a clear quote today. I'm also sending a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals, and a one-page flyer with website examples for businesses like yours.
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
 ```
-مرحباً {name}، إليكم بعض المواقع النموذجية التي صممناها لشركات مشابهة لنشاطكم (بالعربية والإنجليزية): {links}. أيّ أسلوب يعجبكم أكثر؟ وبناءً عليه أرسل لكم عرض سعر واضحاً اليوم. وأرسل لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال.
+مرحباً {name}، إليكم بعض المواقع النموذجية التي صممناها لشركات مشابهة لنشاطكم (بالعربية والإنجليزية): {links}. أيّ أسلوب يعجبكم أكثر؟ وبناءً عليه أرسل لكم عرض سعر واضحاً اليوم. وأرسل لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال، ونشرة من صفحة واحدة فيها أمثلة لمواقع شركات مشابهة لنشاطكم.
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
@@ -3068,7 +3068,7 @@ Of course — I'll send a one-page flyer now. Since every company works a little
 
 بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. ويناسب ذلك عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.
 
-→ Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well. Nurseries: send the nursery buyer Q&A sheet (item 20bk, EN or AR PDF). Websites, business portals and other custom systems: send the websites & portals buyer Q&A sheet (item 20bo, EN or AR PDF). Business portals: send the industry's portal flyer (items 20bq–20bt) or, for an industry without one, the portal flyers overview sheet.
+→ Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well. Nurseries: send the nursery buyer Q&A sheet (item 20bk, EN or AR PDF). Websites, business portals and other custom systems: send the websites & portals buyer Q&A sheet (item 20bo, EN or AR PDF). Business portals: send the industry's portal flyer (items 20bq–20bt) or, for an industry without one, the portal flyers overview sheet. Company websites: send the industry's website flyer (item 20bw, W1–W12) or the website flyers overview sheet.
 
 ### "Not now — maybe next quarter." · «ليس الآن، ربما في الربع القادم.»
 
@@ -3152,6 +3152,7 @@ Before the call:
 - Nurseries: open the nursery admin time calculator (Global-Link-Nursery-Admin-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the staff-hours-saved estimate in the recap; no AED value unless they give a staff-hour cost. Attach the nursery buyer Q&A sheet (Global-Link-Nursery-Platform-QA-EN.pdf / -AR.pdf, their language) to the recap.
 - Websites, business portals and other custom systems (all segments not listed above): have the websites & portals buyer Q&A sheet (Global-Link-Websites-and-Portals-QA-EN.pdf / -AR.pdf, their language) ready and attach it to the recap.
 - Business-portal segments with their own flyer (clinics, real estate, AC & MEP, fit-out, car rental, garages, laundry, pest control, events, engineering, trading, security — the Attach column in "What to show, per segment"): have that industry's portal flyer (src/portal-flyers, EN front + AR back) ready and attach it to the recap; any other industry: the portal flyers overview sheet (Global-Link-Portal-Flyers-Overview-EN.pdf / -AR.pdf, their language).
+- Company websites (sequence C enquiries, restaurants, IT partners, or any segment that asks about a website): have the industry's website flyer ready (src/website-flyers W1–W12, EN front + AR back: nurseries, contracting, clinics, real estate, restaurants, cleaning, salons, gyms, logistics, trading, IT, marine) and attach it to the recap; any other industry: the website flyers overview sheet (Global-Link-Website-Flyers-Overview-EN.pdf / -AR.pdf, their language).
 - Microsoft Teams ready: camera and screen share tested, phone on silent, notifications off, a clean browser with no other client tabs (full checklist in the online demo kit).
 
 | Time | Step | What to do |
@@ -3166,16 +3167,16 @@ Before the call:
 
 | Segment | Demo path | Proposal template | Attach (day 5 / recap) |
 |---|---|---|---|
-| Nurseries | Parent app (photos, daily report, fee statement) → morning attendance and pick-up → fees and reminders → staff payroll with the WPS file. Start with the nursery admin time calculator (offline HTML, EN / AR): type in THEIR children, nursery days and minutes per report, notice, invoice and observation — an estimate from their own numbers, never a quote. Show the SAMPLE nursery screens (nurseries landing page: dashboard, parent app, class tablet, staff policies); CKA Connect may be named as built by Global Link, but show no real CKA screen and quote no CKA figures. | SYS-NURSERY (+ SYS-APP, CARE) | Nursery platform Q&A sheet (Global-Link-Nursery-Platform-QA-EN / -AR.pdf) |
-| Contracting companies | Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote. Show the SAMPLE screens (contracting / manpower landing pages, AI timesheet-pack drafts); name UEC only as 'in daily use' — no real UEC screen, no UEC figures. | SYS-HR + AI-DOC (+ SYS-APP) | AI timesheet reading Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN / -AR.pdf) |
+| Nurseries | Parent app (photos, daily report, fee statement) → morning attendance and pick-up → fees and reminders → staff payroll with the WPS file. Start with the nursery admin time calculator (offline HTML, EN / AR): type in THEIR children, nursery days and minutes per report, notice, invoice and observation — an estimate from their own numbers, never a quote. Show the SAMPLE nursery screens (nurseries landing page: dashboard, parent app, class tablet, staff policies); CKA Connect may be named as built by Global Link, but show no real CKA screen and quote no CKA figures. | SYS-NURSERY (+ SYS-APP, CARE) | Nursery platform Q&A sheet (Global-Link-Nursery-Platform-QA-EN / -AR.pdf); Website flyer W1 (Global-Link-Website-Flyer-W1-nurseries.pdf, EN front + AR back) — on request, when they ask about a website |
+| Contracting companies | Photo of a handwritten timesheet → AI reading with flags (over 10 h, unclear, missing) → payroll run → WPS file → bilingual payslip on the phone. Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote. Show the SAMPLE screens (contracting / manpower landing pages, AI timesheet-pack drafts); name UEC only as 'in daily use' — no real UEC screen, no UEC figures. | SYS-HR + AI-DOC (+ SYS-APP) | AI timesheet reading Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN / -AR.pdf); Website flyer W2 (Global-Link-Website-Flyer-W2-contracting.pdf, EN front + AR back) — on request, when they ask about a website |
 | Manpower supply companies | Client-site timesheet photo → AI reading → client sheet and invoice hours → payroll and WPS file. Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote. This is the flow in daily use at UEC — name UEC only as 'in daily use' and quote no UEC figures (headcount, payroll time); show the sample screens. | SYS-HR + AI-DOC (+ SYS-CPORTAL) | AI timesheet reading Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN / -AR.pdf) |
-| IT companies (customers and partners) | AMC contracts → service tickets with client portal → invoicing and VAT reports. Then the partner model (who sells, who builds, who supports, referral fee). Use the IT desk sample screens. | SYS-OPS (+ SYS-CPORTAL) · partner terms per claude/referral-partners.md | service flyer (item 12) |
-| Clinics & medical centres | Staff rota and attendance → licence / visa / Emirates ID expiry reminders → payroll with WPS → sample clinic website (Meadowcare demo) with appointment requests. | SYS-HR + SYS-BOOK + WEB-BUSINESS | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P1 (Global-Link-Portal-Flyer-P1-clinics.pdf, EN front + AR back) |
-| Cleaning & facility management | Weekly site timesheet photo → AI reading with flags → payroll and WPS file → site/team schedule and job sheets (cleaning ops sample). Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote. | SYS-HR + AI-DOC (+ SYS-OPS) | AI timesheet reading Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN / -AR.pdf) |
-| Real-estate brokers & property managers | Sample property website (Keystone Bay demo) → enquiry lands in the portal as a lead → tenancy, cheques and rent due dates → automatic reminders. | SYS-PROPERTY + WEB-BUSINESS | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P2 (Global-Link-Portal-Flyer-P2-real-estate.pdf, EN front + AR back) |
+| IT companies (customers and partners) | AMC contracts → service tickets with client portal → invoicing and VAT reports. Then the partner model (who sells, who builds, who supports, referral fee). Use the IT desk sample screens. | SYS-OPS (+ SYS-CPORTAL) · partner terms per claude/referral-partners.md | Website flyers overview (Global-Link-Website-Flyers-Overview-EN / -AR.pdf, their language) — day 5, for their clients |
+| Clinics & medical centres | Staff rota and attendance → licence / visa / Emirates ID expiry reminders → payroll with WPS → sample clinic website (Meadowcare demo) with appointment requests. | SYS-HR + SYS-BOOK + WEB-BUSINESS | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P1 (Global-Link-Portal-Flyer-P1-clinics.pdf, EN front + AR back); Website flyer W3 (Global-Link-Website-Flyer-W3-clinics.pdf, EN front + AR back) — on request, when they ask about a website |
+| Cleaning & facility management | Weekly site timesheet photo → AI reading with flags → payroll and WPS file → site/team schedule and job sheets (cleaning ops sample). Start with the payroll time calculator (offline HTML, EN / AR): type in THEIR workers, sheets and minutes — an estimate from their own numbers, never a quote. | SYS-HR + AI-DOC (+ SYS-OPS) | AI timesheet reading Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN / -AR.pdf); Website flyer W6 (Global-Link-Website-Flyer-W6-cleaning-facility-services.pdf, EN front + AR back) — on request, when they ask about a website |
+| Real-estate brokers & property managers | Sample property website (Keystone Bay demo) → enquiry lands in the portal as a lead → tenancy, cheques and rent due dates → automatic reminders. | SYS-PROPERTY + WEB-BUSINESS | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P2 (Global-Link-Portal-Flyer-P2-real-estate.pdf, EN front + AR back); Website flyer W4 (Global-Link-Website-Flyer-W4-real-estate.pdf, EN front + AR back) — on request, when they ask about a website |
 | Schools & training centres | Registration form → class attendance → fees, invoices and reminders → certificate → student/parent app; then staff HR and payroll. | SYS-TRAINING (+ SYS-APP, WEB-BUSINESS) | service flyer (item 12) |
-| Restaurants & cafés | Staff rota per outlet → attendance → health card / visa expiry reminders → payroll with WPS → AI reading of a supplier invoice. Optional: sample restaurant website (Saffron & Salt demo). | SYS-HR + AI-DOC (+ WEB-BUSINESS) | service flyer (item 12) |
-| Trading companies | Quotation → delivery note → invoice with VAT → stock movement; AI reading of a supplier invoice / PO into a purchase entry. Then the e-invoicing readiness check. | SYS-OPS or SYS-STOCK + AI-DOC + EINV-CHECK | Portal flyer P12 (Global-Link-Portal-Flyer-P12-trading.pdf, EN front + AR back) |
+| Restaurants & cafés | Staff rota per outlet → attendance → health card / visa expiry reminders → payroll with WPS → AI reading of a supplier invoice. Optional: sample restaurant website (Saffron & Salt demo). | SYS-HR + AI-DOC (+ WEB-BUSINESS) | Website flyer W5 (Global-Link-Website-Flyer-W5-restaurants-cafes.pdf, EN front + AR back) — day 5 |
+| Trading companies | Quotation → delivery note → invoice with VAT → stock movement; AI reading of a supplier invoice / PO into a purchase entry. Then the e-invoicing readiness check. | SYS-OPS or SYS-STOCK + AI-DOC + EINV-CHECK | Portal flyer P12 (Global-Link-Portal-Flyer-P12-trading.pdf, EN front + AR back); Website flyer W10 (Global-Link-Website-Flyer-W10-trading.pdf, EN front + AR back) — on request, when they ask about a website |
 | Auto garages & service workshops | Job card with check-in photos → extra work sent to the customer and approved on WhatsApp → parts and technician hours per job → VAT invoice and service reminder. Use the set-3 garage sample screens. | SYS-OPS + SYS-BOOK (+ WEB-BUSINESS) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P6 (Global-Link-Portal-Flyer-P6-auto-garages.pdf, EN front + AR back) |
 | Interior fit-out companies | BOQ and approved variations → daily site diary with photos → snag list → handover report; then purchasing against the BOQ and progress billing with retention. Use the set-3 fit-out sample screens. | SYS-OPS (+ SYS-APP) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P4 (Global-Link-Portal-Flyer-P4-interior-fitout.pdf, EN front + AR back) |
 | Events & exhibition companies | Quote and budget per event → run sheet on the crew phone app → supplier bookings and equipment out / back → invoice and budget against actual. Use the set-3 events sample screens. | SYS-OPS (+ SYS-APP) | Websites & portals Q&A sheet (Global-Link-Websites-and-Portals-QA-EN / -AR.pdf); Portal flyer P9 (Global-Link-Portal-Flyer-P9-events.pdf, EN front + AR back) |
@@ -3235,6 +3236,7 @@ Before the call:
 
 ## For Abrar to check before use
 
+- v1.13 (25 Dec): company-website flyers per industry (item 20bw). Day 5 for restaurants & cafés attaches website flyer W5 and day 5 for IT companies attaches the website flyers overview (for their clients, partner angle); sequence C day 2 attaches the website flyer for their industry or the overview; call prep and the "Just send me the details" next move use them too. Nurseries, contracting, clinics, real estate, cleaning and trading have a website flyer "on request" in the Attach column (their day 5 stays on the main offer). Check once: restaurants day 5 now offers the AI invoice read and a website flyer — drop the flyer line if you prefer one topic per message.
 - v1.12 (24 Dec): day 5 for the 12 segments that have their own business-portal flyer (clinics P1, real estate P2, AC & MEP P3, fit-out P4, car rental P5, garages P6, laundry P7, pest control P8, events P9, engineering P10, trading P12, security P13) also attaches that flyer (A4, English front + Arabic back; items 20bq / 20br / 20bt); the call prep and the "Just send me the details" next move use the flyer or, for other industries, the portal flyers overview sheet. New Attach column in "What to show, per segment". P11 logistics has no outreach segment yet (inbound enquiries / overview only). Check once: the trading and security day-5 messages now carry three items (AI offer, Q&A sheet or e-invoicing check, flyer) — drop the flyer line there if it feels too long.
 - v1.11 (24 Dec): services first (Abrar, 23 Dec 21:34). Day 5 for the 18 segments whose offer is a custom business portal or a website (clinics, real estate, garages, fit-out, events, laundry, car rental, AC & MEP, pest control, pharmacies, printing, accounting, engineering, law, catering, recruitment, joinery, vet) also attaches the company websites & business portals buyer Q&A sheet (item 20bo, 2 A4 pages, EN / AR); sequence C day 2, the "Just send me the details" answer and the call prep use it too. No prices in the sheet (the AED 2,500 line stays only in sequence C day 0). Check once: the sheet's timings (one-page review within a week, larger sites 2–4 weeks, portals a few weeks) and free updates in the first year.
 - v1.10 (23 Dec): day 5 for nurseries also attaches the nursery & school platform buyer Q&A sheet (item 20bk, 2 A4 pages, EN / AR); the "Just send me the details" answer and the nurseries call prep use it too. No prices, no trial offer, no online-payment claim, no product name in the sheet.
