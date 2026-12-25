@@ -62,3 +62,7 @@ Services first (Abrar, 23 Dec 21:34). Day 5 of sequence A for the 18 segments wh
 - Sequence C day 2 (inbound website enquiries) sends the website flyer for their industry, or the overview for other industries; call prep and the "Just send me the details" next move use them too.
 - Nurseries W1, contracting W2, clinics W3, real estate W4, cleaning W6 and trading W10 have the flyer "on request" in the Attach column (day 5 stays on the main offer). Attachments sheet: new "Website flyer file" column.
 - qa.py: website flyer files must exist; the day-5 line is present in EN and AR exactly for the day-5 segments; sequence C day 2 carries the flyer line (fault tests: AR line removed and W2 file missing → both caught). 0 problems / 0 warnings, 270 rows. v1.12 PDF / xlsx removed from dist/.
+
+## v1.14 (25 Dec 2026, item 20ca)
+- Day 5 of sequence A for "Schools & training centres" (set 2) now also attaches the schools & training centres buyer Q&A sheet (../schools-faq, item 20bz, 2 A4 pages, EN / AR PDF), EN + AR line. The "Just send me the details" next step and a new schools call-prep line (sample training-institute screens only) use it too; Attach column / Attachments sheet list it. Nurseries keep the nursery sheet.
+- qa.py: the sheet files must exist in ../schools-faq/dist; the day-5 line must be in EN and AR exactly for schools; send-details and call prep must name it (fault tests: AR line changed → caught; AR PDF missing → caught). 0 problems / 0 warnings, 270 rows. v1.13 PDF / xlsx removed from dist/.

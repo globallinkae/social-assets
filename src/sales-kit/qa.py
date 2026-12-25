@@ -61,6 +61,14 @@ for f in (PORTAL_OVERVIEW_EN, PORTAL_OVERVIEW_AR):
 for s in SEG:
     has_en, has_ar = 'business portal we build for' in s['d5_en'], 'بوابة الأعمال التي نبنيها' in s['d5_ar']
     if (s['key'] in PORTAL_FLYERS) != has_en or has_en != has_ar: problems.append(f"segment {s['key']}: portal flyer line EN {has_en} / AR {has_ar}, flyer {s['key'] in PORTAL_FLYERS}")
+# v1.14: schools & training centres Q&A sheet (../schools-faq/dist) must exist; its day-5 line is in EN and AR exactly for "schools"
+for f in (SCHOOLS_QA_EN, SCHOOLS_QA_AR):
+    if not os.path.exists(D + '/../schools-faq/dist/' + f): problems.append(f"schools Q&A sheet missing: {f}")
+for s in SEG:
+    has_en, has_ar = 'questions training centres and schools ask us' in s['d5_en'], 'تطرحها علينا مراكز التدريب والمدارس' in s['d5_ar']
+    if (s['key'] == 'schools') != has_en or has_en != has_ar: problems.append(f"segment {s['key']}: schools Q&A line EN {has_en} / AR {has_ar}")
+if 'item 20bz' not in [o for o in OBJ if 'send me the details' in o['q_en']][0]['next_en']: problems.append("send-details next step: schools Q&A sheet missing")
+if not any('Schools-and-Training-Centres-QA' in l for l in SCRIPT_PREP): problems.append("call prep: schools Q&A sheet missing")
 # v1.13: website flyers (../website-flyers/dist) must exist; the day-5 website line is in EN and AR exactly for WEB_FLYER_D5
 for k, (num, fn) in WEBSITE_FLYERS.items():
     if not os.path.exists(D + '/../website-flyers/dist/' + fn): problems.append(f"website flyer {num} missing: {fn}")

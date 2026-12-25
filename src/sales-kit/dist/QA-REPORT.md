@@ -1,4 +1,4 @@
-# Sales follow-up kit · QA report (v1.13 · 25 Dec 2026)
+# Sales follow-up kit · QA report (v1.14 · 25 Dec 2026)
 
 Segments: 28 · message rows: 270 · problems: 0 · warnings: 0
 

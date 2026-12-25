@@ -4,7 +4,7 @@ All copy in one place (EN + AR). Drafts only: nothing here has been sent to anyo
 No prospect data in this file (the repo is public). No prices except "One-page website from AED 2,500".
 Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Global Link team (20 Dec rule: Abrar is never named in Global Link material)."""
 
-VERSION = "v1.13 · 25 Dec 2026"
+VERSION = "v1.14 · 25 Dec 2026"
 SIGN_EN = "Global Link team · +971 50 524 2292 · global-link.ae"
 SIGN_AR = "فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
 EMAIL_SIGN = "Kind regards,\nGlobal Link team\nGlobal Link Technology Solutions, Abu Dhabi\n+971 50 524 2292 · info@global-link.ae · global-link.ae\nOnline demos Monday to Thursday"
@@ -96,8 +96,8 @@ SEG = [
     dict(key="schools", set="Set 2 (item 11)", en="Schools & training centres", ar="المدارس ومراكز التدريب",
          topic_en="registrations, attendance, fees, certificates and the student app",
          topic_ar="التسجيل والحضور والرسوم والشهادات وتطبيق الطلاب",
-         d5_en="Something you might find useful: I can send you a short walk-through in screens — a student registers, attends the course, pays the fee with a reminder, and receives the certificate — all in one bilingual system. Shall I share it here?",
-         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم جولة قصيرة بالشاشات: يسجّل الطالب، ويحضر الدورة، ويدفع الرسوم مع تذكير، ثم يستلم الشهادة، وكل ذلك في نظام واحد ثنائي اللغة. هل أشاركها معكم هنا؟",
+         d5_en="Something you might find useful: I can send you a short walk-through in screens — a student registers, attends the course, pays the fee with a reminder, and receives the certificate — all in one bilingual system. Shall I share it here? I'll also attach a two-page sheet with straight answers to the questions training centres and schools ask us most before they move enrolment, attendance, fees and certificates into one system.",
+         d5_ar="قد يفيدكم هذا: يمكنني أن أرسل لكم جولة قصيرة بالشاشات: يسجّل الطالب، ويحضر الدورة، ويدفع الرسوم مع تذكير، ثم يستلم الشهادة، وكل ذلك في نظام واحد ثنائي اللغة. هل أشاركها معكم هنا؟ وسأرفق لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي تطرحها علينا مراكز التدريب والمدارس قبل نقل التسجيل والحضور والرسوم والشهادات إلى نظام واحد.",
          mail_subj="Registration to certificate in one system — a short walk-through",
          demo="Registration form → class attendance → fees, invoices and reminders → certificate → student/parent app; then staff HR and payroll.",
          tpl="SYS-TRAINING (+ SYS-APP, WEB-BUSINESS)"),
@@ -292,6 +292,9 @@ assert sum(_s["key"] in WEB_QA_SEGS for _s in SEG) == len(WEB_QA_SEGS)
 # v1.12 (24 Dec 2026, item 20bu): day 5 for the 12 segments with their own business-portal flyer (items 20bq / 20br / 20bt,
 # src/portal-flyers/dist, A4 English front + Arabic back) attaches that flyer too. P11 logistics has no outreach segment
 # (inbound / overview only). Other industries: the portal flyers overview sheet (all 13 industries on one page).
+# v1.14 (25 Dec 2026, item 20ca): schools & training centres buyer Q&A sheet (item 20bz, src/schools-faq/dist, 2 A4 pages
+# EN / AR). Day 5 for "Schools & training centres" attaches it; "send me the details" and the call prep use it too.
+SCHOOLS_QA_EN, SCHOOLS_QA_AR = "Global-Link-Schools-and-Training-Centres-QA-EN.pdf", "Global-Link-Schools-and-Training-Centres-QA-AR.pdf"
 PORTAL_FLYERS = {  # segment key -> flyer number, file in ../portal-flyers/dist
     "clinics": ("P1", "Global-Link-Portal-Flyer-P1-clinics.pdf"),
     "realestate": ("P2", "Global-Link-Portal-Flyer-P2-real-estate.pdf"),
@@ -315,6 +318,7 @@ for _s in SEG:
     _s["attach"] = []
     if _s["key"] in ("contracting", "manpower", "cleaning", "security"): _s["attach"].append("AI timesheet reading Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN / -AR.pdf)")
     if _s["key"] == "nurseries": _s["attach"].append("Nursery platform Q&A sheet (Global-Link-Nursery-Platform-QA-EN / -AR.pdf)")
+    if _s["key"] == "schools": _s["attach"].append("Schools & training centres Q&A sheet (" + SCHOOLS_QA_EN[:-7] + "-EN / -AR.pdf) — day 5")
     if _s["key"] in WEB_QA_SEGS: _s["attach"].append("Websites & portals Q&A sheet (" + WEB_QA_FILE_EN[:-7] + "-EN / -AR.pdf)")
     if _s["key"] in PORTAL_FLYERS:
         num, fn = PORTAL_FLYERS[_s["key"]]
@@ -437,7 +441,7 @@ OBJ = [
     dict(q_en="\"Just send me the details.\"", q_ar="«أرسل لي التفاصيل فقط.»",
          a_en="Of course — I'll send a one-page flyer now. Since every company works a little differently, the most useful next step is a 20-minute look at your own process; then the proposal fits you instead of being general. A free 20-minute online demo on Microsoft Teams works well for this — reply with a day that suits you (Monday to Thursday) and our team will send the invite.",
          a_ar="بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. ويناسب ذلك عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.",
-         next_en="Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well. Nurseries: send the nursery buyer Q&A sheet (item 20bk, EN or AR PDF). Websites, business portals and other custom systems: send the websites & portals buyer Q&A sheet (item 20bo, EN or AR PDF). Business portals: send the industry's portal flyer (items 20bq–20bt) or, for an industry without one, the portal flyers overview sheet. Company websites: send the industry's website flyer (item 20bw, W1–W12) or the website flyers overview sheet."),
+         next_en="Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well. Nurseries: send the nursery buyer Q&A sheet (item 20bk, EN or AR PDF). Schools & training centres: send the schools & training centres buyer Q&A sheet (item 20bz, EN or AR PDF). Websites, business portals and other custom systems: send the websites & portals buyer Q&A sheet (item 20bo, EN or AR PDF). Business portals: send the industry's portal flyer (items 20bq–20bt) or, for an industry without one, the portal flyers overview sheet. Company websites: send the industry's website flyer (item 20bw, W1–W12) or the website flyers overview sheet."),
     dict(q_en="\"Not now — maybe next quarter.\"", q_ar="«ليس الآن، ربما في الربع القادم.»",
          a_en="Understood. Systems like this usually take a few weeks to set up, so if you'd like it running by then, it helps to see the demo now and plan calmly. If not, I'll note it and get back to you in the month you prefer — which month suits you?",
          a_ar="مفهوم. إعداد مثل هذه الأنظمة يستغرق عادةً بضعة أسابيع، فإذا رغبتم أن يكون جاهزاً بحلول ذلك الوقت، فمن المفيد مشاهدة العرض الآن والتخطيط بهدوء. وإن لم يكن ذلك مناسباً، سأدوّن ذلك وأتواصل معكم في الشهر الذي تفضّلونه. أيّ شهر يناسبكم؟",
@@ -494,6 +498,7 @@ SCRIPT_PREP = [
     "Have the matching flyer (item 12) and the proposal template code ready.",
     "Timesheet / payroll segments (contracting, manpower, cleaning, security, facility): open the payroll time calculator (Global-Link-Payroll-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the hours-saved estimate in the recap; no AED value unless they give an office-hour cost. Attach the buyer Q&A sheet (Global-Link-AI-Timesheet-Reading-QA-EN.pdf / -AR.pdf, their language) to the recap.",
     "Nurseries: open the nursery admin time calculator (Global-Link-Nursery-Admin-Time-Calculator.html, works offline, EN / AR) and reload it before sharing so it shows the example numbers. Put the staff-hours-saved estimate in the recap; no AED value unless they give a staff-hour cost. Attach the nursery buyer Q&A sheet (Global-Link-Nursery-Platform-QA-EN.pdf / -AR.pdf, their language) to the recap.",
+    "Schools & training centres: have the schools & training centres buyer Q&A sheet (Global-Link-Schools-and-Training-Centres-QA-EN.pdf / -AR.pdf, their language) ready and attach it to the recap. Show the SAMPLE training-institute screens from the schools & training landing page (invented students); no real client screen.",
     "Websites, business portals and other custom systems (all segments not listed above): have the websites & portals buyer Q&A sheet (Global-Link-Websites-and-Portals-QA-EN.pdf / -AR.pdf, their language) ready and attach it to the recap.",
     "Business-portal segments with their own flyer (clinics, real estate, AC & MEP, fit-out, car rental, garages, laundry, pest control, events, engineering, trading, security — the Attach column in \"What to show, per segment\"): have that industry's portal flyer (src/portal-flyers, EN front + AR back) ready and attach it to the recap; any other industry: the portal flyers overview sheet (Global-Link-Portal-Flyers-Overview-EN.pdf / -AR.pdf, their language).",
     "Company websites (sequence C enquiries, restaurants, IT partners, or any segment that asks about a website): have the industry's website flyer ready (src/website-flyers W1–W12, EN front + AR back: nurseries, contracting, clinics, real estate, restaurants, cleaning, salons, gyms, logistics, trading, IT, marine) and attach it to the recap; any other industry: the website flyers overview sheet (Global-Link-Website-Flyers-Overview-EN.pdf / -AR.pdf, their language).",
@@ -532,6 +537,7 @@ CLOSE = [
 ]
 
 REVIEW = [
+    "v1.14 (25 Dec): day 5 for schools & training centres also attaches the schools & training centres buyer Q&A sheet (item 20bz, 2 A4 pages, EN / AR); the \"Just send me the details\" answer and the call prep use it too. No prices, no paying-online claim, no named regulator in the sheet. Check once (from 20bz): the sheet says enquiries from the website, calls and WhatsApp are kept in one place — confirm the enquiry list is part of the build you offer.",
     "v1.13 (25 Dec): company-website flyers per industry (item 20bw). Day 5 for restaurants & cafés attaches website flyer W5 and day 5 for IT companies attaches the website flyers overview (for their clients, partner angle); sequence C day 2 attaches the website flyer for their industry or the overview; call prep and the \"Just send me the details\" next move use them too. Nurseries, contracting, clinics, real estate, cleaning and trading have a website flyer \"on request\" in the Attach column (their day 5 stays on the main offer). Check once: restaurants day 5 now offers the AI invoice read and a website flyer — drop the flyer line if you prefer one topic per message.",
     "v1.12 (24 Dec): day 5 for the 12 segments that have their own business-portal flyer (clinics P1, real estate P2, AC & MEP P3, fit-out P4, car rental P5, garages P6, laundry P7, pest control P8, events P9, engineering P10, trading P12, security P13) also attaches that flyer (A4, English front + Arabic back; items 20bq / 20br / 20bt); the call prep and the \"Just send me the details\" next move use the flyer or, for other industries, the portal flyers overview sheet. New Attach column in \"What to show, per segment\". P11 logistics has no outreach segment yet (inbound enquiries / overview only). Check once: the trading and security day-5 messages now carry three items (AI offer, Q&A sheet or e-invoicing check, flyer) — drop the flyer line there if it feels too long.",
     "v1.11 (24 Dec): services first (Abrar, 23 Dec 21:34). Day 5 for the 18 segments whose offer is a custom business portal or a website (clinics, real estate, garages, fit-out, events, laundry, car rental, AC & MEP, pest control, pharmacies, printing, accounting, engineering, law, catering, recruitment, joinery, vet) also attaches the company websites & business portals buyer Q&A sheet (item 20bo, 2 A4 pages, EN / AR); sequence C day 2, the \"Just send me the details\" answer and the call prep use it too. No prices in the sheet (the AED 2,500 line stays only in sequence C day 0). Check once: the sheet's timings (one-page review within a week, larger sites 2–4 weeks, portals a few weeks) and free updates in the first year.",
