@@ -17,6 +17,7 @@ Services first (Abrar, 23 Dec 21:34): one A4 flyer per industry for the custom b
 | dist/Global-Link-Portal-Flyer-P11-logistics.pdf | Logistics & transport | logistics-0010 | industry-lp-2 logistics / -ph |
 | dist/Global-Link-Portal-Flyer-P12-trading.pdf | Trading & distribution | trading-0006 (no person, no skyline) | industry-lp-2 trading / -ph |
 | dist/Global-Link-Portal-Flyer-P13-security-services.pdf | Security guarding services | kit-security-01 | industry-lp-3 security / -ph |
+| dist/Global-Link-Portal-Flyer-P14-schools-training.pdf | Schools & training centres | schools-0015 (adult learners from behind) | industry-lp-2 school / -ph |
 
 - **Wording:** tag, headline, lead and the 6 modules are read at build time from the checked industry landing pages
   (`../industry-lp*/content.py`, Arabic reviewed in 20z / 20al), so flyer and page always match. Proof boxes (no counts, no
@@ -57,3 +58,11 @@ card "Another industry?" / «قطاع آخر؟» in the empty cells), range P1�
 "from your price list" / "supplier prices" / "Stock, prices, customer balance" — the client's prices, not ours); QR versions
 7–10 (logistics AR text shortened from version 11 to 10); print-qa 15 PDFs 0 problems / 2 warnings (P9 as before); cta-lint 0;
 name-sweep 0; the 6 new pages + both overview pages reviewed visually. Not printed, not sent, not uploaded anywhere public.
+25 Dec 2026 (20cc, part 4: P14 schools & training centres + overview v3 with 14 industries): wording from the checked
+schools-training landing page, except one module line changed on the flyer only (MOD_OVERRIDE in content.py): "Students enrol
+from your website or a WhatsApp link." / «يسجّل الطالب من موقعك أو من رابط واتساب.» — the page says "enrol and pay"; online
+paying is left out as in the schools Q&A sheet (20bz) until payment links go live. Photo schools-0015 added to
+../website-demos/img (Image Library, no landmark, no national dress). Render 0 problems (P14 free 33 / 24 px; overview free
+12 px EN / 32 px AR, one closing card), qa.py 0 problems (selftest 9/9; QR versions 8 / 10), print-qa 16 PDFs 0 problems /
+2 warnings (P9 as before), cta-lint 0, name-sweep 0; P14 both pages + both overview pages reviewed visually. Not printed,
+not sent, not uploaded anywhere public.

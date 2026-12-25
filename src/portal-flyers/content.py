@@ -53,7 +53,18 @@ SERIES = [
   'Hello Global Link, I would like a demo of the trading system.', 'مرحباً، أود عرضاً لنظام شركات التجارة والتوزيع.'),
  ('industry-lp-3', 'security-services',  'P13', 'kit-security-01.jpg',  'security.jpg',   'security-ph.jpg',
   'Hello Global Link, I would like a demo of the security guarding system.', 'مرحباً، أود عرضاً لنظام شركات الحراسة الأمنية.'),
+ # part 4 (25 Dec 2026, 20cc): schools & training centres; photo schools-0015 (adult learners from behind, no landmark,
+ # no national dress)
+ ('industry-lp-2', 'schools-training',   'P14', 'schools-0015.jpg',     'school.jpg',     'school-ph.jpg',
+  'Hello Global Link, I would like a demo of the training centre system.', 'مرحباً، أود عرضاً لنظام مراكز التدريب والمدارس.'),
 ]
+
+# 20cc: module lines changed on the flyer only. The schools landing page says students "enrol and pay" online; the
+# schools Q&A sheet (20bz) leaves paying online out on purpose (payment links wait for go-live), so the flyer does too.
+MOD_OVERRIDE = {
+ ('schools-training', 'en', 'Online enrolment'): 'Students enrol from your website or a WhatsApp link.',
+ ('schools-training', 'ar', 'التسجيل عبر الإنترنت'): 'يسجّل الطالب من موقعك أو من رابط واتساب.',
+}
 
 F = []
 _cache = {}
@@ -64,7 +75,8 @@ for src, key, num, photo, wide, phone, wa_en, wa_ar in SERIES:
     for lang in ('en', 'ar'):
         t = p[lang]
         assert len(t['mods']) == 6, (key, lang)
-        fl[lang] = dict(tag=t['tag'], h1=t['h1'], lead=t['lead'], feats=list(t['mods']), proof=PROOF[lang], note=NOTE[lang])
+        mods = [(h, MOD_OVERRIDE.get((key, lang, h), d)) for h, d in t['mods']]
+        fl[lang] = dict(tag=t['tag'], h1=t['h1'], lead=t['lead'], feats=mods, proof=PROOF[lang], note=NOTE[lang])
     F.append(fl)
 
 # ---------------------------------------------------------------- overview sheet (item 20bs, 24 Dec 2026)
