@@ -80,6 +80,21 @@ for s in SEG:
     if (s['key'] in WEB_FLYER_D5) != has_en or has_en != has_ar: problems.append(f"segment {s['key']}: website flyer line EN {has_en} / AR {has_ar}, day-5 flyer {s['key'] in WEB_FLYER_D5}")
 _c2 = [m for m in SEQ_C if m['day'] == 'Day 2'][0]
 if 'website examples for businesses like yours' not in _c2['en'] or 'أمثلة لمواقع شركات مشابهة' not in _c2['ar']: problems.append("sequence C day 2: website flyer line missing (EN or AR)")
+# v1.16: How a project works sheet (../project-steps/dist, item 20ce) must exist; sequence C day 5 carries the line in EN and AR;
+# the objection, send-details step, proposal-email goal, call prep, close checklist and Attach column (HOW_SEGS) name it
+for f in (HOW_EN, HOW_AR):
+    if not os.path.exists(D + '/../project-steps/dist/' + f): problems.append(f"How a project works sheet missing: {f}")
+_c5 = [m for m in SEQ_C if m['day'] == 'Day 5'][0]
+if HOW_LINE_EN not in _c5['en'] or HOW_LINE_AR not in _c5['ar']: problems.append("sequence C day 5: How a project works line missing (EN or AR)")
+_ho = [o for o in OBJ if 'how long does it take' in o['q_en']]
+if not _ho or 'item 20ce' not in _ho[0]['next_en']: problems.append("objection 'How does it work, and how long does it take?' missing or without the sheet")
+if 'item 20ce' not in [o for o in OBJ if 'send me the details' in o['q_en']][0]['next_en']: problems.append("send-details next step: How a project works sheet missing")
+if 'item 20ce' not in SEQ_B[0]['goal'] or HOW_LINE_EN not in SEQ_B[0]['goal']: problems.append("sequence B day 0: How a project works sheet missing in the goal")
+if not any('How-a-Project-Works' in l for l in SCRIPT_PREP): problems.append("call prep: How a project works sheet missing")
+if not any('How a project works' in l for g, ls in CLOSE for l in ls): problems.append("close checklist: How a project works sheet missing")
+for s in SEG:
+    has = any('How a project works' in a for a in s['attach'])
+    if has != (s['key'] in HOW_SEGS): problems.append(f"segment {s['key']}: How a project works in Attach {has}, expected {s['key'] in HOW_SEGS}")
 for s in SEG:
     for k in need:
         if not s.get(k): problems.append(f"segment {s.get('key')}: missing {k}")

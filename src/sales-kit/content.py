@@ -4,7 +4,7 @@ All copy in one place (EN + AR). Drafts only: nothing here has been sent to anyo
 No prospect data in this file (the repo is public). No prices except "One-page website from AED 2,500".
 Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Global Link team (20 Dec rule: Abrar is never named in Global Link material)."""
 
-VERSION = "v1.15 · 26 Dec 2026"
+VERSION = "v1.16 · 26 Dec 2026"
 SIGN_EN = "Global Link team · +971 50 524 2292 · global-link.ae"
 SIGN_AR = "فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
 EMAIL_SIGN = "Kind regards,\nGlobal Link team\nGlobal Link Technology Solutions, Abu Dhabi\n+971 50 524 2292 · info@global-link.ae · global-link.ae\nOnline demos Monday to Thursday"
@@ -366,6 +366,19 @@ for _s in SEG:
 assert sum(_s["key"] in WEB_FLYER_D5 for _s in SEG) == len(WEB_FLYER_D5)
 assert sum(_s["key"] in WEBSITE_FLYERS for _s in SEG) == len(WEBSITE_FLYERS)
 
+# v1.16 (26 Dec 2026, item 20cf): "How a project works" sheet (item 20ce, src/project-steps/dist, 2 A4 pages EN / AR) for
+# company-website and business-portal prospects: new objection "How does it work, and how long does it take?", sequence C
+# day 5 attaches it, the proposal email (sequence B day 0) carries it for websites / portals, call prep, close checklist,
+# Attach column of the website / portal segments. Wording only from the sheet itself (no prices, no payment %).
+HOW_EN, HOW_AR = "Global-Link-How-a-Project-Works-EN.pdf", "Global-Link-How-a-Project-Works-AR.pdf"
+HOW_LINE_EN = "I'm also attaching a two-page sheet that shows how a project works with us, step by step, and how long each step usually takes."
+HOW_LINE_AR = "وأرفق لكم أيضاً ورقة من صفحتين توضّح كيف يسير المشروع معنا خطوة بخطوة، وكم تستغرق كل خطوة عادةً."
+HOW_SEGS = WEB_QA_SEGS + ["restaurants", "it"]
+for _s in SEG:
+    if _s["key"] in HOW_SEGS:
+        _s["attach"].append("How a project works sheet (" + HOW_EN[:-7] + "-EN / -AR.pdf, their language) — with the proposal, or when they ask how it works / how long it takes")
+assert sum(_s["key"] in HOW_SEGS for _s in SEG) == len(HOW_SEGS)
+
 # ---------------------------------------------------------------- sequence A (no reply to the first message)
 SEQ_A = dict(
     title_en="Sequence A · first message had no reply", title_ar="المتابعة (أ) · لم يصل رد على الرسالة الأولى",
@@ -383,7 +396,7 @@ SEQ_A = dict(
 
 # ---------------------------------------------------------------- sequence B (after the demo / proposal)
 SEQ_B = [
-    dict(day="Day 0 (same day as the demo)", goal="Thank, recap what they said, send the proposal or the date it will come.",
+    dict(day="Day 0 (same day as the demo)", goal="Thank, recap what they said, send the proposal or the date it will come. Company websites and business portals: attach the How a project works sheet (item 20ce, " + HOW_EN[:-7] + "-EN / -AR.pdf, their language) to the proposal email and add before the valid-until line: \"" + HOW_LINE_EN + "\"",
          en="Hello {name},\n\nThank you for your time today. To recap what we agreed:\n• Your main goal: {goal}\n• What we showed: {what}\n• Next step: I'll send the proposal for {service} by {date}.\n\nIf I missed anything, just reply here.\n" + SIGN_EN,
          ar="مرحباً {name}،\n\nشكراً لوقتكم اليوم. وتلخيصاً لما اتفقنا عليه:\n• هدفكم الرئيسي: {goal}\n• ما عرضناه: {what}\n• الخطوة التالية: سأرسل لكم العرض الخاص بـ{service} في موعد أقصاه {date}.\n\nإن فاتني أي شيء، يكفي الرد هنا.\n" + SIGN_AR,
          mail="Subject: Your Global Link proposal — {service}\n\nDear {name},\n\nThank you for your time today. As promised, the proposal for {service} is attached. It covers the scope we discussed, the timeline, the payment stages and what is included after go-live.\n\nThree points from our conversation:\n1. {point1}\n2. {point2}\n3. {point3}\n\nThe proposal is valid until {valid_until}. I'm happy to walk your team through it on a short call.\n\n" + EMAIL_SIGN),
@@ -409,9 +422,9 @@ SEQ_C = [
     dict(day="Day 2", goal="Show examples in their industry. Attach the website flyer for their industry (src/website-flyers W1–W12, EN front + AR back) or, for other industries, the website flyers overview in their language.",
          en="Hello {name}, here are a few sample websites we built for businesses like yours (in English and Arabic): {links}. Which style do you like most? From that I can send you a clear quote today. I'm also sending a two-page sheet with straight answers to the questions company owners ask us most about websites and business portals, and a one-page flyer with website examples for businesses like yours.\n" + SIGN_EN,
          ar="مرحباً {name}، إليكم بعض المواقع النموذجية التي صممناها لشركات مشابهة لنشاطكم (بالعربية والإنجليزية): {links}. أيّ أسلوب يعجبكم أكثر؟ وبناءً عليه أرسل لكم عرض سعر واضحاً اليوم. وأرسل لكم أيضاً ورقة من صفحتين تجيب بوضوح عن أكثر الأسئلة التي يطرحها علينا أصحاب الشركات حول المواقع الإلكترونية وبوابات الأعمال، ونشرة من صفحة واحدة فيها أمثلة لمواقع شركات مشابهة لنشاطكم.\n" + SIGN_AR),
-    dict(day="Day 5", goal="Remove effort: list what we need from them.",
-         en="Hello {name}, to make it easy: all we need to start is your logo, a few photos (or we use professional images), your services list and contact details. We write the English and Arabic text with you. Most one-page websites are ready within a week. Shall I send the quote?\n" + SIGN_EN,
-         ar="مرحباً {name}، لتسهيل الأمر: كل ما نحتاجه للبدء هو شعاركم، وبعض الصور (أو نستخدم صوراً احترافية)، وقائمة خدماتكم، وبيانات التواصل. ونكتب النصوص بالعربية والإنجليزية معكم. معظم مواقع الصفحة الواحدة تكون جاهزة خلال أسبوع. هل أرسل لكم عرض السعر؟\n" + SIGN_AR),
+    dict(day="Day 5", goal="Remove effort: list what we need from them. Attach the How a project works sheet (item 20ce, their language).",
+         en="Hello {name}, to make it easy: all we need to start is your logo, a few photos (or we use professional images), your services list and contact details. We write the English and Arabic text with you. Most one-page websites are ready within a week. " + HOW_LINE_EN + " Shall I send the quote?\n" + SIGN_EN,
+         ar="مرحباً {name}، لتسهيل الأمر: كل ما نحتاجه للبدء هو شعاركم، وبعض الصور (أو نستخدم صوراً احترافية)، وقائمة خدماتكم، وبيانات التواصل. ونكتب النصوص بالعربية والإنجليزية معكم. معظم مواقع الصفحة الواحدة تكون جاهزة خلال أسبوع. " + HOW_LINE_AR + " هل أرسل لكم عرض السعر؟\n" + SIGN_AR),
     dict(day="Day 10", goal="Close the loop politely.",
          en="Hello {name}, I'll stop following up so I don't fill your chat. Whenever you're ready for the website, just message here and we'll start within days. Thank you!\n" + SIGN_EN,
          ar="مرحباً {name}، سأتوقف عن المتابعة حتى لا أثقل عليكم بالرسائل. متى ما كنتم جاهزين للموقع، يكفي أن تراسلونا هنا وسنبدأ خلال أيام. شكراً لكم!\n" + SIGN_AR),
@@ -442,7 +455,11 @@ OBJ = [
     dict(q_en="\"Just send me the details.\"", q_ar="«أرسل لي التفاصيل فقط.»",
          a_en="Of course — I'll send a one-page flyer now. Since every company works a little differently, the most useful next step is a 20-minute look at your own process; then the proposal fits you instead of being general. A free 20-minute online demo on Microsoft Teams works well for this — reply with a day that suits you (Monday to Thursday) and our team will send the invite.",
          a_ar="بالتأكيد، سأرسل لكم نشرة من صفحة واحدة الآن. ولأن كل شركة تعمل بطريقة مختلفة قليلاً، فالخطوة الأنسب هي نظرة لمدة 20 دقيقة على طريقة عملكم، ليكون العرض مناسباً لكم لا عاماً. ويناسب ذلك عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، أخبرونا بيوم يناسبكم (من الإثنين إلى الخميس) وسيرسل لكم فريقنا الدعوة.",
-         next_en="Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well. Nurseries: send the nursery buyer Q&A sheet (item 20bk, EN or AR PDF). Schools & training centres: send the schools & training centres buyer Q&A sheet (item 20bz, EN or AR PDF). Websites, business portals and other custom systems: send the websites & portals buyer Q&A sheet (item 20bo, EN or AR PDF). Business portals: send the industry's portal flyer (items 20bq–20bt, 20cc) or, for an industry without one, the portal flyers overview sheet. Company websites: send the industry's website flyer (item 20bw, W1–W12) or the website flyers overview sheet."),
+         next_en="Send the matching service flyer (item 12) and offer two concrete times. Timesheet / payroll segments: send the AI timesheet reading buyer Q&A sheet (item 20bi, EN or AR PDF) as well. Nurseries: send the nursery buyer Q&A sheet (item 20bk, EN or AR PDF). Schools & training centres: send the schools & training centres buyer Q&A sheet (item 20bz, EN or AR PDF). Websites, business portals and other custom systems: send the websites & portals buyer Q&A sheet (item 20bo, EN or AR PDF). Business portals: send the industry's portal flyer (items 20bq–20bt, 20cc) or, for an industry without one, the portal flyers overview sheet. Company websites: send the industry's website flyer (item 20bw, W1–W12) or the website flyers overview sheet. Websites and portals, when they ask how it works or how long it takes: add the How a project works sheet (item 20ce, EN or AR PDF)."),
+    dict(q_en="\"How does it work, and how long does it take?\"", q_ar="«كيف يسير العمل، وكم يستغرق؟»",
+         a_en="In simple steps, all in writing. After a free 20-minute online demo on Microsoft Teams, you get a written quote within 24 hours: scope, timeline and a fixed price, paid in stages. Then we build it with you: you send your logo, photos and services, and we write the English and Arabic text together. A one-page website is ready for review within a week once we have your material, a company website takes 2–4 weeks depending on size, and a business portal usually a few weeks, built in stages so you test each stage as it lands. I can send you a two-page sheet that shows every step.",
+         a_ar="بخطوات بسيطة، وكلها مكتوبة. بعد عرض توضيحي مجاني عبر الإنترنت مدته 20 دقيقة على Microsoft Teams، تحصلون على عرض سعر مكتوب خلال 24 ساعة: نطاق العمل والجدول الزمني وسعر ثابت يُدفع على مراحل. ثم نبني معكم: ترسلون شعاركم وصوركم وخدماتكم، ونكتب معكم النصوص بالعربية والإنجليزية. يكون موقع الصفحة الواحدة جاهزاً للمراجعة خلال أسبوع بعد استلام المواد، ويستغرق موقع الشركة من أسبوعين إلى أربعة أسابيع حسب حجمه، أما بوابة الأعمال فتستغرق عادةً بضعة أسابيع، وتُبنى على مراحل تختبرون كل مرحلة منها فور جاهزيتها. ويمكنني أن أرسل لكم ورقة من صفحتين توضّح كل خطوة.",
+         next_en="Send the How a project works sheet (item 20ce, Global-Link-How-a-Project-Works-EN.pdf / -AR.pdf, their language), with the websites & portals buyer Q&A sheet (item 20bo) if they have not had it; then ask for a day (Monday to Thursday) for the demo. The timings must match the proposal you send."),
     dict(q_en="\"Not now — maybe next quarter.\"", q_ar="«ليس الآن، ربما في الربع القادم.»",
          a_en="Understood. Systems like this usually take a few weeks to set up, so if you'd like it running by then, it helps to see the demo now and plan calmly. If not, I'll note it and get back to you in the month you prefer — which month suits you?",
          a_ar="مفهوم. إعداد مثل هذه الأنظمة يستغرق عادةً بضعة أسابيع، فإذا رغبتم أن يكون جاهزاً بحلول ذلك الوقت، فمن المفيد مشاهدة العرض الآن والتخطيط بهدوء. وإن لم يكن ذلك مناسباً، سأدوّن ذلك وأتواصل معكم في الشهر الذي تفضّلونه. أيّ شهر يناسبكم؟",
@@ -503,6 +520,7 @@ SCRIPT_PREP = [
     "Websites, business portals and other custom systems (all segments not listed above): have the websites & portals buyer Q&A sheet (Global-Link-Websites-and-Portals-QA-EN.pdf / -AR.pdf, their language) ready and attach it to the recap.",
     "Business-portal segments with their own flyer (clinics, real estate, AC & MEP, fit-out, car rental, garages, laundry, pest control, events, engineering, trading, security, schools & training centres — the Attach column in \"What to show, per segment\"): have that industry's portal flyer (src/portal-flyers, EN front + AR back) ready and attach it to the recap; any other industry: the portal flyers overview sheet (Global-Link-Portal-Flyers-Overview-EN.pdf / -AR.pdf, their language).",
     "Company websites (sequence C enquiries, restaurants, IT partners, or any segment that asks about a website): have the industry's website flyer ready (src/website-flyers W1–W12, EN front + AR back: nurseries, contracting, clinics, real estate, restaurants, cleaning, salons, gyms, logistics, trading, IT, marine) and attach it to the recap; any other industry: the website flyers overview sheet (Global-Link-Website-Flyers-Overview-EN.pdf / -AR.pdf, their language).",
+    "Company websites and business portals: have the How a project works sheet (Global-Link-How-a-Project-Works-EN.pdf / -AR.pdf, their language) ready — it answers \"how does it work / how long does it take?\" and goes with the written quote.",
     "Microsoft Teams ready: camera and screen share tested, phone on silent, notifications off, a clean browser with no other client tabs (full checklist in the online demo kit).",
 ]
 
@@ -517,6 +535,7 @@ CLOSE = [
     ("Sending the proposal", [
         "Send within 2 working days of the demo, as PDF, by email + a short WhatsApp that it has arrived.",
         "In the email: 3 points from their own words, the start option, and the valid-until date.",
+        "Company websites and business portals: attach the How a project works sheet (item 20ce, their language) to the proposal email.",
         "Status → Proposal; day-0 of sequence B sent; next touch dated in the xlsx.",
     ]),
     ("Following up", [
@@ -538,6 +557,7 @@ CLOSE = [
 ]
 
 REVIEW = [
+    "v1.16 (26 Dec): the How a project works sheet (item 20ce, 2 A4 pages, EN / AR: six steps, timings, what we need, always in writing) is used for company-website and business-portal prospects — new objection \"How does it work, and how long does it take?\" (EN + AR), sequence C day 5 attaches it, the proposal email (sequence B day 0) carries it for websites / portals, the call prep, the close checklist and the Attach column (20 website / portal segments) name it. Check once: the timings (one-page review within a week, company website 2–4 weeks, portals a few weeks) and \"first year of website updates free\" match the proposal you send.",
     "v1.15 (26 Dec): day 5 for schools & training centres also attaches the business-portal flyer P14 for schools & training centres (item 20cc, A4, English front + Arabic back); the call prep and the \"Just send me the details\" next move name it too; the Attach column / Attachments sheet list it. Day 5 for schools now carries three items (walk-through offer, Q&A sheet, flyer), like trading and security — drop the flyer line there if it feels too long. The flyer leaves paying online out, as the Q&A sheet does.",
     "v1.14 (25 Dec): day 5 for schools & training centres also attaches the schools & training centres buyer Q&A sheet (item 20bz, 2 A4 pages, EN / AR); the \"Just send me the details\" answer and the call prep use it too. No prices, no paying-online claim, no named regulator in the sheet. Check once (from 20bz): the sheet says enquiries from the website, calls and WhatsApp are kept in one place — confirm the enquiry list is part of the build you offer.",
     "v1.13 (25 Dec): company-website flyers per industry (item 20bw). Day 5 for restaurants & cafés attaches website flyer W5 and day 5 for IT companies attaches the website flyers overview (for their clients, partner angle); sequence C day 2 attaches the website flyer for their industry or the overview; call prep and the \"Just send me the details\" next move use them too. Nurseries, contracting, clinics, real estate, cleaning and trading have a website flyer \"on request\" in the Attach column (their day 5 stays on the main offer). Check once: restaurants day 5 now offers the AI invoice read and a website flyer — drop the flyer line if you prefer one topic per message.",
