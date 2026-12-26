@@ -4,7 +4,7 @@ All copy in one place (EN + AR). Drafts only: nothing here has been sent to anyo
 No prospect data in this file (the repo is public). No prices except "One-page website from AED 2,500".
 Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Global Link team (20 Dec rule: Abrar is never named in Global Link material)."""
 
-VERSION = "v1.16 · 26 Dec 2026"
+VERSION = "v1.17 · 26 Dec 2026"
 SIGN_EN = "Global Link team · +971 50 524 2292 · global-link.ae"
 SIGN_AR = "فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
 EMAIL_SIGN = "Kind regards,\nGlobal Link team\nGlobal Link Technology Solutions, Abu Dhabi\n+971 50 524 2292 · info@global-link.ae · global-link.ae\nOnline demos Monday to Thursday"
@@ -379,6 +379,20 @@ for _s in SEG:
         _s["attach"].append("How a project works sheet (" + HOW_EN[:-7] + "-EN / -AR.pdf, their language) — with the proposal, or when they ask how it works / how long it takes")
 assert sum(_s["key"] in HOW_SEGS for _s in SEG) == len(HOW_SEGS)
 
+# v1.17 (26 Dec 2026, item 20ci): Project start checklist "what we need from you" (item 20ch, src/project-intake/dist,
+# 2 A4 pages EN / AR, tick boxes) for company-website and business-portal clients who said yes: new sequence B step
+# "On the written yes" (WhatsApp EN + AR, email EN) attaches it with the service agreement and first invoice; close
+# checklist (Closing, After the win) and the Attach column of the website / portal segments name it.
+# Wording only from the checklist itself (no prices, no payment %, no timings, no passwords asked for).
+START_EN, START_AR = "Global-Link-Project-Start-Checklist-EN.pdf", "Global-Link-Project-Start-Checklist-AR.pdf"
+START_LINE_EN = "I'm also attaching a two-page checklist of what we need from you to start: tick what you can send and send it in one email or WhatsApp. Items marked \"Needed to start\" let us begin; the rest can follow while we build."
+START_LINE_AR = "وأرفق لكم أيضاً قائمة من صفحتين بما نحتاجه منكم للبدء: ضعوا علامة على ما يمكنكم إرساله، وأرسلوه في بريد إلكتروني واحد أو عبر واتساب. البنود المعلَّمة بـ«مطلوب للبدء» تتيح لنا أن نبدأ، والباقي يمكن أن يصل أثناء التنفيذ."
+START_SEGS = HOW_SEGS
+for _s in SEG:
+    if _s["key"] in START_SEGS:
+        _s["attach"].append("Project start checklist (item 20ch, EN / AR) — after the yes")
+assert sum(_s["key"] in START_SEGS for _s in SEG) == len(START_SEGS)
+
 # ---------------------------------------------------------------- sequence A (no reply to the first message)
 SEQ_A = dict(
     title_en="Sequence A · first message had no reply", title_ar="المتابعة (أ) · لم يصل رد على الرسالة الأولى",
@@ -412,6 +426,10 @@ SEQ_B = [
          en="Hello {name},\n\nI'm planning our project start dates for the coming weeks. Would you like me to keep a start slot for {company}? The proposal is valid until {valid_until}. If the timing isn't right, just tell me and I'll check back later — no pressure.\n" + SIGN_EN,
          ar="مرحباً {name}،\n\nأقوم حالياً بتنظيم مواعيد بدء المشاريع للأسابيع القادمة. هل ترغبون في أن أحجز موعد بدء لـ{company}؟ العرض ساري حتى {valid_until}. وإن لم يكن التوقيت مناسباً، يكفي أن تخبروني وسأتواصل معكم لاحقاً، دون أي ضغط.\n" + SIGN_AR,
          mail="Subject: Start date for {company} — {service}\n\nDear {name},\n\nI'm planning project start dates for the coming weeks and wanted to check whether you'd like me to keep a slot for {company}. The proposal is valid until {valid_until}.\n\nIf you'd like to go ahead, reply to confirm the option you prefer and I'll send the service agreement and the first invoice. If the timing isn't right, just let me know and I'll check back later.\n\n" + EMAIL_SIGN),
+    dict(day="On the written yes", goal="Thank them, send the service agreement and the first invoice the same day (payment stages as in the quote). Company websites and business portals: attach the Project start checklist (item 20ch, " + START_EN[:-7] + "-EN / -AR.pdf, their language) so the build starts without a long back-and-forth. Other offers: leave the checklist sentence out. Status → Won only when the first payment is received.",
+         en="Hello {name},\n\nThank you for choosing Global Link — we're glad to start on {service} for {company}. I'm sending the service agreement and the first invoice by email today. " + START_LINE_EN + " Please never send passwords in chat, WhatsApp or email.\n" + SIGN_EN,
+         ar="مرحباً {name}،\n\nشكراً لاختياركم جلوبال لينك، ويسعدنا أن نبدأ العمل على {service} لـ{company}. سأرسل لكم اتفاقية الخدمة والفاتورة الأولى بالبريد الإلكتروني اليوم. " + START_LINE_AR + " ونرجو عدم إرسال كلمات المرور في المحادثات أو واتساب أو البريد الإلكتروني.\n" + SIGN_AR,
+         mail="Subject: Welcome to Global Link — {service} for {company}\n\nDear {name},\n\nThank you for choosing Global Link. Attached are the service agreement and the first invoice for {service}, with the payment stages as in your quote.\n\n" + START_LINE_EN + " You can simply reply to this email with the files.\n\nPlease never send passwords by email or WhatsApp: if hosting is needed, we set it up, or you add us as a user.\n\nOnce the first payment is received, we will confirm the kick-off date and the one person on your side who approves each stage.\n\n" + EMAIL_SIGN),
 ]
 
 # ---------------------------------------------------------------- sequence C (inbound website enquiry)
@@ -545,18 +563,20 @@ CLOSE = [
     ]),
     ("Closing", [
         "Written yes (email or WhatsApp) to the chosen option.",
-        "Service agreement and first invoice sent the same day (payment stages as in the template).",
+        "Service agreement and first invoice sent the same day (payment stages as in the template) — sequence B \"On the written yes\" message.",
+        "Company websites and business portals: attach the Project start checklist (item 20ch, their language) to that reply.",
         "First payment received → status Won → kick-off within 2 working days.",
         "Collect content and access (logo, staff list template, sample documents) before the kick-off.",
     ]),
     ("After the win", [
-        "Kick-off call: agree the test-version date and the one person who signs off each stage.",
+        "Kick-off call: agree the test-version date and the one person who signs off each stage; websites / portals: go through the Project start checklist — what arrived, what is still missing.",
         "Hand over the test version, then run the agreed check (for payroll: one parallel month) before go-live.",
         "At go-live: care plan start date, support contact, and ask for a short quote or reference once they're happy.",
     ]),
 ]
 
 REVIEW = [
+    "v1.17 (26 Dec): the Project start checklist (item 20ch, 2 A4 pages, EN / AR: what we need from you, tick boxes, \"Needed to start\" / \"Can follow\", no passwords) goes to company-website and business-portal clients who said yes — new sequence B step \"On the written yes\" (WhatsApp EN + AR, email EN) with the service agreement and first invoice; the close checklist (Closing, After the win) and the Attach column (20 website / portal segments) name it. Check once: the agreement and invoice are ready to go out the same day, and for a portal the quote names the first stage.",
     "v1.16 (26 Dec): the How a project works sheet (item 20ce, 2 A4 pages, EN / AR: six steps, timings, what we need, always in writing) is used for company-website and business-portal prospects — new objection \"How does it work, and how long does it take?\" (EN + AR), sequence C day 5 attaches it, the proposal email (sequence B day 0) carries it for websites / portals, the call prep, the close checklist and the Attach column (20 website / portal segments) name it. Check once: the timings (one-page review within a week, company website 2–4 weeks, portals a few weeks) and \"first year of website updates free\" match the proposal you send.",
     "v1.15 (26 Dec): day 5 for schools & training centres also attaches the business-portal flyer P14 for schools & training centres (item 20cc, A4, English front + Arabic back); the call prep and the \"Just send me the details\" next move name it too; the Attach column / Attachments sheet list it. Day 5 for schools now carries three items (walk-through offer, Q&A sheet, flyer), like trading and security — drop the flyer line there if it feels too long. The flyer leaves paying online out, as the Q&A sheet does.",
     "v1.14 (25 Dec): day 5 for schools & training centres also attaches the schools & training centres buyer Q&A sheet (item 20bz, 2 A4 pages, EN / AR); the \"Just send me the details\" answer and the call prep use it too. No prices, no paying-online claim, no named regulator in the sheet. Check once (from 20bz): the sheet says enquiries from the website, calls and WhatsApp are kept in one place — confirm the enquiry list is part of the build you offer.",

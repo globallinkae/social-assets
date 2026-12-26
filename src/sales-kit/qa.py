@@ -95,6 +95,23 @@ if not any('How a project works' in l for g, ls in CLOSE for l in ls): problems.
 for s in SEG:
     has = any('How a project works' in a for a in s['attach'])
     if has != (s['key'] in HOW_SEGS): problems.append(f"segment {s['key']}: How a project works in Attach {has}, expected {s['key'] in HOW_SEGS}")
+# v1.17: Project start checklist (../project-intake/dist, item 20ch) must exist; sequence B "On the written yes" carries the
+# line in EN, AR and the email; the close checklist (Closing + After the win) and Attach column (START_SEGS) name it
+for f in (START_EN, START_AR):
+    if not os.path.exists(D + '/../project-intake/dist/' + f): problems.append(f"Project start checklist missing: {f}")
+_yes = [b for b in SEQ_B if b['day'] == 'On the written yes']
+if not _yes: problems.append("sequence B: 'On the written yes' step missing")
+else:
+    _y = _yes[0]
+    if START_LINE_EN not in _y['en'] or START_LINE_AR not in _y['ar'] or START_LINE_EN not in _y['mail']: problems.append("sequence B On the written yes: Project start checklist line missing (EN, AR or email)")
+    if 'item 20ch' not in _y['goal']: problems.append("sequence B On the written yes: goal does not name item 20ch")
+    if 'passwords' not in _y['en'] or 'كلمات المرور' not in _y['ar'] or 'passwords' not in _y['mail']: problems.append("sequence B On the written yes: no-passwords line missing")
+_cl = dict(CLOSE)
+if not any('Project start checklist' in l for l in _cl.get('Closing', [])): problems.append("close checklist Closing: Project start checklist missing")
+if not any('Project start checklist' in l for l in _cl.get('After the win', [])): problems.append("close checklist After the win: Project start checklist missing")
+for s in SEG:
+    has = any('Project start checklist' in a for a in s['attach'])
+    if has != (s['key'] in START_SEGS): problems.append(f"segment {s['key']}: Project start checklist in Attach {has}, expected {s['key'] in START_SEGS}")
 for s in SEG:
     for k in need:
         if not s.get(k): problems.append(f"segment {s.get('key')}: missing {k}")
