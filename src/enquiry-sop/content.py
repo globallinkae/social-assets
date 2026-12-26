@@ -1,8 +1,8 @@
 """P8 · Enquiry-to-meeting SOP content (EN procedure; client messages EN + AR).
 Shared with the demo kit v1.1 (P6b): import MESSAGES / SLOT_GRID from here."""
 
-V = 'v1.9'
-DATE = '26 Dec 2026'
+V = 'v1.10'
+DATE = '27 Dec 2026'
 INFO = 'info@global-link.ae'
 SIGN_EN = 'Global Link support team · info@global-link.ae · global-link.ae'
 SIGN_AR = 'فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae'
@@ -38,7 +38,8 @@ STEPS = [
     ('5', 'Office visit asked', 'Never confirm a visit yourself. Send T7, ask Abrar (U1), wait for his answer.'),
     ('6', 'Remind', 'Route A: Bookings sends reminders. Route B: send T3 the working day before (by 16:00). On the call day, check at 09:30 that the meeting is still there.'),
     ('7', 'After the call', 'Nobody joined after 10 minutes → T4. Demo happened → status "Demo done"; Abrar sends the recap and the proposal himself (company websites and business portals: the proposal email carries the How a project works sheet, since v1.8); set the next-step date he gives you.'),
-    ('8', 'After a written yes (since v1.9)', 'A yes that reaches info@ or the WhatsApp line instead of Abrar → thank them in one line ("Thank you, we have passed this to the team; you will receive the agreement shortly."), forward it to Abrar the same working hour (U3) and set status "Proposal" → next step "agreement + invoice". Never send the agreement, the invoice, prices or payment terms yourself. Abrar sends the agreement, the first invoice and — for company websites and business portals — the Project start checklist (online demo kit message accept-web). Later, when the client asks what we need or sends only part of it, reply with START-ADD and attach the checklist again (rules below). Status "Won" only when Abrar confirms the first payment.'),
+    ('8', 'After a written yes (since v1.9)', 'A yes that reaches info@ or the WhatsApp line instead of Abrar → thank them in one line ("Thank you, we have passed this to the team; you will receive the agreement shortly."), forward it to Abrar the same working hour (U3) and set status "Proposal" → next step "agreement + invoice". Never send the agreement, the invoice, prices or payment terms yourself. Abrar sends the agreement, the first invoice and — for company websites and business portals — the Project start checklist (online demo kit message accept-web). Later, when the client asks what we need or sends only part of it, reply with START-ADD and attach the checklist again (rules below). Status "Won" only when Abrar confirms the first payment — then step 9.'),
+    ('9', 'Kick-off call (since v1.10)', 'Company websites and business portals only, and only after Abrar confirms the first payment (status "Won"; he tells you "paid — book the kick-off"). Book a kick-off Teams call from Abrar\'s shared calendar (never through Bookings — the private link is for 20-minute demos only): 30 minutes for a company website, 45 minutes for a business portal or system, Monday–Thursday on the slot grid (rules below). Send kick-invite (EN or AR, below) on WhatsApp and the same text in the Teams invitation. Abrar runs the call and sends the recap (delivery kit message kick-recap). In the log: Next step "Kick-off" with its date, Notes "Kick-off booked {date}"; after the call put the test-link date Abrar gives you in his calendar.'),
 ]
 
 SLOT_GRID = ['10:00', '10:45', '11:30', '12:15', '13:00', '13:45', '14:30']
@@ -106,7 +107,7 @@ STATUSES = [
     ('Call booked', 'Teams invitation sent and accepted (or not declined)'),
     ('Demo done', 'The call happened; Abrar sends recap and proposal'),
     ('Proposal', 'Abrar has sent a proposal'),
-    ('Won', 'The client signed or paid'),
+    ('Won', 'The client signed and Abrar confirmed the first payment; for websites / portals book the kick-off (step 9)'),
     ('Lost', 'No reply after 7 days, not a fit, or they said no (write why in Notes)'),
 ]
 SOURCE_LIST = ['Website form', 'Landing page form', 'WhatsApp', 'Email info@', 'Phone', 'Referral', 'Other']
@@ -335,6 +336,28 @@ ABRAR_MSGS = [
 ]
 # Booked demos need no message: the meeting appears in Abrar's Outlook calendar and his phone notifies him.
 
+# ---------------------------------------------------------------- v1.10: kick-off call (item 20ck, src/delivery-kit)
+# The kick-off agenda and the messages kick-invite / kick-recap live in the delivery & hand-over kit v1.2. KICK_INVITE is
+# imported from there so the staff text is identical (same EN + AR, same placeholders).
+import importlib.util as _ilu, os as _os
+_spec = _ilu.spec_from_file_location('gl_delivery_content', _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'delivery-kit', 'content.py'))
+_dk = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_dk)
+KICK_INVITE = [m for m in _dk.KICK_MSG if m['id'] == 'kick-invite'][0]
+KICK_INVITE = dict(code='kick-invite', en='Kick-off call invitation (after the first payment)', ar='دعوة مكالمة الانطلاق (بعد الدفعة الأولى)',
+    when='Company-website or business-portal client, only after Abrar confirms the first payment. Fill {client_contact}, {company} and {kickoff_date} (e.g. "Tuesday 5 January, 10:00 (UAE time)" / «الثلاثاء 5 يناير، الساعة 10:00 بتوقيت الإمارات»). Same text on WhatsApp and in the Teams invitation. Signed "Global Link", as in the delivery kit.',
+    subj_en='Kick-off call · {company} · Global Link', subj_ar='مكالمة الانطلاق · {company} · جلوبال لينك',
+    en_text=KICK_INVITE['en'], ar_text=KICK_INVITE['ar'])
+KICK_FILE = 'Work 2026-12 phase 2/20ck Kick-off call agenda in delivery kit/Global-Link-Delivery-Handover-Kit-v1.2.pdf'
+KICK_RULES = [
+    'Only for company-website and business-portal clients, and only after Abrar confirms the first payment as written in the proposal (status "Won"). No payment confirmed → no kick-off, even if the client asks; say the team will confirm a time shortly and tell Abrar.',
+    'Length: company website 30 minutes = one slot of the grid; business portal or system 45 minutes = two neighbouring slots (e.g. 10:00 + 10:45, so 15 minutes stay free before 11:30). A kick-off counts towards the 4 online meetings a day.',
+    'Same calendar rules as demos: Monday–Thursday 10:00–15:00, never over an existing entry, outside meetings win, 1 hour travel gap. Offer the first free slot from the next working day, within 2 working days of the payment (as the sales follow-up kit close checklist says); if it does not suit the client, offer 2 new slots (as in T6).',
+    'Always a Teams invitation from Abrar\'s shared calendar (Route B steps), title "Global Link kick-off — {company}", the client\'s contact and the person who approves each stage as attendees. Paste the kick-invite text into the invitation body and send the same text on WhatsApp.',
+    'Before the call: tell Abrar what arrived from the Project start checklist and what is missing (from the log Notes) — one line in his direct chat, or in the meeting notes.',
+    'Abrar runs the call (agenda in the delivery & hand-over kit v1.2, part 0) and sends kick-recap himself. Staff never discuss scope, prices, dates for the test link or go-live with the client.',
+    'After the call: put the first test-link date Abrar gives you in his calendar ("Test link due — {company}"), and in the log set Next step "Test link" with that date. Missing "Needed to start" items: one polite reminder after 2 working days (START-ADD), then tell Abrar.',
+]
+
 # ---------------------------------------------------------------- P9 appendix: Abrar's setup checklist
 SETUP_NOTE = 'ON HOLD until Abrar arranges it after Tuesday 22 Dec (he talks to the support team member first). Document only — nothing has been changed in any account.'
 SETUP = [
@@ -367,6 +390,7 @@ SETUP = [
 ]
 
 REVIEW = [
+    'v1.10 (27 Dec 2026, item 20cl): the kick-off call (delivery & hand-over kit v1.2, item 20ck) joins the procedure — new step 9 "Kick-off call": after Abrar confirms the first payment of a company-website or business-portal client, staff book a kick-off Teams call from his shared calendar (never through the private Bookings link): 30 minutes = one grid slot for a website, 45 minutes = two neighbouring slots for a portal / system, counted in the 4-a-day limit; staff send the delivery kit message kick-invite (EN + AR, text imported unchanged); Abrar runs the call and sends kick-recap; the test-link date goes into his calendar and the log. Status "Won" now means signed + first payment confirmed. Choices taken — check once: staff (not Abrar) send kick-invite; first free slot within 2 working days of the payment; one reminder for missing items after 2 working days.',
     'v1.9 (26 Dec 2026, item 20cj): the Project start checklist (item 20ch, 2 A4 pages, EN / AR: what we need from you, tick boxes, "Needed to start" / "Can follow", no passwords) — new step 8 "After a written yes" (staff thank in one line, forward the yes to Abrar with new message U3, never send the agreement, invoice or prices; status Won only when Abrar confirms the first payment), table + rules for the checklist (incoming material into the client\'s project folder, log what arrived / what is missing, passwords or ID / bank details sent by mistake → ask the client to delete, tell Abrar), add-on line START-ADD (EN + AR) when an accepted client asks what we need. The first copy goes from Abrar with the agreement (online demo kit v1.14 message accept-web; sales follow-up kit v1.17 sequence B "On the written yes"). Arabic written and checked by Claude. Check once: which folder staff should save client material in, and whether she may see invoices.',
     'v1.8 (26 Dec 2026, item 20cg): the How a project works sheet (item 20ce, 2 A4 pages, EN / AR: six steps, timings, what we need, always in writing; no prices) joins the staff replies for company-website and business-portal enquiries — new table + rules, add-on line HOW-ADD (EN + AR) after the Q&A sheet / flyer line or in T9, ONLY when the client asks how it works, how long it takes or what happens after the demo; step 3, T9 "when" line and the attachment rule updated; step 7: Abrar attaches the sheet to the proposal email for websites / portals. Same file and wording as the sales follow-up kit v1.16 and the online demo kit v1.13. Arabic written and checked by Claude. Check once: the timings on the sheet match the proposal you send.',
     'v1.7 (26 Dec 2026, item 20cd): the business-portal flyer table gets P14 schools & training centres (item 20cc, one A4 page, English front + Arabic back; paying online left out as in the Q&A sheet) — now 14 industries. New flyer rule: a training centre / institute / private school asking for a system gets flyer P14 together with the schools & training centres Q&A sheet (not the websites & portals sheet), FLYER-ADD as usual; nurseries keep the nursery sheet and get no portal flyer. FLYER-ADD "when" line updated. Same file as the sales follow-up kit v1.15 day 5 and the online demo kit v1.12 schools recap. Check once: a school enquiry now gets two PDFs (Q&A sheet + flyer), like other portal enquiries.',

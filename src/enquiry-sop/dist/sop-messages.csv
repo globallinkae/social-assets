@@ -213,6 +213,30 @@ HOW-ADD,"Add-on line · How a project works sheet (websites / portals, when they
 HOW-ADD,"Add-on line · How a project works sheet (websites / portals, when they ask how it works)","Company-website or business-portal enquiry that asks how it works, how long it takes or what happens after the demo. Put it after the Q&A sheet / flyer line (T1 / T1b / T1c) or after the Q&A sheet sentence in T9. Attach Global-Link-How-a-Project-Works-EN.pdf or Global-Link-How-a-Project-Works-AR.pdf (their language).",AR,,وأرفقنا أيضاً ورقة من صفحتين توضّح كيف يسير المشروع معنا خطوة بخطوة، وكم تستغرق كل خطوة عادةً.
 START-ADD,Add-on line · Project start checklist (accepted website / portal clients),"Company-website or business-portal client who has accepted the quote and asks what we need, or sent only part of the material. Put it after your thank-you line; attach Global-Link-Project-Start-Checklist-EN.pdf or Global-Link-Project-Start-Checklist-AR.pdf (their language).",EN,,"We have attached again the two-page checklist of what we need from you to start: tick what you can send and send it in one email or WhatsApp. Items marked ""Needed to start"" let us begin; the rest can follow while we build. Please never send passwords in chat, WhatsApp or email."
 START-ADD,Add-on line · Project start checklist (accepted website / portal clients),"Company-website or business-portal client who has accepted the quote and asks what we need, or sent only part of the material. Put it after your thank-you line; attach Global-Link-Project-Start-Checklist-EN.pdf or Global-Link-Project-Start-Checklist-AR.pdf (their language).",AR,,وأرفقنا لكم مرة أخرى القائمة المكوّنة من صفحتين بما نحتاجه منكم للبدء: ضعوا علامة على ما يمكنكم إرساله، وأرسلوه في بريد إلكتروني واحد أو عبر واتساب. البنود المعلَّمة بـ«مطلوب للبدء» تتيح لنا أن نبدأ، والباقي يمكن أن يصل أثناء التنفيذ. ونرجو عدم إرسال كلمات المرور في المحادثات أو واتساب أو البريد الإلكتروني.
+kick-invite,Kick-off call invitation (after the first payment),"Company-website or business-portal client, only after Abrar confirms the first payment. Fill {client_contact}, {company} and {kickoff_date} (e.g. ""Tuesday 5 January, 10:00 (UAE time)"" / «الثلاثاء 5 يناير، الساعة 10:00 بتوقيت الإمارات»). Same text on WhatsApp and in the Teams invitation. Signed ""Global Link"", as in the delivery kit.",EN,Kick-off call · {company} · Global Link,"Hello {client_contact},
+
+Thank you for confirming. To start the {company} project, we would like a short kick-off call on Microsoft Teams on {kickoff_date}. The invitation will reach you by email.
+
+Before the call, if you can:
+- Send the items marked ""Needed to start"" on the Project start checklist
+- Ask the person who will approve each stage to join
+
+On the call we agree what has arrived, what is still missing and the date of your first test link.
+
+Thank you,
+Global Link"
+kick-invite,Kick-off call invitation (after the first payment),"Company-website or business-portal client, only after Abrar confirms the first payment. Fill {client_contact}, {company} and {kickoff_date} (e.g. ""Tuesday 5 January, 10:00 (UAE time)"" / «الثلاثاء 5 يناير، الساعة 10:00 بتوقيت الإمارات»). Same text on WhatsApp and in the Teams invitation. Signed ""Global Link"", as in the delivery kit.",AR,مكالمة الانطلاق · {company} · جلوبال لينك,"مرحباً {client_contact}،
+
+شكراً لتأكيدكم. لبدء مشروع {company}، نودّ عقد مكالمة انطلاق قصيرة عبر Microsoft Teams في {kickoff_date}، وستصلكم الدعوة بالبريد الإلكتروني.
+
+قبل المكالمة، إن أمكن:
+- إرسال البنود المعلَّمة بـ«مطلوب للبدء» في قائمة ما نحتاجه للبدء
+- دعوة الشخص الذي سيعتمد كل مرحلة إلى حضور المكالمة
+
+خلال المكالمة نتفق على ما وصلنا، وما لا يزال ناقصاً، وموعد أول رابط تجريبي.
+
+شكراً لكم،
+جلوبال لينك"
 U1,Visit request — please decide,"To Abrar, direct chat only",EN,,"VISIT REQUEST · PLEASE DECIDE
 Ref: {ref}
 Name: {name} · Company: {company} ({emirate})

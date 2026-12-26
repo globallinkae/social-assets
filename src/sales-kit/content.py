@@ -4,7 +4,7 @@ All copy in one place (EN + AR). Drafts only: nothing here has been sent to anyo
 No prospect data in this file (the repo is public). No prices except "One-page website from AED 2,500".
 Placeholders: {company} {name} {service} {date} {valid_until}. Sign-off: Global Link team (20 Dec rule: Abrar is never named in Global Link material)."""
 
-VERSION = "v1.17 · 26 Dec 2026"
+VERSION = "v1.18 · 27 Dec 2026"
 SIGN_EN = "Global Link team · +971 50 524 2292 · global-link.ae"
 SIGN_AR = "فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae"
 EMAIL_SIGN = "Kind regards,\nGlobal Link team\nGlobal Link Technology Solutions, Abu Dhabi\n+971 50 524 2292 · info@global-link.ae · global-link.ae\nOnline demos Monday to Thursday"
@@ -565,17 +565,18 @@ CLOSE = [
         "Written yes (email or WhatsApp) to the chosen option.",
         "Service agreement and first invoice sent the same day (payment stages as in the template) — sequence B \"On the written yes\" message.",
         "Company websites and business portals: attach the Project start checklist (item 20ch, their language) to that reply.",
-        "First payment received → status Won → kick-off within 2 working days.",
+        "First payment received → status Won → kick-off within 2 working days: websites / portals — Abrar tells the support team \"paid — book the kick-off\"; they book the Teams call from his calendar (website 30 min, portal / system 45 min) and send kick-invite (enquiry SOP v1.10 step 9; text in the delivery & hand-over kit v1.2).",
         "Collect content and access (logo, staff list template, sample documents) before the kick-off.",
     ]),
     ("After the win", [
-        "Kick-off call: agree the test-version date and the one person who signs off each stage; websites / portals: go through the Project start checklist — what arrived, what is still missing.",
+        "Kick-off call (agenda: delivery & hand-over kit v1.2, part 0): agree the test-version date and the one person who signs off each stage; websites / portals: go through the Project start checklist — what arrived, what is still missing. Send kick-recap the same day; new requests outside the signed quote → a separate quote, never promised on the call.",
         "Hand over the test version, then run the agreed check (for payroll: one parallel month) before go-live.",
         "At go-live: care plan start date, support contact, and ask for a short quote or reference once they're happy.",
     ]),
 ]
 
 REVIEW = [
+    "v1.18 (27 Dec): the kick-off call (item 20ck, delivery & hand-over kit v1.2) in the close checklist — Closing: after the first payment the support team books the kick-off Teams call within 2 working days (website 30 min, portal / system 45 min) and sends kick-invite, as in the enquiry SOP v1.10 step 9; After the win: the kick-off follows the delivery kit agenda (part 0), kick-recap the same day, out-of-scope requests go to a separate quote. No message text changed. Check once: kick-off only after the first payment (not on the signature alone).",
     "v1.17 (26 Dec): the Project start checklist (item 20ch, 2 A4 pages, EN / AR: what we need from you, tick boxes, \"Needed to start\" / \"Can follow\", no passwords) goes to company-website and business-portal clients who said yes — new sequence B step \"On the written yes\" (WhatsApp EN + AR, email EN) with the service agreement and first invoice; the close checklist (Closing, After the win) and the Attach column (20 website / portal segments) name it. Check once: the agreement and invoice are ready to go out the same day, and for a portal the quote names the first stage.",
     "v1.16 (26 Dec): the How a project works sheet (item 20ce, 2 A4 pages, EN / AR: six steps, timings, what we need, always in writing) is used for company-website and business-portal prospects — new objection \"How does it work, and how long does it take?\" (EN + AR), sequence C day 5 attaches it, the proposal email (sequence B day 0) carries it for websites / portals, the call prep, the close checklist and the Attach column (20 website / portal segments) name it. Check once: the timings (one-page review within a week, company website 2–4 weeks, portals a few weeks) and \"first year of website updates free\" match the proposal you send.",
     "v1.15 (26 Dec): day 5 for schools & training centres also attaches the business-portal flyer P14 for schools & training centres (item 20cc, A4, English front + Arabic back); the call prep and the \"Just send me the details\" next move name it too; the Attach column / Attachments sheet list it. Day 5 for schools now carries three items (walk-through offer, Q&A sheet, flyer), like trading and security — drop the flyer line there if it feels too long. The flyer leaves paying online out, as the Q&A sheet does.",

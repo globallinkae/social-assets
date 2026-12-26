@@ -53,6 +53,10 @@ for X in (FLYER_ADD, FLYER_ADD_O, WEB_FLYER_ADD, WEB_FLYER_ADD_O, HOW_ADD, START
     if X is HOW_ADD:
         md += ['**How a project works sheet (v1.8)** — two A4 pages, company websites & business portals, no prices: `' + HOW_SHEET['file_en'] + '` / `' + HOW_SHEET['file_ar'] + '`', ''] + [f'- {r}' for r in HOW_RULES] + ['']
     md += [f'### {X["code"]} · {X["en"]} · {X["ar"]}', '', f'*When:* {X["when"]}', '', '**EN**', '', '```', X['en_text'], '```', '', '**AR**', '', '```', X['ar_text'], '```', '']
+K = KICK_INVITE
+md += ['**Kick-off call (v1.10)** — after the first payment, company websites & business portals; agenda in the delivery & hand-over kit v1.2 (OneDrive `' + KICK_FILE + '`)', ''] + [f'- {r}' for r in KICK_RULES] + ['']
+md += [f'### {K["code"]} · {K["en"]} · {K["ar"]}', '', f'*When:* {K["when"]}', '', f'**EN** · Subject: {K["subj_en"]}', '', '```', K['en_text'], '```', '',
+       f'**AR** · الموضوع: {K["subj_ar"]}', '', '```', K['ar_text'], '```', '']
 for m in MESSAGES:
     md += [f'### {m["code"]} · {m["en"]} · {m["ar"]}', '', f'*When:* {m["when"]}', '', f'**EN** · Subject: {m["subj_en"]}', '', '```', m['en_text'], '```', '',
            f'**AR** · الموضوع: {m["subj_ar"]}', '', '```', m['ar_text'], '```', '']
@@ -73,6 +77,8 @@ with open(DIST + '/sop-messages.csv', 'w', newline='', encoding='utf-8-sig') as 
     w.writerow([QA_ADD['code'], QA_ADD['en'], QA_ADD['when'], 'EN', '', QA_ADD['en_text']]); w.writerow([QA_ADD['code'], QA_ADD['en'], QA_ADD['when'], 'AR', '', QA_ADD['ar_text']])
     for X in (FLYER_ADD, FLYER_ADD_O, WEB_FLYER_ADD, WEB_FLYER_ADD_O, HOW_ADD, START_ADD):
         w.writerow([X['code'], X['en'], X['when'], 'EN', '', X['en_text']]); w.writerow([X['code'], X['en'], X['when'], 'AR', '', X['ar_text']])
+    K = KICK_INVITE
+    w.writerow([K['code'], K['en'], K['when'], 'EN', K['subj_en'], K['en_text']]); w.writerow([K['code'], K['en'], K['when'], 'AR', K['subj_ar'], K['ar_text']])
     for c, n, t in ABRAR_MSGS: w.writerow([c, n, 'To Abrar, direct chat only', 'EN', '', t])
 
 # ================================================================ xlsx log
@@ -240,6 +246,11 @@ for X in (FLYER_ADD, FLYER_ADD_O, WEB_FLYER_ADD, WEB_FLYER_ADD_O, HOW_ADD, START
         h.append("<ul class=r>" + ''.join(f'<li>{E(r)}</li>' for r in HOW_RULES) + "</ul>")
     h.append(f"<div class=mhd><b><i>{X['code']}</i>{E(X['en'])}</b><span>{E(X['ar'])}</span></div><div class=when>{E(X['when'])}</div>")
     h.append(f"<div class=pair><div class=msg><div class=k>EN · line to insert</div>{EB(X['en_text'])}</div><div class='msg ar'><div class=k>عربي · السطر المضاف</div>{EB(X['ar_text'])}</div></div>")
+K = KICK_INVITE
+h.append("<h3>Kick-off call (v1.10)</h3><p class=lead>Company websites &amp; business portals, only after Abrar confirms the first payment. Website 30 minutes (one slot), portal or system 45 minutes (two neighbouring slots). Agenda: delivery &amp; hand-over kit v1.2, part 0.</p>")
+h.append("<ul class=r>" + ''.join(f'<li>{E(r)}</li>' for r in KICK_RULES) + "</ul>")
+h.append(f"<div class=mhd><b><i>{K['code']}</i>{E(K['en'])}</b><span>{E(K['ar'])}</span></div><div class=when>{E(K['when'])}</div>")
+h.append(f"<div class=pair><div class=msg><div class=k>EN · subject: {E(K['subj_en'])}</div>{EB(K['en_text'])}</div><div class='msg ar'><div class=k>عربي · الموضوع: {E(K['subj_ar'])}</div>{EB(K['ar_text'])}</div></div>")
 for i, m in enumerate(MESSAGES):
     if i in (): h.append("<div class=sec></div>")
     h.append(f"<div class=mhd><b><i>{m['code']}</i>{E(m['en'])}</b><span>{E(m['ar'])}</span></div><div class=when>{E(m['when'])}</div>")

@@ -109,6 +109,11 @@ else:
 _cl = dict(CLOSE)
 if not any('Project start checklist' in l for l in _cl.get('Closing', [])): problems.append("close checklist Closing: Project start checklist missing")
 if not any('Project start checklist' in l for l in _cl.get('After the win', [])): problems.append("close checklist After the win: Project start checklist missing")
+# v1.18: kick-off call (item 20ck) in the close checklist: Closing names kick-invite + the SOP step, After the win the delivery-kit agenda + kick-recap
+if not any('kick-invite' in l and 'SOP v1.10' in l for l in _cl.get('Closing', [])): problems.append("close checklist Closing: kick-invite / enquiry SOP v1.10 step 9 missing")
+if not any('delivery & hand-over kit' in l and 'kick-recap' in l for l in _cl.get('After the win', [])): problems.append("close checklist After the win: delivery kit kick-off agenda / kick-recap missing")
+_dk = open(D + '/../delivery-kit/content.py', encoding='utf-8').read()
+if "id='kick-invite'" not in _dk or "id='kick-recap'" not in _dk: problems.append("delivery kit: kick-invite / kick-recap messages missing")
 for s in SEG:
     has = any('Project start checklist' in a for a in s['attach'])
     if has != (s['key'] in START_SEGS): problems.append(f"segment {s['key']}: Project start checklist in Attach {has}, expected {s['key'] in START_SEGS}")
