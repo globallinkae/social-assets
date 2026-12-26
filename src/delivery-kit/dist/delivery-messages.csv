@@ -1,4 +1,54 @@
 ﻿product,message,day,goal,sent_by,language,text
+Website / system (kick-off),kick-invite,After the first payment,Kick-off call on Teams + what to send before it,Global Link → client,EN,"Hello {client_contact},
+
+Thank you for confirming. To start the {company} project, we would like a short kick-off call on Microsoft Teams on {kickoff_date}. The invitation will reach you by email.
+
+Before the call, if you can:
+- Send the items marked ""Needed to start"" on the Project start checklist
+- Ask the person who will approve each stage to join
+
+On the call we agree what has arrived, what is still missing and the date of your first test link.
+
+Thank you,
+Global Link"
+Website / system (kick-off),kick-invite,After the first payment,Kick-off call on Teams + what to send before it,Global Link → client,AR,"مرحباً {client_contact}،
+
+شكراً لتأكيدكم. لبدء مشروع {company}، نودّ عقد مكالمة انطلاق قصيرة عبر Microsoft Teams في {kickoff_date}، وستصلكم الدعوة بالبريد الإلكتروني.
+
+قبل المكالمة، إن أمكن:
+- إرسال البنود المعلَّمة بـ«مطلوب للبدء» في قائمة ما نحتاجه للبدء
+- دعوة الشخص الذي سيعتمد كل مرحلة إلى حضور المكالمة
+
+خلال المكالمة نتفق على ما وصلنا، وما لا يزال ناقصاً، وموعد أول رابط تجريبي.
+
+شكراً لكم،
+جلوبال لينك"
+Website / system (kick-off),kick-recap,Kick-off day,"What we agreed: approver, missing items, first test link",Global Link → client,EN,"Hello {client_contact},
+
+Thank you for your time today. What we agreed:
+- Approves each stage on your side: {signoff_name}
+- Still needed from you: {missing_items}
+- Your first test link: {test_date}
+
+Open points: {point1}; {point2}.
+
+Please send the missing items by email to info@global-link.ae or here on WhatsApp. Please never send passwords in chat, WhatsApp or email.
+
+Thank you,
+Global Link"
+Website / system (kick-off),kick-recap,Kick-off day,"What we agreed: approver, missing items, first test link",Global Link → client,AR,"مرحباً {client_contact}،
+
+شكراً لوقتكم اليوم. ما اتفقنا عليه:
+- الشخص الذي يعتمد كل مرحلة من جهتكم: {signoff_name}
+- ما نحتاجه منكم بعد: {missing_items}
+- أول رابط تجريبي: {test_date}
+
+نقاط مفتوحة: {point1}، {point2}.
+
+نرجو إرسال البنود الناقصة بالبريد الإلكتروني إلى ⁦info@global-link.ae⁩ أو هنا عبر واتساب، ونرجو عدم إرسال كلمات المرور في المحادثات أو واتساب أو البريد الإلكتروني.
+
+شكراً لكم،
+جلوبال لينك"
 Business website,web-review,Before go-live,Site ready for the client's final check,Global Link → client,EN,"Good morning {client_contact},
 
 The new {company} website is ready for your final check: https://{test_url}

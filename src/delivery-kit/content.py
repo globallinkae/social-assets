@@ -4,7 +4,7 @@ For business websites and systems (after the sale: test version → go-live → 
 Internal drafts. Nothing here is sent by the scheduled run; Abrar / the team send each message themselves.
 No prices, no passwords, no client names, no number of change rounds (taken from each client's own proposal)."""
 
-VERSION = 'v1.1 (17 Dec 2026)'
+VERSION = 'v1.2 (26 Dec 2026)'
 
 PLACEHOLDERS = {
     'client_contact': 'first name of the client contact',
@@ -22,6 +22,10 @@ PLACEHOLDERS = {
     'system': 'filled per system (see the system table)',
     'staff_name': 'first name of the staff member (welcome texts)',
     'point1': 'first open point', 'point2': 'second open point',
+    'kickoff_date': 'day and time of the kick-off call (Mon–Thu 10:00–15:00 Dubai)',
+    'signoff_name': 'name of the client person who approves each stage',
+    'missing_items': 'items still missing from the Project start checklist, with dates',
+    'test_date': 'agreed date of the first test link (or first portal stage)',
 }
 
 RULES = [
@@ -42,6 +46,97 @@ PRODUCTS = [
     dict(key='qms', en='ISO 9001 quality portal', ar='بوابة إدارة الجودة ISO 9001', tpl='SYS-QMS'),
     dict(key='nur', en='Nursery platform', ar='منصة الحضانات', tpl='SYS-NURSERY'),
     dict(key='ai', en='AI document reading', ar='قراءة المستندات بالذكاء الاصطناعي', tpl='AI-DOC'),
+]
+
+# ---------------------------------------------------------------- kick-off call (v1.2, 26 Dec 2026, item 20ck)
+# The step between the written yes (online demo kit accept-web + Project start checklist, src/project-intake) and the
+# build. Wording reuses the checklist, the "How a project works" sheet (src/project-steps) and the ground rules above.
+KICK_PREP = [
+    "Signed agreement and first payment as written in the proposal (Abrar confirms). Status Won in the enquiry log.",
+    "Project start checklist sent with the acceptance (demo kit message accept-web); what arrived and what is missing logged in the client's project folder.",
+    "Teams invitation from the shared calendar, Monday–Thursday 10:00–15:00 Dubai (enquiry SOP slot grid): 30 minutes for a company website, 45 minutes for a business portal or system. Send kick-invite.",
+    "Open before the call: the signed quote (scope), the checklist with ticks, the demo-set websites or the portal sample screens, the client's project folder.",
+    "Camera and screen share tested, notifications off, no other client's data on screen.",
+]
+KICK_AGENDA = [
+    ('web', 'Company website · 30 minutes', [
+        ('0–3', 'Welcome and roles', "Who is on the call. Name the one person who approves each stage, and a backup."),
+        ('3–10', 'Project start checklist', "Line by line: what arrived, what is missing. A date for every \"Needed to start\" item still open."),
+        ('10–16', 'Pages and languages', "Confirm the pages, sections and English / Arabic from the signed quote. Anything new goes on a list for a separate quote — never promised on the call."),
+        ('16–21', 'Style', "Two or three demo-set websites they like; colours; their photos or professional images we suggest."),
+        ('21–25', 'Domain, hosting and form', "Who holds the domain. We set hosting up, or they add us as a user — no passwords on the call, in chat or email. Where enquiries from the form go."),
+        ('25–30', 'Dates and next step', "Date of the first test link; changes come back in one list on WhatsApp; go-live after their written \"Approved\". Recap message today."),
+    ]),
+    ('sys', 'Business portal or system · 45 minutes', [
+        ('0–5', 'Welcome and roles', "Who is on the call. Name the one person who approves each stage, a backup, and the administrator who will create staff accounts."),
+        ('5–15', 'Their work today', "For the first stage only: they share the forms and Excel sheets they use now. Sample rows or hidden columns — no salaries, ID or bank numbers on screen."),
+        ('15–22', 'First stage scope', "What the signed quote puts in the first stage and what comes later. New ideas go on a list for later quotes — never promised on the call."),
+        ('22–30', 'Roles and accounts', "Who signs in and what each role sees and does. Accounts are created with them on a later call; each person sets their own password."),
+        ('30–36', 'Lists', "Our Excel template: which lists, who fills them, by when. We import them and check them with the client."),
+        ('36–41', 'Training and test', "Teams to train (one short online session per team, English and Arabic); the test period as written in the proposal."),
+        ('41–45', 'Dates and next step', "Date of the test version (or first stage). Recap message today."),
+    ]),
+]
+KICK_AFTER = [
+    "Send kick-recap the same day (their language).",
+    "Website / system checklist: tick \"Kick-off call held\" and write the name of the person who approves each stage.",
+    "Missing \"Needed to start\" items: log them with dates; if nothing has arrived after 2 working days, one polite reminder.",
+    "New requests outside the signed quote: list them for Abrar (separate quote). Nothing is added to the scope on the call.",
+    "Put the test-link date in the Global Link calendar.",
+]
+KICK_MSG = [
+    dict(id='kick-invite', day='After the first payment', goal='Kick-off call on Teams + what to send before it',
+         en="""Hello {client_contact},
+
+Thank you for confirming. To start the {company} project, we would like a short kick-off call on Microsoft Teams on {kickoff_date}. The invitation will reach you by email.
+
+Before the call, if you can:
+- Send the items marked "Needed to start" on the Project start checklist
+- Ask the person who will approve each stage to join
+
+On the call we agree what has arrived, what is still missing and the date of your first test link.
+
+Thank you,
+Global Link""",
+         ar="""مرحباً {client_contact}،
+
+شكراً لتأكيدكم. لبدء مشروع {company}، نودّ عقد مكالمة انطلاق قصيرة عبر Microsoft Teams في {kickoff_date}، وستصلكم الدعوة بالبريد الإلكتروني.
+
+قبل المكالمة، إن أمكن:
+- إرسال البنود المعلَّمة بـ«مطلوب للبدء» في قائمة ما نحتاجه للبدء
+- دعوة الشخص الذي سيعتمد كل مرحلة إلى حضور المكالمة
+
+خلال المكالمة نتفق على ما وصلنا، وما لا يزال ناقصاً، وموعد أول رابط تجريبي.
+
+شكراً لكم،
+جلوبال لينك"""),
+    dict(id='kick-recap', day='Kick-off day', goal='What we agreed: approver, missing items, first test link',
+         en="""Hello {client_contact},
+
+Thank you for your time today. What we agreed:
+- Approves each stage on your side: {signoff_name}
+- Still needed from you: {missing_items}
+- Your first test link: {test_date}
+
+Open points: {point1}; {point2}.
+
+Please send the missing items by email to info@global-link.ae or here on WhatsApp. Please never send passwords in chat, WhatsApp or email.
+
+Thank you,
+Global Link""",
+         ar="""مرحباً {client_contact}،
+
+شكراً لوقتكم اليوم. ما اتفقنا عليه:
+- الشخص الذي يعتمد كل مرحلة من جهتكم: {signoff_name}
+- ما نحتاجه منكم بعد: {missing_items}
+- أول رابط تجريبي: {test_date}
+
+نقاط مفتوحة: {point1}، {point2}.
+
+نرجو إرسال البنود الناقصة بالبريد الإلكتروني إلى ⁦info@global-link.ae⁩ أو هنا عبر واتساب، ونرجو عدم إرسال كلمات المرور في المحادثات أو واتساب أو البريد الإلكتروني.
+
+شكراً لكم،
+جلوبال لينك"""),
 ]
 
 # ---------------------------------------------------------------- website messages
@@ -131,6 +226,10 @@ Global Link""",
 ]
 
 WEB_CHECK = [
+    ("Start (kick-off)", [
+        "Kick-off call held (30 min, see the kick-off agenda); the person who approves each stage named: ______",
+        "kick-recap sent the same day; missing \"Needed to start\" items logged with dates.",
+    ]),
     ("Before the client's final check", [
         "Every page EN + AR on a phone (390 px) and a computer: no overflow, no lorem ipsum, no placeholder phone / email, no broken images.",
         "Arabic read in full by Claude; brand spelled جلوبال لينك; numbers and phone numbers read left-to-right.",
@@ -377,7 +476,7 @@ Tips: one page per photo, flat and in good light. Unclear entries are flagged �
 
 SYS_CHECK_COMMON = [
     ("Before the test version", [
-        "Kick-off call held; the one person who signs off each stage named: ______",
+        "Kick-off call held (45 min, see the kick-off agenda); kick-recap sent; the one person who signs off each stage named: ______",
         "Client lists imported from the Excel template and checked with the client.",
         "Roles and accounts created with the client on a call — no passwords sent in writing.",
         "English and Arabic screens and PDFs read in full; brand spelled جلوبال لينك.",
@@ -399,6 +498,7 @@ SYS_CHECK_COMMON = [
 ]
 
 REVIEW = [
+    "Kick-off (v1.2): the invitation waits for the first payment, as the proposal stages say — change kick-invite's \"day\" if Abrar wants the call earlier. 30 / 45 minutes and the 2-working-day reminder are suggestions.",
     "Arabic written and checked by Claude (formal MSA, same wording as the sales kit and landing pages). Abrar to read the Arabic before first use.",
     "Security lines (daily off-server backups, uptime monitoring, audit log) repeat the proposal templates — confirm they are true for each server before sending.",
     "\"Bug fixes free for 60 days after go-live\" and \"website updates free in the first year\" come from the proposal templates (agreed 8 Dec) — change both here if the terms change.",

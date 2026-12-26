@@ -19,6 +19,8 @@ shutil.copy(D + '/../sales-flyers/img/logo.png', OUT + '/logo.png')
 
 # ------------------------------------------------------------ expand messages
 ROWS = []  # product, id, day, goal, who sends, language, text
+for m in KICK_MSG:
+    for L in ('en', 'ar'): ROWS.append(('Website / system (kick-off)', m['id'], m['day'], m['goal'], 'Global Link → client', L.upper(), m[L]))
 for m in WEB_MSG:
     for L in ('en', 'ar'): ROWS.append(('Business website', m['id'], m['day'], m['goal'], 'Global Link → client', L.upper(), m[L]))
 for s in SYS:
@@ -40,7 +42,15 @@ md = [f"# Global Link · delivery & hand-over kit ({VERSION})", "",
       "Internal drafts for the step after the sale: test version → go-live → first 60 days. **Nothing has been sent.** Sources: GitHub `src/delivery-kit/` (content.py).", "",
       "## Ground rules", ""] + [f"- {x}" for x in RULES] + ["", "## Placeholders", "", "| Placeholder | Fill with |", "|---|---|"] + \
      [f"| `{{{k}}}` | {v} |" for k, v in PLACEHOLDERS.items()] + ["", "## Which proposal template each part goes with", "", "| Product | Arabic | Proposal template |", "|---|---|---|"] + \
-     [f"| {p['en']} | {p['ar']} | {p['tpl']} |" for p in PRODUCTS] + ["", "---", "", "## 1 · Business website", ""]
+     [f"| {p['en']} | {p['ar']} | {p['tpl']} |" for p in PRODUCTS] + ["", "---", "", "## 0 · Kick-off call (company websites and systems)", "",
+      "After the written yes and the first payment; before the build. Sent with the Project start checklist (src/project-intake) already in the client's hands.", "",
+      "**Before the call**", ""] + [f"- [ ] {x}" for x in KICK_PREP] + [""]
+for k, t, rows in KICK_AGENDA:
+    md += [f"**Agenda · {t}**", "", "| Minutes | Topic | What to cover |", "|---|---|---|"] + [f"| {a} | {b} | {c} |" for a, b, c in rows] + [""]
+md += ["**After the call**", ""] + [f"- [ ] {x}" for x in KICK_AFTER] + [""]
+for m in KICK_MSG:
+    md += [f"### {m['id']} · {m['day']}", "", f"*Goal:* {m['goal']}", "", "**EN**", "", "```", m['en'].strip(), "```", "", "**AR**", "", "```", m['ar'].strip(), "```", ""]
+md += ["---", "", "## 1 · Business website", ""]
 for m in WEB_MSG:
     md += [f"### {m['id']} · {m['day']}", "", f"*Goal:* {m['goal']}", "", "**EN**", "", "```", m['en'].strip(), "```", "", "**AR**", "", "```", m['ar'].strip(), "```", ""]
 md += ["### Website checklist", ""]
@@ -72,7 +82,7 @@ from openpyxl.styles import Font, Alignment, PatternFill
 wb = Workbook(); ws = wb.active; ws.title = 'About'
 NAVY = '0B1330'; HF = Font(bold=True, color='FFFFFF'); HFILL = PatternFill('solid', fgColor=NAVY); WR = Alignment(wrap_text=True, vertical='top')
 for r in [("Global Link · delivery & hand-over kit", VERSION), ("", ""), ("Drafts only", "Nothing has been sent. Each message is sent by Global Link (or, for welcome texts, by the client's own administrator) after the step is done."),
-          ("Sheets", "Messages (filter by product / message / language) · Website checklist · System checklist · Per-system checks · Training · Placeholders · Check before use")] + [("Rule", x) for x in RULES]:
+          ("Sheets", "Messages (filter by product / message / language) · Kick-off · Website checklist · System checklist · Per-system checks · Training · Placeholders · Check before use")] + [("Rule", x) for x in RULES]:
     ws.append(r)
 ws['A1'].font = Font(bold=True, size=14, color=NAVY); ws.column_dimensions['A'].width = 22; ws.column_dimensions['B'].width = 110
 for row in ws.iter_rows(min_row=3):
@@ -90,6 +100,7 @@ def sheet(name, head, rows, widths):
 ms = sheet('Messages', ['Product', 'Message', 'Day', 'Goal', 'Sent by', 'Language', 'Text'], [[x.strip() for x in r] for r in ROWS], [22, 14, 16, 34, 22, 9, 90])
 for row in ms.iter_rows(min_row=2):
     if row[5].value == 'AR': row[6].alignment = Alignment(wrap_text=True, vertical='top', horizontal='right', readingOrder=2)
+sheet('Kick-off', ['Part', 'Minutes', 'Topic', 'What to cover / check'], [('Before the call', '', '', x) for x in KICK_PREP] + [(t, a, b, c) for k, t, rows in KICK_AGENDA for a, b, c in rows] + [('After the call', '', '', x) for x in KICK_AFTER], [30, 9, 22, 90])
 sheet('Website checklist', ['Stage', 'Check', 'Done', 'Date / by'], [(g, x, '', '') for g, items in WEB_CHECK for x in items], [26, 90, 8, 16])
 sheet('System checklist', ['Stage', 'Check', 'Done', 'Date / by'], [(g, x, '', '') for g, items in SYS_CHECK_COMMON for x in items], [26, 90, 8, 16])
 sheet('Per-system checks', ['Product', 'Check', 'Done', 'Date / by'], [(next(p['en'] for p in PRODUCTS if p['key'] == s['key']), x, '', '') for s in SYS for x in s['check']], [26, 90, 8, 16])
@@ -149,13 +160,20 @@ h.append(f"""<div class=cover><div><div class=b><img src=logo.png>Global Link</d
 <h1>Delivery &amp; hand-over kit<br><em>from test version to a happy client</em></h1><div class=arh>دليل التسليم · من النسخة التجريبية إلى عميل راضٍ</div>
 <ul><li><b>Business website</b>Final check · go-live hand-over · day 7 · day 30</li><li><b>Systems</b>Test version · go-live · day 7 · day 50 · how to report a problem</li>
 <li><b>Welcome texts</b>For the client's staff or parents, per system, EN + AR</li><li><b>Training</b>Admin and user session agenda per system</li>
-<li><b>Checklists</b>Before, on and after go-live</li><li><b>Five systems</b>HR &amp; payroll · operations · ISO 9001 · nursery · AI document reading</li></ul></div>
+<li><b>Kick-off call</b>Agenda for websites (30 min) and systems (45 min) · invite · recap</li><li><b>Checklists</b>Before, on and after go-live</li><li><b>Five systems</b>HR &amp; payroll · operations · ISO 9001 · nursery · AI document reading</li></ul></div>
 <div class=note>{VERSION} · Drafts only — nothing in this kit has been sent to anyone. No prices and no passwords in any message; scope and free periods come from each client's signed proposal.<br>Global Link · +971 50 524 2292 · global-link.ae</div></div>""")
 h.append("<h2>Ground rules <span class=a>قواعد أساسية</span></h2><ul class=rules>" + ''.join(f"<li>{E(r)}</li>" for r in RULES) + "</ul>")
 h.append("<h3>Placeholders</h3><table><tr><th style='width:26%'>Placeholder</th><th>Fill with</th></tr>" + ''.join(f"<tr><td><b>{{{E(k)}}}</b></td><td>{E(v)}</td></tr>" for k, v in PLACEHOLDERS.items()) + "</table>")
 h.append("<h3>Timeline at a glance</h3><table><tr><th>Product</th><th>Before go-live</th><th>Go-live day</th><th>Follow-up</th></tr>"
+         "<tr><td><b>Start (both)</b></td><td>kick-invite → kick-off call</td><td colspan=2>kick-recap the same day; then the build</td></tr>"
          "<tr><td><b>Business website</b></td><td>web-review (final check)</td><td>web-live</td><td>web-d7 · web-d30</td></tr>"
          "<tr><td><b>Systems</b></td><td>sys-test (test version / parallel month)</td><td>sys-golive + welcome text + sys-report</td><td>sys-d7 · sys-d50</td></tr></table>")
+h.append("<div class=sec><h2>0 · Kick-off call <span class=a>مكالمة الانطلاق</span></h2><p class=lead>After the written yes and the first payment, before the build. The client already has the Project start checklist (sent with the acceptance). One call, one recap, then we build.</p>"
+         "<div class=cols><div><h3>Before the call</h3><ul class='rules chk'>" + ''.join(f"<li>{E(x)}</li>" for x in KICK_PREP) + "</ul></div><div><h3>After the call</h3><ul class='rules chk'>" + ''.join(f"<li>{E(x)}</li>" for x in KICK_AFTER) + "</ul></div></div>")
+for k, t, rows in KICK_AGENDA:
+    h.append(f"<div class=blk><h3>Agenda · {E(t)}</h3><table><tr><th style='width:9%'>Min</th><th style='width:20%'>Topic</th><th>What to cover</th></tr>" + ''.join(f"<tr><td>{E(a)}</td><td><b>{E(b)}</b></td><td>{E(c)}</td></tr>" for a, b, c in rows) + "</table></div>")
+for m in KICK_MSG: h.append(f"<div class=blk><h3>{E(m['id'])} · {E(m['day'])} — {E(m['goal'])}</h3>" + pair('EN', m['en'], 'AR', m['ar']) + "</div>")
+h.append("</div>")
 h.append("<div class=sec><h2>1 · Business website <span class=a>موقع الشركة الإلكتروني</span></h2><p class=lead>Templates WEB-BUSINESS, WEB-ARABIC, WEB-REDESIGN, WEB-SHOP. For one-page websites use HANDOVER.md in the starter kit.</p>")
 for m in WEB_MSG: h.append(f"<div class=blk><h3>{E(m['id'])} · {E(m['day'])} — {E(m['goal'])}</h3>" + pair('EN', m['en'], 'AR', m['ar']) + "</div>")
 h.append("</div><div class=sec><h2>Website checklist <span class=a>قائمة التحقق للموقع</span></h2>" + checklist(WEB_CHECK) + "</div>")

@@ -13,7 +13,7 @@ import os, re, sys, copy, importlib
 D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, D)
 CLIENTS = ['UEC', 'CKA', 'Eastwinds', 'LumiTech', 'Community Center', 'AACC', 'Creative Kids']
 URDU = re.compile('[ٹڈڑںھہےکیگپچژ]')
-AR_LATIN_OK = {'https', 'portal_url', 'test_url', 'domain', 'Google', 'Search', 'Console', 'Analytics', 'Business', 'Profile', 'PIN', 'ISO', 'WhatsApp'}
+AR_LATIN_OK = {'https', 'portal_url', 'test_url', 'domain', 'Google', 'Search', 'Console', 'Analytics', 'Business', 'Profile', 'PIN', 'ISO', 'WhatsApp', 'Microsoft', 'Teams'}
 GLOSSARY = [('ملف حماية الأجور', 'ملف نظام حماية الأجور'), ('Excel', 'إكسل'), ('لمحرك جوجل', 'جاهز للظهور في جوجل'), ('غلوبال', 'جلوبال'),
             ('أنظمة تشغيل', 'أنظمة لإدارة العمليات'), ('نفس اليوم', 'اليوم نفسه'), ('المكتوبة باليد', 'المكتوبة بخط اليد'), ('يقرأه', 'يقرؤه'),
             ('تجده فرق', 'يجده فريق'), ('أي ملاحظة', 'أي شيء غير صحيح'), ('إصلاح الأخطاء المجانية', 'الإصلاح المجاني للأخطاء'),
@@ -22,7 +22,8 @@ SECRET = re.compile(r'(password|PIN|code|كلمة المرور|كلمات الم
 SAFE = re.compile(r'(in person|privately|sets? their own|never|do not|not send|شخصياً|بشكل خاص|يختار كل شخص|عدم|لا تشارك)', re.I)
 
 def pairs(c):
-    out = [(f"WEB_MSG.{m['id']}", m['en'], m['ar']) for m in c.WEB_MSG]
+    out = [(f"KICK_MSG.{m['id']}", m['en'], m['ar']) for m in c.KICK_MSG]
+    out += [(f"WEB_MSG.{m['id']}", m['en'], m['ar']) for m in c.WEB_MSG]
     out += [(f"SYS_MSG.{m['id']}", m['en'], m['ar']) for m in c.SYS_MSG]
     out += [(f"SYS.{s['key']}.welcome", s['welcome_en'], s['welcome_ar']) for s in c.SYS]
     out += [(f"SYS.{s['key']}.system", s['system_en'], s['system_ar']) for s in c.SYS]
@@ -53,7 +54,7 @@ def check(c):
             if '  ' in t: W.append((where, 'spacing', f'{L} double space'))
         if 'غلوبال' in ar or ('Global Link' in ar): P.append((where, 'brand', 'Arabic must use جلوبال لينك'))
         if URDU.search(ar): P.append((where, 'urdu', URDU.search(ar).group(0)))
-        bare = re.sub(r'\{[^}]*\}|https?://\S+', '', ar)
+        bare = re.sub(r'\{[^}]*\}|https?://\S+|[\w.-]+@[\w.-]+\w', '', ar)
         for w in re.findall(r'[A-Za-z][A-Za-z_]+', bare):
             if w not in AR_LATIN_OK: P.append((where, 'latin', w))
         for sent in re.split(r'\n', bare):
@@ -65,6 +66,9 @@ def check(c):
             if n not in nar: P.append((where, 'numbers', f'{n} missing in AR'))
         le = len([l for l in en.split('\n') if re.match(r'\s*(-|\d\.)', l)]); la = len([l for l in ar.split('\n') if re.match(r'\s*(-|\d\.)', l)])
         if le != la: P.append((where, 'structure', f'list lines EN {le} vs AR {la}'))
+    for k, t, rows in c.KICK_AGENDA:
+        for a, b, x in rows:
+            if re.search(r'AED\s?\d|Falaj|Technology Solutions', x): P.append((f'KICK_AGENDA.{k}', 'banned', b))
     if {p['key'] for p in c.PRODUCTS} != {s['key'] for s in c.SYS} | {'web'}: P.append(('PRODUCTS', 'structure', 'keys differ from SYS'))
     for s in c.SYS:
         if not s['train'] or not s['check']: P.append((f"SYS.{s['key']}", 'structure', 'missing training or checks'))
@@ -82,6 +86,8 @@ def selftest():
         'rounds': lambda c: c.WEB_MSG[1].__setitem__('en', c.WEB_MSG[1]['en'] + ' Two rounds of changes are included.'),
         'secret': lambda c: c.SYS[0].__setitem__('welcome_en', c.SYS[0]['welcome_en'] + '\nYour PIN: 4821'),
         'urdu': lambda c: c.SYS[1].__setitem__('welcome_ar', c.SYS[1]['welcome_ar'].replace('ك', 'ک', 1)),
+        'glossary': lambda c: c.KICK_MSG[0].__setitem__('ar', c.KICK_MSG[0]['ar'] + ' غلوبال'),
+        'banned': lambda c: c.KICK_AGENDA[0][2].__setitem__(0, ('0–3', 'x', 'Price AED 2500')),
         'structure': lambda c: c.SYS_MSG[0].__setitem__('ar', c.SYS_MSG[0]['ar'].replace('- تجربة', 'تجربة', 1)),
     }
     ok = 0
