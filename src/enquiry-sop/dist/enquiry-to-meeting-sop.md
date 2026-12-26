@@ -1,4 +1,4 @@
-# Global Link · Enquiry-to-meeting procedure (SOP) · v1.7 · 26 Dec 2026
+# Global Link · Enquiry-to-meeting procedure (SOP) · v1.8 · 26 Dec 2026
 
 **For the Global Link support team member** (info@global-link.ae, Abrar's meetings). Procedure in English; client messages in English and Arabic.
 
@@ -32,12 +32,12 @@ Every enquiry gets a fast, friendly reply and, where it fits, a free 20-minute o
 |---|---|---|
 | 1 | Read | Open the enquiry. Form enquiries already carry the answers. Check: real client (not a job seeker, supplier or spam)? Which service? Online demo or office visit? Which language? An existing client with a problem → tell Abrar at once, no demo. |
 | 2 | Log it | Add a row in the enquiry log with the form details. Status "New". Next reference ENQ-YYMMDD-NN. |
-| 3 | Reply and confirm | In the client's language (Arabic if they wrote in Arabic). Form enquiry → T1 (Route A, Bookings link) or T1b (Route B, 2 slots near their preferred time). WhatsApp / email without the form → T1c (short qualifying questions + link or slots). Saturday/Sunday → T5 only. Need = AI document reading + payroll, Nursery platform, a training centre / institute / school system, or a company website / business portal → add the Q&A sheet line (QA-ADD) and send that product's two-page Q&A sheet in their language (training centres and schools: the schools & training centres sheet, not the nursery sheet). Business portal for one of the 13 flyer industries → also add FLYER-ADD and send that industry's one-page portal flyer (any other industry: FLYER-ADD-O + the portal flyers overview sheet in their language). Company website for one of the 12 website-flyer industries → add WEB-FLYER-ADD and send that industry's one-page website flyer (any other industry: WEB-FLYER-ADD-O + the website flyers overview sheet in their language). Asked for "details / a brochure first" → T9. Status → "Replied". |
+| 3 | Reply and confirm | In the client's language (Arabic if they wrote in Arabic). Form enquiry → T1 (Route A, Bookings link) or T1b (Route B, 2 slots near their preferred time). WhatsApp / email without the form → T1c (short qualifying questions + link or slots). Saturday/Sunday → T5 only. Need = AI document reading + payroll, Nursery platform, a training centre / institute / school system, or a company website / business portal → add the Q&A sheet line (QA-ADD) and send that product's two-page Q&A sheet in their language (training centres and schools: the schools & training centres sheet, not the nursery sheet). Business portal for one of the 14 flyer industries → also add FLYER-ADD and send that industry's one-page portal flyer (any other industry: FLYER-ADD-O + the portal flyers overview sheet in their language). Company website for one of the 12 website-flyer industries → add WEB-FLYER-ADD and send that industry's one-page website flyer (any other industry: WEB-FLYER-ADD-O + the website flyers overview sheet in their language). Asked for "details / a brochure first" → T9. Company website or business portal enquiry that asks how it works, how long it takes or what happens after the demo (since v1.8) → also add HOW-ADD and send the two-page How a project works sheet in their language. Status → "Replied". |
 | 4A | Route A · Bookings (first choice) | The private link shows only Abrar's free slots Mon–Thu 10:00–15:00. When the client picks one, Bookings creates the Teams link, sends their confirmation and reminders, and puts the meeting in Abrar's calendar. You get a notification: check the entry, status → "Call booked". |
 | 4B | Route B · manual (fallback) | Check Abrar's calendar (rules below). Offer 2 free slots on 2 different days and hold them as "Tentative · hold — {company}". When they pick one: turn the hold into a Teams meeting from Abrar's calendar, add the client's email, paste the T2 text, send; delete the other hold; send T2 on WhatsApp too. Status → "Call booked". |
 | 5 | Office visit asked | Never confirm a visit yourself. Send T7, ask Abrar (U1), wait for his answer. |
 | 6 | Remind | Route A: Bookings sends reminders. Route B: send T3 the working day before (by 16:00). On the call day, check at 09:30 that the meeting is still there. |
-| 7 | After the call | Nobody joined after 10 minutes → T4. Demo happened → status "Demo done"; Abrar sends the recap and the proposal himself; set the next-step date he gives you. |
+| 7 | After the call | Nobody joined after 10 minutes → T4. Demo happened → status "Demo done"; Abrar sends the recap and the proposal himself (company websites and business portals: the proposal email carries the How a project works sheet, since v1.8); set the next-step date he gives you. |
 
 ## Calendar rules
 
@@ -141,7 +141,7 @@ Placeholders: `{name}` `{need}` `{PRIVATE_BOOKING_LINK}` `{size_question}` `{slo
 
 - Four Q&A sheets (since v1.6): AI document reading + payroll, the nursery platform, company websites & business portals (services first, Abrar 23 Dec), and schools & training centres (training centres, institutes and schools — nurseries keep the nursery sheet). HR & payroll without paper timesheets: no sheet — use T1 / T1b / T1c as they are. One sheet per reply: pick the one that matches the need in the form or message.
 - Send the sheet in the language the client wrote in (EN or AR file). Email: attach the PDF. WhatsApp: send the PDF as a document straight after the message.
-- The Q&A sheet (and one flyer: a portal flyer for a business-portal enquiry since v1.4, a website flyer for a website enquiry since v1.5 — tables below) are the only attachments staff send before a call: no price list, proposal, client screens or other files (Abrar sends proposals after the demo).
+- The Q&A sheet (and one flyer: a portal flyer for a business-portal enquiry since v1.4, a website flyer for a website enquiry since v1.5 — tables below) are the only attachments staff send before a call (plus the How a project works sheet, since v1.8, only when a website / portal client asks how it works or how long it takes — table below): no price list, proposal, client screens or other files (Abrar sends proposals after the demo).
 - Use the files from OneDrive "Work 2026-12 phase 2/20bi AI reading buyer QA sheet/" and "/20bk Nursery platform buyer QA sheet/" and "/20bo Websites and portals buyer QA sheet/" and "/20bz Schools and training centres buyer QA sheet/" — always the newest version there.
 - Log it: in the enquiry log Notes write "QA sheet sent (EN/AR)".
 
@@ -273,6 +273,30 @@ We have also attached a one-page overview of the bilingual company websites we b
 
 ```
 وأرفقنا أيضاً صفحة واحدة تعرض المواقع الإلكترونية ثنائية اللغة التي نبنيها للشركات في قطاعات مختلفة، لتروا أسلوبنا وما يمكن أن يتضمنه موقع شركتكم.
+```
+
+**How a project works sheet (v1.8)** — two A4 pages, company websites & business portals, no prices: `Global-Link-How-a-Project-Works-EN.pdf` / `Global-Link-How-a-Project-Works-AR.pdf`
+
+- Only for company-website and business-portal enquiries (not the nursery platform, AI reading or HR & payroll on its own).
+- Before the call: send it ONLY when the client asks how it works, how long it takes or what happens after the demo — add HOW-ADD after the Q&A sheet / flyer line (T1 / T1b / T1c) or after the Q&A sheet sentence in T9. Otherwise it is not sent before the call: Abrar attaches it to the proposal email after the demo.
+- Order of attachments: Q&A sheet, flyer, then this sheet. Email: attach the PDF in their language. WhatsApp: send it as a document straight after the others.
+- Timings: never write other timings in the message than the sheet shows (one-page website ready for review within a week once we have the material, company website 2–4 weeks, business portal a few weeks, in stages). No prices or payment percentages — the written quote comes from Abrar after the demo.
+- Use the files from OneDrive "Work 2026-12 phase 2/20ce How a project works sheet/" — always the newest version there. Log it: in the enquiry log Notes write "How-it-works sheet sent".
+
+### HOW-ADD · Add-on line · How a project works sheet (websites / portals, when they ask how it works) · سطر إضافي · ورقة «كيف يسير المشروع»
+
+*When:* Company-website or business-portal enquiry that asks how it works, how long it takes or what happens after the demo. Put it after the Q&A sheet / flyer line (T1 / T1b / T1c) or after the Q&A sheet sentence in T9. Attach Global-Link-How-a-Project-Works-EN.pdf or Global-Link-How-a-Project-Works-AR.pdf (their language).
+
+**EN**
+
+```
+We have also attached a two-page sheet that shows how a project works with us, step by step, and how long each step usually takes.
+```
+
+**AR**
+
+```
+وأرفقنا أيضاً ورقة من صفحتين توضّح كيف يسير المشروع معنا خطوة بخطوة، وكم تستغرق كل خطوة عادةً.
 ```
 
 ### T1 · Form enquiry · confirm + private booking link (Route A) · طلب عبر النموذج · تأكيد + رابط الحجز الخاص
@@ -601,7 +625,7 @@ Global Link support team · info@global-link.ae · global-link.ae
 
 ### T9 · "Send me the details first" · Q&A sheet + demo offer · «أرسلوا لي التفاصيل أولاً» · ورقة الأسئلة + عرض توضيحي
 
-*When:* A WhatsApp or email enquiry about AI document reading + payroll, the nursery platform, a training centre / school system, or a company website / business portal that asks for details, a brochure or information before any call. Send the product's Q&A sheet with it (rules above); business portal: add FLYER-ADD (or FLYER-ADD-O) after the Q&A sheet sentence and attach the flyer too (v1.4); company website: add WEB-FLYER-ADD (or WEB-FLYER-ADD-O) the same way (v1.5). Other products: T1c. No prices: if they ask for a price, say Abrar sends a written proposal after the demo.
+*When:* A WhatsApp or email enquiry about AI document reading + payroll, the nursery platform, a training centre / school system, or a company website / business portal that asks for details, a brochure or information before any call. Send the product's Q&A sheet with it (rules above); business portal: add FLYER-ADD (or FLYER-ADD-O) after the Q&A sheet sentence and attach the flyer too (v1.4); company website: add WEB-FLYER-ADD (or WEB-FLYER-ADD-O) the same way (v1.5); website / portal enquiry that asks how it works or how long it takes: add HOW-ADD and attach the How a project works sheet too (v1.8). Other products: T1c. No prices: if they ask for a price, say Abrar sends a written proposal after the demo.
 
 **EN** · Subject: Your enquiry to Global Link — Q&A sheet and a free online demo
 
@@ -695,6 +719,7 @@ Account settings — done by Abrar, or by Claude in his browser only with his OK
 
 ## For Abrar to check before use
 
+- v1.8 (26 Dec 2026, item 20cg): the How a project works sheet (item 20ce, 2 A4 pages, EN / AR: six steps, timings, what we need, always in writing; no prices) joins the staff replies for company-website and business-portal enquiries — new table + rules, add-on line HOW-ADD (EN + AR) after the Q&A sheet / flyer line or in T9, ONLY when the client asks how it works, how long it takes or what happens after the demo; step 3, T9 "when" line and the attachment rule updated; step 7: Abrar attaches the sheet to the proposal email for websites / portals. Same file and wording as the sales follow-up kit v1.16 and the online demo kit v1.13. Arabic written and checked by Claude. Check once: the timings on the sheet match the proposal you send.
 - v1.7 (26 Dec 2026, item 20cd): the business-portal flyer table gets P14 schools & training centres (item 20cc, one A4 page, English front + Arabic back; paying online left out as in the Q&A sheet) — now 14 industries. New flyer rule: a training centre / institute / private school asking for a system gets flyer P14 together with the schools & training centres Q&A sheet (not the websites & portals sheet), FLYER-ADD as usual; nurseries keep the nursery sheet and get no portal flyer. FLYER-ADD "when" line updated. Same file as the sales follow-up kit v1.15 day 5 and the online demo kit v1.12 schools recap. Check once: a school enquiry now gets two PDFs (Q&A sheet + flyer), like other portal enquiries.
 - v1.6 (25 Dec 2026, item 20cb): a fourth buyer Q&A sheet — schools & training centres (item 20bz, 2 A4 pages, EN / AR, no prices, no paying-online claim, no named regulator) — for training centres, institutes, language / test-prep centres and private schools: Q&A sheet table row, rules, step 3, QA-ADD and T9 "when" lines; the nursery sheet is now for nurseries only. Same topic wording as the sales follow-up kit v1.14 and the online demo kit v1.11 recap thanks-school. Check once (from 20bz): the sheet says enquiries from the website, calls and WhatsApp are kept in one place — confirm the enquiry list is part of the build you offer.
 - v1.5 (25 Dec 2026, item 20by): services first — the 12 company-website flyers (item 20bw, W1–W12, one A4 page, English front + Arabic back, sample sites of fictional companies from the demo set) and the website flyers overview sheet (EN or AR) join the staff replies to website enquiries: new table by industry, add-on lines WEB-FLYER-ADD (industry flyer) and WEB-FLYER-ADD-O (overview) after QA-ADD or in T9, step 3 and the attachment rule updated; one flyer per reply (portal OR website). Same files as the sales follow-up kit v1.13 and the online demo kit v1.10 recap. Arabic written and checked by Claude.

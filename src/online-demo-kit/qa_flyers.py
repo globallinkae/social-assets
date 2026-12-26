@@ -2,6 +2,7 @@
 v1.10 / SOP v1.5 (item 20by): also the company-website flyers W1–W12 + overview.
 v1.11 / SOP v1.6 (item 20cb): also the schools & training centres buyer Q&A sheet (recap thanks-school, SOP table row).
 v1.12 / SOP v1.7 (item 20cd): portal flyer P14 schools & training centres — 14 files in the SOP table, flyer line in thanks-school.
+v1.13 / SOP v1.8 (item 20cg): How a project works sheet — proposal-web message, same files / line as the sales kit v1.16 and SOP HOW-ADD.
 python3 qa_flyers.py [--selftest]  → prints problems; exit 1 if any."""
 import os, sys, csv, importlib.util, copy
 D = os.path.dirname(os.path.abspath(__file__))
@@ -76,6 +77,24 @@ def check(kit_msgs, sop_mod):
         sk_school = [x for x in sk.SEG if x['key'] == 'schools'][0]
         if q['topic_ar'].replace('أكثر ', '', 1) not in sk_school['d5_ar']: p.append('schools topic (AR) differs from the sales kit day 5')
     if 'schools & training centres Q&A sheet' not in ' '.join(l for _, ls in kit.CHECKLIST for l in ls): p.append('pre-demo checklist: schools sheet missing')
+    # v1.13: How a project works sheet (item 20ce)
+    HD = D + '/../project-steps/dist/'
+    for f in (kit.HOW_EN, kit.HOW_AR):
+        if not os.path.exists(HD + f): p.append('How sheet missing in project-steps/dist: ' + f)
+    if (kit.HOW_EN, kit.HOW_AR) != (sk.HOW_EN, sk.HOW_AR) or (kit.HOW_LINE_EN, kit.HOW_LINE_AR) != (sk.HOW_LINE_EN, sk.HOW_LINE_AR): p.append('How sheet file / line differs from the sales kit')
+    if not hasattr(sop_mod, 'HOW_SHEET') or (sop_mod.HOW_SHEET['file_en'], sop_mod.HOW_SHEET['file_ar']) != (kit.HOW_EN, kit.HOW_AR): p.append('SOP HOW_SHEET missing or different files')
+    elif kit.HOW_EN not in sop_mod.HOW_ADD['when']: p.append('SOP HOW-ADD when line: file missing')
+    pw = [m for m in kit_msgs if m['key'] == 'proposal-web']
+    if len(pw) != 1: p.append('proposal-web message missing')
+    else:
+        m = pw[0]
+        for fld, line in (('wa_en', kit.HOW_LINE_EN), ('mail_en', kit.HOW_LINE_EN), ('wa_ar', kit.HOW_LINE_AR), ('mail_ar', kit.HOW_LINE_AR)):
+            if m[fld].count(line) != 1: p.append(f'proposal-web {fld}: How line not exactly once')
+        if kit.HOW_EN not in m['when'] or kit.HOW_AR not in m['when']: p.append('proposal-web: file names missing in the when line')
+        if any(x in repr(m) for x in ('{BOOKING_URL}', 'Book a time', 'Muhammad Abrar', 'founder', 'محمد أبرار', 'AED ', 'درهم', '%')): p.append('proposal-web: retired / not allowed wording')
+        keys = [x['key'] for x in kit_msgs]
+        if keys.index('proposal-web') + 1 != keys.index('fu2'): p.append('proposal-web must come straight before fu2')
+    if 'How a project works sheet' not in ' '.join(l for _, ls in kit.CHECKLIST for l in ls): p.append('pre-demo checklist: How sheet missing')
     csvt = open(D + '/../enquiry-sop/dist/sop-messages.csv', encoding='utf-8-sig').read()
     if 'FLYER-ADD-O' not in csvt: p.append('SOP csv missing FLYER-ADD-O (rebuild?)')
     if 'WEB-FLYER-ADD-O' not in csvt: p.append('SOP csv missing WEB-FLYER-ADD-O (rebuild?)')
@@ -94,6 +113,9 @@ if '--selftest' in sys.argv:
     s10 = types.SimpleNamespace(**vars(s4)); s10.PORTAL_FLYERS = sop.PORTAL_FLYERS; s10.QA_SHEETS = sop.QA_SHEETS[:-1]; caught += bool(check(kit.MESSAGES, s10))
     m11 = copy.deepcopy(kit.MESSAGES); [m.update(wa_ar=m['wa_ar'].replace(kit.SCHOOL_FLYER['wa_ar'], '')) for m in m11 if m['key'] == 'thanks-school']; caught += bool(check(m11, sop))
     s12 = types.SimpleNamespace(**vars(s4)); s12.PORTAL_FLYERS = sop.PORTAL_FLYERS[:-1]; caught += bool(check(kit.MESSAGES, s12))
-    print(f'selftest {caught}/11 faults caught'); sys.exit(0 if caught == 11 else 1)
+    m13 = copy.deepcopy(kit.MESSAGES); [m.update(mail_ar=m['mail_ar'].replace(kit.HOW_LINE_AR, '')) for m in m13 if m['key'] == 'proposal-web']; caught += bool(check(m13, sop))
+    m14 = [m for m in copy.deepcopy(kit.MESSAGES) if m['key'] != 'proposal-web']; caught += bool(check(m14, sop))
+    s15 = types.SimpleNamespace(**vars(s4)); s15.PORTAL_FLYERS = sop.PORTAL_FLYERS; caught += bool(check(kit.MESSAGES, s15))  # no HOW_SHEET
+    print(f'selftest {caught}/14 faults caught'); sys.exit(0 if caught == 14 else 1)
 probs = check(kit.MESSAGES, sop)
 print(f'qa_flyers: {len(probs)} problems'); [print(' -', x) for x in probs]; sys.exit(1 if probs else 0)

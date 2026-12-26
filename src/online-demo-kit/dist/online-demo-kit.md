@@ -1,4 +1,4 @@
-# Global Link · Online demo kit (v1.12 · 19 Dec 2026)
+# Global Link · Online demo kit (v1.13 · 19 Dec 2026)
 
 Drafts only. **Nothing has been sent and nothing is live.** Abrar runs every call. Before the call the Global Link support team sends the scheduling messages (P8 SOP); after the call Abrar sends the recap and follow-ups himself.
 Every call to action: **"Request a free 20-minute online demo (Microsoft Teams) — our team will confirm a time with you, Monday to Thursday."** No public booking page; `{PRIVATE_BOOKING_LINK}` only in the support team's reply to a confirmed enquiry.
@@ -24,7 +24,7 @@ Sources: GitHub `src/online-demo-kit/` (content.py, build.py). PDF + intro scree
 - [ ] Sample logins ready and tested (demo nursery / sample portal / demo websites). No real client login anywhere on screen.
 - [ ] Intro deck open (5 screens, EN or AR to match the enquiry language).
 - [ ] Nursery & school platform: nursery admin time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last nursery's; the nursery buyer Q&A sheet PDF (EN and AR) ready to attach to the recap. Training centres, institutes and schools: the schools & training centres Q&A sheet PDF (EN and AR) instead of the nursery sheet, plus the schools & training centres portal flyer P14 (one file, English front + Arabic back), and no calculator.
-- [ ] Website or business portal: the websites & portals buyer Q&A sheet PDF (EN and AR) ready to attach to the recap. Business portal: also the industry's one-page portal flyer (P1–P14, English front + Arabic back) or, for any other industry, the portal flyers overview sheet in their language (table in the enquiry SOP v1.7). Company website: the industry's one-page website flyer (W1–W12) or the website flyers overview sheet (table in the enquiry SOP v1.5) — one flyer only, never both.
+- [ ] Website or business portal: the websites & portals buyer Q&A sheet PDF (EN and AR) ready to attach to the recap. Business portal: also the industry's one-page portal flyer (P1–P14, English front + Arabic back) or, for any other industry, the portal flyers overview sheet in their language (table in the enquiry SOP v1.7). Company website: the industry's one-page website flyer (W1–W12) or the website flyers overview sheet (table in the enquiry SOP v1.5) — one flyer only, never both. Both: the How a project works sheet PDF (EN and AR) ready for the proposal email.
 - [ ] AI reading + payroll: payroll time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last client's; the buyer Q&A sheet PDF (EN and AR) ready to attach to the recap.
 
 **10 minutes before**
@@ -209,9 +209,9 @@ AR: «أمران لهذا الأسبوع: أرسلوا لي اليوم أحد ك
 | 2–5 | Discover | Business, current site, the one action a visitor should take, languages, photos and logo available, deadline. |
 | 5–9 | Two demo sites (the result) | Open the gallery and the closest demo. Switch EN ↔ AR to show the proper right-to-left version. Resize to phone width. |
 | 9–12 | What every website includes | WhatsApp and call buttons, enquiry form, Google Maps, fast loading, Google-friendly pages, English and Arabic, free updates in the first year. |
-| 12–14 | How it works | Logo, photos (or professional images), services list and contact details from them; we write the English and Arabic text with them; a test link to review; then live. |
+| 12–14 | How it works | Logo, photos (or professional images), services list and contact details from them; we write the English and Arabic text with them; a test link to review; then live. Business portal: built in stages, they test each stage as it lands. The two-page How a project works sheet shows every step and goes with the quote. |
 | 14–17 | Questions and objections | "What would stop you from starting this week?" |
-| 17–20 | Close | Pick the style, agree the pages, quote within 24 hours (or on the call for a one-page website). Say the two-page websites & portals Q&A sheet (their language) comes with the recap, so their partners or managers can read the answers. Business portal: say their industry's one-page portal flyer comes with it too (or the overview sheet). Company website: the same with their industry's website flyer (or the website flyers overview). |
+| 17–20 | Close | Pick the style, agree the pages, quote within 24 hours (or on the call for a one-page website). Say the two-page websites & portals Q&A sheet (their language) comes with the recap, so their partners or managers can read the answers. Business portal: say their industry's one-page portal flyer comes with it too (or the overview sheet). Company website: the same with their industry's website flyer (or the website flyers overview). Say the quote comes with a two-page sheet that shows how the project runs, step by step (proposal message proposal-web). |
 
 *Proof:* Websites Global Link built and that may be named: LumiTech and Al Ain Community Center. Show their public home pages only if they ask for a real example.
 
@@ -224,8 +224,8 @@ AR: «أمران لهذا الأسبوع: أرسلوا لي اليوم أحد ك
   Good, keep that. The website is where Instagram and Google send people who want to check you before they call: services, location, reviews and one tap to WhatsApp.  
   هذا جيد، فاستمروا عليه. والموقع هو المكان الذي يُرسل إليه إنستغرام وGoogle من يريد التأكد منكم قبل الاتصال: الخدمات والموقع والتقييمات، ونقرة واحدة إلى واتساب.
 - **"How long does it take?"** · «كم يستغرق إنجازه؟»  
-  Once we have your logo, photos and services, most one-page websites are ready for review within a week; larger sites are scheduled in the proposal.  
-  بعد استلام الشعار والصور والخدمات، تكون معظم مواقع الصفحة الواحدة جاهزة للمراجعة خلال أسبوع، أما المواقع الأكبر فيُحدَّد موعدها في العرض.
+  Once we have your logo, photos and services, most one-page websites are ready for review within a week; a company website takes 2–4 weeks depending on size, and a business portal usually a few weeks, built in stages. The exact schedule is in the proposal, with a two-page sheet that shows every step.  
+  بعد استلام الشعار والصور والخدمات، تكون معظم مواقع الصفحة الواحدة جاهزة للمراجعة خلال أسبوع، ويستغرق موقع الشركة من أسبوعين إلى أربعة أسابيع حسب حجمه، أما بوابة الأعمال فتستغرق عادةً بضعة أسابيع وتُبنى على مراحل. ويأتي الجدول الزمني الدقيق في العرض، مع ورقة من صفحتين توضّح كل خطوة.
 - **"How much?"** · «كم السعر؟»  
   One-page websites start from AED 2,500, in English and Arabic. For more pages I send a fixed quote within 24 hours.  
   تبدأ مواقع الصفحة الواحدة من 2,500 درهم، بالعربية والإنجليزية. ولعدد صفحات أكبر أرسل لكم عرض سعر ثابتاً خلال 24 ساعة.
@@ -1150,6 +1150,60 @@ Global Link Technology Solutions, Abu Dhabi
 ‎+971 50 524 2292‎ · info@global-link.ae · global-link.ae
 ```
 
+### Proposal sent · company website / business portal (with the How a project works sheet) · إرسال العرض · موقع شركة / بوابة أعمال (مع ورقة «كيف يسير المشروع») · Abrar
+
+*When:* Company websites and business portals only, when you send the proposal (within 2 working days of the demo). Email: attach the proposal PDF, then Global-Link-How-a-Project-Works-EN.pdf or Global-Link-How-a-Project-Works-AR.pdf (their language). WhatsApp: this short note, then the sheet as a document. Other products: send the proposal as before, without this sheet. The timings in the proposal must match the sheet.
+
+**WhatsApp · EN**
+
+```
+Hello {name}, I've emailed you the proposal for {service}: scope, timeline, a fixed price and the payment stages. I'm also attaching a two-page sheet that shows how a project works with us, step by step, and how long each step usually takes. If anything is unclear, just reply here.
+
+Global Link team · +971 50 524 2292 · global-link.ae
+```
+
+**WhatsApp · AR**
+
+```
+مرحباً {name}، أرسلتُ إلى بريدكم الإلكتروني العرض الخاص بـ{service}، ويشمل نطاق العمل والجدول الزمني والسعر الثابت ومراحل الدفع. وأرفق لكم أيضاً ورقة من صفحتين توضّح كيف يسير المشروع معنا خطوة بخطوة، وكم تستغرق كل خطوة عادةً. وإن كان أي شيء غير واضح، يكفي الرد هنا.
+
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Email · EN** · Subject: Your Global Link proposal — {service}
+
+```
+Dear {name},
+
+Thank you for your time on the demo. As promised, the proposal for {service} is attached. It covers the scope we discussed, the timeline, the payment stages and what is included after go-live.
+
+I'm also attaching a two-page sheet that shows how a project works with us, step by step, and how long each step usually takes.
+
+The proposal is valid until {valid_until}. I'm happy to walk your team through it on a short call (Monday to Thursday).
+
+Kind regards,
+Global Link team
+Global Link Technology Solutions, Abu Dhabi
++971 50 524 2292 · info@global-link.ae · global-link.ae
+```
+
+**Email · AR** · الموضوع: عرض جلوبال لينك — {service}
+
+```
+السادة {name} المحترمون،
+
+شكراً لوقتكم خلال العرض التوضيحي. وكما وعدتُ، أرفقتُ لكم العرض الخاص بـ{service}، ويشمل نطاق العمل الذي ناقشناه والجدول الزمني ومراحل الدفع وما يتضمنه العمل بعد التشغيل.
+
+وأرفق لكم أيضاً ورقة من صفحتين توضّح كيف يسير المشروع معنا خطوة بخطوة، وكم تستغرق كل خطوة عادةً.
+
+العرض ساري حتى {valid_until}. ويسعدني أن أشرحه لفريقكم في اتصال قصير (من الإثنين إلى الخميس).
+
+مع أطيب التحيات،
+فريق جلوبال لينك
+جلوبال لينك لحلول تقنية المعلومات، أبوظبي
+‎+971 50 524 2292‎ · info@global-link.ae · global-link.ae
+```
+
 ### Proposal follow-up · day 2 · متابعة العرض · اليوم الثاني · Abrar
 
 *When:* Two working days after the proposal was sent. Offer a short walk-through with whoever decides.
@@ -1264,6 +1318,7 @@ Files: `Global-Link-Intro-EN.pdf` / `-AR.pdf` (16:9, 5 pages) and `intro-en-1..5
 
 ## For Abrar to check before use
 
+- v1.13 (26 Dec 2026, item 20cg): the How a project works sheet (item 20ce, 2 A4 pages, EN / AR: six steps, timings, what we need, always in writing; no prices) for company websites and business portals: pre-demo checklist website line, website & portal script ("How it works" step, close, "How long does it take?" answer now with the sheet's timings: company website 2–4 weeks, portal a few weeks in stages), and a new message proposal-web (WhatsApp + email, EN + AR) that sends the sheet with the proposal. Same file and line as the sales follow-up kit v1.16 and the enquiry SOP v1.8 (HOW-ADD). Arabic written and checked by Claude. Check once: the timings match the proposal you send.
 - v1.12 (26 Dec 2026, item 20cd): training centres, institutes and schools also get the schools & training centres portal flyer P14 (item 20cc, A4, English front + Arabic back; paying online left out as in the Q&A sheet): pre-demo checklist nursery & school line (still one page), nursery & school script close, and the schools recap thanks-school now carries one more line (WhatsApp + email, EN + AR) and sends the flyer after the Q&A sheet. Portal flyer range P1–P14, table in the enquiry SOP v1.7; same file as the sales follow-up kit v1.15 day 5. Arabic written and checked by Claude.
 - v1.11 (25 Dec 2026, item 20cb): training centres, institutes and schools now get their own two-page buyer Q&A sheet (item 20bz, A4, EN / AR, no prices, no paying-online claim, no named regulator) instead of the nursery sheet: pre-demo checklist (nursery & school line), nursery & school script close, new same-day recap version thanks-school (WhatsApp + email, EN + AR, no calculator). Topic wording identical to the sales follow-up kit v1.14 day 5 and the enquiry SOP v1.6. Check once (from 20bz): the sheet says enquiries from the website, calls and WhatsApp are kept in one place — confirm the enquiry list is part of the build you offer.
 - v1.10 (25 Dec 2026, item 20by): company-website demos (services first) now send the industry's one-page website flyer (W1–W12, A4, English front + Arabic back, sample sites of fictional companies from the demo set; item 20bw) or, for any other industry, the website flyers overview sheet (EN or AR) with the recap: pre-demo checklist line, website script close, two new same-day recap versions (WhatsApp + email, EN + AR) built from the websites & portals recap with one extra line. One flyer per recap: portal OR website. Industry table and files shared with the enquiry SOP v1.5 and the sales follow-up kit v1.13. Arabic written and checked by Claude.

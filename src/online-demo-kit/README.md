@@ -43,3 +43,6 @@ Training centres, institutes and schools get the schools & training centres buye
 
 ## v1.12 (26 Dec 2026, item 20cd)
 Schools & training centres demos also send portal flyer P14 (../portal-flyers, item 20cc): pre-demo checklist nursery & school line (still one page), nursery & school script close, recap `thanks-school` gets one more line (WhatsApp + email, EN + AR; `SCHOOL_FLYER`, file taken from the SOP v1.7 table) and the flyer goes after the Q&A sheet. Portal flyer range P1–P14. `python3 qa_flyers.py` 0 problems; `--selftest` 11/11 (new: AR flyer line removed from thanks-school, P14 row removed from the SOP table). PDF `Global-Link-Online-Demo-Kit-v1.12.pdf` (24 pages); v1.11 = DO NOT USE.
+
+## v1.13 (26 Dec 2026, item 20cg)
+How a project works sheet (../project-steps, item 20ce, 2 A4 pages EN / AR) for company websites and business portals: pre-demo checklist website line (still one page), website & portal script ("How it works" step, close, "How long does it take?" answer with the sheet's timings), and a new Abrar message `proposal-web` (WhatsApp + email, EN + AR, straight before `fu2`) that sends the sheet with the proposal. `HOW_EN` / `HOW_AR` / `HOW_LINE_EN` / `HOW_LINE_AR` identical to the sales kit v1.16; SOP v1.8 `HOW_SHEET` / HOW-ADD. qa_flyers.py: 0 problems, selftest 14/14.
