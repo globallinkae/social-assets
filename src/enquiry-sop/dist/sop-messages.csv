@@ -211,6 +211,8 @@ WEB-FLYER-ADD-O,Add-on line · website flyers overview (other industries),Compan
 WEB-FLYER-ADD-O,Add-on line · website flyers overview (other industries),Company-website enquiry from an industry NOT in the website-flyer table. Same place as WEB-FLYER-ADD. Send the overview sheet in their language.,AR,,وأرفقنا أيضاً صفحة واحدة تعرض المواقع الإلكترونية ثنائية اللغة التي نبنيها للشركات في قطاعات مختلفة، لتروا أسلوبنا وما يمكن أن يتضمنه موقع شركتكم.
 HOW-ADD,"Add-on line · How a project works sheet (websites / portals, when they ask how it works)","Company-website or business-portal enquiry that asks how it works, how long it takes or what happens after the demo. Put it after the Q&A sheet / flyer line (T1 / T1b / T1c) or after the Q&A sheet sentence in T9. Attach Global-Link-How-a-Project-Works-EN.pdf or Global-Link-How-a-Project-Works-AR.pdf (their language).",EN,,"We have also attached a two-page sheet that shows how a project works with us, step by step, and how long each step usually takes."
 HOW-ADD,"Add-on line · How a project works sheet (websites / portals, when they ask how it works)","Company-website or business-portal enquiry that asks how it works, how long it takes or what happens after the demo. Put it after the Q&A sheet / flyer line (T1 / T1b / T1c) or after the Q&A sheet sentence in T9. Attach Global-Link-How-a-Project-Works-EN.pdf or Global-Link-How-a-Project-Works-AR.pdf (their language).",AR,,وأرفقنا أيضاً ورقة من صفحتين توضّح كيف يسير المشروع معنا خطوة بخطوة، وكم تستغرق كل خطوة عادةً.
+START-ADD,Add-on line · Project start checklist (accepted website / portal clients),"Company-website or business-portal client who has accepted the quote and asks what we need, or sent only part of the material. Put it after your thank-you line; attach Global-Link-Project-Start-Checklist-EN.pdf or Global-Link-Project-Start-Checklist-AR.pdf (their language).",EN,,"We have attached again the two-page checklist of what we need from you to start: tick what you can send and send it in one email or WhatsApp. Items marked ""Needed to start"" let us begin; the rest can follow while we build. Please never send passwords in chat, WhatsApp or email."
+START-ADD,Add-on line · Project start checklist (accepted website / portal clients),"Company-website or business-portal client who has accepted the quote and asks what we need, or sent only part of the material. Put it after your thank-you line; attach Global-Link-Project-Start-Checklist-EN.pdf or Global-Link-Project-Start-Checklist-AR.pdf (their language).",AR,,وأرفقنا لكم مرة أخرى القائمة المكوّنة من صفحتين بما نحتاجه منكم للبدء: ضعوا علامة على ما يمكنكم إرساله، وأرسلوه في بريد إلكتروني واحد أو عبر واتساب. البنود المعلَّمة بـ«مطلوب للبدء» تتيح لنا أن نبدأ، والباقي يمكن أن يصل أثناء التنفيذ. ونرجو عدم إرسال كلمات المرور في المحادثات أو واتساب أو البريد الإلكتروني.
 U1,Visit request — please decide,"To Abrar, direct chat only",EN,,"VISIT REQUEST · PLEASE DECIDE
 Ref: {ref}
 Name: {name} · Company: {company} ({emirate})
@@ -223,3 +225,9 @@ Name: {name} · mobile: {mobile}
 Company: {company} · {industry}
 Need: {need}
 Why I'm flagging it: {reason}"
+U3,Written yes received — please send the agreement,"To Abrar, direct chat only",EN,,"CLIENT SAID YES · PLEASE SEND AGREEMENT + INVOICE
+Ref: {ref}
+Name: {name} · Company: {company}
+Service / option they accepted: {service_option}
+How: {email / WhatsApp}, {date_time}
+I replied: thank-you line only (no agreement, invoice or prices sent)."

@@ -27,3 +27,6 @@ Business-portal flyer table: P14 schools & training centres (../portal-flyers, i
 
 ## v1.8 (26 Dec 2026, item 20cg)
 How a project works sheet (../project-steps, item 20ce) in the staff replies: `HOW_SHEET`, `HOW_RULES`, add-on line `HOW-ADD` (EN + AR) — only for website / portal enquiries that ask how it works, how long it takes or what happens after the demo; step 3, step 7 (Abrar attaches it to the proposal email), T9 "when" and the attachment rule updated. Step 3 now says 14 portal-flyer industries. Same file and line as the sales kit v1.16 and the online demo kit v1.13.
+
+## v1.9 (26 Dec 2026, item 20cj)
+Project start checklist (../project-intake, item 20ch) after a written yes: new step 8 "After a written yes" (staff thank in one line, forward the yes to Abrar with new message `U3`, never send the agreement, invoice or prices; Won only when Abrar confirms the first payment), `START_SHEET`, `START_RULES` (incoming material into the client's project folder, log received / missing, passwords or ID / bank details sent by mistake → ask to delete, tell Abrar) and add-on line `START-ADD` (EN + AR) when an accepted website / portal client asks what we need. Same file and line as the sales kit v1.17 and the online demo kit v1.14 (`accept-web`). PDF `Global-Link-Enquiry-to-Meeting-SOP-v1.9.pdf` (16 pages); v1.8 = DO NOT USE.

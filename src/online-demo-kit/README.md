@@ -46,3 +46,6 @@ Schools & training centres demos also send portal flyer P14 (../portal-flyers, i
 
 ## v1.13 (26 Dec 2026, item 20cg)
 How a project works sheet (../project-steps, item 20ce, 2 A4 pages EN / AR) for company websites and business portals: pre-demo checklist website line (still one page), website & portal script ("How it works" step, close, "How long does it take?" answer with the sheet's timings), and a new Abrar message `proposal-web` (WhatsApp + email, EN + AR, straight before `fu2`) that sends the sheet with the proposal. `HOW_EN` / `HOW_AR` / `HOW_LINE_EN` / `HOW_LINE_AR` identical to the sales kit v1.16; SOP v1.8 `HOW_SHEET` / HOW-ADD. qa_flyers.py: 0 problems, selftest 14/14.
+
+## v1.14 (26 Dec 2026, item 20cj)
+Project start checklist (../project-intake, item 20ch, 2 A4 pages EN / AR, tick boxes) for company websites and business portals on the written yes: new Abrar message `accept-web` (WhatsApp + email, EN + AR, straight after `fu5`) with the service agreement, first invoice, checklist line and no-passwords line; website & portal script close says what happens on a yes. `START_EN` / `START_AR` / `START_LINE_EN` / `START_LINE_AR` identical to the sales kit v1.17; SOP v1.9 step 8 / `U3` / START-ADD. qa_flyers.py: 0 problems, selftest 19/19. PDF `Global-Link-Online-Demo-Kit-v1.14.pdf` (26 pages); v1.13 = DO NOT USE.

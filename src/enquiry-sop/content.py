@@ -1,7 +1,7 @@
 """P8 · Enquiry-to-meeting SOP content (EN procedure; client messages EN + AR).
 Shared with the demo kit v1.1 (P6b): import MESSAGES / SLOT_GRID from here."""
 
-V = 'v1.8'
+V = 'v1.9'
 DATE = '26 Dec 2026'
 INFO = 'info@global-link.ae'
 SIGN_EN = 'Global Link support team · info@global-link.ae · global-link.ae'
@@ -24,7 +24,7 @@ SOURCES = [
 TARGETS = [
     ('First reply', 'within 2 working hours of the enquiry arriving (Monday–Thursday working hours)'),
     ('Meeting in the calendar', 'Route A: as soon as the client picks a time in Bookings (automatic). Route B: the same day the client picks a time.'),
-    ('Abrar informed', 'automatic: the meeting appears in his Outlook calendar and his phone notifies him. Message him only for office visits, urgent or unusual enquiries.'),
+    ('Abrar informed', 'automatic: the meeting appears in his Outlook calendar and his phone notifies him. Message him only for office visits, urgent or unusual enquiries, and a written yes that reached you instead of him (U3).'),
     ('Log', 'every real enquiry, the same day (spam, job seekers and suppliers are not logged)'),
     ('Unanswered enquiry', 'one follow-up (T8) after 2 working days, then "Lost — no reply" after 7 days'),
 ]
@@ -38,6 +38,7 @@ STEPS = [
     ('5', 'Office visit asked', 'Never confirm a visit yourself. Send T7, ask Abrar (U1), wait for his answer.'),
     ('6', 'Remind', 'Route A: Bookings sends reminders. Route B: send T3 the working day before (by 16:00). On the call day, check at 09:30 that the meeting is still there.'),
     ('7', 'After the call', 'Nobody joined after 10 minutes → T4. Demo happened → status "Demo done"; Abrar sends the recap and the proposal himself (company websites and business portals: the proposal email carries the How a project works sheet, since v1.8); set the next-step date he gives you.'),
+    ('8', 'After a written yes (since v1.9)', 'A yes that reaches info@ or the WhatsApp line instead of Abrar → thank them in one line ("Thank you, we have passed this to the team; you will receive the agreement shortly."), forward it to Abrar the same working hour (U3) and set status "Proposal" → next step "agreement + invoice". Never send the agreement, the invoice, prices or payment terms yourself. Abrar sends the agreement, the first invoice and — for company websites and business portals — the Project start checklist (online demo kit message accept-web). Later, when the client asks what we need or sends only part of it, reply with START-ADD and attach the checklist again (rules below). Status "Won" only when Abrar confirms the first payment.'),
 ]
 
 SLOT_GRID = ['10:00', '10:45', '11:30', '12:15', '13:00', '13:45', '14:30']
@@ -246,6 +247,25 @@ HOW_ADD = dict(code='HOW-ADD', en='Add-on line · How a project works sheet (web
     en_text='We have also attached a two-page sheet that shows how a project works with us, step by step, and how long each step usually takes.',
     ar_text='وأرفقنا أيضاً ورقة من صفحتين توضّح كيف يسير المشروع معنا خطوة بخطوة، وكم تستغرق كل خطوة عادةً.')
 
+# ---------------------------------------------------------------- v1.9: Project start checklist (item 20ch, src/project-intake/dist)
+# Two A4 pages, EN / AR, tick boxes: what we need from you to start (website 13 items, portal 8 items, "Needed to start" /
+# "Can follow"), sending files safely, what happens next. Same files and wording as the sales follow-up kit v1.17
+# (START_EN / START_AR, sequence B "On the written yes") and the online demo kit v1.14 (message accept-web).
+START_SHEET = dict(file_en='Global-Link-Project-Start-Checklist-EN.pdf', file_ar='Global-Link-Project-Start-Checklist-AR.pdf',
+    folder='Work 2026-12 phase 2/20ch Project start checklist/')
+START_RULES = [
+    'Only for company-website and business-portal clients who have accepted the quote in writing. Never before the call and never with the first reply: it is not a sales sheet.',
+    'The first copy goes from Abrar with the agreement and the first invoice (demo kit message accept-web). Staff send it again only when the client asks what we need, or sends part of the material — add START-ADD to your reply and attach the PDF in their language.',
+    'Material that arrives (logo, photos, texts, staff or item lists): thank them, save the files in the client\'s project folder Abrar names — never in WhatsApp groups or personal storage — and in the enquiry log Notes write "Start checklist: received … / still missing …".',
+    'Passwords, ID numbers, bank details or salaries sent in chat or email: do not forward or copy them; ask the client to delete the message (and change a password they sent), and tell Abrar (U2). The checklist itself asks for no passwords: we set hosting up, or the client adds us as a user.',
+    'No prices, payment stages, timings or start dates from staff — those come from Abrar (the quote and the agreement).',
+    'Use the files from OneDrive "' + START_SHEET['folder'] + '" — always the newest version there.',
+]
+START_ADD = dict(code='START-ADD', en='Add-on line · Project start checklist (accepted website / portal clients)', ar='سطر إضافي · قائمة ما نحتاجه للبدء',
+    when='Company-website or business-portal client who has accepted the quote and asks what we need, or sent only part of the material. Put it after your thank-you line; attach ' + START_SHEET['file_en'] + ' or ' + START_SHEET['file_ar'] + ' (their language).',
+    en_text='We have attached again the two-page checklist of what we need from you to start: tick what you can send and send it in one email or WhatsApp. Items marked "Needed to start" let us begin; the rest can follow while we build. Please never send passwords in chat, WhatsApp or email.',
+    ar_text='وأرفقنا لكم مرة أخرى القائمة المكوّنة من صفحتين بما نحتاجه منكم للبدء: ضعوا علامة على ما يمكنكم إرساله، وأرسلوه في بريد إلكتروني واحد أو عبر واتساب. البنود المعلَّمة بـ«مطلوب للبدء» تتيح لنا أن نبدأ، والباقي يمكن أن يصل أثناء التنفيذ. ونرجو عدم إرسال كلمات المرور في المحادثات أو واتساب أو البريد الإلكتروني.')
+
 # ---------------------------------------------------------------- client messages (EN + AR)
 # Each: code, name EN, name AR, when, subject EN, subject AR, text EN, text AR. Same text for WhatsApp and email
 # (email: start with "Dear {name}," and end with the email signature instead of the one-line sign-off).
@@ -311,6 +331,7 @@ MESSAGES = [
 ABRAR_MSGS = [
     ('U1', 'Visit request — please decide', 'VISIT REQUEST · PLEASE DECIDE\nRef: {ref}\nName: {name} · Company: {company} ({emirate})\nNeed: {need}\nThey asked for: {their_days_or_times}\nOnline demo offered as well: {yes/no}'),
     ('U2', 'Urgent or unusual enquiry / existing client', '{URGENT / UNUSUAL / SUPPORT}\nRef: {ref}\nName: {name} · mobile: {mobile}\nCompany: {company} · {industry}\nNeed: {need}\nWhy I\'m flagging it: {reason}'),
+    ('U3', 'Written yes received — please send the agreement', 'CLIENT SAID YES · PLEASE SEND AGREEMENT + INVOICE\nRef: {ref}\nName: {name} · Company: {company}\nService / option they accepted: {service_option}\nHow: {email / WhatsApp}, {date_time}\nI replied: thank-you line only (no agreement, invoice or prices sent).'),
 ]
 # Booked demos need no message: the meeting appears in Abrar's Outlook calendar and his phone notifies him.
 
@@ -346,6 +367,7 @@ SETUP = [
 ]
 
 REVIEW = [
+    'v1.9 (26 Dec 2026, item 20cj): the Project start checklist (item 20ch, 2 A4 pages, EN / AR: what we need from you, tick boxes, "Needed to start" / "Can follow", no passwords) — new step 8 "After a written yes" (staff thank in one line, forward the yes to Abrar with new message U3, never send the agreement, invoice or prices; status Won only when Abrar confirms the first payment), table + rules for the checklist (incoming material into the client\'s project folder, log what arrived / what is missing, passwords or ID / bank details sent by mistake → ask the client to delete, tell Abrar), add-on line START-ADD (EN + AR) when an accepted client asks what we need. The first copy goes from Abrar with the agreement (online demo kit v1.14 message accept-web; sales follow-up kit v1.17 sequence B "On the written yes"). Arabic written and checked by Claude. Check once: which folder staff should save client material in, and whether she may see invoices.',
     'v1.8 (26 Dec 2026, item 20cg): the How a project works sheet (item 20ce, 2 A4 pages, EN / AR: six steps, timings, what we need, always in writing; no prices) joins the staff replies for company-website and business-portal enquiries — new table + rules, add-on line HOW-ADD (EN + AR) after the Q&A sheet / flyer line or in T9, ONLY when the client asks how it works, how long it takes or what happens after the demo; step 3, T9 "when" line and the attachment rule updated; step 7: Abrar attaches the sheet to the proposal email for websites / portals. Same file and wording as the sales follow-up kit v1.16 and the online demo kit v1.13. Arabic written and checked by Claude. Check once: the timings on the sheet match the proposal you send.',
     'v1.7 (26 Dec 2026, item 20cd): the business-portal flyer table gets P14 schools & training centres (item 20cc, one A4 page, English front + Arabic back; paying online left out as in the Q&A sheet) — now 14 industries. New flyer rule: a training centre / institute / private school asking for a system gets flyer P14 together with the schools & training centres Q&A sheet (not the websites & portals sheet), FLYER-ADD as usual; nurseries keep the nursery sheet and get no portal flyer. FLYER-ADD "when" line updated. Same file as the sales follow-up kit v1.15 day 5 and the online demo kit v1.12 schools recap. Check once: a school enquiry now gets two PDFs (Q&A sheet + flyer), like other portal enquiries.',
     'v1.6 (25 Dec 2026, item 20cb): a fourth buyer Q&A sheet — schools & training centres (item 20bz, 2 A4 pages, EN / AR, no prices, no paying-online claim, no named regulator) — for training centres, institutes, language / test-prep centres and private schools: Q&A sheet table row, rules, step 3, QA-ADD and T9 "when" lines; the nursery sheet is now for nurseries only. Same topic wording as the sales follow-up kit v1.14 and the online demo kit v1.11 recap thanks-school. Check once (from 20bz): the sheet says enquiries from the website, calls and WhatsApp are kept in one place — confirm the enquiry list is part of the build you offer.',

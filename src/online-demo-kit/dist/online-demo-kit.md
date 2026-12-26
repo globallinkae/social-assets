@@ -1,4 +1,4 @@
-# Global Link · Online demo kit (v1.13 · 19 Dec 2026)
+# Global Link · Online demo kit (v1.14 · 19 Dec 2026)
 
 Drafts only. **Nothing has been sent and nothing is live.** Abrar runs every call. Before the call the Global Link support team sends the scheduling messages (P8 SOP); after the call Abrar sends the recap and follow-ups himself.
 Every call to action: **"Request a free 20-minute online demo (Microsoft Teams) — our team will confirm a time with you, Monday to Thursday."** No public booking page; `{PRIVATE_BOOKING_LINK}` only in the support team's reply to a confirmed enquiry.
@@ -211,7 +211,7 @@ AR: «أمران لهذا الأسبوع: أرسلوا لي اليوم أحد ك
 | 9–12 | What every website includes | WhatsApp and call buttons, enquiry form, Google Maps, fast loading, Google-friendly pages, English and Arabic, free updates in the first year. |
 | 12–14 | How it works | Logo, photos (or professional images), services list and contact details from them; we write the English and Arabic text with them; a test link to review; then live. Business portal: built in stages, they test each stage as it lands. The two-page How a project works sheet shows every step and goes with the quote. |
 | 14–17 | Questions and objections | "What would stop you from starting this week?" |
-| 17–20 | Close | Pick the style, agree the pages, quote within 24 hours (or on the call for a one-page website). Say the two-page websites & portals Q&A sheet (their language) comes with the recap, so their partners or managers can read the answers. Business portal: say their industry's one-page portal flyer comes with it too (or the overview sheet). Company website: the same with their industry's website flyer (or the website flyers overview). Say the quote comes with a two-page sheet that shows how the project runs, step by step (proposal message proposal-web). |
+| 17–20 | Close | Pick the style, agree the pages, quote within 24 hours (or on the call for a one-page website). Say the two-page websites & portals Q&A sheet (their language) comes with the recap, so their partners or managers can read the answers. Business portal: say their industry's one-page portal flyer comes with it too (or the overview sheet). Company website: the same with their industry's website flyer (or the website flyers overview). Say the quote comes with a two-page sheet that shows how the project runs, step by step (proposal message proposal-web). On their written yes: agreement, first invoice and the two-page Project start checklist the same day (message accept-web). |
 
 *Proof:* Websites Global Link built and that may be named: LumiTech and Al Ain Community Center. Show their public home pages only if they ask for a real example.
 
@@ -1306,6 +1306,68 @@ Global Link Technology Solutions, Abu Dhabi
 ‎+971 50 524 2292‎ · info@global-link.ae · global-link.ae
 ```
 
+### Written yes · company website / business portal (agreement, first invoice, Project start checklist) · الموافقة الكتابية · موقع شركة / بوابة أعمال (الاتفاقية والفاتورة الأولى وقائمة ما نحتاجه للبدء) · Abrar
+
+*When:* Company websites and business portals only, the same day the client accepts the quote in writing (to you, or forwarded by the support team with U3). Email: attach the service agreement and the first invoice (payment stages as in the quote), then Global-Link-Project-Start-Checklist-EN.pdf or Global-Link-Project-Start-Checklist-AR.pdf (their language). WhatsApp: this short note, then the checklist as a document. Other products: send the agreement and invoice as before, without the checklist. Status Won only when the first payment is received. Same text as the sales follow-up kit v1.17 sequence B "On the written yes".
+
+**WhatsApp · EN**
+
+```
+Hello {name},
+
+Thank you for choosing Global Link — we're glad to start on {service} for {company}. I'm sending the service agreement and the first invoice by email today. I'm also attaching a two-page checklist of what we need from you to start: tick what you can send and send it in one email or WhatsApp. Items marked "Needed to start" let us begin; the rest can follow while we build. Please never send passwords in chat, WhatsApp or email.
+
+Global Link team · +971 50 524 2292 · global-link.ae
+```
+
+**WhatsApp · AR**
+
+```
+مرحباً {name}،
+
+شكراً لاختياركم جلوبال لينك، ويسعدنا أن نبدأ العمل على {service} لـ{company}. سأرسل لكم اتفاقية الخدمة والفاتورة الأولى بالبريد الإلكتروني اليوم. وأرفق لكم أيضاً قائمة من صفحتين بما نحتاجه منكم للبدء: ضعوا علامة على ما يمكنكم إرساله، وأرسلوه في بريد إلكتروني واحد أو عبر واتساب. البنود المعلَّمة بـ«مطلوب للبدء» تتيح لنا أن نبدأ، والباقي يمكن أن يصل أثناء التنفيذ. ونرجو عدم إرسال كلمات المرور في المحادثات أو واتساب أو البريد الإلكتروني.
+
+فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
+```
+
+**Email · EN** · Subject: Welcome to Global Link — {service} for {company}
+
+```
+Dear {name},
+
+Thank you for choosing Global Link. Attached are the service agreement and the first invoice for {service}, with the payment stages as in your quote.
+
+I'm also attaching a two-page checklist of what we need from you to start: tick what you can send and send it in one email or WhatsApp. Items marked "Needed to start" let us begin; the rest can follow while we build. You can simply reply to this email with the files.
+
+Please never send passwords by email or WhatsApp: if hosting is needed, we set it up, or you add us as a user.
+
+Once the first payment is received, we will confirm the kick-off date and the one person on your side who approves each stage.
+
+Kind regards,
+Global Link team
+Global Link Technology Solutions, Abu Dhabi
++971 50 524 2292 · info@global-link.ae · global-link.ae
+```
+
+**Email · AR** · الموضوع: مرحباً بكم في جلوبال لينك — {service} لـ{company}
+
+```
+السادة {name} المحترمون،
+
+شكراً لاختياركم جلوبال لينك. مرفق لكم اتفاقية الخدمة والفاتورة الأولى الخاصة بـ{service}، بمراحل الدفع نفسها الواردة في عرض السعر.
+
+وأرفق لكم أيضاً قائمة من صفحتين بما نحتاجه منكم للبدء: ضعوا علامة على ما يمكنكم إرساله، وأرسلوه في بريد إلكتروني واحد أو عبر واتساب. البنود المعلَّمة بـ«مطلوب للبدء» تتيح لنا أن نبدأ، والباقي يمكن أن يصل أثناء التنفيذ. ويمكنكم ببساطة الرد على هذا البريد مع الملفات.
+
+ونرجو عدم إرسال كلمات المرور عبر البريد الإلكتروني أو واتساب: إن احتاج الأمر إلى استضافة فنحن نتولى إعدادها، أو تضيفوننا مستخدمين لديكم.
+
+وبعد استلام الدفعة الأولى، سنؤكد لكم موعد انطلاق العمل والشخص الواحد من جهتكم الذي يعتمد كل مرحلة.
+
+مع أطيب التحيات،
+فريق جلوبال لينك
+جلوبال لينك لحلول تقنية المعلومات، أبوظبي
+‎+971 50 524 2292‎ · info@global-link.ae · global-link.ae
+```
+
 ## 5-screen intro (shared at the start of the call)
 
 Files: `Global-Link-Intro-EN.pdf` / `-AR.pdf` (16:9, 5 pages) and `intro-en-1..5.png` / `intro-ar-1..5.png` (1920 × 1080).
@@ -1318,6 +1380,7 @@ Files: `Global-Link-Intro-EN.pdf` / `-AR.pdf` (16:9, 5 pages) and `intro-en-1..5
 
 ## For Abrar to check before use
 
+- v1.14 (26 Dec 2026, item 20cj): the Project start checklist (item 20ch, 2 A4 pages, EN / AR: what we need from you, tick boxes, "Needed to start" / "Can follow", no passwords) goes to company-website and business-portal clients on their written yes — new Abrar message accept-web (WhatsApp + email, EN + AR, straight after fu5) with the service agreement and first invoice; website & portal script close says what happens on a yes. Same files and line as the sales follow-up kit v1.17 sequence B "On the written yes" and the enquiry SOP v1.9 (step 8, U3, START-ADD). Arabic written and checked by Claude. Check once: the agreement and invoice can go out the same day, and for a portal the quote names the first stage.
 - v1.13 (26 Dec 2026, item 20cg): the How a project works sheet (item 20ce, 2 A4 pages, EN / AR: six steps, timings, what we need, always in writing; no prices) for company websites and business portals: pre-demo checklist website line, website & portal script ("How it works" step, close, "How long does it take?" answer now with the sheet's timings: company website 2–4 weeks, portal a few weeks in stages), and a new message proposal-web (WhatsApp + email, EN + AR) that sends the sheet with the proposal. Same file and line as the sales follow-up kit v1.16 and the enquiry SOP v1.8 (HOW-ADD). Arabic written and checked by Claude. Check once: the timings match the proposal you send.
 - v1.12 (26 Dec 2026, item 20cd): training centres, institutes and schools also get the schools & training centres portal flyer P14 (item 20cc, A4, English front + Arabic back; paying online left out as in the Q&A sheet): pre-demo checklist nursery & school line (still one page), nursery & school script close, and the schools recap thanks-school now carries one more line (WhatsApp + email, EN + AR) and sends the flyer after the Q&A sheet. Portal flyer range P1–P14, table in the enquiry SOP v1.7; same file as the sales follow-up kit v1.15 day 5. Arabic written and checked by Claude.
 - v1.11 (25 Dec 2026, item 20cb): training centres, institutes and schools now get their own two-page buyer Q&A sheet (item 20bz, A4, EN / AR, no prices, no paying-online claim, no named regulator) instead of the nursery sheet: pre-demo checklist (nursery & school line), nursery & school script close, new same-day recap version thanks-school (WhatsApp + email, EN + AR, no calculator). Topic wording identical to the sales follow-up kit v1.14 day 5 and the enquiry SOP v1.6. Check once (from 20bz): the sheet says enquiries from the website, calls and WhatsApp are kept in one place — confirm the enquiry list is part of the build you offer.

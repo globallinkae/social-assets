@@ -3,6 +3,7 @@ v1.10 / SOP v1.5 (item 20by): also the company-website flyers W1–W12 + overvie
 v1.11 / SOP v1.6 (item 20cb): also the schools & training centres buyer Q&A sheet (recap thanks-school, SOP table row).
 v1.12 / SOP v1.7 (item 20cd): portal flyer P14 schools & training centres — 14 files in the SOP table, flyer line in thanks-school.
 v1.13 / SOP v1.8 (item 20cg): How a project works sheet — proposal-web message, same files / line as the sales kit v1.16 and SOP HOW-ADD.
+v1.14 / SOP v1.9 (item 20cj): Project start checklist — accept-web message, same files / line as the sales kit v1.17; SOP step 8, U3, START-ADD.
 python3 qa_flyers.py [--selftest]  → prints problems; exit 1 if any."""
 import os, sys, csv, importlib.util, copy
 D = os.path.dirname(os.path.abspath(__file__))
@@ -95,6 +96,29 @@ def check(kit_msgs, sop_mod):
         keys = [x['key'] for x in kit_msgs]
         if keys.index('proposal-web') + 1 != keys.index('fu2'): p.append('proposal-web must come straight before fu2')
     if 'How a project works sheet' not in ' '.join(l for _, ls in kit.CHECKLIST for l in ls): p.append('pre-demo checklist: How sheet missing')
+    # v1.14: Project start checklist (item 20ch) — accept-web after fu5; SOP step 8 / U3 / START-ADD
+    ID = D + '/../project-intake/dist/'
+    for f in (kit.START_EN, kit.START_AR):
+        if not os.path.exists(ID + f): p.append('Project start checklist missing in project-intake/dist: ' + f)
+    if (kit.START_EN, kit.START_AR, kit.START_LINE_EN, kit.START_LINE_AR) != (sk.START_EN, sk.START_AR, sk.START_LINE_EN, sk.START_LINE_AR): p.append('Project start checklist file / line differs from the sales kit')
+    if not hasattr(sop_mod, 'START_SHEET') or not hasattr(sop_mod, 'START_ADD') or (sop_mod.START_SHEET['file_en'], sop_mod.START_SHEET['file_ar']) != (kit.START_EN, kit.START_AR): p.append('SOP START_SHEET / START_ADD missing or different files')
+    else:
+        if kit.START_EN not in sop_mod.START_ADD['when']: p.append('SOP START-ADD when line: file missing')
+        if 'passwords' not in sop_mod.START_ADD['en_text'] or 'كلمات المرور' not in sop_mod.START_ADD['ar_text']: p.append('SOP START-ADD: no-passwords line missing')
+        if not any(c == 'U3' for c, _, _ in sop_mod.ABRAR_MSGS): p.append('SOP: U3 (written yes) missing')
+        if not any(n == '8' and 'START-ADD' in w and 'U3' in w for n, _, w in sop_mod.STEPS): p.append('SOP step 8 (after a written yes) missing')
+    aw = [m for m in kit_msgs if m['key'] == 'accept-web']
+    if len(aw) != 1: p.append('accept-web message missing')
+    else:
+        m = aw[0]
+        for fld, line in (('wa_en', kit.START_LINE_EN), ('mail_en', kit.START_LINE_EN), ('wa_ar', kit.START_LINE_AR), ('mail_ar', kit.START_LINE_AR)):
+            if m[fld].count(line) != 1: p.append(f'accept-web {fld}: checklist line not exactly once')
+        for fld, w in (('wa_en', 'passwords'), ('mail_en', 'passwords'), ('wa_ar', 'كلمات المرور'), ('mail_ar', 'كلمات المرور')):
+            if w not in m[fld]: p.append(f'accept-web {fld}: no-passwords line missing')
+        if kit.START_EN not in m['when'] or kit.START_AR not in m['when']: p.append('accept-web: file names missing in the when line')
+        if any(x in repr(m) for x in ('{BOOKING_URL}', 'Book a time', 'Muhammad Abrar', 'founder', 'محمد أبرار', 'AED ', 'درهم', '%')): p.append('accept-web: retired / not allowed wording')
+        keys = [x['key'] for x in kit_msgs]
+        if keys.index('fu5') + 1 != keys.index('accept-web'): p.append('accept-web must come straight after fu5')
     csvt = open(D + '/../enquiry-sop/dist/sop-messages.csv', encoding='utf-8-sig').read()
     if 'FLYER-ADD-O' not in csvt: p.append('SOP csv missing FLYER-ADD-O (rebuild?)')
     if 'WEB-FLYER-ADD-O' not in csvt: p.append('SOP csv missing WEB-FLYER-ADD-O (rebuild?)')
@@ -116,6 +140,11 @@ if '--selftest' in sys.argv:
     m13 = copy.deepcopy(kit.MESSAGES); [m.update(mail_ar=m['mail_ar'].replace(kit.HOW_LINE_AR, '')) for m in m13 if m['key'] == 'proposal-web']; caught += bool(check(m13, sop))
     m14 = [m for m in copy.deepcopy(kit.MESSAGES) if m['key'] != 'proposal-web']; caught += bool(check(m14, sop))
     s15 = types.SimpleNamespace(**vars(s4)); s15.PORTAL_FLYERS = sop.PORTAL_FLYERS; caught += bool(check(kit.MESSAGES, s15))  # no HOW_SHEET
-    print(f'selftest {caught}/14 faults caught'); sys.exit(0 if caught == 14 else 1)
+    m16 = copy.deepcopy(kit.MESSAGES); [m.update(wa_ar=m['wa_ar'].replace(kit.START_LINE_AR, '')) for m in m16 if m['key'] == 'accept-web']; caught += bool(check(m16, sop))
+    m17 = copy.deepcopy(kit.MESSAGES); [m.update(mail_en=m['mail_en'].replace('Please never send passwords', 'Please send')) for m in m17 if m['key'] == 'accept-web']; caught += bool(check(m17, sop))
+    s18 = types.SimpleNamespace(**{k: v for k, v in vars(sop).items() if k != 'START_ADD'}); caught += bool(check(kit.MESSAGES, s18))
+    s19 = types.SimpleNamespace(**vars(sop)); s19.ABRAR_MSGS = [x for x in sop.ABRAR_MSGS if x[0] != 'U3']; caught += bool(check(kit.MESSAGES, s19))
+    m20 = copy.deepcopy(kit.MESSAGES); _a = [m for m in m20 if m['key'] == 'accept-web'][0]; m20.remove(_a); m20.insert(0, _a); caught += bool(check(m20, sop))
+    print(f'selftest {caught}/19 faults caught'); sys.exit(0 if caught == 19 else 1)
 probs = check(kit.MESSAGES, sop)
 print(f'qa_flyers: {len(probs)} problems'); [print(' -', x) for x in probs]; sys.exit(1 if probs else 0)
