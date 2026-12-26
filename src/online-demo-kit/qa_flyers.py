@@ -4,6 +4,7 @@ v1.11 / SOP v1.6 (item 20cb): also the schools & training centres buyer Q&A shee
 v1.12 / SOP v1.7 (item 20cd): portal flyer P14 schools & training centres — 14 files in the SOP table, flyer line in thanks-school.
 v1.13 / SOP v1.8 (item 20cg): How a project works sheet — proposal-web message, same files / line as the sales kit v1.16 and SOP HOW-ADD.
 v1.14 / SOP v1.9 (item 20cj): Project start checklist — accept-web message, same files / line as the sales kit v1.17; SOP step 8, U3, START-ADD.
+v1.15 (item 20cm): kick-off call named in accept-web (KICK_WA_* / KICK_MAIL_*), identical to the sales kit v1.19.
 python3 qa_flyers.py [--selftest]  → prints problems; exit 1 if any."""
 import os, sys, csv, importlib.util, copy
 D = os.path.dirname(os.path.abspath(__file__))
@@ -117,6 +118,12 @@ def check(kit_msgs, sop_mod):
             if w not in m[fld]: p.append(f'accept-web {fld}: no-passwords line missing')
         if kit.START_EN not in m['when'] or kit.START_AR not in m['when']: p.append('accept-web: file names missing in the when line')
         if any(x in repr(m) for x in ('{BOOKING_URL}', 'Book a time', 'Muhammad Abrar', 'founder', 'محمد أبرار', 'AED ', 'درهم', '%')): p.append('accept-web: retired / not allowed wording')
+        # v1.15 (item 20cm): kick-off call named once in each field; text identical to the sales kit v1.19
+        for fld, line in (('wa_en', kit.KICK_WA_EN), ('wa_ar', kit.KICK_WA_AR), ('mail_en', kit.KICK_MAIL_EN), ('mail_ar', kit.KICK_MAIL_AR)):
+            if m[fld].count(line) != 1: p.append(f'accept-web {fld}: kick-off line not exactly once')
+        if 'step 9' not in m['when'] or 'kick-invite' not in m['when']: p.append('accept-web when line: SOP step 9 / kick-invite missing')
+        if (kit.KICK_WA_EN, kit.KICK_WA_AR, kit.KICK_MAIL_EN, kit.KICK_MAIL_AR) != (sk.KICK_WA_EN, sk.KICK_WA_AR, sk.KICK_MAIL_EN, sk.KICK_MAIL_AR): p.append('kick-off lines differ from the sales kit')
+        if 'we will confirm the kick-off date' in m['mail_en']: p.append('accept-web mail_en: old kick-off sentence still there')
         keys = [x['key'] for x in kit_msgs]
         if keys.index('fu5') + 1 != keys.index('accept-web'): p.append('accept-web must come straight after fu5')
     csvt = open(D + '/../enquiry-sop/dist/sop-messages.csv', encoding='utf-8-sig').read()
@@ -145,6 +152,9 @@ if '--selftest' in sys.argv:
     s18 = types.SimpleNamespace(**{k: v for k, v in vars(sop).items() if k != 'START_ADD'}); caught += bool(check(kit.MESSAGES, s18))
     s19 = types.SimpleNamespace(**vars(sop)); s19.ABRAR_MSGS = [x for x in sop.ABRAR_MSGS if x[0] != 'U3']; caught += bool(check(kit.MESSAGES, s19))
     m20 = copy.deepcopy(kit.MESSAGES); _a = [m for m in m20 if m['key'] == 'accept-web'][0]; m20.remove(_a); m20.insert(0, _a); caught += bool(check(m20, sop))
-    print(f'selftest {caught}/19 faults caught'); sys.exit(0 if caught == 19 else 1)
+    m21 = copy.deepcopy(kit.MESSAGES); [m.update(wa_ar=m['wa_ar'].replace(kit.KICK_WA_AR, '')) for m in m21 if m['key'] == 'accept-web']; caught += bool(check(m21, sop))
+    m22 = copy.deepcopy(kit.MESSAGES); [m.update(mail_en=m['mail_en'].replace(kit.KICK_MAIL_EN, 'Once the first payment is received, we will confirm the kick-off date and the one person on your side who approves each stage.')) for m in m22 if m['key'] == 'accept-web']; caught += bool(check(m22, sop))
+    m23 = copy.deepcopy(kit.MESSAGES); [m.update(when=m['when'].replace('step 9', 'step')) for m in m23 if m['key'] == 'accept-web']; caught += bool(check(m23, sop))
+    print(f'selftest {caught}/22 faults caught'); sys.exit(0 if caught == 22 else 1)
 probs = check(kit.MESSAGES, sop)
 print(f'qa_flyers: {len(probs)} problems'); [print(' -', x) for x in probs]; sys.exit(1 if probs else 0)

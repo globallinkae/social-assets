@@ -1,4 +1,4 @@
-# Global Link · sales follow-up kit (v1.18 · 27 Dec 2026)
+# Global Link · sales follow-up kit (v1.19 · 27 Dec 2026)
 
 Drafts only. **Nothing has been sent.** Abrar sends every message himself. Sources: GitHub `src/sales-kit/` (content.py).
 
@@ -2958,14 +2958,14 @@ Online demos Monday to Thursday
 
 ### B · On the written yes
 
-*Goal:* Thank them, send the service agreement and the first invoice the same day (payment stages as in the quote). Company websites and business portals: attach the Project start checklist (item 20ch, Global-Link-Project-Start-Checklist-EN / -AR.pdf, their language) so the build starts without a long back-and-forth. Other offers: leave the checklist sentence out. Status → Won only when the first payment is received.
+*Goal:* Thank them, send the service agreement and the first invoice the same day (payment stages as in the quote). Company websites and business portals: attach the Project start checklist (item 20ch, Global-Link-Project-Start-Checklist-EN / -AR.pdf, their language) so the build starts without a long back-and-forth. Other offers: leave the checklist sentence out. Status → Won only when the first payment is received; then the support team books the kick-off Teams call (enquiry SOP v1.10 step 9) — the message says so (item 20cm).
 
 **WhatsApp EN**
 
 ```
 Hello {name},
 
-Thank you for choosing Global Link — we're glad to start on {service} for {company}. I'm sending the service agreement and the first invoice by email today. I'm also attaching a two-page checklist of what we need from you to start: tick what you can send and send it in one email or WhatsApp. Items marked "Needed to start" let us begin; the rest can follow while we build. Please never send passwords in chat, WhatsApp or email.
+Thank you for choosing Global Link — we're glad to start on {service} for {company}. I'm sending the service agreement and the first invoice by email today. I'm also attaching a two-page checklist of what we need from you to start: tick what you can send and send it in one email or WhatsApp. Items marked "Needed to start" let us begin; the rest can follow while we build. Please never send passwords in chat, WhatsApp or email. Once the first payment is received, our team will book a short kick-off call with you on Microsoft Teams.
 Global Link team · +971 50 524 2292 · global-link.ae
 ```
 
@@ -2974,7 +2974,7 @@ Global Link team · +971 50 524 2292 · global-link.ae
 ```
 مرحباً {name}،
 
-شكراً لاختياركم جلوبال لينك، ويسعدنا أن نبدأ العمل على {service} لـ{company}. سأرسل لكم اتفاقية الخدمة والفاتورة الأولى بالبريد الإلكتروني اليوم. وأرفق لكم أيضاً قائمة من صفحتين بما نحتاجه منكم للبدء: ضعوا علامة على ما يمكنكم إرساله، وأرسلوه في بريد إلكتروني واحد أو عبر واتساب. البنود المعلَّمة بـ«مطلوب للبدء» تتيح لنا أن نبدأ، والباقي يمكن أن يصل أثناء التنفيذ. ونرجو عدم إرسال كلمات المرور في المحادثات أو واتساب أو البريد الإلكتروني.
+شكراً لاختياركم جلوبال لينك، ويسعدنا أن نبدأ العمل على {service} لـ{company}. سأرسل لكم اتفاقية الخدمة والفاتورة الأولى بالبريد الإلكتروني اليوم. وأرفق لكم أيضاً قائمة من صفحتين بما نحتاجه منكم للبدء: ضعوا علامة على ما يمكنكم إرساله، وأرسلوه في بريد إلكتروني واحد أو عبر واتساب. البنود المعلَّمة بـ«مطلوب للبدء» تتيح لنا أن نبدأ، والباقي يمكن أن يصل أثناء التنفيذ. ونرجو عدم إرسال كلمات المرور في المحادثات أو واتساب أو البريد الإلكتروني. وبعد استلام الدفعة الأولى، سيحجز فريقنا معكم مكالمة انطلاق قصيرة عبر Microsoft Teams.
 فريق جلوبال لينك · ‎+971 50 524 2292‎ · global-link.ae
 ```
 
@@ -2991,7 +2991,7 @@ I'm also attaching a two-page checklist of what we need from you to start: tick 
 
 Please never send passwords by email or WhatsApp: if hosting is needed, we set it up, or you add us as a user.
 
-Once the first payment is received, we will confirm the kick-off date and the one person on your side who approves each stage.
+Once the first payment is received, our team will book a short kick-off call with you on Microsoft Teams (30 minutes for a website, 45 minutes for a business portal), Monday to Thursday. On the call we agree the date of the test version and the one person on your side who approves each stage.
 
 Kind regards,
 Global Link team
@@ -3292,6 +3292,7 @@ Before the call:
 
 ## For Abrar to check before use
 
+- v1.19 (27 Dec): the kick-off call (item 20ck) is now named in sequence B "On the written yes" (item 20cm) — WhatsApp EN + AR: "Once the first payment is received, our team will book a short kick-off call with you on Microsoft Teams."; email: 30 minutes for a website, 45 for a business portal, Monday to Thursday, test-version date and the one approver agreed on the call (replaces "we will confirm the kick-off date"). Text identical to the online demo kit v1.15 accept-web. Arabic written and checked by Claude.
 - v1.18 (27 Dec): the kick-off call (item 20ck, delivery & hand-over kit v1.2) in the close checklist — Closing: after the first payment the support team books the kick-off Teams call within 2 working days (website 30 min, portal / system 45 min) and sends kick-invite, as in the enquiry SOP v1.10 step 9; After the win: the kick-off follows the delivery kit agenda (part 0), kick-recap the same day, out-of-scope requests go to a separate quote. No message text changed. Check once: kick-off only after the first payment (not on the signature alone).
 - v1.17 (26 Dec): the Project start checklist (item 20ch, 2 A4 pages, EN / AR: what we need from you, tick boxes, "Needed to start" / "Can follow", no passwords) goes to company-website and business-portal clients who said yes — new sequence B step "On the written yes" (WhatsApp EN + AR, email EN) with the service agreement and first invoice; the close checklist (Closing, After the win) and the Attach column (20 website / portal segments) name it. Check once: the agreement and invoice are ready to go out the same day, and for a portal the quote names the first stage.
 - v1.16 (26 Dec): the How a project works sheet (item 20ce, 2 A4 pages, EN / AR: six steps, timings, what we need, always in writing) is used for company-website and business-portal prospects — new objection "How does it work, and how long does it take?" (EN + AR), sequence C day 5 attaches it, the proposal email (sequence B day 0) carries it for websites / portals, the call prep, the close checklist and the Attach column (20 website / portal segments) name it. Check once: the timings (one-page review within a week, company website 2–4 weeks, portals a few weeks) and "first year of website updates free" match the proposal you send.

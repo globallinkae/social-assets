@@ -1,6 +1,6 @@
-# Global Link · P6 Online demo kit (v1.14, 26 Dec 2026 — Project start checklist (item 20ch) in a new acceptance message accept-web for websites / portals; v1.13, 26 Dec 2026 — How a project works sheet (item 20ce) in the website & portal checklist, script, close and a new proposal message for websites / portals; v1.12, 26 Dec 2026 — schools & training centres portal flyer P14 in the schools checklist line, close and recap thanks-school; v1.11, 25 Dec 2026 — schools & training centres buyer Q&A sheet in the nursery & school checklist, close and a schools recap version; v1.10, 25 Dec 2026 — company-website flyers (W1–W12 + overview) in the website checklist, close and two website recap versions; v1.9, 24 Dec 2026 — business-portal flyers (P1–P13 + overview) in the website & portal checklist, close and two portal recap versions; v1.8, 24 Dec 2026 — websites & business portals buyer Q&A sheet in the website script, checklist and a third recap version; services first; v1.7, 23 Dec 2026 — two same-day recap versions that carry the buyer Q&A sheet line, EN + AR; v1.6, 23 Dec 2026 — nursery & school platform buyer Q&A sheet in the nursery script, checklist and recap; v1.5, 23 Dec 2026 — AI timesheet reading buyer Q&A sheet in the ai-payroll script, checklist and recap; v1.4, 23 Dec 2026 — nursery admin time calculator in the nursery script; v1.3, 21 Dec 2026 — payroll time calculator in the ai-payroll script; v1.2, 20 Dec 2026 — name sweep: Global Link team sign-off; v1.1, 19 Dec 2026) — all copy, EN + AR.
+# Global Link · P6 Online demo kit (v1.15, 27 Dec 2026 — kick-off call (item 20ck) named in the written-yes message accept-web, EN + AR; v1.14, 26 Dec 2026 — Project start checklist (item 20ch) in a new acceptance message accept-web for websites / portals; v1.13, 26 Dec 2026 — How a project works sheet (item 20ce) in the website & portal checklist, script, close and a new proposal message for websites / portals; v1.12, 26 Dec 2026 — schools & training centres portal flyer P14 in the schools checklist line, close and recap thanks-school; v1.11, 25 Dec 2026 — schools & training centres buyer Q&A sheet in the nursery & school checklist, close and a schools recap version; v1.10, 25 Dec 2026 — company-website flyers (W1–W12 + overview) in the website checklist, close and two website recap versions; v1.9, 24 Dec 2026 — business-portal flyers (P1–P13 + overview) in the website & portal checklist, close and two portal recap versions; v1.8, 24 Dec 2026 — websites & business portals buyer Q&A sheet in the website script, checklist and a third recap version; services first; v1.7, 23 Dec 2026 — two same-day recap versions that carry the buyer Q&A sheet line, EN + AR; v1.6, 23 Dec 2026 — nursery & school platform buyer Q&A sheet in the nursery script, checklist and recap; v1.5, 23 Dec 2026 — AI timesheet reading buyer Q&A sheet in the ai-payroll script, checklist and recap; v1.4, 23 Dec 2026 — nursery admin time calculator in the nursery script; v1.3, 21 Dec 2026 — payroll time calculator in the ai-payroll script; v1.2, 20 Dec 2026 — name sweep: Global Link team sign-off; v1.1, 19 Dec 2026) — all copy, EN + AR.
 # Online meetings first: the Global Link support team schedules every demo (private Bookings link or Teams invitation from Abrar's calendar); clients never see a public booking page. No prices, no client figures, sample data only.
-V = 'v1.14'
+V = 'v1.15'
 import os, importlib.util
 _spec = importlib.util.spec_from_file_location('sop_content', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'enquiry-sop', 'content.py'))
 _sop = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_sop)  # P8 SOP: staff messages, LINK = {PRIVATE_BOOKING_LINK}
@@ -21,6 +21,13 @@ HOW_LINE_AR = 'وأرفق لكم أيضاً ورقة من صفحتين توضّ�
 START_EN, START_AR = 'Global-Link-Project-Start-Checklist-EN.pdf', 'Global-Link-Project-Start-Checklist-AR.pdf'
 START_LINE_EN = "I'm also attaching a two-page checklist of what we need from you to start: tick what you can send and send it in one email or WhatsApp. Items marked \"Needed to start\" let us begin; the rest can follow while we build."
 START_LINE_AR = 'وأرفق لكم أيضاً قائمة من صفحتين بما نحتاجه منكم للبدء: ضعوا علامة على ما يمكنكم إرساله، وأرسلوه في بريد إلكتروني واحد أو عبر واتساب. البنود المعلَّمة بـ«مطلوب للبدء» تتيح لنا أن نبدأ، والباقي يمكن أن يصل أثناء التنفيذ.'
+
+# v1.15 (27 Dec 2026, item 20cm): kick-off call (delivery & hand-over kit v1.2 part 0, enquiry SOP v1.10 step 9) named in the
+# written-yes message — identical to the sales follow-up kit v1.19 sequence B "On the written yes" (KICK_WA_* / KICK_MAIL_*).
+KICK_WA_EN = 'Once the first payment is received, our team will book a short kick-off call with you on Microsoft Teams.'
+KICK_WA_AR = 'وبعد استلام الدفعة الأولى، سيحجز فريقنا معكم مكالمة انطلاق قصيرة عبر Microsoft Teams.'
+KICK_MAIL_EN = 'Once the first payment is received, our team will book a short kick-off call with you on Microsoft Teams (30 minutes for a website, 45 minutes for a business portal), Monday to Thursday. On the call we agree the date of the test version and the one person on your side who approves each stage.'
+KICK_MAIL_AR = 'وبعد استلام الدفعة الأولى، سيحجز فريقنا معكم مكالمة انطلاق قصيرة عبر Microsoft Teams (30 دقيقة للموقع الإلكتروني، و45 دقيقة لبوابة الأعمال)، من الإثنين إلى الخميس. ونتفق خلالها على موعد النسخة التجريبية والشخص الواحد من جهتكم الذي يعتمد كل مرحلة.'
 
 RULES = [
     'Every first meeting is a free 20-minute online demo on Microsoft Teams, Monday–Thursday 10:00–15:00, scheduled by the Global Link support team (private Bookings link or Teams invitation from Abrar\'s calendar — see the enquiry-to-meeting SOP). No public booking page. Visits only for signing, onboarding, or a serious buyer who asks; Abrar decides them.',
@@ -170,7 +177,7 @@ SCRIPTS = [
            ('9–12', 'What every website includes', 'WhatsApp and call buttons, enquiry form, Google Maps, fast loading, Google-friendly pages, English and Arabic, free updates in the first year.'),
            ('12–14', 'How it works', 'Logo, photos (or professional images), services list and contact details from them; we write the English and Arabic text with them; a test link to review; then live. Business portal: built in stages, they test each stage as it lands. The two-page How a project works sheet shows every step and goes with the quote.'),
            ('14–17', 'Questions and objections', '"What would stop you from starting this week?"'),
-           ('17–20', 'Close', 'Pick the style, agree the pages, quote within 24 hours (or on the call for a one-page website). Say the two-page websites & portals Q&A sheet (their language) comes with the recap, so their partners or managers can read the answers. Business portal: say their industry\'s one-page portal flyer comes with it too (or the overview sheet). Company website: the same with their industry\'s website flyer (or the website flyers overview). Say the quote comes with a two-page sheet that shows how the project runs, step by step (proposal message proposal-web). On their written yes: agreement, first invoice and the two-page Project start checklist the same day (message accept-web).'),
+           ('17–20', 'Close', 'Pick the style, agree the pages, quote within 24 hours (or on the call for a one-page website). Say the two-page websites & portals Q&A sheet (their language) comes with the recap, so their partners or managers can read the answers. Business portal: say their industry\'s one-page portal flyer comes with it too (or the overview sheet). Company website: the same with their industry\'s website flyer (or the website flyers overview). Say the quote comes with a two-page sheet that shows how the project runs, step by step (proposal message proposal-web). On their written yes: agreement, first invoice and the two-page Project start checklist the same day (message accept-web); after the first payment our team books a short kick-off call on Teams (30 minutes for a website, 45 for a portal).'),
        ],
        objections=[
            ('"I can make one myself with a website builder."', '«أستطيع إنشاء موقع بنفسي عبر أداة جاهزة.»',
@@ -330,15 +337,15 @@ The proposal for {{service}} is valid until {{valid_until}}. If you'd like to go
 
 {MAIL_SIG_AR}"""),
   dict(key='accept-web', by='abrar', en='Written yes · company website / business portal (agreement, first invoice, Project start checklist)', ar='الموافقة الكتابية · موقع شركة / بوابة أعمال (الاتفاقية والفاتورة الأولى وقائمة ما نحتاجه للبدء)',
-       when='Company websites and business portals only, the same day the client accepts the quote in writing (to you, or forwarded by the support team with U3). Email: attach the service agreement and the first invoice (payment stages as in the quote), then ' + START_EN + ' or ' + START_AR + ' (their language). WhatsApp: this short note, then the checklist as a document. Other products: send the agreement and invoice as before, without the checklist. Status Won only when the first payment is received. Same text as the sales follow-up kit v1.17 sequence B "On the written yes".',
+       when='Company websites and business portals only, the same day the client accepts the quote in writing (to you, or forwarded by the support team with U3). Email: attach the service agreement and the first invoice (payment stages as in the quote), then ' + START_EN + ' or ' + START_AR + ' (their language). WhatsApp: this short note, then the checklist as a document. Other products: send the agreement and invoice as before, without the checklist. Status Won only when the first payment is received; then Abrar tells the support team "paid — book the kick-off" and they book the kick-off Teams call (enquiry SOP v1.10 step 9, message kick-invite; website 30 min, portal 45 min). Same text as the sales follow-up kit v1.19 sequence B "On the written yes".',
        wa_en=f"""Hello {{name}},
 
-Thank you for choosing Global Link — we're glad to start on {{service}} for {{company}}. I'm sending the service agreement and the first invoice by email today. {START_LINE_EN} Please never send passwords in chat, WhatsApp or email.
+Thank you for choosing Global Link — we're glad to start on {{service}} for {{company}}. I'm sending the service agreement and the first invoice by email today. {START_LINE_EN} Please never send passwords in chat, WhatsApp or email. {KICK_WA_EN}
 
 {SIG_EN}""",
        wa_ar=f"""مرحباً {{name}}،
 
-شكراً لاختياركم جلوبال لينك، ويسعدنا أن نبدأ العمل على {{service}} لـ{{company}}. سأرسل لكم اتفاقية الخدمة والفاتورة الأولى بالبريد الإلكتروني اليوم. {START_LINE_AR} ونرجو عدم إرسال كلمات المرور في المحادثات أو واتساب أو البريد الإلكتروني.
+شكراً لاختياركم جلوبال لينك، ويسعدنا أن نبدأ العمل على {{service}} لـ{{company}}. سأرسل لكم اتفاقية الخدمة والفاتورة الأولى بالبريد الإلكتروني اليوم. {START_LINE_AR} ونرجو عدم إرسال كلمات المرور في المحادثات أو واتساب أو البريد الإلكتروني. {KICK_WA_AR}
 
 {SIG_AR}""",
        mail_subj_en='Welcome to Global Link — {service} for {company}',
@@ -351,7 +358,7 @@ Thank you for choosing Global Link. Attached are the service agreement and the f
 
 Please never send passwords by email or WhatsApp: if hosting is needed, we set it up, or you add us as a user.
 
-Once the first payment is received, we will confirm the kick-off date and the one person on your side who approves each stage.
+{KICK_MAIL_EN}
 
 {MAIL_SIG_EN}""",
        mail_ar=f"""السادة {{name}} المحترمون،
@@ -362,7 +369,7 @@ Once the first payment is received, we will confirm the kick-off date and the on
 
 ونرجو عدم إرسال كلمات المرور عبر البريد الإلكتروني أو واتساب: إن احتاج الأمر إلى استضافة فنحن نتولى إعدادها، أو تضيفوننا مستخدمين لديكم.
 
-وبعد استلام الدفعة الأولى، سنؤكد لكم موعد انطلاق العمل والشخص الواحد من جهتكم الذي يعتمد كل مرحلة.
+{KICK_MAIL_AR}
 
 {MAIL_SIG_AR}"""),
 ]
@@ -546,6 +553,7 @@ INTRO = {
 }
 
 REVIEW = [
+    'v1.15 (27 Dec 2026, item 20cm): the kick-off call (delivery & hand-over kit v1.2 part 0, item 20ck; enquiry SOP v1.10 step 9, item 20cl) is now named in the written-yes message accept-web — WhatsApp EN + AR one sentence ("our team will book a short kick-off call with you on Microsoft Teams" after the first payment), email EN + AR: 30 minutes for a website, 45 for a business portal, Monday to Thursday, test-version date and the one approver agreed on the call (replaces "we will confirm the kick-off date"); when line and website & portal script close say who books it. Text identical to the sales follow-up kit v1.19 sequence B "On the written yes". Arabic written and checked by Claude. Check once: the 30 / 45-minute lengths match how you want to run kick-offs.',
     'v1.14 (26 Dec 2026, item 20cj): the Project start checklist (item 20ch, 2 A4 pages, EN / AR: what we need from you, tick boxes, "Needed to start" / "Can follow", no passwords) goes to company-website and business-portal clients on their written yes — new Abrar message accept-web (WhatsApp + email, EN + AR, straight after fu5) with the service agreement and first invoice; website & portal script close says what happens on a yes. Same files and line as the sales follow-up kit v1.17 sequence B "On the written yes" and the enquiry SOP v1.9 (step 8, U3, START-ADD). Arabic written and checked by Claude. Check once: the agreement and invoice can go out the same day, and for a portal the quote names the first stage.',
     'v1.13 (26 Dec 2026, item 20cg): the How a project works sheet (item 20ce, 2 A4 pages, EN / AR: six steps, timings, what we need, always in writing; no prices) for company websites and business portals: pre-demo checklist website line, website & portal script ("How it works" step, close, "How long does it take?" answer now with the sheet\'s timings: company website 2–4 weeks, portal a few weeks in stages), and a new message proposal-web (WhatsApp + email, EN + AR) that sends the sheet with the proposal. Same file and line as the sales follow-up kit v1.16 and the enquiry SOP v1.8 (HOW-ADD). Arabic written and checked by Claude. Check once: the timings match the proposal you send.',
     'v1.12 (26 Dec 2026, item 20cd): training centres, institutes and schools also get the schools & training centres portal flyer P14 (item 20cc, A4, English front + Arabic back; paying online left out as in the Q&A sheet): pre-demo checklist nursery & school line (still one page), nursery & school script close, and the schools recap thanks-school now carries one more line (WhatsApp + email, EN + AR) and sends the flyer after the Q&A sheet. Portal flyer range P1–P14, table in the enquiry SOP v1.7; same file as the sales follow-up kit v1.15 day 5. Arabic written and checked by Claude.',

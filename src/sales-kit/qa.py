@@ -106,6 +106,9 @@ else:
     if START_LINE_EN not in _y['en'] or START_LINE_AR not in _y['ar'] or START_LINE_EN not in _y['mail']: problems.append("sequence B On the written yes: Project start checklist line missing (EN, AR or email)")
     if 'item 20ch' not in _y['goal']: problems.append("sequence B On the written yes: goal does not name item 20ch")
     if 'passwords' not in _y['en'] or 'كلمات المرور' not in _y['ar'] or 'passwords' not in _y['mail']: problems.append("sequence B On the written yes: no-passwords line missing")
+    # v1.19 (item 20cm): kick-off call named in WhatsApp EN + AR and the email, once each
+    if _y['en'].count(KICK_WA_EN) != 1 or _y['ar'].count(KICK_WA_AR) != 1 or _y['mail'].count(KICK_MAIL_EN) != 1: problems.append("sequence B On the written yes: kick-off line missing or repeated (EN, AR or email)")
+    if 'step 9' not in _y['goal']: problems.append("sequence B On the written yes: goal does not name SOP step 9 (kick-off)")
 _cl = dict(CLOSE)
 if not any('Project start checklist' in l for l in _cl.get('Closing', [])): problems.append("close checklist Closing: Project start checklist missing")
 if not any('Project start checklist' in l for l in _cl.get('After the win', [])): problems.append("close checklist After the win: Project start checklist missing")
