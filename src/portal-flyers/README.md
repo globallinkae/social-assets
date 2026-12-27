@@ -66,3 +66,6 @@ paying is left out as in the schools Q&A sheet (20bz) until payment links go liv
 12 px EN / 32 px AR, one closing card), qa.py 0 problems (selftest 9/9; QR versions 8 / 10), print-qa 16 PDFs 0 problems /
 2 warnings (P9 as before), cta-lint 0, name-sweep 0; P14 both pages + both overview pages reviewed visually. Not printed,
 not sent, not uploaded anywhere public.
+
+## Item 20cr (27 Dec 2026) — one voice in the Arabic
+Overview AR closing card now singular («أخبرنا كيف تعمل، وسنعرض لك بوابة مصممة حول عملك …»). qa.py checks the Arabic pages for plural "you" (shared rule ../ar-voice/ar_voice.py; selftest 10/10). Only the Arabic overview rebuilt.

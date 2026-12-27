@@ -79,3 +79,6 @@ Abrar 19 Dec 22:06: no public booking page — enquiries go to info@global-link.
 - Contact row: WhatsApp · Website · **Email info@global-link.ae** (new, constant EMAIL in content.py). QR = WhatsApp (flyer texts unchanged; overview text "request a free online demo"); label "Scan to request on WhatsApp" / «امسح للطلب عبر واتساب» (one line on the AR pages).
 - `BOOKING` / `{BOOKING_URL}` removed. qa/qa_ar.py allow-list + Microsoft, Teams (product name).
 - Checks: render 0 problems (flyer 04 AR back page 2 px free); qa_ar 271 pairs 0 problems (3 known length warnings), selftest 9/9; print-qa 10 PDFs 0 problems, 9 warnings (known 145-ppi photos + brand words). Same file names. Not printed, not sent.
+
+## Item 20cr (27 Dec 2026) — one voice in the Arabic
+Flyer 01 Arabic lead now singular («من أنت، وماذا تقدّم، وأعمالك، وكيف يتواصل معك»), like its headline and the CTA band. qa/qa_ar.py has a new check `voice` (shared rule ../ar-voice/ar_voice.py; selftest 10/10). Only flyer 01 rebuilt.

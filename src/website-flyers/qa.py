@@ -43,17 +43,15 @@ def shot_lang(name, html):
     return out
 
 # 20cq (27 Dec 2026): one voice in the Arabic — the flyers address the owner in the singular (headline, lead, CTA band
-# «اطلب … معك»), so plural "you" forms are flagged: pronoun suffix -كم, 2nd-person plural present ت…ون, plural imperative …وا / …ونا.
-VOICE_OK = {'حكم', 'تحكم', 'التحكم', 'بالتحكم', 'محكم', 'بحكم'}
-VOICE = [r'\S+كم', r'[وف]?ت\S+ون(?:ها|ه|هم)?', r'[^ي\s]\S*(?:وا|ونا)']   # ي… = 3rd person (e.g. «قبل أن يتصلوا بك»), allowed
+# «اطلب … معك»). 20cr: the rule now lives in ../ar-voice/ar_voice.py (shared with the portal and sales flyers QA; its
+# word pattern no longer swallows «،» / «؟», which hid words like «أعمالكم،»).
+sys.path.insert(0, os.path.join(D, '..', 'ar-voice')); from ar_voice import plural_you; sys.path.pop(0)
 
 def voice(name, html):
     out = []
     for attrs, body in re.findall(r'<section class="pg[^"]*"([^>]*)>(.*?)</section>', html, flags=re.S):
         if 'dir="rtl"' not in attrs: continue
-        for w in re.findall(r'[\u0600-\u06FF\u0640]+', text_of(body)):
-            if w in VOICE_OK: continue
-            if any(re.fullmatch(v, w) for v in VOICE): out.append(f'{name}: plural "you" in Arabic "{w}" (use the singular, 20cq)')
+        for w in plural_you(text_of(body)): out.append(f'{name}: plural "you" in Arabic "{w}" (use the singular, 20cq)')
     return out
 
 def check_page(name, html):

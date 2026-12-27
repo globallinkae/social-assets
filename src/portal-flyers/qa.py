@@ -28,8 +28,18 @@ def ov_must(name):
 # 20bt: the trading page describes the CLIENT's own prices (module wording from the checked landing page), not ours
 ALLOW = ['from your price list', 'supplier prices', 'Stock, prices, customer balance']
 
+# 20cr (27 Dec 2026): one voice in the Arabic (singular, like the CTA band «يؤكد فريقنا الموعد معك») — shared rule
+sys.path.insert(0, os.path.join(D, '..', 'ar-voice')); from ar_voice import plural_you; sys.path.pop(0)
+
+def voice(name, html):
+    out = []
+    for attrs, body in re.findall(r'<section class="pg[^"]*"([^>]*)>(.*?)</section>', html, flags=re.S):
+        if 'dir="rtl"' in attrs:
+            out += [f'{name}: plural "you" in Arabic "{w}" (use the singular, 20cr)' for w in plural_you(text_of(body))]
+    return out
+
 def check_page(name, html):
-    t = text_of(html); out = []
+    t = text_of(html); out = voice(name, html)
     for a in ALLOW: t = t.replace(a, ' ')
     for b in BANNED:
         for m in re.finditer(b, t): out.append(f'{name}: banned "{m.group(0)}"')
@@ -54,7 +64,8 @@ def selftest(pages, qrs):
     n, h = next((k, v) for k, v in pages.items() if 'Overview' not in k)
     faults = [h.replace('Fixed quote', 'From AED 9,000'), h.replace('Global Link Technology Solutions L.L.C – S.P.C', 'Global Link International LLC'),
               h.replace('Request a free 20-minute', 'Book a free 20-minute'), h.replace('Sample screens with an invented company', 'Screens from UEC'),
-              h.replace('<h1>', '<h1>Founder Muhammad Abrar '), h.replace('Fixed quote', 'Our prices start low')]
+              h.replace('<h1>', '<h1>Founder Muhammad Abrar '), h.replace('Fixed quote', 'Our prices start low'),
+              '<h1>أخبرونا كيف تعملون، '.join(h.rsplit('<h1>', 1))]
     caught = sum(1 for f in faults if check_page('t', f))
     ov = {k: v for k, v in pages.items() if 'Overview' in k}
     if ov:   # overview: a dropped industry and a price must be caught

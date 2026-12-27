@@ -8,6 +8,7 @@ Checks every EN/AR pair in content.py (COMMON, the 8 flyers, OV, OV_SERV) and WA
  reviews) · <em> markup kept in h1 · AR much longer/shorter than EN (warning)."""
 import os, re, sys, json, copy, importlib.util
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(H, '..', 'ar-voice')); from ar_voice import plural_you; sys.path.pop(0)   # 20cr one voice
 ALLOW = {'PDF', 'SIF', 'PIN', 'WPS', 'QR', 'SSL', 'CKA', 'Connect', 'Al', 'Ain', 'Community', 'Center', 'Eastwinds', 'UEC',
          'LumiTech', 'Search', 'Console', 'Claude', 'API', 'Anthropic', 'QuickBooks', 'Online', 'Google', 'Analytics', 'Global', 'Link', 'International', 'LLC', 'PNG', 'SVG', 'Microsoft', 'Teams'}   # Microsoft Teams: product name (P7, 20 Dec)
 URDU = re.compile('[ٹپچڈڑژکگںھہۃیے]')
@@ -67,6 +68,8 @@ def check(m):
         if re.search(r'\bAED\b|درهم', en + ar) and not (price_ok and re.search(r'2,500', en + ar)): P('price', p, 'only "From AED 2,500" (flyer 01) allowed')
         for bad, good in GLOSSARY:
             if re.search(bad, ar): P('glossary', p, f'"{bad}" → {good}')
+        if not p.startswith('WA_AR.'):   # QR texts are the client writing to us
+            for w in plural_you(re.sub(r'<[^>]+>', ' ', ar)): P('voice', p, f'plural "you" «{w}» — the flyers use the singular (20cr)')
         if ('<em>' in en) != ('<em>' in ar): P('markup', p, '<em> highlight missing in one language')
         en_n = {v.replace(',', '') for v in NUM.findall(re.sub(r'<[^>]+>', '', en))}; ar_n = {v.replace(',', '') for v in NUM.findall(ar)}
         miss = {v for v in en_n - ar_n if not any(w in ar for w in WORDS.get(v, ()))}
@@ -84,8 +87,9 @@ def selftest(m):
     mm.F[4]['ar']['feats'] = mm.F[4]['ar']['feats'][:5]                            # structure
     mm.F[5]['ar']['tag'] = 'الجودة کاملة'                                          # Persian kaf
     mm.F[6]['ar']['lead'] += ' بسعر 9,000 درهم'                                    # price
+    mm.F[7]['ar']['lead'] += ' أخبرونا عن عملكم.'                                    # voice (20cr)
     p, _, _ = check(mm); kinds = {x['kind'] for x in p}
-    need = {'latin', 'markup', 'banned', 'punctuation', 'glossary', 'numbers', 'structure', 'urdu', 'price'}
+    need = {'latin', 'markup', 'banned', 'punctuation', 'glossary', 'numbers', 'structure', 'urdu', 'price', 'voice'}
     print('selftest:', f'{len(need & kinds)}/{len(need)} injected faults caught', '' if need <= kinds else f'MISSED {need - kinds}')
     return need <= kinds
 if __name__ == '__main__':
