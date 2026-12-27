@@ -23,3 +23,15 @@ Industries: nursery · contracting · clinic · real estate · restaurant & caf�
   also in AR, Latin leftovers, Latin punctuation, Urdu letters, banned terms, glossary; `--selftest` 7/7): 1,260 pairs, 0 problems,
   6 length warnings (short Arabic headlines, by design). check.js 96 pages × 2 widths: 0 problems; gallery thumbnails re-rendered.
   Deliverable `dist/global-link-website-demos-v2.2.zip` (v2.1 removed from dist/).
+
+- v2.3 (27 Dec, phase 2 item 20cn): 13th site **Talewood Training Institute** (training centre, `sites_e.py`; EN + AR, 4 pages each):
+  short practical courses (computer & Excel, accounting & bookkeeping, English for work, workplace safety & first aid), company team
+  training, no course prices, no accreditation claims. Theme indigo + amber, Jost + DM Sans / El Messiri + IBM Plex Sans Arabic, hero
+  `split-card`, new `cap` icon. Photos from the Image Library: schools-0040 (hero, computer lab), 0009, 0003, 0028, 0022, 0006, 0001, 0015 —
+  business wear only; schools-0002 left out (a recognisable Dubai tower in the window), 0038 / 0044 left out (national dress).
+  Gallery now says thirteen. The full set is just over 20 MB, so `pack()` writes two zips (< 20 MB each, unpack both into the same
+  folder): `dist/global-link-website-demos-v2.3-part1.zip` (README-UPLOAD + gallery + sites 1–7) and `-part2.zip` (sites 8–13);
+  v2.2 zip removed from dist/ (it is what is live on demo.global-link.ae/websites since 17 Dec; copy in OneDrive).
+  Checks: qa/qa_ar.py 1,357 pairs 0 problems / 6 warnings (as before; selftest 7/7); check.js 104 pages × 1440 + 390 px: 0 problems;
+  site-qa lint.py 106 pages 0 problems (the gallery meta description was 219 characters, over the 200 limit since v2.0 → EN gallery lead
+  shortened); cta-lint 0, name-sweep 0; training EN home, AR phone home, AR courses and gallery reviewed visually. Nothing uploaded.

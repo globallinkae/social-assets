@@ -1,7 +1,7 @@
-GLOBAL LINK · WEBSITE DEMO SET v2.2 (v1.0 built 9 Dec 2026, v2.0 10 Dec 2026, v2.1 13 Dec 2026, v2.2 15 Dec 2026) — NOT UPLOADED
+GLOBAL LINK · WEBSITE DEMO SET v2.3 (v1.0 built 9 Dec 2026, v2.0 10 Dec 2026, v2.1 13 Dec 2026, v2.2 15 Dec 2026, v2.3 27 Dec 2026) — NOT UPLOADED
 
 What it is
-  Twelve complete sample websites for FICTIONAL companies, each in English and Arabic (4 pages each:
+  Thirteen complete sample websites for FICTIONAL companies, each in English and Arabic (4 pages each:
   Home, Services/Programmes/Projects/Properties/Menu, About, Contact), plus a gallery page that links them.
     little-lanterns-nursery/      Nursery            (warm, rounded, Baloo Bhaijaan 2 + Nunito)
     sandline-contracting/         Contracting        (dark, bold, Barlow Condensed + Cairo)
@@ -16,7 +16,12 @@ What it is
     crestmark-trading/            Trading            (warm editorial, Lora + Source Sans 3 / Noto Naskh Arabic)
     bluecircuit-it/               IT company         (blue tech, Space Grotesk + Inter / Rubik)
     harbourline-marine/           Marine services    (deep navy, Montserrat + Open Sans / Noto Sans Arabic)
+  New in v2.3:
+    talewood-training/            Training centre    (indigo + amber, Jost + DM Sans / El Messiri + IBM Plex Sans Arabic)
   Gallery: index.html (English) and index-ar.html (Arabic).
+
+Two zips (v2.3): unpack BOTH into the same folder — part 1 = this file + gallery + the first 7 sites,
+  part 2 = the other 6 sites (each zip stays under 20 MB). Both start with website-demos/.
 
 Upload (ONLY after Abrar's Go Ahead)
   Suggested place: demo.global-link.ae/websites/  ->  upload the CONTENTS of website-demos/ into

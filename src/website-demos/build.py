@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Global Link · Website demo set v2.2 — 12 sample websites (EN + AR) for fictional companies.
-python3 build.py --zip      -> out/ (gallery + 12 sites) and dist/global-link-website-demos-v2.2.zip
+python3 build.py --zip      -> out/ (gallery + 13 sites) and dist/global-link-website-demos-v2.3.zip
 v1.0 (9 Dec): sites 1-6 (sites_a, sites_b). v2.0 (10 Dec, phase 2 item 14): + salon, gym, logistics (sites_c), trading, IT, marine (sites_d).
 v2.1 (13 Dec, phase 2 item 20l): hreflang links on the Arabic pages fixed (they pointed to ar/ar/<page>.html and to themselves).
 v2.2 (15 Dec, phase 2 item 20y): Arabic review of all 12 sites (about 75 wording fixes, EN unchanged) + qa/qa_ar.py; build otherwise unchanged.
+v2.3 (27 Dec, phase 2 item 20cn): + training centre (sites_e: Talewood Training Institute), gallery says thirteen; other 12 sites unchanged.
 Fonts: self-hosted woff2 (SIL OFL, from @fontsource) in fonts/. Photos: AI-generated, Global Link Image Library, in img/.
 Nothing here is uploaded anywhere."""
 import os, re, json, shutil, zipfile, urllib.parse, html as H
@@ -12,11 +13,12 @@ from sites_a import NURSERY, CONTRACTING, CLINIC
 from sites_b import REALESTATE, RESTAURANT, CLEANING
 from sites_c import SALON, GYM, LOGISTICS
 from sites_d import TRADING, ITCO, MARINE
+from sites_e import TRAINING
 
 D = os.path.dirname(os.path.abspath(__file__)); OUT = D + '/out'; DIST = D + '/dist'
-SITES = [NURSERY, CONTRACTING, CLINIC, REALESTATE, RESTAURANT, CLEANING, SALON, GYM, LOGISTICS, TRADING, ITCO, MARINE]
+SITES = [NURSERY, CONTRACTING, CLINIC, REALESTATE, RESTAURANT, CLEANING, SALON, GYM, LOGISTICS, TRADING, ITCO, MARINE, TRAINING]
 WA = '971505242292'          # Global Link sales WhatsApp (same as the landing pages)
-VERSION = '2.2'
+VERSION = '2.3'
 PAGES = ['index', 'services', 'about', 'contact']
 
 UI = {
@@ -61,6 +63,7 @@ ICONS = {  # 24px stroke icons (own drawings)
  'box': '<path d="M3 7.5L12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5l9 4.5 9-4.5M12 12v9"/>',
  'chip': '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
  'anchor': '<circle cx="12" cy="5" r="2.5"/><path d="M12 7.5V21M8 11h8M4 14a8 8 0 0016 0"/>',
+ 'cap': '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6"/>',
 }
 def ico(n, cls='i'): return f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[n]}</svg>'
 e = H.escape
@@ -395,8 +398,8 @@ def contact(s, lang):
 def gallery(lang):
     ar = lang == 'ar'
     T = {'title': 'نماذج مواقع من جلوبال لينك' if ar else 'Sample websites by Global Link',
-         'lead': 'اثنا عشر موقعاً تجريبياً كاملاً لشركات افتراضية، كل موقع بالعربية والإنجليزية، ويعمل على الهاتف والكمبيوتر. اختر النموذج الأقرب لنشاطك وسنصمم موقعك بأسلوبك وألوانك ومحتواك.' if ar else
-                 'Twelve complete demo websites for fictional companies — each in English and Arabic, built for phones and desktops. Pick the style closest to your business and we will build yours with your own brand, photos and content.',
+         'lead': 'ثلاثة عشر موقعاً تجريبياً كاملاً لشركات افتراضية، كل موقع بالعربية والإنجليزية، ويعمل على الهاتف والكمبيوتر. اختر النموذج الأقرب لنشاطك وسنصمم موقعك بأسلوبك وألوانك ومحتواك.' if ar else
+                 'Thirteen complete demo websites for fictional companies, each in English and Arabic. Pick the style closest to your business and we will build yours with your own brand, photos and content.',
          'note': 'الشركات والعناوين والأسعار في هذه النماذج افتراضية، والصور مُولَّدة بالذكاء الاصطناعي.' if ar else 'Companies, addresses and prices in these demos are fictional; photos are AI-generated.',
          'open': 'افتح النموذج' if ar else 'Open demo', 'other': 'English' if ar else 'العربية', 'otherlink': 'index.html' if ar else 'index-ar.html',
          'cta': 'اطلب موقعاً لشركتك' if ar else 'Get a website for your business',
@@ -468,15 +471,22 @@ def build(shots_only=False):
             else: shutil.copy(f'{D}/shots/{f}', f'{OUT}/shots/{f}')
 
 def pack():
+    """v2.3: the full set is just over 20 MB, so it ships as two zips (< 20 MB each) that unpack into the same
+    website-demos/ folder: part 1 = README-UPLOAD + gallery + sites 1-7, part 2 = sites 8-13."""
     os.makedirs(DIST, exist_ok=True)
-    z = f'{DIST}/global-link-website-demos-v{VERSION}.zip'
-    if os.path.exists(z): os.remove(z)
-    with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as zf:
-        zf.write(D + '/README-UPLOAD.txt', 'README-UPLOAD.txt')
-        for r, _, fs in os.walk(OUT):
-            for f in sorted(fs):
-                p = os.path.join(r, f); zf.write(p, 'website-demos/' + os.path.relpath(p, OUT))
-    print('zip', z, os.path.getsize(z))
+    slugs = [s['slug'] for s in SITES]; half = (len(slugs) + 1) // 2
+    parts = {1: set(slugs[:half]) | {''}, 2: set(slugs[half:])}
+    for n, keep in parts.items():
+        z = f'{DIST}/global-link-website-demos-v{VERSION}-part{n}.zip'
+        if os.path.exists(z): os.remove(z)
+        with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as zf:
+            if n == 1: zf.write(D + '/README-UPLOAD.txt', 'README-UPLOAD.txt')
+            for r, _, fs in os.walk(OUT):
+                rel = os.path.relpath(r, OUT); top = '' if rel in ('.', 'shots') else rel.split(os.sep)[0]
+                if top not in keep: continue
+                for f in sorted(fs):
+                    p = os.path.join(r, f); zf.write(p, 'website-demos/' + os.path.relpath(p, OUT))
+        sz = os.path.getsize(z); print('zip', z, sz); assert sz < 20_000_000, 'part over 20 MB'
 
 if __name__ == '__main__':
     import sys
