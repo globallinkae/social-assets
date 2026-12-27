@@ -110,7 +110,7 @@ if (PHP_SAPI === 'cli' && realpath($argv[0] ?? '') === __FILE__ && in_array('--p
     $m = gl_build_enquiry($sample);
     echo "To: " . GL_TO . "\nSubject: {$m['subject']}\nReply-To: {$m['reply_to']}\n\n{$m['text']}";
     file_put_contents(($argv[2] ?? __DIR__) . '/preview.html', $m['html']);
-    $v = gl_build_enquiry(array_merge($sample, ['meeting' => 'زيارة إلى مكتبكم (حسب التوفر)', 'name' => "Evil\r\nBcc: x@y.z", 'email' => "a@b.c\r\nBcc: x@y.z"]));
+    $v = gl_build_enquiry(array_merge($sample, ['meeting' => 'زيارة إلى مكتبك (حسب التوفر)', 'name' => "Evil\r\nBcc: x@y.z", 'email' => "a@b.c\r\nBcc: x@y.z"]));
     echo "\n--- self-test: visit + header injection ---\n" . $v['subject'] . "\nreply_to='" . $v['reply_to'] . "'\n";
     if (strpos($v['subject'], "\n") !== false || $v['reply_to'] !== '' || strpos($v['subject'], 'VISIT') !== 0) { echo "SELF-TEST FAILED\n"; exit(1); }
     echo "self-test OK\n";

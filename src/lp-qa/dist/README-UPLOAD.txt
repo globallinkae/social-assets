@@ -1,6 +1,15 @@
-Global Link - ALL landing pages in one bundle v2.2 (built 22 Dec 2026, NOT uploaded)
+Global Link - ALL landing pages in one bundle v2.3 (built 28 Dec 2026, NOT uploaded)
 This one zip replaces the six separate zips (month-1 pages v1.0 + industry sets 1-6 v1.0). 72 pages
 (36 English + 36 Arabic) + one shared img/ folder (87 images).
+
+WHAT CHANGED IN v2.3 (28 Dec 2026) - Arabic in one voice (singular "you"), text only
+- All 36 Arabic pages: the form's meeting-type option «زيارة إلى مكتبكم (حسب التوفر)» -> «زيارة إلى مكتبك (حسب التوفر)»
+  (label and the value sent to contact.php). The rest of each form already spoke to one person («أجب … معك»).
+- clinics-ar.html FAQ answer: «… بالنظام الطبي الذي تستخدمونه» -> «… الذي تستخدمه».
+- Nothing else changed: the 36 English pages, pages.csv and all 87 images are byte-identical to v2.2 (checked file by
+  file). contact.php: the meeting value still contains «زيارة», so contact_mail_v2.php still marks it as an office
+  visit (only its self-test sample text changed).
+- ON THE SERVER: if v2.2 (or older) is live, upload the 36 *-ar.html pages (or the whole lp/ folder). Not uploaded.
 
 WHAT CHANGED IN v2.2 (22 Dec 2026)
 - PRIVATE OFFICE REMOVED COMPLETELY (Abrar, 22 Dec): private-offices.html, private-offices-ar.html and their

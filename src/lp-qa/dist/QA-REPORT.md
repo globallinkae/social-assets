@@ -16,6 +16,16 @@ Pages tested: **74** (37 English + 37 Arabic), served over http as /lp/, Chromiu
 - Form, filled, contact.php failing (HTTP 500): WhatsApp opens with the name and details filled in.
 - Static: lang/dir (Arabic = rtl), title, meta description 50–200 characters, canonical, hreflang EN↔AR pair (self + other), the other-language page exists, all local links and images exist, form type value, GA4 id + generate_lead, one WhatsApp number only, no banned words (Al Falaj, Rs/INR, Urdu, Darsgah, Mr Cleaner, "Civic Center", national-dress words, legal name, lorem/TODO/{placeholders}, $/USD), no AED amount except 2,500, no long English text on Arabic pages (brand names allowed), no duplicate titles/descriptions, no unused images.
 
+## v2.3 (28 Dec 2026) — Arabic in one voice (singular)
+
+Fresh rebuild (ads-month1 lp.py, industry sets 1–6 build.py, bundle.py, cta_v2.py) diffed against all-v2.2 page by
+page: **36 Arabic pages changed, only in the meeting option «مكتبكم» → «مكتبك» (label + value), clinics-ar also
+«تستخدمونه» → «تستخدمه»; 36 English pages, pages.csv and 87 images byte-identical** (make_v23.py stops on any other change).
+New check `python3 ../ar-voice/check_lp.py out/lp` (plural "you" in the visible Arabic text; FAQ questions in the client's
+voice skipped): v2.2 = 36 pages with plural words, **v2.3 = 0**. lint.py 72 pages **0 problems**; check_request.js 72 pages
+**0 problems**; check.js (1440 + 390 px, WhatsApp, form empty / OK / failing): **72 pages, 0 problems**; `php contact_mail_v2.php --preview`
+self-test OK (the new visit value is still recognised as an office visit).
+
 ## v2.1 (20 Dec, early morning) — online demo by request (replaces v2.0)
 
 All 74 pages: main button "Request a free 20-minute online demo (Microsoft Teams)" (AR «اطلب عرضاً توضيحياً مجانياً عبر الإنترنت لمدة 20 دقيقة (Microsoft Teams)») opens the form; WhatsApp second; note "Our team will confirm a time with you, Monday to Thursday."; header "Request a free demo". No booking link, no booking script, no {BOOKING_URL}. Form asks: industry (pre-filled), staff/children (where the need list does not already), meeting type (online default / office visit), preferred day (Mon–Thu) and time (10–12 / 12–15). Extra test `node check_request.js out/lp`: 2 request buttons pointing to the form, hero button fully visible at 1440 + 390 with Microsoft Teams text, Mon–Thu note, no overflow, floating WhatsApp, form questions present with online demo checked, hero click scrolls to the form, submit with office visit + day + time → POST carries industry, meeting, day, time; no booking link / Abrar's name / founder: **0 problems** (self-test: old v2.0 pages and 3 injected faults all caught). Email layout for contact.php: CONTACT-EMAIL-LAYOUT.md + contact_mail_v2.php (build only; `php contact_mail_v2.php --preview` self-test OK).

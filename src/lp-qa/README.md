@@ -13,6 +13,8 @@ php contact_mail_v2.php --preview dist # enquiry email layout for contact.php (b
 python3 lint.py out/lp out             # static checks
 OUT=out/check-results.json node check.js out/lp   # Playwright: layout 1440/390, WhatsApp, form empty/OK/fail
 python3 report.py                      # -> out/QA-REPORT.md + dist/global-link-landing-pages-all-v1.1.zip
+python3 ../ar-voice/check_lp.py out/lp # 20ct: Arabic one voice (singular) in the visible text, 0 expected
+python3 make_v23.py "<check.js result>" # 20ct: dist/...-all-v2.3.zip = v2.2 zip + only the changed pages (stops on any other change)
 ```
 
 v1.1 fix (shared script in src/ads-month1/lp.py, so every set gets it on rebuild): the form no longer sends an empty
