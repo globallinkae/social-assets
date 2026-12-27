@@ -85,3 +85,7 @@ Services first (Abrar, 23 Dec 21:34). Day 5 of sequence A for the 18 segments wh
 ## v1.19 (27 Dec 2026, item 20cm)
 - Sequence B "On the written yes" now names the kick-off call: WhatsApp EN + AR `KICK_WA_EN` / `KICK_WA_AR`, email `KICK_MAIL_EN` (30 minutes for a website, 45 for a business portal, Monday to Thursday; test-version date and the one approver agreed on the call). Goal line: support team books it per enquiry SOP v1.10 step 9. Text identical to the online demo kit v1.15 `accept-web`.
 - qa.py: kick-off line exactly once in EN, AR and the email; goal names step 9 (fault test: AR line removed → caught). 0 problems / 0 warnings, 273 rows. PDF 30 A4 pages (page 17 reviewed visually). v1.18 PDF / xlsx removed from dist/.
+
+## v1.20 (27 Dec 2026, item 20cp)
+- Website flyer W13 training centres (../website-flyers, item 20co) in `WEBSITE_FLYERS` for "schools" — on request, when they ask about a website (Attach column / Attachments sheet, call prep); day 5 unchanged. Sequence C day 2, "Just send me the details" and the call prep say W1–W13 / 13 industries.
+- qa.py: the W range in those three places must match the flyers in ../website-flyers/dist; schools W13 on request, never in day 5 (fault test W1–W12 → caught). 0 problems / 0 warnings, 273 rows. v1.19 PDF / xlsx removed from dist/.

@@ -74,6 +74,16 @@ for k, (num, fn) in WEBSITE_FLYERS.items():
     if not os.path.exists(D + '/../website-flyers/dist/' + fn): problems.append(f"website flyer {num} missing: {fn}")
 for f in (WEBSITE_OVERVIEW_EN, WEBSITE_OVERVIEW_AR):
     if not os.path.exists(D + '/../website-flyers/dist/' + f): problems.append(f"website flyers overview missing: {f}")
+# v1.20 (item 20cp): the W range named in sequence C day 2, send-details and the call prep matches the flyers in ../website-flyers/dist
+import glob as _g, re as _re
+_wmax = max(int(_re.search(r'-W(\d+)-', f).group(1)) for f in _g.glob(D + '/../website-flyers/dist/Global-Link-Website-Flyer-W*.pdf'))
+_wr = f'W1–W{_wmax}'
+_sd = [o for o in OBJ if 'send me the details' in o['q_en']][0]['next_en']
+for _name, _txt in (('sequence C day 2', [c for c in SEQ_C if c['day'] == 'Day 2'][0]['goal']), ('send-details next step', _sd), ('call prep', ' '.join(SCRIPT_PREP))):
+    if _wr not in _txt or _re.search(r'W1–W(?!' + str(_wmax) + r'\b)\d+', _txt): problems.append(f"{_name}: website flyer range is not {_wr}")
+_sch = [x for x in SEG if x['key'] == 'schools'][0]
+if not any('W13' in a and 'on request' in a for a in _sch['attach']): problems.append("schools: website flyer W13 'on request' missing in Attach")
+if 'W13' in _sch['d5_en'] or 'W13' in _sch['d5_ar']: problems.append("schools: W13 must not be attached on day 5")
 for s in SEG:
     has_en = 'company websites we build' in s['d5_en'] or 'bilingual company websites we build' in s['d5_en']
     has_ar = 'المواقع الإلكترونية التي نبنيها' in s['d5_ar'] or 'المواقع الإلكترونية ثنائية اللغة التي نبنيها' in s['d5_ar']

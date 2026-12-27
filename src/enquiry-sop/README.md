@@ -33,3 +33,6 @@ Project start checklist (../project-intake, item 20ch) after a written yes: new 
 
 ## v1.10 (27 Dec 2026, item 20cl)
 Kick-off call (delivery & hand-over kit v1.2, item 20ck) in the procedure: new step 9, `KICK_RULES`, message `KICK_INVITE` (imported unchanged from ../delivery-kit/content.py `KICK_MSG` kick-invite, EN + AR, own subject lines) in the md / csv / PDF; status "Won" = signed + first payment confirmed. Website 30 min = one grid slot, portal / system 45 min = two neighbouring slots, never via Bookings, within 2 working days of the payment (same as sales kit v1.18 close checklist). PDF `Global-Link-Enquiry-to-Meeting-SOP-v1.10.pdf` (17 pages); v1.9 removed from dist = OLD.
+
+## v1.11 (27 Dec 2026, item 20cp)
+Website-flyer table + W13 training centres (item 20co); rule: training centre / institute / school WEBSITE enquiry → W13 + websites & portals Q&A sheet, SYSTEM enquiry → P14 + schools & training centres sheet, never both; WEB-FLYER-ADD = 13 industries; OneDrive file rule names folder 20co (W13 + 13-industry overview). No message text changed. PDF 17 pages.

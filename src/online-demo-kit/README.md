@@ -52,3 +52,6 @@ Project start checklist (../project-intake, item 20ch, 2 A4 pages EN / AR, tick 
 
 ## v1.15 (27 Dec 2026, item 20cm)
 Kick-off call (../delivery-kit v1.2 part 0, item 20ck; enquiry SOP v1.10 step 9, item 20cl) named in the written-yes message `accept-web`: WhatsApp EN + AR one sentence (`KICK_WA_EN` / `KICK_WA_AR`: after the first payment our team books a short kick-off call on Microsoft Teams), email EN + AR (`KICK_MAIL_EN` / `KICK_MAIL_AR`: 30 minutes for a website, 45 for a business portal, Monday to Thursday, test-version date and the one approver agreed on the call — replaces "we will confirm the kick-off date"). When line names SOP step 9 / kick-invite; website & portal script close says who books it. Lines identical to the sales kit v1.19. qa_flyers.py: 0 problems, selftest 22/22. PDF `Global-Link-Online-Demo-Kit-v1.15.pdf` (26 pages); v1.14 = DO NOT USE.
+
+## v1.16 (27 Dec 2026, item 20cp)
+Pre-demo checklist and recap thanks-web-w name website flyers W1–W13 (W13 training centres, item 20co) and the enquiry SOP v1.11 table. qa_flyers.py: SOP table must list every W flyer in ../website-flyers/dist, the W13 / P14 rule and 13 industries; no older W range left in content.py (selftest 24/24). No message text changed. PDF 26 pages.
