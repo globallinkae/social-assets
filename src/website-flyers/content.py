@@ -175,6 +175,20 @@ SERIES = [
         feats=[('القدرات حسب الخدمة', 'الإصلاحات على الماء، والمحركات، ومشاريع الحوض الجاف، والفحوصات، والتموين.'),
                ('طلبات عروض الأسعار', 'نموذج لنوع السفينة وموقعها والعمل المطلوب، إضافةً إلى واتساب.'),
                ('المشاريع والسلامة', 'أعمال منجزة مع الصور، ومرافقكم، ونهجكم في السلامة.')])),
+ # W13 (item 20co, 27 Dec 2026): demo site Talewood Training Institute (website demo set v2.3, item 20cn);
+ # hero = schools-0015 (computer classroom, no national dress / landmark), not the demo's own hero (schools-0040)
+ W('W13', 'training-centres', 'talewood-training', 'schools-0015.jpg',
+   'Hello Global Link, I would like a website for our training centre.', 'مرحباً، أرغب في موقع إلكتروني لمركز التدريب.',
+   dict(tag='Websites for training centres', h1='A training centre website that <em>helps fill your next course.</em>',
+        lead='Your courses, start dates and certificates on clear pages in English and Arabic. Learners and HR managers compare courses on their phone and send a registration or a company-training request by form or WhatsApp.',
+        feats=[('Courses and start dates', 'Each course with level, duration, next start date and what learners get.'),
+               ('Registrations and company groups', 'A form for one learner or a group course for a company, plus WhatsApp.'),
+               ('Trainers and certificates', 'Your trainers, your classrooms and the certificate learners receive.')]),
+   dict(tag='مواقع مراكز التدريب', h1='موقع لمركز التدريب <em>يساعدك على ملء دورتك القادمة.</em>',
+        lead='دوراتك ومواعيد بدئها وشهاداتها في صفحات واضحة بالعربية والإنجليزية. يقارن المتدربون ومديرو الموارد البشرية بين الدورات على هواتفهم، ويرسلون طلب تسجيل أو طلب تدريب لموظفي شركتهم عبر نموذج أو واتساب.',
+        feats=[('الدورات ومواعيد البدء', 'كل دورة مع مستواها ومدتها وموعد بدئها القادم وما يحصل عليه المتدرب.'),
+               ('التسجيل ومجموعات الشركات', 'نموذج لتسجيل متدرب واحد أو لطلب دورة جماعية لشركة، إضافةً إلى واتساب.'),
+               ('المدربون والشهادات', 'مدربوكم وقاعاتكم التدريبية والشهادة التي يحصل عليها المتدرب.')])),
 ]
 
 F = []
@@ -191,7 +205,7 @@ for s in SERIES:
     F.append(fl)
 
 # ---------------------------------------------------------------- overview sheet (item 20bw part 2, 25 Dec 2026)
-# One A4 page per language listing all website flyers (W1–W12: photo, tag, headline, the 3 industry lines).
+# One A4 page per language listing all website flyers (W1–W13 since 20co: photo, tag, headline, the 3 industry lines; 13 cards -> 3 columns + closing card).
 # "Every website includes" = the checked common lines above + the fixed-quote line; no prices, no person.
 OVERVIEW = {
  'en': dict(lbl='Company websites · Overview',

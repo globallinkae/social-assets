@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Company-website flyers overview sheet (item 20bw part 2, 25 Dec 2026; copied from ../portal-flyers/overview.py): one A4
-page EN + one A4 page AR listing every website flyer in content.SERIES (W1–W12) with its photo, tag, headline and the 3
+page EN + one A4 page AR listing every website flyer in content.SERIES (W1–W13 since 20co; 13 cards -> 3 columns) with its photo, tag, headline and the 3
 industry lines, 'every website includes' lines, the website the request-demo CTA band, WhatsApp QR and legal line from ../sales-flyers/build.py.
 Run after build.py (or alone): python3 overview.py → out/Global-Link-Website-Flyers-Overview-EN/AR.html + dist/*.pdf"""
 import os, sys, shutil, subprocess, json, copy, re
@@ -65,6 +65,8 @@ CSS2 = """
 .ig.c2s .ic .th{width:18mm}
 .pov:has(.ig.c2s) .hero{height:60mm}
 .pov:has(.ig.c2s) .body{gap:4mm;padding-top:5mm}
+/* 20co: 13 website flyers -> 3 columns (c3 above); keep a taller hero so the headline clears the top bar */
+.pov:has(.ig.c3) .hero{height:61mm}
 """
 
 def page(lang):
