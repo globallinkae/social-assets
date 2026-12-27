@@ -50,3 +50,10 @@ hero schools-0015 (computer classroom; not the demo's own hero); overview → 13
 industry?" card in the 2 free cells, hero 61 mm. render 0 problems (W13 free 17 px EN / 24 px AR; overview 41 / 55 px),
 qa.py 15 pages 0 problems (selftest 11/11), QR versions 7 / 10, print-qa 15 PDFs 0 problems / 4 warnings (W4 + W11 as before),
 cta-lint 0, name-sweep 0, qa_flyers 0; W13 both pages and both overview pages reviewed visually. W1–W12 PDFs unchanged.
+
+27 Dec 2026 (item 20cq): **one voice in the Arabic.** The flyers speak to the owner in the singular (headline, lead, CTA band
+«اطلب … معك», «ماذا تحصل عليه»), but 17 phrases in W1, W2, W3, W6, W7, W8, W9, W11, W12, W13 and the overview's closing card
+used the plural «-كم / تحافظون / حدّثونا». All → singular (`ar_voice_20cq.py`, every old → new pair; English unchanged).
+qa.py has a new voice rule (plural pronoun -كم, ت…ون, plural imperative …وا / …ونا on the Arabic page; third-person «يتصلوا» allowed);
+selftest 12/12. render 0 problems, qa.py 15 pages 0 problems, print-qa 15 PDFs 0 problems / 4 warnings (W4 + W11 as before),
+cta-lint 0, name-sweep 0; W11 Arabic page and the Arabic overview reviewed visually. W4, W5, W10 and the English overview unchanged.

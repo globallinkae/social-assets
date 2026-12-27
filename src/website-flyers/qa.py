@@ -42,8 +42,22 @@ def shot_lang(name, html):
     if len(secs) != 2: out.append(f'{name}: {len(secs)} pages')
     return out
 
+# 20cq (27 Dec 2026): one voice in the Arabic — the flyers address the owner in the singular (headline, lead, CTA band
+# «اطلب … معك»), so plural "you" forms are flagged: pronoun suffix -كم, 2nd-person plural present ت…ون, plural imperative …وا / …ونا.
+VOICE_OK = {'حكم', 'تحكم', 'التحكم', 'بالتحكم', 'محكم', 'بحكم'}
+VOICE = [r'\S+كم', r'[وف]?ت\S+ون(?:ها|ه|هم)?', r'[^ي\s]\S*(?:وا|ونا)']   # ي… = 3rd person (e.g. «قبل أن يتصلوا بك»), allowed
+
+def voice(name, html):
+    out = []
+    for attrs, body in re.findall(r'<section class="pg[^"]*"([^>]*)>(.*?)</section>', html, flags=re.S):
+        if 'dir="rtl"' not in attrs: continue
+        for w in re.findall(r'[\u0600-\u06FF\u0640]+', text_of(body)):
+            if w in VOICE_OK: continue
+            if any(re.fullmatch(v, w) for v in VOICE): out.append(f'{name}: plural "you" in Arabic "{w}" (use the singular, 20cq)')
+    return out
+
 def check_page(name, html):
-    t = text_of(html); out = [] if 'Overview' in name else shot_lang(name, html)
+    t = text_of(html); out = ([] if 'Overview' in name else shot_lang(name, html)) + voice(name, html)
     for a in ALLOW: t = t.replace(a, ' ')
     for b in BANNED:
         for m in re.finditer(b, t): out.append(f'{name}: banned "{m.group(0)}"')
@@ -69,7 +83,7 @@ def selftest(pages, qrs):
     faults = [h.replace('Fixed quote', 'From AED 9,000'), h.replace('Global Link Technology Solutions L.L.C – S.P.C', 'Global Link International LLC'),
               h.replace('Request a free 20-minute', 'Book a free 20-minute'), h.replace('Sample site from the Global Link demo set', 'Screens from the UEC website'),
               h.replace('<h1>', '<h1>Founder Muhammad Abrar '), h.replace('Fixed quote', 'Our prices start low'), h.replace('-ar-ph.jpg', '-en-ph.jpg'),
-              h.replace('Websites for', 'LumiTech websites for')]
+              h.replace('Websites for', 'LumiTech websites for'), '<h1>حدّثونا عن عملكم '.join(h.rsplit('<h1>', 1))]
     caught = sum(1 for f in faults if check_page('t', f))
     ov = {k: v for k, v in pages.items() if 'Overview' in k}
     if ov:   # overview: a dropped industry and a price must be caught
