@@ -5,6 +5,8 @@ Render: python3 build.py && node ../sales-flyers/render.js out dist"""
 import os, io, shutil, json, urllib.parse
 import qrcode, qrcode.image.svg
 from content import T, SPLIT, WA, WA_SHOW, SITE, EMAIL, IMG1, IMG2, NAME
+# 20cx: Arabic voice guard — stop the build if the Arabic uses plural "you" (print pieces speak in the singular; src/ar-voice/check_sheets.py)
+import sys as _sys; _sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'ar-voice')); from check_sheets import guard as _ar_guard; _ar_guard('schools-faq')
 
 D = os.path.dirname(os.path.abspath(__file__)); OUT = D + '/out'; DIST = D + '/dist'
 if os.path.exists(OUT): shutil.rmtree(OUT)

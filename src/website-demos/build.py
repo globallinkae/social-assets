@@ -470,6 +470,8 @@ def build(shots_only=False):
             if f.endswith('.jpg'):   # gallery thumbnails: shown ~380 px wide, so 800 px is plenty
                 im = Image.open(f'{D}/shots/{f}').convert('RGB'); im.thumbnail((800, 800)); im.save(f'{OUT}/shots/{f}', quality=80, optimize=True, progressive=True)
             else: shutil.copy(f'{D}/shots/{f}', f'{OUT}/shots/{f}')
+    # 20cx: Arabic voice guard over the built sample sites (singular "you"; src/ar-voice/check_sites.py)
+    import sys; sys.path.insert(0, os.path.join(D, '..', 'ar-voice')); from check_sites import guard as _ar_guard; _ar_guard(OUT, 'website-demos')
 
 def pack():
     """v2.3: the full set is just over 20 MB, so it ships as two zips (< 20 MB each) that unpack into the same

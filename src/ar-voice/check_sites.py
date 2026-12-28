@@ -26,6 +26,24 @@ def pages(folder):
          + glob.glob(os.path.join(folder, '*-ar.html'))
     return sorted(set(fs))
 
+def scan(folder):
+    """20cx: {relative page: [plural-"you" words]} for every Arabic page of a built folder (only pages with hits)."""
+    out = {}
+    for f in pages(folder):
+        h = hits(open(f, encoding='utf-8').read())
+        if h: out[os.path.relpath(f, folder)] = h
+    return out, len(pages(folder))
+
+def guard(folder, name):
+    """20cx: called at the end of website-demos build() and starter-onepage --samples: a built Arabic page with a
+    plural "you" stops the build with exit 1 (before the zips are packed)."""
+    bad, total = scan(folder)
+    for k, v in bad.items(): print(f'ARABIC VOICE {name} {k}: {v}')
+    if bad:
+        print(f'{name}: build stopped — {len(bad)} of {total} Arabic pages use plural "you" (sample sites speak in the singular; see src/ar-voice)')
+        sys.exit(1)
+    print(f'{name}: Arabic voice OK ({total} Arabic pages, singular)')
+
 def selftest():
     bad = ['<p>تفضّلوا بزيارتنا</p>', '<h2>لديكم مناسبة؟</h2>', '<p>يصلكم منا خبر</p>', '<p>زورونا أو تواصلوا معنا</p>']
     good = ['<p>تفضّل بزيارتنا</p>', '<p>أسّسها مهندسون أرادوا شركة سريعة</p>', '<p>فنيونا مدرّبون</p>',

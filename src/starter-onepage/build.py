@@ -536,6 +536,8 @@ if __name__ == '__main__':
     if '--samples' in a:
         built = [build(os.path.join(D, 'samples', p + '.json')) for p in ORDER]
         open(OUT + '/index.html', 'w', encoding='utf-8').write(gallery(built)); print('samples:', ', '.join(s for s, _ in built))
+        # 20cx: Arabic voice guard over the built samples (singular "you"; src/ar-voice/check_sites.py)
+        sys.path.insert(0, os.path.join(D, '..', 'ar-voice')); from check_sites import guard as _ar_guard; _ar_guard(OUT, 'starter-onepage samples')
     if '--kit' in a: print('kit:', kit_zip())
     if '--samples-zip' in a: print('samples zip:', samples_zip())
     for p in a:

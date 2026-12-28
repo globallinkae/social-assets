@@ -3,12 +3,14 @@
 Usage: python3 lint.py <lp-dir>  -> prints problems + writes pages.csv (one row per page) next to the script output dir.
 Checks: lang/dir, title + description length, canonical + hreflang pair, counterpart page exists, local links/images
 resolve, form type = page slug, GA4 id, WhatsApp number, banned terms, AED amounts (only 2,500 allowed),
-legal name not shown, duplicate titles/descriptions, Latin leftovers in Arabic visible text."""
+legal name not shown, duplicate titles/descriptions, Latin leftovers in Arabic visible text,
+Arabic voice (20cx: plural "you" in the visible Arabic, via ../ar-voice/check_lp.py)."""
 import os, re, sys, csv, html, collections
 D = sys.argv[1]; OUT = sys.argv[2] if len(sys.argv) > 2 else '.'
 GA = 'G-LHDRMET5RN'; WA = '971505242292'
 BANNED = [r'falaj', r'\bRs\.?\s?\d', r'\bINR\b', r'urdu', r'darsgah', r'mr\.? cleaner', r'kandoora', r'abaya',
           r'global link international', r'technology solutions', r'lorem', r'TODO', r'\{\w+\}', r'\$\d', r'USD', r'civic center']
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'ar-voice')); from check_lp import page_hits as _lp_voice   # 20cx
 probs = []; rows = []; titles = collections.defaultdict(list); descs = collections.defaultdict(list)
 def P(f, m): probs.append(f'{f}: {m}')
 def visible(t):
@@ -38,6 +40,9 @@ for f in pages:
     ty = re.findall(r'name="type" value="([^"]*)"', t)
     if ty and ty[0] != {'websites': 'website'}.get(base, base): P(f, f'form type {ty[0]} != {base}')
     if not ty: P(f, 'no form type field')
+    if ar:   # 20cx: Arabic voice — landing pages speak in the singular (src/ar-voice/check_lp.py; FAQ questions skipped)
+        vw = _lp_voice(os.path.join(D, f))
+        if vw: P(f, f'arabic voice: plural "you" {vw}')
     if '/contact.php' not in t: P(f, 'form not posting to /contact.php')
     if GA not in t: P(f, 'GA4 id missing')
     if 'generate_lead' not in t: P(f, 'generate_lead missing')

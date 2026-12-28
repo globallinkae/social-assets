@@ -5,6 +5,8 @@ Upload: contents of out/lp/ go into public_html/lp/ next to the month-1 pages (n
 import os, re, json, shutil, zipfile
 from PIL import Image
 from content import COMMON, P, ORDER
+# 20cx: Arabic voice guard — stop the build if the Arabic uses plural "you" (print pieces speak in the singular; src/ar-voice/check_sheets.py)
+import sys as _sys; _sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'ar-voice')); from check_sheets import guard as _ar_guard; _ar_guard('industry-lp-6')
 D = os.path.dirname(os.path.abspath(__file__)); OUT = D + '/out/lp'; DIST = D + '/dist'
 src = open(D + '/../ads-month1/lp.py', encoding='utf-8').read()
 exec(src[src.index("WA = '"):src.index('def head(')])          # WA, GA, CSS, WA_SVG, js()
