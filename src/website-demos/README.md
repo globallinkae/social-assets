@@ -41,3 +41,16 @@ Industries: nursery · contracting · clinic · real estate · restaurant & caf�
   واسأل ما تشاء.», contact «زرنا أو تواصل معنا» / «للزيارة اختر صباح أحد أيام العمل.»; Saffron & Salt: «اسأل عن صيد اليوم.», band «لديك مناسبة؟».
   English unchanged; only 7 Arabic pages differ from v2.3 (nursery ×4, restaurant ×3). Check over the built pages: `python3 ../ar-voice/check_sites.py out`
   (v2.3: 7 pages, v2.4: 0). Deliverable `dist/global-link-website-demos-v2.4-part1.zip` + `-part2.zip` (v2.3 zips removed from dist/). Nothing uploaded.
+
+- v2.5 (28 Dec, phase 2 item 20cz): 14th site **Quillmark Accounting & Tax** (accounting & tax firm, `sites_f.py`; EN + AR, 4 pages each):
+  monthly bookkeeping, VAT & corporate tax registration / returns support, year-end accounts & audit support (prepares the schedules
+  FOR the client's auditor — no claim to be an audit firm or a registered tax agent), payroll & advisory; no prices, no licence or
+  accreditation claims. Theme deep green + brass, Lora + Manrope / Amiri + IBM Plex Sans Arabic, hero `full-left`, new `calc` icon.
+  Photos already in img/ and unused by the other sites: finance-0053 (hero), finance-0018, 0024, 0067, 0012, familyoffice-0004 —
+  business wear, hazy generic skylines; left out finance-0008 / 0009, familyoffice-0002 / 0008 / 0010 / 0011 / 0012 / 0032
+  (recognisable Dubai towers or marina in the window). Gallery says fourteen. Zips: part 1 = README-UPLOAD + gallery + sites 1–7
+  (12.4 MB), part 2 = sites 8–14 (10.0 MB); v2.4 zips removed from dist/. The other 13 sites are byte-identical to v2.4 (diff of the
+  unpacked zips: only index.html, index-ar.html and the new site + its 2 gallery shots differ).
+  Checks: qa/qa_ar.py 1,458 pairs 0 problems / 6 warnings (as before; selftest 7/7); check.js 112 pages × 1440 + 390 px: 0 problems;
+  site-qa lint.py demos 0 problems (same "#" notes as every site); ar-voice check_sites 57 Arabic pages 0; cta-lint 0, name-sweep 0;
+  EN home (desktop), AR home (phone) and AR services reviewed visually. Nothing uploaded.

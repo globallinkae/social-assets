@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Global Link · Website demo set v2.2 — 12 sample websites (EN + AR) for fictional companies.
-python3 build.py --zip      -> out/ (gallery + 13 sites) and dist/global-link-website-demos-v2.4-part1/2.zip
+python3 build.py --zip      -> out/ (gallery + 14 sites) and dist/global-link-website-demos-v2.5-part1/2.zip
 v1.0 (9 Dec): sites 1-6 (sites_a, sites_b). v2.0 (10 Dec, phase 2 item 14): + salon, gym, logistics (sites_c), trading, IT, marine (sites_d).
 v2.1 (13 Dec, phase 2 item 20l): hreflang links on the Arabic pages fixed (they pointed to ar/ar/<page>.html and to themselves).
 v2.2 (15 Dec, phase 2 item 20y): Arabic review of all 12 sites (about 75 wording fixes, EN unchanged) + qa/qa_ar.py; build otherwise unchanged.
 v2.3 (27 Dec, phase 2 item 20cn): + training centre (sites_e: Talewood Training Institute), gallery says thirteen; other 12 sites unchanged.
 v2.4 (28 Dec, phase 2 item 20cu): Arabic one voice (singular "you") in the nursery and restaurant sites (7 AR pages); everything else byte-identical.
+v2.5 (28 Dec, phase 2 item 20cz): + accounting & tax firm (sites_f: Quillmark Accounting & Tax), new 'calc' icon, gallery says fourteen; other 13 sites unchanged.
 Fonts: self-hosted woff2 (SIL OFL, from @fontsource) in fonts/. Photos: AI-generated, Global Link Image Library, in img/.
 Nothing here is uploaded anywhere."""
 import os, re, json, shutil, zipfile, urllib.parse, html as H
@@ -15,11 +16,12 @@ from sites_b import REALESTATE, RESTAURANT, CLEANING
 from sites_c import SALON, GYM, LOGISTICS
 from sites_d import TRADING, ITCO, MARINE
 from sites_e import TRAINING
+from sites_f import ACCOUNTING
 
 D = os.path.dirname(os.path.abspath(__file__)); OUT = D + '/out'; DIST = D + '/dist'
-SITES = [NURSERY, CONTRACTING, CLINIC, REALESTATE, RESTAURANT, CLEANING, SALON, GYM, LOGISTICS, TRADING, ITCO, MARINE, TRAINING]
+SITES = [NURSERY, CONTRACTING, CLINIC, REALESTATE, RESTAURANT, CLEANING, SALON, GYM, LOGISTICS, TRADING, ITCO, MARINE, TRAINING, ACCOUNTING]
 WA = '971505242292'          # Global Link sales WhatsApp (same as the landing pages)
-VERSION = '2.4'
+VERSION = '2.5'
 PAGES = ['index', 'services', 'about', 'contact']
 
 UI = {
@@ -65,6 +67,7 @@ ICONS = {  # 24px stroke icons (own drawings)
  'chip': '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
  'anchor': '<circle cx="12" cy="5" r="2.5"/><path d="M12 7.5V21M8 11h8M4 14a8 8 0 0016 0"/>',
  'cap': '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6"/>',
+ 'calc': '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7h7M9 11h.01M12 11h.01M15 11h.01M9 14.5h.01M12 14.5h.01M15 14.5h.01M9 18h.01M12 18h.01M15 18h.01"/>',
 }
 def ico(n, cls='i'): return f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[n]}</svg>'
 e = H.escape
@@ -399,8 +402,8 @@ def contact(s, lang):
 def gallery(lang):
     ar = lang == 'ar'
     T = {'title': 'نماذج مواقع من جلوبال لينك' if ar else 'Sample websites by Global Link',
-         'lead': 'ثلاثة عشر موقعاً تجريبياً كاملاً لشركات افتراضية، كل موقع بالعربية والإنجليزية، ويعمل على الهاتف والكمبيوتر. اختر النموذج الأقرب لنشاطك وسنصمم موقعك بأسلوبك وألوانك ومحتواك.' if ar else
-                 'Thirteen complete demo websites for fictional companies, each in English and Arabic. Pick the style closest to your business and we will build yours with your own brand, photos and content.',
+         'lead': 'أربعة عشر موقعاً تجريبياً كاملاً لشركات افتراضية، كل موقع بالعربية والإنجليزية، ويعمل على الهاتف والكمبيوتر. اختر النموذج الأقرب لنشاطك وسنصمم موقعك بأسلوبك وألوانك ومحتواك.' if ar else
+                 'Fourteen complete demo websites for fictional companies, each in English and Arabic. Pick the style closest to your business and we will build yours with your own brand, photos and content.',
          'note': 'الشركات والعناوين والأسعار في هذه النماذج افتراضية، والصور مُولَّدة بالذكاء الاصطناعي.' if ar else 'Companies, addresses and prices in these demos are fictional; photos are AI-generated.',
          'open': 'افتح النموذج' if ar else 'Open demo', 'other': 'English' if ar else 'العربية', 'otherlink': 'index.html' if ar else 'index-ar.html',
          'cta': 'اطلب موقعاً لشركتك' if ar else 'Get a website for your business',
@@ -475,7 +478,7 @@ def build(shots_only=False):
 
 def pack():
     """v2.3: the full set is just over 20 MB, so it ships as two zips (< 20 MB each) that unpack into the same
-    website-demos/ folder: part 1 = README-UPLOAD + gallery + sites 1-7, part 2 = sites 8-13."""
+    website-demos/ folder: part 1 = README-UPLOAD + gallery + sites 1-7, part 2 = sites 8-14 (v2.5)."""
     os.makedirs(DIST, exist_ok=True)
     slugs = [s['slug'] for s in SITES]; half = (len(slugs) + 1) // 2
     parts = {1: set(slugs[:half]) | {''}, 2: set(slugs[half:])}

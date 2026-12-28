@@ -1,7 +1,7 @@
-GLOBAL LINK · WEBSITE DEMO SET v2.3 (v1.0 built 9 Dec 2026, v2.0 10 Dec 2026, v2.1 13 Dec 2026, v2.2 15 Dec 2026, v2.3 27 Dec 2026) — NOT UPLOADED
+GLOBAL LINK · WEBSITE DEMO SET v2.5 (v1.0 built 9 Dec 2026, v2.0 10 Dec 2026, v2.1 13 Dec 2026, v2.2 15 Dec 2026, v2.3 27 Dec 2026, v2.4 + v2.5 28 Dec 2026) — NOT UPLOADED
 
 What it is
-  Thirteen complete sample websites for FICTIONAL companies, each in English and Arabic (4 pages each:
+  Fourteen complete sample websites for FICTIONAL companies, each in English and Arabic (4 pages each:
   Home, Services/Programmes/Projects/Properties/Menu, About, Contact), plus a gallery page that links them.
     little-lanterns-nursery/      Nursery            (warm, rounded, Baloo Bhaijaan 2 + Nunito)
     sandline-contracting/         Contracting        (dark, bold, Barlow Condensed + Cairo)
@@ -18,10 +18,12 @@ What it is
     harbourline-marine/           Marine services    (deep navy, Montserrat + Open Sans / Noto Sans Arabic)
   New in v2.3:
     talewood-training/            Training centre    (indigo + amber, Jost + DM Sans / El Messiri + IBM Plex Sans Arabic)
+  New in v2.5:
+    quillmark-accounting/         Accounting & tax   (deep green + brass, Lora + Manrope / Amiri + IBM Plex Sans Arabic)
   Gallery: index.html (English) and index-ar.html (Arabic).
 
-Two zips (v2.3): unpack BOTH into the same folder — part 1 = this file + gallery + the first 7 sites,
-  part 2 = the other 6 sites (each zip stays under 20 MB). Both start with website-demos/.
+Two zips (since v2.3): unpack BOTH into the same folder — part 1 = this file + gallery + the first 7 sites,
+  part 2 = the other 7 sites (each zip stays under 20 MB). Both start with website-demos/.
 
 Upload (ONLY after Abrar's Go Ahead)
   Suggested place: demo.global-link.ae/websites/  ->  upload the CONTENTS of website-demos/ into
@@ -40,3 +42,7 @@ Notes
   - v2.1 (13 Dec): only fix = the hreflang links in the <head> of the 48 Arabic pages (pointed to ar/ar/<page>.html).
     Text, pictures and layout are unchanged. Full QA of all 98 pages: see "20l Demo sites and starter samples QA" on OneDrive.
   - v2.2 (15 Dec): Arabic wording review of all 12 sites (about 75 fixes; English, photos and layout unchanged). Please read the Arabic pages before upload.
+  - v2.4 (28 Dec): Arabic one voice (singular "you") on 7 Arabic pages of the nursery and restaurant sites.
+  - v2.5 (28 Dec): + Quillmark Accounting & Tax (accounting & tax firm, EN + AR, 8 pages) and the gallery says fourteen.
+    The other 13 sites are byte-identical to v2.4, so on a server that already has v2.4 only quillmark-accounting/,
+    shots/quillmark-accounting*.jpg, index.html and index-ar.html are new. No licence or registration claims on the page.
