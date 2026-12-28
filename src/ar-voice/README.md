@@ -1,5 +1,7 @@
 # One voice in the Arabic flyers (phase 2 item 20cr, 27 Dec 2026)
 
+> 20cv (28 Dec 2026): client messages stay in the respectful plural, print pieces singular; `check_msgs.py` guards against mixed messages — see README-20cv.md.
+
 Follow-up to 20cq (website flyers W1–W13). Every Global Link flyer speaks to the owner in the **singular** in Arabic
 (headline, lead, CTA band «اطلب … يؤكد فريقنا الموعد معك»). The same rule now covers the sales flyers 01–08 + services
 overview and the business-portal flyers P1–P14 + overview. English unchanged; QR texts unchanged (the client writing to us).
