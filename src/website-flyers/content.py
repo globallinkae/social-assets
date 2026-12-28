@@ -189,6 +189,21 @@ SERIES = [
         feats=[('الدورات ومواعيد البدء', 'كل دورة مع مستواها ومدتها وموعد بدئها القادم وما يحصل عليه المتدرب.'),
                ('التسجيل ومجموعات الشركات', 'نموذج لتسجيل متدرب واحد أو لطلب دورة جماعية لشركة، إضافةً إلى واتساب.'),
                ('المدربون والشهادات', 'مدربوك وقاعاتك التدريبية والشهادة التي يحصل عليها المتدرب.')])),
+ # W14 (item 20da, 28 Dec 2026): demo site Quillmark Accounting & Tax (website demo set v2.5, item 20cz);
+ # hero = finance-0024 (accountant reviewing papers, hazy generic skyline, business wear), not the demo's own hero (finance-0053).
+ # No claim that the client is an audit firm or a registered tax agent; no prices.
+ W('W14', 'accounting-tax-firms', 'quillmark-accounting', 'finance-0024.jpg',
+   'Hello Global Link, I would like a website for our accounting firm.', 'مرحباً، أرغب في موقع إلكتروني لمكتب المحاسبة.',
+   dict(tag='Websites for accounting & tax firms', h1='An accounting firm website that <em>turns owners into clients.</em>',
+        lead='Bookkeeping, VAT and corporate tax support, payroll and year-end accounts explained on clear pages in English and Arabic. Business owners compare firms on their phone, then request a free consultation by form or WhatsApp.',
+        feats=[('A page per service', 'Bookkeeping, VAT and corporate tax, year-end accounts and payroll.'),
+               ('Consultation requests', 'A short form for company type and needs, plus WhatsApp.'),
+               ('How you work', 'Your monthly routine, your team and the reminders before each filing date.')]),
+   dict(tag='مواقع مكاتب المحاسبة والضرائب', h1='موقع لمكتب المحاسبة <em>يحوّل أصحاب الأعمال إلى عملاء.</em>',
+        lead='مسك الدفاتر، ودعم ضريبة القيمة المضافة وضريبة الشركات، والرواتب، والحسابات الختامية في صفحات واضحة بالعربية والإنجليزية. يقارن أصحاب الأعمال بين المكاتب على هواتفهم، ثم يطلبون استشارة مجانية عبر نموذج أو واتساب.',
+        feats=[('صفحة لكل خدمة', 'مسك الدفاتر، وضريبة القيمة المضافة وضريبة الشركات، والحسابات الختامية، والرواتب.'),
+               ('طلبات الاستشارة', 'نموذج قصير لنوع الشركة واحتياجاتها، إضافةً إلى واتساب.'),
+               ('طريقة عملك', 'برنامجك الشهري، وفريقك، والتذكيرات قبل كل موعد إقرار.')])),
 ]
 
 F = []

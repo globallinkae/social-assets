@@ -19,7 +19,8 @@ request flow) and the business-portal flyers (`../portal-flyers`).
 | dist/Global-Link-Website-Flyer-W11-it-companies.pdf | IT companies | it-0007 (145 ppi) | Bluecircuit IT Solutions |
 | dist/Global-Link-Website-Flyer-W12-marine-services.pdf | Marine services | marine-0040 | Harbourline Marine Services |
 | dist/Global-Link-Website-Flyer-W13-training-centres.pdf | Training centres | schools-0015 | Talewood Training Institute |
-| dist/Global-Link-Website-Flyers-Overview-EN.pdf / -AR.pdf | Overview sheet: W1–W13 (3 columns + closing card since 20co) (photo, tag, headline, 3 industry lines) + "every website includes" | globallink-0026 (no person) | — |
+| dist/Global-Link-Website-Flyer-W14-accounting-tax-firms.pdf | Accounting & tax firms | finance-0024 | Quillmark Accounting & Tax |
+| dist/Global-Link-Website-Flyers-Overview-EN.pdf / -AR.pdf | Overview sheet: W1–W14 (3 columns + closing card since 20co; 14 cards + closing card since 20da) (photo, tag, headline, 3 industry lines) + "every website includes" | globallink-0026 (no person) | — |
 
 - **Screens:** `shots.js` renders each demo home page (desktop 1400×875 + phone 600×1300) from `../website-demos/out`;
   the English page shows the English site, the Arabic page the Arabic one. Hero photos differ from the demo's own hero.
@@ -57,3 +58,11 @@ used the plural «-كم / تحافظون / حدّثونا». All → singular (`
 qa.py has a new voice rule (plural pronoun -كم, ت…ون, plural imperative …وا / …ونا on the Arabic page; third-person «يتصلوا» allowed);
 selftest 12/12. render 0 problems, qa.py 15 pages 0 problems, print-qa 15 PDFs 0 problems / 4 warnings (W4 + W11 as before),
 cta-lint 0, name-sweep 0; W11 Arabic page and the Arabic overview reviewed visually. W4, W5, W10 and the English overview unchanged.
+
+28 Dec 2026 (item 20da): W14 accounting & tax firms from the Quillmark Accounting & Tax demo site (website demo set v2.5,
+item 20cz), hero finance-0024 (accountant with papers, hazy generic skyline; not the demo's own hero finance-0053). No
+claim that a client firm is an audit firm or a registered tax agent; no prices. Overview → 14 cards in 3 columns, closing
+card in the 1 free cell. render 0 problems (W14 free 33 px EN / 24 px AR; overview 40 / 55 px), Arabic voice guard OK,
+qa.py 16 pages 0 problems (selftest 12/12), QR versions 7 / 10, print-qa 16 PDFs 0 problems / 4 warnings (W4 + W11 as
+before), cta-lint 0, name-sweep 0, check_sheets 15 pieces 0; W14 both pages and the Arabic overview reviewed visually.
+W1–W13 PDFs unchanged (text identical, committed files kept).
