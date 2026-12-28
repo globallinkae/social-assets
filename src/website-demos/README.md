@@ -35,3 +35,9 @@ Industries: nursery · contracting · clinic · real estate · restaurant & caf�
   Checks: qa/qa_ar.py 1,357 pairs 0 problems / 6 warnings (as before; selftest 7/7); check.js 104 pages × 1440 + 390 px: 0 problems;
   site-qa lint.py 106 pages 0 problems (the gallery meta description was 219 characters, over the 200 limit since v2.0 → EN gallery lead
   shortened); cta-lint 0, name-sweep 0; training EN home, AR phone home, AR courses and gallery reviewed visually. Nothing uploaded.
+
+- v2.4 (28 Dec, phase 2 item 20cu): Arabic one voice. Two sites mixed singular "you" («احجز زيارة», «احجز طاولة», «يصلك يوم طفلك») with plural;
+  now singular throughout, like the landing pages and flyers. Little Lanterns Nursery: visit band «تفضّل بزيارتنا» / «تعرّف على المعلمات وشاهد الصفوف
+  واسأل ما تشاء.», contact «زرنا أو تواصل معنا» / «للزيارة اختر صباح أحد أيام العمل.»; Saffron & Salt: «اسأل عن صيد اليوم.», band «لديك مناسبة؟».
+  English unchanged; only 7 Arabic pages differ from v2.3 (nursery ×4, restaurant ×3). Check over the built pages: `python3 ../ar-voice/check_sites.py out`
+  (v2.3: 7 pages, v2.4: 0). Deliverable `dist/global-link-website-demos-v2.4-part1.zip` + `-part2.zip` (v2.3 zips removed from dist/). Nothing uploaded.

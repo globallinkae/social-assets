@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Global Link · Website demo set v2.2 — 12 sample websites (EN + AR) for fictional companies.
-python3 build.py --zip      -> out/ (gallery + 13 sites) and dist/global-link-website-demos-v2.3.zip
+python3 build.py --zip      -> out/ (gallery + 13 sites) and dist/global-link-website-demos-v2.4-part1/2.zip
 v1.0 (9 Dec): sites 1-6 (sites_a, sites_b). v2.0 (10 Dec, phase 2 item 14): + salon, gym, logistics (sites_c), trading, IT, marine (sites_d).
 v2.1 (13 Dec, phase 2 item 20l): hreflang links on the Arabic pages fixed (they pointed to ar/ar/<page>.html and to themselves).
 v2.2 (15 Dec, phase 2 item 20y): Arabic review of all 12 sites (about 75 wording fixes, EN unchanged) + qa/qa_ar.py; build otherwise unchanged.
 v2.3 (27 Dec, phase 2 item 20cn): + training centre (sites_e: Talewood Training Institute), gallery says thirteen; other 12 sites unchanged.
+v2.4 (28 Dec, phase 2 item 20cu): Arabic one voice (singular "you") in the nursery and restaurant sites (7 AR pages); everything else byte-identical.
 Fonts: self-hosted woff2 (SIL OFL, from @fontsource) in fonts/. Photos: AI-generated, Global Link Image Library, in img/.
 Nothing here is uploaded anywhere."""
 import os, re, json, shutil, zipfile, urllib.parse, html as H
@@ -18,7 +19,7 @@ from sites_e import TRAINING
 D = os.path.dirname(os.path.abspath(__file__)); OUT = D + '/out'; DIST = D + '/dist'
 SITES = [NURSERY, CONTRACTING, CLINIC, REALESTATE, RESTAURANT, CLEANING, SALON, GYM, LOGISTICS, TRADING, ITCO, MARINE, TRAINING]
 WA = '971505242292'          # Global Link sales WhatsApp (same as the landing pages)
-VERSION = '2.3'
+VERSION = '2.4'
 PAGES = ['index', 'services', 'about', 'contact']
 
 UI = {

@@ -25,7 +25,7 @@ def _first(*ps): return next((p for p in ps if os.path.isdir(p)), ps[-1])
 # kit zip ships img/ and fonts/ next to build.py; in the GitHub repo they are shared with src/website-demos/
 IMG_SRC = os.environ.get('IMG_SRC') or _first(D + '/img', os.path.join(D, '..', 'website-demos', 'img'))
 FONT_SRC = os.environ.get('FONT_SRC') or _first(D + '/fonts', os.path.join(D, '..', 'website-demos', 'fonts'))
-VERSION = '1.12'
+VERSION = '1.13'
 e = H.escape
 
 UI = {

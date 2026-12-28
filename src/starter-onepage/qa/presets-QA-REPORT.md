@@ -4,11 +4,11 @@ Presets checked: 29
 
 | preset | EN chars | AR chars | AR/EN |
 |---|---|---|---|
-| nursery | 1344 | 1207 | 0.9 |
+| nursery | 1344 | 1199 | 0.89 |
 | clinic | 1398 | 1055 | 0.75 |
 | cleaning | 1324 | 1124 | 0.85 |
 | contracting | 1321 | 1068 | 0.81 |
-| restaurant | 1255 | 1038 | 0.83 |
+| restaurant | 1255 | 1037 | 0.83 |
 | salon | 1165 | 958 | 0.82 |
 | realestate | 1289 | 1083 | 0.84 |
 | trading | 1281 | 1136 | 0.89 |
