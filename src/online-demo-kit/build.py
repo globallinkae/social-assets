@@ -4,6 +4,9 @@ Fonts from ../website-demos/fonts (OFL). Sample screens from ../industry-lp/img 
 import os, shutil, html, csv
 from content import *
 
+# 20cw: Arabic voice guard — stop the build if a client message mixes plural and singular, or drops the plural (src/ar-voice/check_msgs.py)
+import sys as _sys; _sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'ar-voice')); from check_msgs import guard as _ar_guard; _ar_guard('online-demo-kit')
+
 D = os.path.dirname(os.path.abspath(__file__))
 OUT, DIST = D + '/out', D + '/dist'
 shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT + '/fonts'); os.makedirs(OUT + '/img'); os.makedirs(DIST, exist_ok=True)

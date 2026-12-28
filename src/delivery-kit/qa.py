@@ -72,6 +72,9 @@ def check(c):
     if {p['key'] for p in c.PRODUCTS} != {s['key'] for s in c.SYS} | {'web'}: P.append(('PRODUCTS', 'structure', 'keys differ from SYS'))
     for s in c.SYS:
         if not s['train'] or not s['check']: P.append((f"SYS.{s['key']}", 'structure', 'missing training or checks'))
+    # 20cw: Arabic voice (src/ar-voice/check_msgs.py) — mixed plural/singular, or singular outside the welcome texts
+    sys.path.insert(0, os.path.join(D, '..', 'ar-voice')); from check_msgs import check_kit
+    for x in check_kit('delivery-kit', c): P.append((x.split()[2].split(':')[0], 'voice', x))
     return P, W
 
 def selftest():
@@ -88,6 +91,7 @@ def selftest():
         'urdu': lambda c: c.SYS[1].__setitem__('welcome_ar', c.SYS[1]['welcome_ar'].replace('ك', 'ک', 1)),
         'glossary': lambda c: c.KICK_MSG[0].__setitem__('ar', c.KICK_MSG[0]['ar'] + ' غلوبال'),
         'banned': lambda c: c.KICK_AGENDA[0][2].__setitem__(0, ('0–3', 'x', 'Price AED 2500')),
+        'voice': lambda c: c.SYS_MSG[0].__setitem__('ar', c.SYS_MSG[0]['ar'] + ' وسنرسل إليك الرابط.'),
         'structure': lambda c: c.SYS_MSG[0].__setitem__('ar', c.SYS_MSG[0]['ar'].replace('- تجربة', 'تجربة', 1)),
     }
     ok = 0

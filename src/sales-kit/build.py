@@ -7,6 +7,9 @@
 Needs: pip install openpyxl; Node + Playwright (render.js). Fonts from ../website-demos/fonts (OFL)."""
 import os, shutil, subprocess, csv, html
 from content import *
+
+# 20cw: Arabic voice guard — stop the build if a client message mixes plural and singular, or drops the plural (src/ar-voice/check_msgs.py)
+import sys as _sys; _sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'ar-voice')); from check_msgs import guard as _ar_guard; _ar_guard('sales-kit')
 V = VERSION.split(' ')[0]  # e.g. v1.1
 
 D = os.path.dirname(os.path.abspath(__file__)); OUT = D + '/out'; DIST = D + '/dist'

@@ -7,7 +7,11 @@ that mixes both. This tool reads every Arabic string in the kits' content.py and
   - MIXED: a plural message that also has a singular "you" form (suffix -ك / أنت / singular imperative from SING_IMP);
 Staff-facing welcome texts written for one employee/parent (delivery kit SYS welcome, «تسجّل حضورك») are singular by
 design and are only checked for mixing too.
-Usage: python3 check_msgs.py [--selftest] [--list]"""
+Item 20cw (28 Dec 2026): also a GUARD for the kits' own build / qa —
+  - SINGULAR: a singular-only message in a plural kit, unless its path is in SINGULAR_OK (delivery-kit welcome texts);
+  - check_kit(kit, module=None) -> list of problem strings, guard(kit) -> exits 1 on problems (called at the top of each kit's
+    build.py, and by sales-kit/qa.py and delivery-kit/qa.py so the QA report counts them).
+Usage: python3 check_msgs.py [--selftest] [--list] [--kit <kit>]"""
 import sys, os, re, importlib.util
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ar_voice import plural_you, WORD
@@ -51,6 +55,45 @@ def scan(text):
     p, s = [w for w in plural_you(text) if w not in PL_OK], singular_you(text)
     return p, s
 
+# kit -> paths (regex) that are singular on purpose (written to ONE employee / parent / user)
+SINGULAR_OK = {'delivery-kit': [r'^SYS\[\d+\]\.welcome_ar$']}
+
+def check_kit(kit, module=None):
+    """Problems for one kit: MIXED (plural + singular in one string) and SINGULAR (singular-only string outside SINGULAR_OK)."""
+    m = module or load(kit); acc, out, seen = [], [], set()
+    for k, v in vars(m).items():
+        if k.isupper(): strings(v, k, acc)
+    for path, t in acc:
+        if t in seen: continue
+        seen.add(t); p, s = scan(t)
+        if p and s: out.append(f'MIXED {kit} {path}: plural {p[:6]} / singular {s[:6]}')
+        elif s and not any(re.match(r, path) for r in SINGULAR_OK.get(kit, [])):
+            out.append(f'SINGULAR {kit} {path}: {s[:6]} — 1-to-1 client messages use the respectful plural (20cv)')
+    return out
+
+def guard(kit):
+    """Call at the top of a kit's build.py: stop the build if a message mixes voices or drops the plural."""
+    pr = check_kit(kit)
+    for x in pr: print('ar-voice:', x, file=sys.stderr)
+    if pr: sys.exit(f'ar-voice guard: {len(pr)} problem(s) in {kit} — fix content.py (see src/ar-voice/README-20cv.md)')
+
+def selftest_guard():
+    import types
+    fake = lambda **kw: types.SimpleNamespace(**kw)
+    cases = [  # (kit, module, expected problem kind or None)
+        ('sales-kit', fake(MSG=[{'id': 'a', 'ar': 'شكراً لوقتكم، وأرسلنا إليك العرض'}]), 'MIXED'),
+        ('online-demo-kit', fake(MSG=[{'id': 'b', 'ar': 'أخبرني بيوم يناسبك'}]), 'SINGULAR'),
+        ('delivery-kit', fake(SYS=[{'key': 'hr', 'welcome_ar': 'تسجّل حضورك من هاتفك'}]), None),
+        ('delivery-kit', fake(SYS_MSG=[{'id': 'c', 'ar': 'نرسل إليك الرابط'}]), 'SINGULAR'),
+        ('enquiry-sop', fake(MSG=[{'id': 'd', 'ar': 'شكراً لتواصلكم، وسيرسل لكم فريقنا الدعوة'}]), None)]
+    ok = 0
+    for kit, m, want in cases:
+        got = check_kit(kit, m); kind = got[0].split()[0] if got else None
+        ok += kind == want
+        if kind != want: print('guard selftest FAIL', kit, want, got)
+    print(f'check_msgs guard selftest: {ok}/{len(cases)}')
+    return ok == len(cases)
+
 def selftest():
     bad = ['شكراً لوقتكم، وأرسلنا إليك العرض', 'مرحباً، يسعدنا العمل معكم. أخبرني بيوم يناسبك']
     good = ['شكراً لوقتكم اليوم، وسيرسل لكم فريقنا الدعوة', 'تسجّل حضورك وانصرافك من هاتفك', 'وكذلك ذلك البنك المشترك', 'رسوم سالك وستكون المستندات جاهزة ويسلّمك المسؤول']
@@ -59,9 +102,14 @@ def selftest():
     return ok
 
 def main(argv):
-    if '--selftest' in argv: return 0 if selftest() else 1
+    if '--selftest' in argv: return 0 if (selftest() & selftest_guard()) else 1
+    if '--kit' in argv:
+        kit = argv[argv.index('--kit') + 1]; pr = check_kit(kit)
+        print('\n'.join(pr) + ('\n' if pr else '') + f'check_msgs {kit}: {len(pr)} problem(s)'); return 1 if pr else 0
     problems = 0
     for kit in KITS:
+        for x in check_kit(kit):
+            if x.startswith('SINGULAR'): problems += 1; print(x)
         m = load(kit); acc = []
         for k, v in vars(m).items():
             if k.isupper(): strings(v, k, acc)
@@ -76,7 +124,7 @@ def main(argv):
             elif '--list' in argv and s:
                 print(f'  singular {kit} {path}: {s[:6]}')
         print(f'{kit}: {len(seen)} Arabic strings · plural {n_pl} · singular {n_sg} · mixed {n_mix}')
-    print(f'check_msgs: {problems} mixed')
+    print(f'check_msgs: {problems} problem(s) (mixed + unexpected singular)')
     return 1 if problems else 0
 
 if __name__ == '__main__':

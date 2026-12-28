@@ -1,0 +1,8 @@
+enquiry-sop: 87 Arabic strings · plural 29 · singular 0 · mixed 0
+online-demo-kit: 210 Arabic strings · plural 85 · singular 0 · mixed 0
+sales-kit: 142 Arabic strings · plural 69 · singular 0 · mixed 0
+delivery-kit: 33 Arabic strings · plural 12 · singular 3 · mixed 0
+check_msgs: 0 problem(s) (mixed + unexpected singular)
+check_msgs selftest: 2/2 mixed caught, 4/4 clean
+check_msgs guard selftest: 5/5
+selftest 13/13

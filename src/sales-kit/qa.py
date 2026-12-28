@@ -184,6 +184,9 @@ if os.path.exists(D + '/dist/follow-up-messages.csv'):
     exp = len(SEG) * 9 + sum(3 if b['mail'] else 2 for b in SEQ_B) + 2 * len(SEQ_C)
     if len(rows) != exp: problems.append(f"csv has {len(rows)} rows, expected {exp}")
 
+# 20cw: Arabic voice (src/ar-voice/check_msgs.py): no message mixes plural and singular; all stay plural
+sys.path.insert(0, os.path.join(D, '..', 'ar-voice')); from check_msgs import check_kit
+for x in check_kit('sales-kit'): problems.append(f'Arabic voice: {x}')
 rep = [f"# Sales follow-up kit · QA report ({VERSION})", "", f"Segments: {len(SEG)} · message rows: {stats.get('message rows')} · problems: {len(problems)} · warnings: {len(warns)}", "",
        "Checks: placeholders (allowed set, EN = AR), prices (only AED 2,500), Rs, Al Falaj, old company name, Arabic brand spelling, client names in cold (sequence A) messages, "
        "Urdu/Persian letters, Latin punctuation and Latin words in Arabic, WhatsApp length > 900, paragraph parity, double/trailing spaces, segment fields, proposal template codes, day-0 source files, csv row count.", "",
