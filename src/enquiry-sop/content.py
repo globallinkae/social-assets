@@ -1,8 +1,8 @@
 """P8 · Enquiry-to-meeting SOP content (EN procedure; client messages EN + AR).
 Shared with the demo kit v1.1 (P6b): import MESSAGES / SLOT_GRID from here."""
 
-V = 'v1.11'
-DATE = '27 Dec 2026'
+V = 'v1.12'
+DATE = '29 Dec 2026'
 INFO = 'info@global-link.ae'
 SIGN_EN = 'Global Link support team · info@global-link.ae · global-link.ae'
 SIGN_AR = 'فريق الدعم في جلوبال لينك · info@global-link.ae · global-link.ae'
@@ -189,7 +189,7 @@ FLYER_RULES = [
 ]
 # ---------------------------------------------------------------- v1.5: company-website flyers (item 20bw, src/website-flyers/dist)
 # One A4 flyer per industry (English front, Arabic back; screens from the fictional website demo set) + an overview sheet
-# (W1–W13 since v1.11, item 20cp; one page, EN or AR file). Same files as the sales follow-up kit v1.13 / v1.20 (src/sales-kit/content.py WEBSITE_FLYERS).
+# (W1–W13 since v1.11, item 20cp; W1–W14 since v1.12, item 20db; one page, EN or AR file). Same files as the sales follow-up kit v1.13 / v1.20 (src/sales-kit/content.py WEBSITE_FLYERS).
 # Shared with the online demo kit v1.10.
 WEBSITE_FLYERS = [  # (number, industry EN, industry AR, file)
     ('W1', 'Nurseries', 'الحضانات', 'Global-Link-Website-Flyer-W1-nurseries.pdf'),
@@ -206,6 +206,8 @@ WEBSITE_FLYERS = [  # (number, industry EN, industry AR, file)
     ('W12', 'Marine services', 'شركات الخدمات البحرية', 'Global-Link-Website-Flyer-W12-marine-services.pdf'),
     # v1.11 (27 Dec 2026, item 20cp): W13 training centres (item 20co, Talewood Training Institute sample site), same file as sales kit v1.20.
     ('W13', 'Training centres', 'مراكز التدريب', 'Global-Link-Website-Flyer-W13-training-centres.pdf'),
+    # v1.12 (29 Dec 2026, item 20db): W14 accounting & tax firms (item 20da, Quillmark Accounting & Tax sample site), same file as sales kit v1.21.
+    ('W14', 'Accounting & tax firms', 'مكاتب المحاسبة والضرائب', 'Global-Link-Website-Flyer-W14-accounting-tax-firms.pdf'),
 ]
 WEBSITE_OVERVIEW_EN, WEBSITE_OVERVIEW_AR = 'Global-Link-Website-Flyers-Overview-EN.pdf', 'Global-Link-Website-Flyers-Overview-AR.pdf'
 WEB_FLYER_RULES = [
@@ -214,11 +216,12 @@ WEB_FLYER_RULES = [
     'The flyers show sample sites of fictional companies from the Global Link demo set. If a client asks, say so plainly: they are examples of our work style, not client sites.',
     'Send it with the websites & portals Q&A sheet (QA-ADD or T9): Q&A sheet first, flyer second. Email: attach both PDFs. WhatsApp: send both PDFs as documents straight after the message.',
     'Training centres, institutes and private schools: a WEBSITE enquiry gets W13 with the websites & portals Q&A sheet; a SYSTEM enquiry (enrolment, attendance, fees, certificates) gets portal flyer P14 with the schools & training centres Q&A sheet. Never both flyers.',
-    'Use the files from OneDrive "Work 2026-12 phase 2/20bw Website flyers per industry/" (W1–W12) and "/20co Website flyer training centres/" (W13 and the overview sheet with 13 industries — the overview in 20bw is old) — always the newest version there.',
+    'Accounting, bookkeeping and tax firms: a WEBSITE enquiry gets W14 with the websites & portals Q&A sheet; a SYSTEM enquiry (deadlines, client documents, timesheets) gets the portal flyers overview with the websites & portals Q&A sheet. Never both flyers. Never call the client\'s firm a registered tax agent or audit firm in a reply; that is theirs to state.',
+    'Use the files from OneDrive "Work 2026-12 phase 2/20bw Website flyers per industry/" (W1–W12), "/20co Website flyer training centres/" (W13) and "/20da Website flyer W14 accounting firms/" (W14 and the overview sheet with 14 industries — the overviews in 20bw and 20co are old) — always the newest version there.',
     'Log it: in the enquiry log Notes write "Website flyer W… sent" (or "Website overview sent").',
 ]
 WEB_FLYER_ADD = dict(code='WEB-FLYER-ADD', en='Add-on line · industry website flyer (after QA-ADD, or in T9)', ar='سطر إضافي · نشرة الموقع الإلكتروني للقطاع',
-    when='Company-website enquiry from one of the 13 industries in the website-flyer table. Put it straight after the QA-ADD line (T1 / T1b / T1c) or after the Q&A sheet sentence in T9.',
+    when='Company-website enquiry from one of the 14 industries in the website-flyer table. Put it straight after the QA-ADD line (T1 / T1b / T1c) or after the Q&A sheet sentence in T9.',
     en_text='We have also attached our one-page flyer on the company websites we build for your industry, with a sample site (English on one side, Arabic on the other).',
     ar_text='وأرفقنا أيضاً نشرة من صفحة واحدة عن المواقع الإلكترونية التي نبنيها لشركات قطاعكم، مع موقع نموذجي (بالإنجليزية على وجه وبالعربية على الوجه الآخر).')
 WEB_FLYER_ADD_O = dict(code='WEB-FLYER-ADD-O', en='Add-on line · website flyers overview (other industries)', ar='سطر إضافي · صفحة المواقع الإلكترونية لمختلف القطاعات',
@@ -393,6 +396,7 @@ SETUP = [
 ]
 
 REVIEW = [
+    'v1.12 (29 Dec 2026, item 20db): the website-flyer table gets W14 accounting & tax firms (item 20da, one A4 page, English front + Arabic back, sample site of the fictional Quillmark Accounting & Tax); new rule — an accounting, bookkeeping or tax firm asking for a WEBSITE gets W14 with the websites & portals Q&A sheet, one asking for a SYSTEM gets the portal flyers overview with the same sheet, never both; never call the client\'s firm a registered tax agent or audit firm; WEB-FLYER-ADD covers 14 industries; OneDrive file rule names folder 20da (W14 + the 14-industry overview; the overviews in 20bw / 20co are old). No message text changed.',
     'v1.11 (27 Dec 2026, item 20cp): the website-flyer table gets W13 training centres (item 20co, one A4 page, English front + Arabic back, sample site of the fictional Talewood Training Institute); new rule — a training centre / institute / private school asking for a WEBSITE gets W13 with the websites & portals Q&A sheet, one asking for a SYSTEM gets P14 with the schools & training centres sheet, never both; WEB-FLYER-ADD covers 13 industries; OneDrive file rule names folder 20co (W13 + the 13-industry overview; the overview in 20bw is old). No message text changed.',
     'v1.10 (27 Dec 2026, item 20cl): the kick-off call (delivery & hand-over kit v1.2, item 20ck) joins the procedure — new step 9 "Kick-off call": after Abrar confirms the first payment of a company-website or business-portal client, staff book a kick-off Teams call from his shared calendar (never through the private Bookings link): 30 minutes = one grid slot for a website, 45 minutes = two neighbouring slots for a portal / system, counted in the 4-a-day limit; staff send the delivery kit message kick-invite (EN + AR, text imported unchanged); Abrar runs the call and sends kick-recap; the test-link date goes into his calendar and the log. Status "Won" now means signed + first payment confirmed. Choices taken — check once: staff (not Abrar) send kick-invite; first free slot within 2 working days of the payment; one reminder for missing items after 2 working days.',
     'v1.9 (26 Dec 2026, item 20cj): the Project start checklist (item 20ch, 2 A4 pages, EN / AR: what we need from you, tick boxes, "Needed to start" / "Can follow", no passwords) — new step 8 "After a written yes" (staff thank in one line, forward the yes to Abrar with new message U3, never send the agreement, invoice or prices; status Won only when Abrar confirms the first payment), table + rules for the checklist (incoming material into the client\'s project folder, log what arrived / what is missing, passwords or ID / bank details sent by mistake → ask the client to delete, tell Abrar), add-on line START-ADD (EN + AR) when an accepted client asks what we need. The first copy goes from Abrar with the agreement (online demo kit v1.14 message accept-web; sales follow-up kit v1.17 sequence B "On the written yes"). Arabic written and checked by Claude. Check once: which folder staff should save client material in, and whether she may see invoices.',

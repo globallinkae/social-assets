@@ -55,3 +55,6 @@ Kick-off call (../delivery-kit v1.2 part 0, item 20ck; enquiry SOP v1.10 step 9,
 
 ## v1.16 (27 Dec 2026, item 20cp)
 Pre-demo checklist and recap thanks-web-w name website flyers W1–W13 (W13 training centres, item 20co) and the enquiry SOP v1.11 table. qa_flyers.py: SOP table must list every W flyer in ../website-flyers/dist, the W13 / P14 rule and 13 industries; no older W range left in content.py (selftest 24/24). No message text changed. PDF 26 pages.
+
+## v1.17 (29 Dec 2026, item 20db)
+Website flyer W14 accounting & tax firms (item 20da) added to the W range (W1–W14, 14-industry overview); see src/onedrive-index/20db/README.md. No message text changed.

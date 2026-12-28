@@ -84,6 +84,11 @@ for _name, _txt in (('sequence C day 2', [c for c in SEQ_C if c['day'] == 'Day 2
 _sch = [x for x in SEG if x['key'] == 'schools'][0]
 if not any('W13' in a and 'on request' in a for a in _sch['attach']): problems.append("schools: website flyer W13 'on request' missing in Attach")
 if 'W13' in _sch['d5_en'] or 'W13' in _sch['d5_ar']: problems.append("schools: W13 must not be attached on day 5")
+# v1.21 (item 20db): accounting & audit firms get W14 on request, never on day 5; every W flyer in dist is used by a segment or the SOP table
+_acc = [x for x in SEG if x['key'] == 'accounting'][0]
+if not any('W14' in a and 'on request' in a for a in _acc['attach']): problems.append("accounting: website flyer W14 'on request' missing in Attach")
+if 'W14' in _acc['d5_en'] or 'W14' in _acc['d5_ar'] or 'Website-Flyer' in _acc['d5_en']: problems.append("accounting: W14 must not be attached on day 5")
+if 'W14' not in ' '.join(SCRIPT_PREP) or 'accounting & tax firms' not in ' '.join(SCRIPT_PREP): problems.append("call prep: W14 accounting & tax firms missing")
 for s in SEG:
     has_en = 'company websites we build' in s['d5_en'] or 'bilingual company websites we build' in s['d5_en']
     has_ar = 'المواقع الإلكترونية التي نبنيها' in s['d5_ar'] or 'المواقع الإلكترونية ثنائية اللغة التي نبنيها' in s['d5_ar']

@@ -36,3 +36,6 @@ Kick-off call (delivery & hand-over kit v1.2, item 20ck) in the procedure: new s
 
 ## v1.11 (27 Dec 2026, item 20cp)
 Website-flyer table + W13 training centres (item 20co); rule: training centre / institute / school WEBSITE enquiry → W13 + websites & portals Q&A sheet, SYSTEM enquiry → P14 + schools & training centres sheet, never both; WEB-FLYER-ADD = 13 industries; OneDrive file rule names folder 20co (W13 + 13-industry overview). No message text changed. PDF 17 pages.
+
+## v1.12 (29 Dec 2026, item 20db)
+Website flyer W14 accounting & tax firms (item 20da) added to the W range (W1–W14, 14-industry overview); see src/onedrive-index/20db/README.md. No message text changed.

@@ -89,3 +89,6 @@ Services first (Abrar, 23 Dec 21:34). Day 5 of sequence A for the 18 segments wh
 ## v1.20 (27 Dec 2026, item 20cp)
 - Website flyer W13 training centres (../website-flyers, item 20co) in `WEBSITE_FLYERS` for "schools" — on request, when they ask about a website (Attach column / Attachments sheet, call prep); day 5 unchanged. Sequence C day 2, "Just send me the details" and the call prep say W1–W13 / 13 industries.
 - qa.py: the W range in those three places must match the flyers in ../website-flyers/dist; schools W13 on request, never in day 5 (fault test W1–W12 → caught). 0 problems / 0 warnings, 273 rows. v1.19 PDF / xlsx removed from dist/.
+
+## v1.21 (29 Dec 2026, item 20db)
+Website flyer W14 accounting & tax firms (item 20da) added to the W range (W1–W14, 14-industry overview); see src/onedrive-index/20db/README.md. No message text changed.
