@@ -10,6 +10,8 @@ import content as sfc            # sales-flyers content (COMMON, WA, LEGAL, EMAI
 sys.path.pop(0); del sys.modules['content']
 sys.path.insert(0, D)
 from content import F, TAGLINE   # portal-flyers content
+# 20cy: Arabic voice guard — a plural "you" in the flyer Arabic (own content.py, shared sales-flyers copy) stops the build before any file is written (src/ar-voice/check_sheets.py)
+sys.path.insert(0, os.path.join(D, '..', 'ar-voice')); from check_sheets import guard as _ar_guard; sys.path.pop(0); _ar_guard('portal-flyers', extra=('sales-flyers', os.path.join(SF, 'build.py')))
 
 OUT = D + '/out'; DIST = D + '/dist'
 if os.path.exists(OUT): shutil.rmtree(OUT)

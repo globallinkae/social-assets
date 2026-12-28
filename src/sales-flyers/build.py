@@ -5,6 +5,9 @@ Needs: pip install qrcode; Node + Playwright (render.js). Fonts are taken from .
 import os, io, shutil, subprocess, urllib.parse, json
 import qrcode, qrcode.image.svg
 from content import F, COMMON, OV, OV_SERV, CLIENTS, WA, WA_SHOW, SITE, LEGAL, WA_AR, EMAIL
+# 20cy: Arabic voice guard — a plural "you" in the flyer Arabic (own content.py, shared sales-flyers copy) stops the build before any file is written (src/ar-voice/check_sheets.py)
+import sys as _sys; _sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'ar-voice')); from check_sheets import guard as _ar_guard; _sys.path.pop(0)
+_ar_guard('sales-flyers', extra=(os.path.abspath(__file__),))
 
 D = os.path.dirname(os.path.abspath(__file__)); OUT = D + '/out'; DIST = D + '/dist'
 if os.path.exists(OUT): shutil.rmtree(OUT)
