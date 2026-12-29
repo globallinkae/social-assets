@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Business-portal flyers overview sheet (item 20bs, 24 Dec 2026): one A4 page EN + one A4 page AR listing every
-industry flyer in content.SERIES (P1–P13 since 20bt, P1–P16 in 4 columns since 20de) with its tag, headline and 6 modules (read from the checked landing pages),
+industry flyer in content.SERIES (P1–P13 since 20bt, P1–P16 in 4 columns since 20de, 17–20 in 5 columns since 20dg) with its tag, headline and 6 modules (read from the checked landing pages),
 'every portal includes' lines, the request-demo CTA band, WhatsApp QR and legal line from ../sales-flyers/build.py.
 Run after build.py (or alone): python3 overview.py → out/Global-Link-Portal-Flyers-Overview-EN/AR.html + dist/*.pdf"""
 import os, sys, shutil, subprocess, json, copy, re
@@ -70,6 +70,19 @@ CSS2 = """
 .ig.c4 .ic .md{font-size:8.2px;line-height:1.33}[dir=rtl] .ig.c4 .ic .md{font-size:8.6px;line-height:1.42}
 .pov:has(.ig.c4) .hero{height:56mm}
 .pov:has(.ig.c4) .body{gap:4mm;padding-top:5mm}
+/* 20dg: 17-20 industries -> 5 compact columns (4 rows, closing card in the free cells), same card parts as c4 */
+.ig.c5{grid-template-columns:repeat(5,1fr);gap:5px}
+.ig.c5 .ic{min-height:0;padding:5px;gap:4px;flex-direction:column}
+.ig.c5 .ic .th{width:100%;height:6mm;align-self:stretch}
+.ig.c5 .ic .th i{top:auto;bottom:1px;left:2px;font-size:8px;padding:1px 4px}
+[dir=rtl] .ig.c5 .ic .th i{left:auto;right:2px}
+.ig.c5 .ic .tt{justify-content:flex-start}
+.ig.c5 .ic b{font-size:9.8px}[dir=rtl] .ig.c5 .ic b{font-size:10.2px}
+.ig.c5 .ic .hl{font-size:8.5px}[dir=rtl] .ig.c5 .ic .hl{font-size:8.9px;line-height:1.36}
+.ig.c5 .ic .md{font-size:7.9px;line-height:1.32}[dir=rtl] .ig.c5 .ic .md{font-size:8.3px;line-height:1.4}
+.ig.c5 .ic.more{justify-content:center}.ig.c5 .ic.more .tt{flex:none;justify-content:center}
+.pov:has(.ig.c5) .hero{height:52mm}
+.pov:has(.ig.c5) .body{gap:4mm;padding-top:5mm}
 .ic.more{background:var(--bg);border-style:dashed;justify-content:center;align-items:center;text-align:center}
 .ic.more b{color:var(--pur)}
 """
@@ -81,7 +94,7 @@ def page(lang):
         f'<div class="ic"><div class="th" style="background-image:url(img/{fl["photo"]})"><i class="ltr">{fl["num"]}</i></div>'
         f'<div class="tt"><b>{fl[lang]["tag"]}</b><div class="hl">{fl[lang]["h1"]}</div>'
         f'<div class="md">{sep.join(m[0] for m in fl[lang]["feats"])}</div></div></div>' for fl in F)
-    cols = 4 if len(F) > 15 else 3 if len(F) > 10 else 2   # 20de: 16 industries -> 4 x 4
+    cols = 5 if len(F) > 16 else 4 if len(F) > 15 else 3 if len(F) > 10 else 2   # 20de: 16 industries -> 4 x 4; 20dg: 17-20 -> 5 columns
     spare = (-len(F)) % cols
     if spare:   # closing card in the empty cells of the last row (wording from OVERVIEW 'more')
         mh, mp = o['more']

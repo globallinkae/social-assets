@@ -67,6 +67,12 @@ SERIES = [
  # Wording from the checked industry-lp-5 'law-firms' page (set-5 sample screens legal / legal-ph).
  ('industry-lp-5', 'law-firms',          'P16', 'finance-0080.jpg',     'legal.jpg',      'legal-ph.jpg',
   'Hello Global Link, I would like a demo of the system for law firms.', 'مرحباً، أود عرضاً لنظام مكاتب المحاماة.'),
+ # part 7 (29 Dec 2026, 20dg): recruitment agencies; photo manpower-0004 (recruiters interviewing a candidate across a
+ # table, business wear, no national dress, hazy generic towers, no recognisable landmark; already cleared for the
+ # recruitment starter preset). Wording from the checked industry-lp-5 'recruitment-agencies' page (set-5 sample
+ # screens recruit / recruit-ph).
+ ('industry-lp-5', 'recruitment-agencies', 'P17', 'manpower-0004.jpg',  'recruit.jpg',    'recruit-ph.jpg',
+  'Hello Global Link, I would like a demo of the system for recruitment agencies.', 'مرحباً، أود عرضاً لنظام مكاتب التوظيف.'),
 ]
 
 # 20cc: module lines changed on the flyer only. The schools landing page says students "enrol and pay" online; the
