@@ -19,6 +19,7 @@ Services first (Abrar, 23 Dec 21:34): one A4 flyer per industry for the custom b
 | dist/Global-Link-Portal-Flyer-P13-security-services.pdf | Security guarding services | kit-security-01 | industry-lp-3 security / -ph |
 | dist/Global-Link-Portal-Flyer-P14-schools-training.pdf | Schools & training centres | schools-0015 (adult learners from behind) | industry-lp-2 school / -ph |
 | dist/Global-Link-Portal-Flyer-P15-accounting-firms.pdf | Accounting, audit & tax firms | finance-0018 (figures not readable, no landmark) | industry-lp-4 accounting / -ph |
+| dist/Global-Link-Portal-Flyer-P16-law-firms.pdf | Law firms & legal consultants | finance-0080 (team reviewing files, business wear, hazy generic towers; papers not readable) | industry-lp-5 legal / -ph |
 
 - **Wording:** tag, headline, lead and the 6 modules are read at build time from the checked industry landing pages
   (`../industry-lp*/content.py`, Arabic reviewed in 20z / 20al), so flyer and page always match. Proof boxes (no counts, no
@@ -81,3 +82,12 @@ closing card any more). Render 0 problems (P15 free 18 / 24 px; overview free 12
 (selftest 10/10; QR versions 8 / 10), print-qa 17 PDFs 0 problems / 4 warnings (P9 as before; P15 hero 145 ppi — the
 library copy is 1200 px), Arabic voice guard OK, cta-lint 0, name-sweep 0; P15 both pages + both overview pages reviewed
 visually. P1–P14 PDFs kept as committed (same content). Not printed, not sent, not uploaded anywhere public.
+29 Dec 2026 (20de, part 6: P16 law firms & legal consultants + overview v5 with 16 industries): wording read unchanged from the
+checked industry-lp-5 'law-firms' page (tag, headline "Every hearing on the calendar, every hour on the invoice.", lead, 6
+modules), set-5 SAMPLE screens legal / legal-ph (invented firm, invented clients), hero finance-0080 copied from the Image Library
+into ../website-demos/img (rejected after a look: familyoffice-0070 / 0058 — national dress; 0062 — a child; 0081 / manpower-0069
+— recognisable towers). No prices, no claim about courts or licences, no person named. Overview: 16 cards -> 4 x 4 grid (class c4:
+thumb strip 7 mm on top of each card, hero 56 mm, no closing card). Checks: render 0 problems (P16 free 2 / 24 px; overview free
+EN > 18 / AR 18 px), qa.py 18 pages 0 problems (selftest 10/10; QR versions 8 / 10), print-qa 18 PDFs 0 problems / 6 warnings
+(P9 124 ppi; P15 + P16 heroes 145 ppi, library copies are 1200 px), Arabic voice guard OK, check_sheets 0, cta-lint 0,
+name-sweep 0; P16 both pages + both overview pages reviewed visually. P1–P15 PDFs unchanged (committed files kept).

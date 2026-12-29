@@ -62,6 +62,11 @@ SERIES = [
  # Wording from the checked industry-lp-4 'accounting-firms' page (set-4 sample screens accounting / accounting-ph).
  ('industry-lp-4', 'accounting-firms',   'P15', 'finance-0018.jpg',     'accounting.jpg', 'accounting-ph.jpg',
   'Hello Global Link, I would like a demo of the system for accounting firms.', 'مرحباً، أود عرضاً لنظام مكاتب المحاسبة.'),
+ # part 6 (29 Dec 2026, 20de): law firms & legal consultants; photo finance-0080 (team reviewing files around a meeting
+ # table, business wear, no national dress, hazy generic towers, no recognisable landmark; papers not readable).
+ # Wording from the checked industry-lp-5 'law-firms' page (set-5 sample screens legal / legal-ph).
+ ('industry-lp-5', 'law-firms',          'P16', 'finance-0080.jpg',     'legal.jpg',      'legal-ph.jpg',
+  'Hello Global Link, I would like a demo of the system for law firms.', 'مرحباً، أود عرضاً لنظام مكاتب المحاماة.'),
 ]
 
 # 20cc: module lines changed on the flyer only. The schools landing page says students "enrol and pay" online; the
