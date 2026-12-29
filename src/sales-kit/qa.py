@@ -89,6 +89,13 @@ _acc = [x for x in SEG if x['key'] == 'accounting'][0]
 if not any('W14' in a and 'on request' in a for a in _acc['attach']): problems.append("accounting: website flyer W14 'on request' missing in Attach")
 if 'W14' in _acc['d5_en'] or 'W14' in _acc['d5_ar'] or 'Website-Flyer' in _acc['d5_en']: problems.append("accounting: W14 must not be attached on day 5")
 if 'W14' not in ' '.join(SCRIPT_PREP) or 'accounting & tax firms' not in ' '.join(SCRIPT_PREP): problems.append("call prep: W14 accounting & tax firms missing")
+# v1.22 (item 20dd): accounting & audit firms attach portal flyer P15 on day 5; call prep + send-details name it; P range = flyers in dist
+if PORTAL_FLYERS.get('accounting', ('', ''))[0] != 'P15': problems.append("accounting: portal flyer P15 missing in PORTAL_FLYERS")
+if 'P15' not in ' '.join(SCRIPT_PREP) or 'accounting & audit firms —' not in ' '.join(SCRIPT_PREP): problems.append("call prep: P15 accounting firms missing")
+import glob as _g, re as _re
+_pn = len(_g.glob(D + '/../portal-flyers/dist/Global-Link-Portal-Flyer-P*.pdf'))
+_sd = [o for o in OBJ if 'send me the details' in o['q_en']][0]['next_en']
+if f'P1–P{_pn})' not in _sd or _re.search(r'P1–P(?!' + str(_pn) + r'\b)\d+', _sd): problems.append(f"send-details next step: portal flyer range P1–P{_pn} missing or old")
 for s in SEG:
     has_en = 'company websites we build' in s['d5_en'] or 'bilingual company websites we build' in s['d5_en']
     has_ar = 'المواقع الإلكترونية التي نبنيها' in s['d5_ar'] or 'المواقع الإلكترونية ثنائية اللغة التي نبنيها' in s['d5_ar']

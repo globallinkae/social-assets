@@ -1,4 +1,4 @@
-# Global Link · Online demo kit (v1.17 · 19 Dec 2026)
+# Global Link · Online demo kit (v1.18 · 19 Dec 2026)
 
 Drafts only. **Nothing has been sent and nothing is live.** Abrar runs every call. Before the call the Global Link support team sends the scheduling messages (P8 SOP); after the call Abrar sends the recap and follow-ups himself.
 Every call to action: **"Request a free 20-minute online demo (Microsoft Teams) — our team will confirm a time with you, Monday to Thursday."** No public booking page; `{PRIVATE_BOOKING_LINK}` only in the support team's reply to a confirmed enquiry.
@@ -24,7 +24,7 @@ Sources: GitHub `src/online-demo-kit/` (content.py, build.py). PDF + intro scree
 - [ ] Sample logins ready and tested (demo nursery / sample portal / demo websites). No real client login anywhere on screen.
 - [ ] Intro deck open (5 screens, EN or AR to match the enquiry language).
 - [ ] Nursery & school platform: nursery admin time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last nursery's; the nursery buyer Q&A sheet PDF (EN and AR) ready to attach to the recap. Training centres, institutes and schools: the schools & training centres Q&A sheet PDF (EN and AR) instead of the nursery sheet, plus the schools & training centres portal flyer P14 (one file, English front + Arabic back), and no calculator.
-- [ ] Website or business portal: the websites & portals buyer Q&A sheet PDF (EN and AR) ready to attach to the recap. Business portal: also the industry's one-page portal flyer (P1–P14, English front + Arabic back) or, for any other industry, the portal flyers overview sheet in their language (table in the enquiry SOP v1.7). Company website: the industry's one-page website flyer (W1–W14; training centres W13, accounting & tax firms W14) or the website flyers overview sheet (table in the enquiry SOP v1.12) — one flyer only, never both. Both: the How a project works sheet PDF (EN and AR) ready for the proposal email.
+- [ ] Website or business portal: the websites & portals buyer Q&A sheet PDF (EN and AR) ready to attach to the recap. Business portal: also the industry's one-page portal flyer (P1–P15; accounting, audit & tax firms P15, English front + Arabic back) or, for any other industry, the portal flyers overview sheet in their language (table in the enquiry SOP v1.13). Company website: the industry's one-page website flyer (W1–W14; training centres W13, accounting & tax firms W14) or the website flyers overview sheet (table in the enquiry SOP v1.12) — one flyer only, never both. Both: the How a project works sheet PDF (EN and AR) ready for the proposal email.
 - [ ] AI reading + payroll: payroll time calculator open (offline file, EN or AR), reloaded so it shows the example numbers, not the last client's; the buyer Q&A sheet PDF (EN and AR) ready to attach to the recap.
 
 **10 minutes before**
@@ -742,7 +742,7 @@ Global Link Technology Solutions, Abu Dhabi
 
 ### Same-day recap · business portal, flyer industry (Q&A sheet + industry flyer) · ملخص اليوم نفسه · بوابة أعمال لقطاع له نشرة (ورقة الأسئلة + نشرة القطاع) · Abrar
 
-*When:* Business-portal demos (services first). Same moment and rules as the websites & portals recap above, plus the industry flyer from the table in the enquiry SOP v1.4 (Global-Link-Portal-Flyer-P1…P14-….pdf, one file: English front + Arabic back). Email: attach the Q&A sheet first, then the flyer. WhatsApp: send both PDFs as documents straight after the recap, Q&A sheet first. No calculator for this product.
+*When:* Business-portal demos (services first). Same moment and rules as the websites & portals recap above, plus the industry flyer from the table in the enquiry SOP v1.13 (Global-Link-Portal-Flyer-P1…P15-….pdf, one file: English front + Arabic back). Email: attach the Q&A sheet first, then the flyer. WhatsApp: send both PDFs as documents straight after the recap, Q&A sheet first. No calculator for this product.
 
 **WhatsApp · EN**
 
@@ -1380,6 +1380,7 @@ Files: `Global-Link-Intro-EN.pdf` / `-AR.pdf` (16:9, 5 pages) and `intro-en-1..5
 
 ## For Abrar to check before use
 
+- v1.18 (29 Dec 2026, item 20dd): business-portal demos for accounting, audit and tax firms now have their own portal flyer P15 (item 20dc, A4, English front + Arabic back; set-4 sample screens, invented firm and clients): pre-demo checklist and recap thanks-portal name P1–P15 and the enquiry SOP v1.13 table (an accounting firm asking for a system now gets P15 instead of the overview; one asking for a website keeps W14 — never both flyers). No message text changed.
 - v1.17 (29 Dec 2026, item 20db): company-website demos for accounting, bookkeeping and tax firms now have their own website flyer W14 (item 20da, A4, English front + Arabic back, sample site of the fictional Quillmark Accounting & Tax): pre-demo checklist and recap thanks-web-w name W1–W14 and the enquiry SOP v1.12 table; a firm asking for a system gets the portal flyers overview, never both. No message text changed.
 - v1.16 (27 Dec 2026, item 20cp): company-website demos for training centres now have their own website flyer W13 (item 20co, A4, English front + Arabic back, sample site of the fictional Talewood Training Institute): pre-demo checklist and recap thanks-web-w name W1–W13 and the enquiry SOP v1.11 table; a training centre asking for a website gets W13 with recap thanks-web-w, one asking for a system keeps thanks-school (Q&A sheet + P14) — never both flyers. No message text changed.
 - v1.15 (27 Dec 2026, item 20cm): the kick-off call (delivery & hand-over kit v1.2 part 0, item 20ck; enquiry SOP v1.10 step 9, item 20cl) is now named in the written-yes message accept-web — WhatsApp EN + AR one sentence ("our team will book a short kick-off call with you on Microsoft Teams" after the first payment), email EN + AR: 30 minutes for a website, 45 for a business portal, Monday to Thursday, test-version date and the one approver agreed on the call (replaces "we will confirm the kick-off date"); when line and website & portal script close say who books it. Text identical to the sales follow-up kit v1.19 sequence B "On the written yes". Arabic written and checked by Claude. Check once: the 30 / 45-minute lengths match how you want to run kick-offs.

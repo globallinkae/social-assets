@@ -58,3 +58,6 @@ Pre-demo checklist and recap thanks-web-w name website flyers W1–W13 (W13 trai
 
 ## v1.17 (29 Dec 2026, item 20db)
 Website flyer W14 accounting & tax firms (item 20da) added to the W range (W1–W14, 14-industry overview); see src/onedrive-index/20db/README.md. No message text changed.
+
+## v1.18 (29 Dec 2026, item 20dd)
+Business-portal flyer P15 accounting, audit & tax firms (item 20dc) added (P1–P15, 15-industry table); see src/onedrive-index/20dd/README.md.

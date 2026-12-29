@@ -92,3 +92,6 @@ Services first (Abrar, 23 Dec 21:34). Day 5 of sequence A for the 18 segments wh
 
 ## v1.21 (29 Dec 2026, item 20db)
 Website flyer W14 accounting & tax firms (item 20da) added to the W range (W1–W14, 14-industry overview); see src/onedrive-index/20db/README.md. No message text changed.
+
+## v1.22 (29 Dec 2026, item 20dd)
+Business-portal flyer P15 accounting, audit & tax firms (item 20dc) added (P1–P15, 15-industry table); see src/onedrive-index/20dd/README.md.

@@ -39,3 +39,6 @@ Website-flyer table + W13 training centres (item 20co); rule: training centre / 
 
 ## v1.12 (29 Dec 2026, item 20db)
 Website flyer W14 accounting & tax firms (item 20da) added to the W range (W1–W14, 14-industry overview); see src/onedrive-index/20db/README.md. No message text changed.
+
+## v1.13 (29 Dec 2026, item 20dd)
+Business-portal flyer P15 accounting, audit & tax firms (item 20dc) added (P1–P15, 15-industry table); see src/onedrive-index/20dd/README.md.
