@@ -64,3 +64,6 @@ Business-portal flyer P15 accounting, audit & tax firms (item 20dc) added (P1–
 
 ## v1.19 (29 Dec 2026, item 20df)
 Business-portal flyer P16 law firms & legal consultants (item 20de) added (P1–P16, 16-industry table); see src/onedrive-index/20df/README.md.
+
+## v1.20 (29 Dec 2026, item 20dh)
+Business-portal flyer P17 recruitment agencies (item 20dg) added (P1–P17, 17-industry table); see src/onedrive-index/20dh/README.md.

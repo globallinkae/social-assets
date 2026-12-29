@@ -8,6 +8,7 @@ v1.15 (item 20cm): kick-off call named in accept-web (KICK_WA_* / KICK_MAIL_*), 
 v1.16 / SOP v1.11 (item 20cp): website flyer W13 — the SOP table lists every W flyer in website-flyers/dist, the kit names the full W range.
 v1.17 / SOP v1.12 (item 20db): website flyer W14 accounting & tax firms — W14 website vs system rule, 14 industries.
 v1.19 / SOP v1.14 (item 20df): portal flyer P16 law firms — law-firm system (P16) vs website (overview) rule, 16 industries.
+v1.20 / SOP v1.15 (item 20dh): portal flyer P17 recruitment agencies — recruitment system (P17) vs website (overview) rule, manpower supply keeps the timesheet route, 17 industries.
 v1.18 / SOP v1.13 (item 20dd): portal flyer P15 accounting, audit & tax firms — the SOP table lists every P flyer in portal-flyers/dist, the kit names the full P range, W14 vs P15 rule, FLYER-ADD count.
 python3 qa_flyers.py [--selftest]  → prints problems; exit 1 if any."""
 import os, sys, csv, importlib.util, copy
@@ -58,6 +59,7 @@ def check(kit_msgs, sop_mod):
     if not any('W13' in r_ and 'P14' in r_ for r_ in getattr(sop_mod, 'WEB_FLYER_RULES', [])): p.append('SOP: training centre website (W13) vs system (P14) rule missing')
     if not any('W14' in r_ and 'P15' in r_ for r_ in getattr(sop_mod, 'WEB_FLYER_RULES', [])): p.append('SOP: accounting firm website (W14) vs system (P15) rule missing')
     if not any('P16' in r_ and 'website flyers overview' in r_ for r_ in getattr(sop_mod, 'FLYER_RULES', [])): p.append('SOP: law firm system (P16) vs website (overview) rule missing')
+    if not any('P17' in r_ and 'website flyers overview' in r_ and 'Manpower supply' in r_ for r_ in getattr(sop_mod, 'FLYER_RULES', [])): p.append('SOP: recruitment system (P17) vs website (overview) / manpower supply rule missing')
     if f'{len(wdist)} industries' not in getattr(sop_mod, 'WEB_FLYER_ADD', {}).get('when', ''): p.append('SOP WEB-FLYER-ADD: industry count wrong')
     for f in wfiles + [sop_mod.WEBSITE_OVERVIEW_EN, sop_mod.WEBSITE_OVERVIEW_AR]:
         if not os.path.exists(WD + f): p.append('file missing in website-flyers/dist: ' + f)
@@ -181,10 +183,13 @@ if '--selftest' in sys.argv:
     s26 = types.SimpleNamespace(**vars(sop)); s26.WEB_FLYER_RULES = [x for x in sop.WEB_FLYER_RULES if 'W14' not in x]; caught += bool(check(kit.MESSAGES, s26))  # v1.17: W14 rule + file rule dropped
     s27 = types.SimpleNamespace(**vars(sop)); s27.WEB_FLYER_ADD = dict(sop.WEB_FLYER_ADD, when=sop.WEB_FLYER_ADD['when'].replace('14 industries', '13 industries')); caught += bool(check(kit.MESSAGES, s27))  # v1.17: old count
     s28 = types.SimpleNamespace(**vars(sop)); s28.PORTAL_FLYERS = sop.PORTAL_FLYERS[:-1]; caught += bool(check(kit.MESSAGES, s28))  # v1.18: P15 row dropped
-    s29 = types.SimpleNamespace(**vars(sop)); s29.FLYER_ADD = dict(sop.FLYER_ADD, when=sop.FLYER_ADD['when'].replace('16 industries', '14 industries')); caught += bool(check(kit.MESSAGES, s29))  # v1.18: old count
+    s29 = types.SimpleNamespace(**vars(sop)); s29.FLYER_ADD = dict(sop.FLYER_ADD, when=sop.FLYER_ADD['when'].replace('17 industries', '14 industries')); caught += bool(check(kit.MESSAGES, s29))  # v1.18: old count
     s30 = types.SimpleNamespace(**vars(sop)); s30.WEB_FLYER_RULES = [x.replace('portal flyer P15', 'the portal flyers overview') for x in sop.WEB_FLYER_RULES]; caught += bool(check(kit.MESSAGES, s30))  # v1.18: accounting system rule back to overview
     s31 = types.SimpleNamespace(**vars(sop)); s31.FLYER_RULES = [x for x in sop.FLYER_RULES if 'P16' not in x]; caught += bool(check(kit.MESSAGES, s31))  # v1.19: law-firm rule dropped
-    s32 = types.SimpleNamespace(**vars(sop)); s32.FLYER_ADD = dict(sop.FLYER_ADD, when=sop.FLYER_ADD['when'].replace('16 industries', '15 industries')); caught += bool(check(kit.MESSAGES, s32))  # v1.19: old count
-    print(f'selftest {caught}/31 faults caught'); sys.exit(0 if caught == 31 else 1)
+    s32 = types.SimpleNamespace(**vars(sop)); s32.FLYER_ADD = dict(sop.FLYER_ADD, when=sop.FLYER_ADD['when'].replace('17 industries', '15 industries')); caught += bool(check(kit.MESSAGES, s32))  # v1.19: old count
+    s33 = types.SimpleNamespace(**vars(sop)); s33.FLYER_RULES = [x for x in sop.FLYER_RULES if 'P17' not in x]; caught += bool(check(kit.MESSAGES, s33))  # v1.20: recruitment rule dropped
+    s34 = types.SimpleNamespace(**vars(sop)); s34.FLYER_ADD = dict(sop.FLYER_ADD, when=sop.FLYER_ADD['when'].replace('17 industries', '16 industries')); caught += bool(check(kit.MESSAGES, s34))  # v1.20: old count
+    s35 = types.SimpleNamespace(**vars(sop)); s35.PORTAL_FLYERS = sop.PORTAL_FLYERS[:-1]; caught += bool(check(kit.MESSAGES, s35))  # v1.20: P17 row dropped
+    print(f'selftest {caught}/34 faults caught'); sys.exit(0 if caught == 34 else 1)
 probs = check(kit.MESSAGES, sop)
 print(f'qa_flyers: {len(probs)} problems'); [print(' -', x) for x in probs]; sys.exit(1 if probs else 0)

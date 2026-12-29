@@ -98,3 +98,6 @@ Business-portal flyer P15 accounting, audit & tax firms (item 20dc) added (P1–
 
 ## v1.23 (29 Dec 2026, item 20df)
 Business-portal flyer P16 law firms & legal consultants (item 20de) added: law-firm day 5 attaches it, new call-prep line, send-details P1–P16; see src/onedrive-index/20df/README.md.
+
+## v1.24 (29 Dec 2026, item 20dh)
+Business-portal flyer P17 recruitment agencies (item 20dg) added: recruitment day 5 attaches it, new call-prep line, send-details P1–P17; see src/onedrive-index/20dh/README.md.

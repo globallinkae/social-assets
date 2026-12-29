@@ -101,6 +101,12 @@ if PORTAL_FLYERS.get('law', ('', ''))[0] != 'P16': problems.append("law: portal 
 _law = [x for x in SEG if x['key'] == 'law'][0]
 if 'business portal we build for law firms' not in _law['d5_en'] or 'نبنيها لمكاتب المحاماة' not in _law['d5_ar']: problems.append("law: day-5 P16 flyer line missing (EN or AR)")
 if 'P16' not in ' '.join(SCRIPT_PREP) or not any(x.startswith('Business-portal segments') and 'law firms' in x.split(' — ')[0] for x in SCRIPT_PREP): problems.append("call prep: P16 law firms missing")
+# v1.24 (item 20dh): recruitment agencies attach portal flyer P17 on day 5 (EN + AR flyer line); call prep names P17; manpower never gets P17
+if PORTAL_FLYERS.get('recruitment', ('', ''))[0] != 'P17': problems.append("recruitment: portal flyer P17 missing in PORTAL_FLYERS")
+if 'manpower' in PORTAL_FLYERS: problems.append("manpower supply must not get a portal flyer (P17 is for recruitment agencies)")
+_rec = [x for x in SEG if x['key'] == 'recruitment'][0]
+if 'business portal we build for recruitment agencies' not in _rec['d5_en'] or 'نبنيها لوكالات التوظيف' not in _rec['d5_ar']: problems.append("recruitment: day-5 P17 flyer line missing (EN or AR)")
+if 'P17' not in ' '.join(SCRIPT_PREP) or not any(x.startswith('Business-portal segments') and 'recruitment agencies' in x.split(' — ')[0] for x in SCRIPT_PREP): problems.append("call prep: P17 recruitment agencies missing")
 _pused = {n for n, _ in PORTAL_FLYERS.values()} | {'P11'}
 if _pused != {f'P{i}' for i in range(1, _pn + 1)}: problems.append(f"portal flyers in dist not all used: {sorted({f'P{i}' for i in range(1, _pn + 1)} - _pused)}")
 for s in SEG:

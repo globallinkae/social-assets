@@ -1,4 +1,4 @@
-# Global Link · Enquiry-to-meeting procedure (SOP) · v1.14 · 29 Dec 2026
+# Global Link · Enquiry-to-meeting procedure (SOP) · v1.15 · 29 Dec 2026
 
 **For the Global Link support team member** (info@global-link.ae, Abrar's meetings). Procedure in English; client messages in English and Arabic.
 
@@ -163,7 +163,7 @@ We are also sending you a two-page sheet with straight answers to {qa_topic}, so
 ونرسل لكم أيضاً ورقة من صفحتين تجيب بوضوح عن {qa_topic}، لتطّلعوا عليها أنتم وزملاؤكم قبل الاتصال.
 ```
 
-**Business-portal flyers by industry (v1.4; P14 v1.7; P15 v1.13; P16 v1.14)** — one A4 page each, English front + Arabic back; other industries: the overview sheet (`Global-Link-Portal-Flyers-Overview-EN.pdf` / `Global-Link-Portal-Flyers-Overview-AR.pdf`)
+**Business-portal flyers by industry (v1.4; P14 v1.7; P15 v1.13; P16 v1.14; P17 v1.15)** — one A4 page each, English front + Arabic back; other industries: the overview sheet (`Global-Link-Portal-Flyers-Overview-EN.pdf` / `Global-Link-Portal-Flyers-Overview-AR.pdf`)
 
 | No. | Industry | القطاع | File |
 |---|---|---|---|
@@ -183,18 +183,20 @@ We are also sending you a two-page sheet with straight answers to {qa_topic}, so
 | P14 | Schools & training centres | المدارس ومراكز التدريب | Global-Link-Portal-Flyer-P14-schools-training.pdf |
 | P15 | Accounting, audit & tax firms | مكاتب المحاسبة والتدقيق والضرائب | Global-Link-Portal-Flyer-P15-accounting-firms.pdf |
 | P16 | Law firms & legal consultants | مكاتب المحاماة والاستشارات القانونية | Global-Link-Portal-Flyer-P16-law-firms.pdf |
+| P17 | Recruitment agencies | مكاتب التوظيف | Global-Link-Portal-Flyer-P17-recruitment-agencies.pdf |
 
 - Only for a business-portal enquiry (a custom portal / system for daily operations). Not for a website-only enquiry, the nursery platform or AI reading.
 - Industry in the table → send that industry's flyer (one A4 page: English on the front, Arabic on the back) and use FLYER-ADD. Any other industry → send the overview sheet in their language (EN or AR file) and use FLYER-ADD-O.
 - Training centres, institutes and private schools asking for a system (enrolment, attendance, fees, certificates) — since v1.7: send flyer P14 together with the schools & training centres Q&A sheet (not the websites & portals sheet), FLYER-ADD as usual. Nurseries: the nursery Q&A sheet only, no portal flyer.
 - Send it with the websites & portals Q&A sheet (QA-ADD or T9): Q&A sheet first, flyer second. Email: attach both PDFs. WhatsApp: send both PDFs as documents straight after the message.
 - Law firms and legal consultants asking for a system (matters, hearing dates, timesheets, billing, client portal) — since v1.14: send flyer P16 with the websites & portals Q&A sheet, FLYER-ADD as usual. A law firm asking only for a website gets the website flyers overview sheet (there is no law-firm website flyer), never both. Practice management only: never promise legal advice, a court-system link or anything about their licence; that is theirs to state.
-- Use the files from OneDrive "Work 2026-12 phase 2/20bq Business portal flyers per industry/" (P1–P13), "/20cc Portal flyer schools and training centres/" (P14) "/20dc Portal flyer accounting firms/" (P15) and "/20de Portal flyer law firms/" (P16 and the overview sheet v5, 16 industries — the overviews in 20bq / 20bt / 20cc / 20dc are old) — always the newest version there.
+- Recruitment agencies asking for a system (job orders, CV reading, client shortlists, interviews, placement fees) — since v1.15: send flyer P17 with the websites & portals Q&A sheet, FLYER-ADD as usual. A recruitment agency asking only for a website gets the website flyers overview sheet (there is no recruitment website flyer), never both. Manpower supply companies (own workers on client sites, timesheets and payroll) are not recruitment agencies: they keep the AI timesheet reading route, no P17. Never promise candidate numbers, visa or work-permit processing, or anything about their licence; that is theirs to state.
+- Use the files from OneDrive "Work 2026-12 phase 2/20bq Business portal flyers per industry/" (P1–P13), "/20cc Portal flyer schools and training centres/" (P14), "/20dc Portal flyer accounting firms/" (P15), "/20de Portal flyer law firms/" (P16) and "/20dg Portal flyer recruitment agencies/" (P17 and the overview sheet v6, 17 industries — the overviews in 20bq / 20bt / 20cc / 20dc / 20de are old) — always the newest version there.
 - Log it: in the enquiry log Notes write "Portal flyer P… sent" (or "Portal overview sent").
 
 ### FLYER-ADD · Add-on line · industry portal flyer (after QA-ADD, or in T9) · سطر إضافي · نشرة بوابة الأعمال للقطاع
 
-*When:* Business-portal enquiry from one of the 16 industries in the table (P14 schools & training centres since v1.7, P15 accounting, audit & tax firms since v1.13, P16 law firms & legal consultants since v1.14). Put it straight after the QA-ADD line (T1 / T1b / T1c) or after the Q&A sheet sentence in T9.
+*When:* Business-portal enquiry from one of the 17 industries in the table (P14 schools & training centres since v1.7, P15 accounting, audit & tax firms since v1.13, P16 law firms & legal consultants since v1.14, P17 recruitment agencies since v1.15). Put it straight after the QA-ADD line (T1 / T1b / T1c) or after the Q&A sheet sentence in T9.
 
 **EN**
 
@@ -812,6 +814,7 @@ Account settings — done by Abrar, or by Claude in his browser only with his OK
 
 ## For Abrar to check before use
 
+- v1.15 (29 Dec 2026, item 20dh): the business-portal flyer table gets P17 recruitment agencies (item 20dg, one A4 page, English front + Arabic back; set-5 sample screens, invented agency and candidates; no prices) — now 17 industries. New flyer rule: a recruitment agency asking for a SYSTEM gets P17 with the websites & portals Q&A sheet; one asking only for a website gets the website flyers overview (no recruitment website flyer), never both; manpower supply companies keep the AI timesheet reading route (no P17); no candidate-number, visa / work-permit or licence claims. FLYER-ADD covers 17 industries; OneDrive file rule names folder 20dg (P17 + overview v6; the overviews in 20bq / 20bt / 20cc / 20dc / 20de are old). Same file as the sales follow-up kit v1.24 day 5. No message text changed.
 - v1.14 (29 Dec 2026, item 20df): the business-portal flyer table gets P16 law firms & legal consultants (item 20de, one A4 page, English front + Arabic back; set-5 sample screens, invented firm, clients and matters; no prices) — now 16 industries. New flyer rule: a law firm asking for a SYSTEM gets P16 with the websites & portals Q&A sheet; one asking only for a website gets the website flyers overview (no law-firm website flyer), never both; practice management only — no legal advice, court-system link or licence claim. FLYER-ADD covers 16 industries; OneDrive file rule names folder 20de (P16 + overview v5; the overviews in 20bq / 20bt / 20cc / 20dc are old). Same file as the sales follow-up kit v1.23 day 5. No message text changed.
 - v1.13 (29 Dec 2026, item 20dd): the business-portal flyer table gets P15 accounting, audit & tax firms (item 20dc, one A4 page, English front + Arabic back; set-4 sample screens, invented firm and clients; no prices) — now 15 industries. The accounting rule changes: a firm asking for a SYSTEM (deadlines, client documents, timesheets) now gets P15 with the websites & portals Q&A sheet instead of the portal flyers overview; a WEBSITE enquiry still gets W14; never both flyers. FLYER-ADD covers 15 industries; OneDrive file rule names folder 20dc (P15 + overview v4; the overviews in 20bq / 20bt / 20cc are old). Same file as the sales follow-up kit v1.22 day 5. No message text changed.
 - v1.12 (29 Dec 2026, item 20db): the website-flyer table gets W14 accounting & tax firms (item 20da, one A4 page, English front + Arabic back, sample site of the fictional Quillmark Accounting & Tax); new rule — an accounting, bookkeeping or tax firm asking for a WEBSITE gets W14 with the websites & portals Q&A sheet, one asking for a SYSTEM gets the portal flyers overview with the same sheet, never both; never call the client's firm a registered tax agent or audit firm; WEB-FLYER-ADD covers 14 industries; OneDrive file rule names folder 20da (W14 + the 14-industry overview; the overviews in 20bw / 20co are old). No message text changed.
