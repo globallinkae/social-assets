@@ -18,6 +18,7 @@ Services first (Abrar, 23 Dec 21:34): one A4 flyer per industry for the custom b
 | dist/Global-Link-Portal-Flyer-P12-trading.pdf | Trading & distribution | trading-0006 (no person, no skyline) | industry-lp-2 trading / -ph |
 | dist/Global-Link-Portal-Flyer-P13-security-services.pdf | Security guarding services | kit-security-01 | industry-lp-3 security / -ph |
 | dist/Global-Link-Portal-Flyer-P14-schools-training.pdf | Schools & training centres | schools-0015 (adult learners from behind) | industry-lp-2 school / -ph |
+| dist/Global-Link-Portal-Flyer-P15-accounting-firms.pdf | Accounting, audit & tax firms | finance-0018 (figures not readable, no landmark) | industry-lp-4 accounting / -ph |
 
 - **Wording:** tag, headline, lead and the 6 modules are read at build time from the checked industry landing pages
   (`../industry-lp*/content.py`, Arabic reviewed in 20z / 20al), so flyer and page always match. Proof boxes (no counts, no
@@ -69,3 +70,14 @@ not sent, not uploaded anywhere public.
 
 ## Item 20cr (27 Dec 2026) — one voice in the Arabic
 Overview AR closing card now singular («أخبرنا كيف تعمل، وسنعرض لك بوابة مصممة حول عملك …»). qa.py checks the Arabic pages for plural "you" (shared rule ../ar-voice/ar_voice.py; selftest 10/10). Only the Arabic overview rebuilt.
+
+## Item 20dc (29 Dec 2026) — P15 accounting, audit & tax firms + overview v4 (P1–P15)
+One line in `SERIES`: wording read unchanged from the checked industry-lp-4 `accounting-firms` page (tag, headline, lead,
+6 modules: clients & engagements, deadlines, client portal, timesheets, fees & invoicing, workflow & review); set-4 SAMPLE
+screens accounting.jpg / accounting-ph.jpg (invented firm and clients); hero finance-0018 (already cleared in 20cz: figures
+not readable, generic towers, no landmark, no national dress); WhatsApp "a demo of the system for accounting firms" /
+«مرحباً، أود عرضاً لنظام مكاتب المحاسبة.». No prices, no client names. Overview v4: 15 cards fill the 3-column grid (no
+closing card any more). Render 0 problems (P15 free 18 / 24 px; overview free 12 px EN / 32 px AR), qa.py 17 pages 0 problems
+(selftest 10/10; QR versions 8 / 10), print-qa 17 PDFs 0 problems / 4 warnings (P9 as before; P15 hero 145 ppi — the
+library copy is 1200 px), Arabic voice guard OK, cta-lint 0, name-sweep 0; P15 both pages + both overview pages reviewed
+visually. P1–P14 PDFs kept as committed (same content). Not printed, not sent, not uploaded anywhere public.

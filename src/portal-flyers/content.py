@@ -57,6 +57,11 @@ SERIES = [
  # no national dress)
  ('industry-lp-2', 'schools-training',   'P14', 'schools-0015.jpg',     'school.jpg',     'school-ph.jpg',
   'Hello Global Link, I would like a demo of the training centre system.', 'مرحباً، أود عرضاً لنظام مراكز التدريب والمدارس.'),
+ # part 5 (29 Dec 2026, 20dc): accounting, audit & tax firms; photo finance-0018 (accountants at monitors, figures not
+ # readable, generic towers, no landmark, no national dress; already cleared for the Quillmark demo site in 20cz).
+ # Wording from the checked industry-lp-4 'accounting-firms' page (set-4 sample screens accounting / accounting-ph).
+ ('industry-lp-4', 'accounting-firms',   'P15', 'finance-0018.jpg',     'accounting.jpg', 'accounting-ph.jpg',
+  'Hello Global Link, I would like a demo of the system for accounting firms.', 'مرحباً، أود عرضاً لنظام مكاتب المحاسبة.'),
 ]
 
 # 20cc: module lines changed on the flyer only. The schools landing page says students "enrol and pay" online; the
