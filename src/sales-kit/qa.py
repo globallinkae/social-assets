@@ -91,11 +91,18 @@ if 'W14' in _acc['d5_en'] or 'W14' in _acc['d5_ar'] or 'Website-Flyer' in _acc['
 if 'W14' not in ' '.join(SCRIPT_PREP) or 'accounting & tax firms' not in ' '.join(SCRIPT_PREP): problems.append("call prep: W14 accounting & tax firms missing")
 # v1.22 (item 20dd): accounting & audit firms attach portal flyer P15 on day 5; call prep + send-details name it; P range = flyers in dist
 if PORTAL_FLYERS.get('accounting', ('', ''))[0] != 'P15': problems.append("accounting: portal flyer P15 missing in PORTAL_FLYERS")
-if 'P15' not in ' '.join(SCRIPT_PREP) or 'accounting & audit firms —' not in ' '.join(SCRIPT_PREP): problems.append("call prep: P15 accounting firms missing")
+if 'P15' not in ' '.join(SCRIPT_PREP) or not any(x.startswith('Business-portal segments') and 'accounting & audit firms' in x.split(' — ')[0] for x in SCRIPT_PREP): problems.append("call prep: P15 accounting firms missing")
 import glob as _g, re as _re
 _pn = len(_g.glob(D + '/../portal-flyers/dist/Global-Link-Portal-Flyer-P*.pdf'))
 _sd = [o for o in OBJ if 'send me the details' in o['q_en']][0]['next_en']
 if f'P1–P{_pn})' not in _sd or _re.search(r'P1–P(?!' + str(_pn) + r'\b)\d+', _sd): problems.append(f"send-details next step: portal flyer range P1–P{_pn} missing or old")
+# v1.23 (item 20df): law firms attach portal flyer P16 on day 5 (EN + AR flyer line); call prep names P16; every P flyer in dist used by a segment (P11 logistics = inbound only)
+if PORTAL_FLYERS.get('law', ('', ''))[0] != 'P16': problems.append("law: portal flyer P16 missing in PORTAL_FLYERS")
+_law = [x for x in SEG if x['key'] == 'law'][0]
+if 'business portal we build for law firms' not in _law['d5_en'] or 'نبنيها لمكاتب المحاماة' not in _law['d5_ar']: problems.append("law: day-5 P16 flyer line missing (EN or AR)")
+if 'P16' not in ' '.join(SCRIPT_PREP) or not any(x.startswith('Business-portal segments') and 'law firms' in x.split(' — ')[0] for x in SCRIPT_PREP): problems.append("call prep: P16 law firms missing")
+_pused = {n for n, _ in PORTAL_FLYERS.values()} | {'P11'}
+if _pused != {f'P{i}' for i in range(1, _pn + 1)}: problems.append(f"portal flyers in dist not all used: {sorted({f'P{i}' for i in range(1, _pn + 1)} - _pused)}")
 for s in SEG:
     has_en = 'company websites we build' in s['d5_en'] or 'bilingual company websites we build' in s['d5_en']
     has_ar = 'المواقع الإلكترونية التي نبنيها' in s['d5_ar'] or 'المواقع الإلكترونية ثنائية اللغة التي نبنيها' in s['d5_ar']

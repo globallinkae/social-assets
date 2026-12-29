@@ -1,7 +1,7 @@
 """P8 · Enquiry-to-meeting SOP content (EN procedure; client messages EN + AR).
 Shared with the demo kit v1.1 (P6b): import MESSAGES / SLOT_GRID from here."""
 
-V = 'v1.13'
+V = 'v1.14'
 DATE = '29 Dec 2026'
 INFO = 'info@global-link.ae'
 SIGN_EN = 'Global Link support team · info@global-link.ae · global-link.ae'
@@ -179,6 +179,8 @@ PORTAL_FLYERS = [  # (number, industry EN, industry AR, file)
     ('P14', 'Schools & training centres', 'المدارس ومراكز التدريب', 'Global-Link-Portal-Flyer-P14-schools-training.pdf'),
     # v1.13 (29 Dec 2026, item 20dd): P15 accounting, audit & tax firms (item 20dc), same file as sales kit v1.22 day 5.
     ('P15', 'Accounting, audit & tax firms', 'مكاتب المحاسبة والتدقيق والضرائب', 'Global-Link-Portal-Flyer-P15-accounting-firms.pdf'),
+    # v1.14 (29 Dec 2026, item 20df): P16 law firms & legal consultants (item 20de), same file as sales kit v1.23 day 5.
+    ('P16', 'Law firms & legal consultants', 'مكاتب المحاماة والاستشارات القانونية', 'Global-Link-Portal-Flyer-P16-law-firms.pdf'),
 ]
 PORTAL_OVERVIEW_EN, PORTAL_OVERVIEW_AR = 'Global-Link-Portal-Flyers-Overview-EN.pdf', 'Global-Link-Portal-Flyers-Overview-AR.pdf'
 FLYER_RULES = [
@@ -186,7 +188,8 @@ FLYER_RULES = [
     'Industry in the table → send that industry\'s flyer (one A4 page: English on the front, Arabic on the back) and use FLYER-ADD. Any other industry → send the overview sheet in their language (EN or AR file) and use FLYER-ADD-O.',
     'Training centres, institutes and private schools asking for a system (enrolment, attendance, fees, certificates) — since v1.7: send flyer P14 together with the schools & training centres Q&A sheet (not the websites & portals sheet), FLYER-ADD as usual. Nurseries: the nursery Q&A sheet only, no portal flyer.',
     'Send it with the websites & portals Q&A sheet (QA-ADD or T9): Q&A sheet first, flyer second. Email: attach both PDFs. WhatsApp: send both PDFs as documents straight after the message.',
-    'Use the files from OneDrive "Work 2026-12 phase 2/20bq Business portal flyers per industry/" (P1–P13), "/20cc Portal flyer schools and training centres/" (P14) and "/20dc Portal flyer accounting firms/" (P15 and the overview sheet v4, 15 industries — the overviews in 20bq / 20bt / 20cc are old) — always the newest version there.',
+    'Law firms and legal consultants asking for a system (matters, hearing dates, timesheets, billing, client portal) — since v1.14: send flyer P16 with the websites & portals Q&A sheet, FLYER-ADD as usual. A law firm asking only for a website gets the website flyers overview sheet (there is no law-firm website flyer), never both. Practice management only: never promise legal advice, a court-system link or anything about their licence; that is theirs to state.',
+    'Use the files from OneDrive "Work 2026-12 phase 2/20bq Business portal flyers per industry/" (P1–P13), "/20cc Portal flyer schools and training centres/" (P14) "/20dc Portal flyer accounting firms/" (P15) and "/20de Portal flyer law firms/" (P16 and the overview sheet v5, 16 industries — the overviews in 20bq / 20bt / 20cc / 20dc are old) — always the newest version there.',
     'Log it: in the enquiry log Notes write "Portal flyer P… sent" (or "Portal overview sent").',
 ]
 # ---------------------------------------------------------------- v1.5: company-website flyers (item 20bw, src/website-flyers/dist)
@@ -231,7 +234,7 @@ WEB_FLYER_ADD_O = dict(code='WEB-FLYER-ADD-O', en='Add-on line · website flyers
     en_text='We have also attached a one-page overview of the bilingual company websites we build for different industries, so you can see the style and what a website for your company could include.',
     ar_text='وأرفقنا أيضاً صفحة واحدة تعرض المواقع الإلكترونية ثنائية اللغة التي نبنيها للشركات في قطاعات مختلفة، لتروا أسلوبنا وما يمكن أن يتضمنه موقع شركتكم.')
 FLYER_ADD = dict(code='FLYER-ADD', en='Add-on line · industry portal flyer (after QA-ADD, or in T9)', ar='سطر إضافي · نشرة بوابة الأعمال للقطاع',
-    when='Business-portal enquiry from one of the 15 industries in the table (P14 schools & training centres since v1.7, P15 accounting, audit & tax firms since v1.13). Put it straight after the QA-ADD line (T1 / T1b / T1c) or after the Q&A sheet sentence in T9.',
+    when='Business-portal enquiry from one of the 16 industries in the table (P14 schools & training centres since v1.7, P15 accounting, audit & tax firms since v1.13, P16 law firms & legal consultants since v1.14). Put it straight after the QA-ADD line (T1 / T1b / T1c) or after the Q&A sheet sentence in T9.',
     en_text='We have also attached our one-page flyer on the business portal we build for your industry (English on one side, Arabic on the other).',
     ar_text='وأرفقنا أيضاً نشرة من صفحة واحدة عن بوابة الأعمال التي نبنيها لقطاعكم (بالإنجليزية على وجه وبالعربية على الوجه الآخر).')
 FLYER_ADD_O = dict(code='FLYER-ADD-O', en='Add-on line · portal flyers overview (other industries)', ar='سطر إضافي · صفحة بوابات الأعمال لمختلف القطاعات',
@@ -398,6 +401,7 @@ SETUP = [
 ]
 
 REVIEW = [
+    'v1.14 (29 Dec 2026, item 20df): the business-portal flyer table gets P16 law firms & legal consultants (item 20de, one A4 page, English front + Arabic back; set-5 sample screens, invented firm, clients and matters; no prices) — now 16 industries. New flyer rule: a law firm asking for a SYSTEM gets P16 with the websites & portals Q&A sheet; one asking only for a website gets the website flyers overview (no law-firm website flyer), never both; practice management only — no legal advice, court-system link or licence claim. FLYER-ADD covers 16 industries; OneDrive file rule names folder 20de (P16 + overview v5; the overviews in 20bq / 20bt / 20cc / 20dc are old). Same file as the sales follow-up kit v1.23 day 5. No message text changed.',
     'v1.13 (29 Dec 2026, item 20dd): the business-portal flyer table gets P15 accounting, audit & tax firms (item 20dc, one A4 page, English front + Arabic back; set-4 sample screens, invented firm and clients; no prices) — now 15 industries. The accounting rule changes: a firm asking for a SYSTEM (deadlines, client documents, timesheets) now gets P15 with the websites & portals Q&A sheet instead of the portal flyers overview; a WEBSITE enquiry still gets W14; never both flyers. FLYER-ADD covers 15 industries; OneDrive file rule names folder 20dc (P15 + overview v4; the overviews in 20bq / 20bt / 20cc are old). Same file as the sales follow-up kit v1.22 day 5. No message text changed.',
     'v1.12 (29 Dec 2026, item 20db): the website-flyer table gets W14 accounting & tax firms (item 20da, one A4 page, English front + Arabic back, sample site of the fictional Quillmark Accounting & Tax); new rule — an accounting, bookkeeping or tax firm asking for a WEBSITE gets W14 with the websites & portals Q&A sheet, one asking for a SYSTEM gets the portal flyers overview with the same sheet, never both; never call the client\'s firm a registered tax agent or audit firm; WEB-FLYER-ADD covers 14 industries; OneDrive file rule names folder 20da (W14 + the 14-industry overview; the overviews in 20bw / 20co are old). No message text changed.',
     'v1.11 (27 Dec 2026, item 20cp): the website-flyer table gets W13 training centres (item 20co, one A4 page, English front + Arabic back, sample site of the fictional Talewood Training Institute); new rule — a training centre / institute / private school asking for a WEBSITE gets W13 with the websites & portals Q&A sheet, one asking for a SYSTEM gets P14 with the schools & training centres sheet, never both; WEB-FLYER-ADD covers 13 industries; OneDrive file rule names folder 20co (W13 + the 13-industry overview; the overview in 20bw is old). No message text changed.',

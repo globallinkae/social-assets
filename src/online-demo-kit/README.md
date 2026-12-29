@@ -61,3 +61,6 @@ Website flyer W14 accounting & tax firms (item 20da) added to the W range (W1–
 
 ## v1.18 (29 Dec 2026, item 20dd)
 Business-portal flyer P15 accounting, audit & tax firms (item 20dc) added (P1–P15, 15-industry table); see src/onedrive-index/20dd/README.md.
+
+## v1.19 (29 Dec 2026, item 20df)
+Business-portal flyer P16 law firms & legal consultants (item 20de) added (P1–P16, 16-industry table); see src/onedrive-index/20df/README.md.
