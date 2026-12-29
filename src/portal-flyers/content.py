@@ -73,6 +73,12 @@ SERIES = [
  # screens recruit / recruit-ph).
  ('industry-lp-5', 'recruitment-agencies', 'P17', 'manpower-0004.jpg',  'recruit.jpg',    'recruit-ph.jpg',
   'Hello Global Link, I would like a demo of the system for recruitment agencies.', 'مرحباً، أود عرضاً لنظام مكاتب التوظيف.'),
+ # part 8 (29 Dec 2026, 20di): catering & central kitchens; photo restaurant-0034 (kitchen staff in hairnets and gloves
+ # prepping vegetables at a steel counter, work wear, no national dress, generic residential towers through the window,
+ # no recognisable landmark; already cleared as the catering starter preset hero in 20aj). Wording from the checked
+ # industry-lp-5 'catering' page (set-5 sample screens catering / catering-ph). No food-safety certification claimed.
+ ('industry-lp-5', 'catering',           'P18', 'restaurant-0034.jpg', 'catering.jpg',   'catering-ph.jpg',
+  'Hello Global Link, I would like a demo of the system for catering companies.', 'مرحباً، أود عرضاً لنظام شركات التموين.'),
 ]
 
 # 20cc: module lines changed on the flyer only. The schools landing page says students "enrol and pay" online; the

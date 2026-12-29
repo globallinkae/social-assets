@@ -21,6 +21,7 @@ Services first (Abrar, 23 Dec 21:34): one A4 flyer per industry for the custom b
 | dist/Global-Link-Portal-Flyer-P15-accounting-firms.pdf | Accounting, audit & tax firms | finance-0018 (figures not readable, no landmark) | industry-lp-4 accounting / -ph |
 | dist/Global-Link-Portal-Flyer-P16-law-firms.pdf | Law firms & legal consultants | finance-0080 (team reviewing files, business wear, hazy generic towers; papers not readable) | industry-lp-5 legal / -ph |
 | dist/Global-Link-Portal-Flyer-P17-recruitment-agencies.pdf | Recruitment agencies | manpower-0004 (recruiters interviewing a candidate, business wear, hazy generic towers; already used by the recruitment starter preset) | industry-lp-5 recruit / -ph |
+| dist/Global-Link-Portal-Flyer-P18-catering.pdf | Catering & central kitchens | restaurant-0034 (kitchen staff in hairnets and gloves, work wear, generic towers; also the catering starter preset hero) | industry-lp-5 catering / -ph |
 
 - **Wording:** tag, headline, lead and the 6 modules are read at build time from the checked industry landing pages
   (`../industry-lp*/content.py`, Arabic reviewed in 20z / 20al), so flyer and page always match. Proof boxes (no counts, no
