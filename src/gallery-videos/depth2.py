@@ -1,5 +1,5 @@
 import onnxruntime as ort,cv2,numpy as np,sys,os
-ids="ad-website-0385".split()
+ids="clinic-0071".split()
 s=ort.InferenceSession('m/dyn.onnx',providers=['CPUExecutionProvider']); n=s.get_inputs()[0].name; print(s.get_inputs()[0].shape)
 os.makedirs('d',exist_ok=True); M=np.array([.485,.456,.406],'f4');S=np.array([.229,.224,.225],'f4')
 for i in ids:
